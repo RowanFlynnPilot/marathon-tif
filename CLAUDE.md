@@ -22,7 +22,8 @@ data workflow takes a `deploy` input to force a redeploy.
 Year ranges are discovered, not hardcoded: every certification year before the
 current one is required, the current year is optional until DOR publishes it
 (404 = not yet; 2025's posted 2025-09-26); report years through `year − 2` are
-required, the two most recent optional. `generated` means "data as of" — an
+required, the two most recent optional. A year DOR takes down is read from a saved copy named in `SAVED_VALUES`
+(2019, gone since October 2026: `values_2019.json`, Marathon rows only). `generated` means "data as of" — an
 unchanged refresh keeps the old stamp, so a data commit always means real
 change. A failed run opens (or comments on) a `TIF data refresh failed` issue;
 the next successful run closes it, so an open issue means a sustained problem.

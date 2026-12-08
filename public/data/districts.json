@@ -1,13 +1,13 @@
 {
- "generated": "2026-08-05T11:25:04+00:00",
+ "generated": "2026-12-08T06:09:39+00:00",
  "county": "MARATHON",
  "valueYears": [
   2019,
-  2025
+  2026
  ],
  "reportYears": [
   2018,
-  2025
+  2026
  ],
  "districts": [
   {
@@ -22,7 +22,7 @@
    "filesUnderCounty": "CLARK",
    "createdDate": "2008-09-24",
    "terminationDate": "2028-09-24",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -72,6 +72,13 @@
      "currentValue": 16092000,
      "baseValue": 11303500,
      "increment": 4788500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 16712300,
+     "baseValue": 11303500,
+     "increment": 5408800
     }
    ],
    "financials": [
@@ -218,7 +225,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2016-09-21",
    "terminationDate": "2036-09-21",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -268,6 +275,13 @@
      "currentValue": 28216300,
      "baseValue": 5541200,
      "increment": 22675100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 28884500,
+     "baseValue": 5541200,
+     "increment": 23343300
     }
    ],
    "financials": [
@@ -414,7 +428,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "1995-09-25",
    "terminationDate": "2032-09-25",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -464,6 +478,13 @@
      "currentValue": 8214400,
      "baseValue": 44500,
      "increment": 8169900
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 5212800,
+     "baseValue": 44500,
+     "increment": 5168300
     }
    ],
    "financials": [
@@ -610,7 +631,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2007-02-26",
    "terminationDate": "2030-02-26",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -660,6 +681,13 @@
      "currentValue": 20557300,
      "baseValue": 1889500,
      "increment": 18667800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 23846300,
+     "baseValue": 1884700,
+     "increment": 21961600
     }
    ],
    "financials": [
@@ -921,7 +949,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2021-01-05",
    "terminationDate": "2042-01-05",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2022,
@@ -950,6 +978,13 @@
      "currentValue": 1138900,
      "baseValue": 1335200,
      "increment": -196300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 1181700,
+     "baseValue": 1335200,
+     "increment": -153500
     }
    ],
    "financials": [
@@ -1032,7 +1067,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2022-06-07",
    "terminationDate": "2042-06-07",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2023,
@@ -1054,6 +1089,13 @@
      "currentValue": 3512800,
      "baseValue": 3512800,
      "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 4554700,
+     "baseValue": 3512800,
+     "increment": 1041900
     }
    ],
    "financials": [
@@ -1302,7 +1344,7 @@
      "surplus": -67471
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37121-003",
@@ -1498,7 +1540,7 @@
      "surplus": -30724
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37121-004",
@@ -1512,7 +1554,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2016-09-15",
    "terminationDate": "2036-09-15",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -1562,6 +1604,13 @@
      "currentValue": 6446100,
      "baseValue": 1655200,
      "increment": 4790900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 6932700,
+     "baseValue": 1655200,
+     "increment": 5277500
     }
    ],
    "financials": [
@@ -1708,7 +1757,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2007-03-06",
    "terminationDate": "2033-03-06",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -1758,6 +1807,13 @@
      "currentValue": 27563900,
      "baseValue": 3240500,
      "increment": 24323400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 28662300,
+     "baseValue": 3240500,
+     "increment": 25421800
     }
    ],
    "financials": [
@@ -1904,7 +1960,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2004-11-03",
    "terminationDate": "2044-11-03",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -1954,6 +2010,13 @@
      "currentValue": 21590800,
      "baseValue": 2262300,
      "increment": 19328500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 19043900,
+     "baseValue": 2262300,
+     "increment": 16781600
     }
    ],
    "financials": [
@@ -2100,7 +2163,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2004-11-03",
    "terminationDate": "2034-11-03",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -2150,6 +2213,13 @@
      "currentValue": 78045800,
      "baseValue": 5398600,
      "increment": 72647200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 86129400,
+     "baseValue": 5398600,
+     "increment": 80730800
     }
    ],
    "financials": [
@@ -2478,7 +2548,7 @@
      "surplus": 129436
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37145-004",
@@ -2492,7 +2562,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2004-11-03",
    "terminationDate": "2034-11-03",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -2542,6 +2612,13 @@
      "currentValue": 10827600,
      "baseValue": 106600,
      "increment": 10721000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 11632300,
+     "baseValue": 106600,
+     "increment": 11525700
     }
    ],
    "financials": [
@@ -2688,7 +2765,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "1997-09-29",
    "terminationDate": "2030-09-29",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -2738,6 +2815,13 @@
      "currentValue": 21439900,
      "baseValue": 447100,
      "increment": 20992800
+    },
+    {
+     "year": 2026,
+     "baseYear": 1997,
+     "currentValue": 23127100,
+     "baseValue": 447100,
+     "increment": 22680000
     }
    ],
    "financials": [
@@ -2868,7 +2952,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2002-01-03",
    "terminationDate": "2035-01-03",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -2918,6 +3002,13 @@
      "currentValue": 50325000,
      "baseValue": 6647900,
      "increment": 43677100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 56937300,
+     "baseValue": 6647900,
+     "increment": 50289400
     }
    ],
    "financials": [
@@ -3064,7 +3155,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2016-06-20",
    "terminationDate": "2036-06-20",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -3114,6 +3205,13 @@
      "currentValue": 6410200,
      "baseValue": 1124200,
      "increment": 5286000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 8057100,
+     "baseValue": 1124200,
+     "increment": 6932900
     }
    ],
    "financials": [
@@ -3260,7 +3358,7 @@
    "filesUnderCounty": "WOOD",
    "createdDate": "2023-09-26",
    "terminationDate": "2043-09-26",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2024,
@@ -3275,6 +3373,13 @@
      "currentValue": 4375900,
      "baseValue": 750900,
      "increment": 3625000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 4757400,
+     "baseValue": 750900,
+     "increment": 4006500
     }
    ],
    "financials": [
@@ -3507,7 +3612,7 @@
      "surplus": 1178912
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37251-003",
@@ -3521,7 +3626,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2013-09-23",
    "terminationDate": "2040-09-23",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -3571,6 +3676,13 @@
      "currentValue": 24777200,
      "baseValue": 7796500,
      "increment": 16980700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 24678300,
+     "baseValue": 7796500,
+     "increment": 16881800
     }
    ],
    "financials": [
@@ -3717,7 +3829,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2020-09-29",
    "terminationDate": "2040-09-29",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2024,
@@ -3732,6 +3844,13 @@
      "currentValue": 27594400,
      "baseValue": 19949600,
      "increment": 7644800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 35636600,
+     "baseValue": 19949600,
+     "increment": 15687000
     }
    ],
    "financials": [
@@ -3870,7 +3989,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2013-01-28",
    "terminationDate": "2040-01-28",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -3920,6 +4039,13 @@
      "currentValue": 91980300,
      "baseValue": 41698900,
      "increment": 50281400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 92215600,
+     "baseValue": 41698900,
+     "increment": 50516700
     }
    ],
    "financials": [
@@ -4066,7 +4192,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2024-08-12",
    "terminationDate": "2044-08-12",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2025,
@@ -4074,6 +4200,13 @@
      "currentValue": 52134000,
      "baseValue": 49957100,
      "increment": 2176900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 58983300,
+     "baseValue": 49957100,
+     "increment": 9026200
     }
    ],
    "financials": [
@@ -4108,7 +4241,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "1994-04-04",
    "terminationDate": "2031-04-04",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -4158,6 +4291,13 @@
      "currentValue": 25912700,
      "baseValue": 2995200,
      "increment": 22917500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1994,
+     "currentValue": 28251600,
+     "baseValue": 2995200,
+     "increment": 25256400
     }
    ],
    "financials": [
@@ -4454,7 +4594,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2017-09-12",
    "terminationDate": "2044-09-12",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -4504,6 +4644,13 @@
      "currentValue": 43695300,
      "baseValue": 5393700,
      "increment": 38301600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 53708800,
+     "baseValue": 5393700,
+     "increment": 48315100
     }
    ],
    "financials": [
@@ -4650,7 +4797,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2021-07-13",
    "terminationDate": "2048-07-13",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2022,
@@ -4679,6 +4826,13 @@
      "currentValue": 1389600,
      "baseValue": 905000,
      "increment": 484600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 1463600,
+     "baseValue": 905000,
+     "increment": 558600
     }
    ],
    "financials": [
@@ -4888,7 +5042,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2013-09-16",
    "terminationDate": "2039-09-16",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -4938,6 +5092,13 @@
      "currentValue": 14942700,
      "baseValue": 519500,
      "increment": 14423200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 17208100,
+     "baseValue": 519500,
+     "increment": 16688600
     }
    ],
    "financials": [
@@ -5084,7 +5245,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2016-09-29",
    "terminationDate": "2039-09-29",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -5134,6 +5295,13 @@
      "currentValue": 10433300,
      "baseValue": 7044900,
      "increment": 3388400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 10777000,
+     "baseValue": 7044900,
+     "increment": 3732100
     }
    ],
    "financials": [
@@ -5280,7 +5448,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2006-04-18",
    "terminationDate": "2032-04-18",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -5330,6 +5498,13 @@
      "currentValue": 12758400,
      "baseValue": 2413400,
      "increment": 10345000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 13768800,
+     "baseValue": 2413400,
+     "increment": 11355400
     }
    ],
    "financials": [
@@ -5476,7 +5651,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2015-06-09",
    "terminationDate": "2035-06-09",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -5526,6 +5701,13 @@
      "currentValue": 40399900,
      "baseValue": 9055500,
      "increment": 31344400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 45055300,
+     "baseValue": 9055500,
+     "increment": 35999800
     }
    ],
    "financials": [
@@ -5854,7 +6036,7 @@
      "surplus": 6800
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37291-003",
@@ -5868,7 +6050,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "1994-09-01",
    "terminationDate": "2031-09-01",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -5918,6 +6100,13 @@
      "currentValue": 174944200,
      "baseValue": 34544200,
      "increment": 140400000
+    },
+    {
+     "year": 2026,
+     "baseYear": 1994,
+     "currentValue": 171892300,
+     "baseValue": 34544200,
+     "increment": 137348100
     }
    ],
    "financials": [
@@ -6477,7 +6666,7 @@
      "surplus": 0
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37291-008",
@@ -6491,7 +6680,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2012-04-10",
    "terminationDate": "2039-04-10",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -6541,6 +6730,13 @@
      "currentValue": 121724400,
      "baseValue": 39377900,
      "increment": 82346500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 122183600,
+     "baseValue": 39377900,
+     "increment": 82805700
     }
    ],
    "financials": [
@@ -6687,7 +6883,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2012-09-25",
    "terminationDate": "2039-09-25",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -6737,6 +6933,13 @@
      "currentValue": 2169100,
      "baseValue": 1079500,
      "increment": 1089600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 2213700,
+     "baseValue": 1079500,
+     "increment": 1134200
     }
    ],
    "financials": [
@@ -6883,7 +7086,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2013-09-10",
    "terminationDate": "2033-09-10",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -6933,6 +7136,13 @@
      "currentValue": 80503700,
      "baseValue": 43412200,
      "increment": 37091500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 82566700,
+     "baseValue": 43412200,
+     "increment": 39154500
     }
    ],
    "financials": [
@@ -7079,7 +7289,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2017-07-11",
    "terminationDate": "2037-07-11",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -7129,6 +7339,13 @@
      "currentValue": 73252500,
      "baseValue": 1386400,
      "increment": 71866100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 72352100,
+     "baseValue": 1386400,
+     "increment": 70965700
     }
    ],
    "financials": [
@@ -7275,7 +7492,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2017-07-18",
    "terminationDate": "2044-07-18",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -7325,6 +7542,13 @@
      "currentValue": 36294500,
      "baseValue": 10539300,
      "increment": 25755200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 65043700,
+     "baseValue": 10539300,
+     "increment": 54504400
     }
    ],
    "financials": [
@@ -7653,7 +7877,7 @@
      "surplus": 1351037
     }
    ],
-   "status": "active"
+   "status": "terminated"
   },
   {
    "id": "37192-002",
@@ -7667,7 +7891,7 @@
    "filesUnderCounty": "MARATHON",
    "createdDate": "2004-05-17",
    "terminationDate": "2031-05-17",
-   "lastReportYear": 2025,
+   "lastReportYear": 2026,
    "values": [
     {
      "year": 2019,
@@ -7717,6 +7941,13 @@
      "currentValue": 34485600,
      "baseValue": 34485600,
      "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 56807700,
+     "baseValue": 34485600,
+     "increment": 22322100
     }
    ],
    "financials": [

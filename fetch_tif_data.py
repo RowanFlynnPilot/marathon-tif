@@ -38,6 +38,10 @@ INDEX_URL = VAULT + "/rest/tidar/comun/comuninformationget/{year}"
 SUBMISSION_URL = VAULT + "/rest/core/submission"
 
 OUT_PATH = Path(__file__).parent / "public" / "data" / "districts.json"
+# Certification years DOR has taken down, read from a saved copy instead. 2019's workbook has answered 404 since
+# October 2026; values_2019.json holds its Marathon County rows as last fetched Aug. 5, 2026. A saved year has no
+# other counties' rows, so it can't show that a district spans counties; the years still online do that.
+SAVED_VALUES = {2019: Path(__file__).parent / "values_2019.json"}
 REQUEST_PAUSE = 0.2  # seconds between Vault API calls
 
 SESSION = requests.Session()
@@ -98,8 +102,8 @@ def certification_published(year: int) -> bool:
 
 
 def discover_value_years(today) -> list[int]:
-    """Every year before this one must exist; this year's file is optional
-    until DOR publishes it (2025's posted 2025-09-26)."""
+    """Every year before this one must exist, online or in SAVED_VALUES; this
+    year's file is optional until DOR publishes it (2025's posted 2025-09-26)."""
     years = list(range(FIRST_VALUE_YEAR, today.year))
     if certification_published(today.year):
         years.append(today.year)
@@ -114,6 +118,9 @@ def fetch_values(year: int) -> list[dict]:
     Statewide because the same physical TID appears once per county portion;
     that repetition is how cross-county districts are detected.
     """
+    if year in SAVED_VALUES:
+        print(f"[values] {year} (saved copy; DOR took the file down)", flush=True)
+        return json.loads(SAVED_VALUES[year].read_text(encoding="utf-8"))
     print(f"[values] {year}", flush=True)
     wb = openpyxl.load_workbook(io.BytesIO(get(VALUES_URL.format(year=year)).content))
     rows = list(wb.active.iter_rows(values_only=True))

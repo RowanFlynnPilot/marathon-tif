@@ -89,13 +89,23 @@ def compare(previous, data):
     missing = sorted(d["id"] for d in previous["districts"] if d["id"] not in new)
     check(not missing, f"districts vanished from DOR data: {missing}")
 
+    # A closure both DOR sources agree on is real, however many land at once:
+    # the district left the report roster *and* DOR certified no value for it
+    # in the latest value year (seven did in 2026). A district missing from the
+    # roster but still certified is the incremental-roster failure this guards.
+    latest_value_year = data["valueYears"][1]
+    confirmed = {d["id"] for d in data["districts"] if d["status"] == "terminated"
+                 and all(v["year"] != latest_value_year for v in d["values"])}
     flips = [d["id"] for d in previous["districts"]
-             if d["id"] in new and new[d["id"]]["status"] != d["status"]]
+             if d["id"] in new and new[d["id"]]["status"] != d["status"]
+             and d["id"] not in confirmed]
     check(len(flips) <= 3, f"{len(flips)} districts changed status in one refresh: {flips}")
 
     prev_active = sum(d["status"] == "active" for d in previous["districts"])
     new_active = sum(d["status"] == "active" for d in data["districts"])
-    check(new_active >= prev_active - 3, f"active count dropped {prev_active} -> {new_active}")
+    closed = sum(d["status"] == "active" and d["id"] in confirmed for d in previous["districts"])
+    check(new_active + closed >= prev_active - 3,
+          f"active count dropped {prev_active} -> {new_active} ({closed} confirmed closed)")
 
     for label in ("valueYears", "reportYears"):
         check(data[label][1] >= previous[label][1],

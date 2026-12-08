@@ -112,7 +112,7 @@ export default function App() {
         <div className="ledger__item">
           <span className="ledger__fig">{moneyCompact(top.taxCollected)}</span>
           <span className="ledger__label">
-            in {top.year} property taxes collected on that increment
+            in property taxes those districts collected on increment in {top.taxYear}
           </span>
         </div>
         <div className="ledger__item">
@@ -192,7 +192,7 @@ export default function App() {
           minus remaining project costs. Districts marked "Closing" have a
           final wind-down filing on record. For municipalities that span
           county lines, value figures are the Marathon County portion only.
-          Report years {data.reportYears[0]}–{data.reportYears[1]}; updated{" "}
+          Report years {data.reportYears[0]}–{top.taxYear}; updated{" "}
           {data.generated.slice(0, 10)}.
         </p>
       </footer>

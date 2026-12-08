@@ -67,6 +67,9 @@ export function toplines(snapshots, latestValueYear) {
       0
     ),
     taxCollected: active.reduce((sum, s) => sum + s.fin.taxIncrement, 0),
+    // Values are certified each fall; the filings that report taxes arrive the
+    // next year. From fall to summer the latest tax year trails the value year.
+    taxYear: Math.max(...active.map((s) => s.fin.year)),
     // All districts, including since-closed ones — those taxes were still
     // diverted while they were open.
     cumTaxCollected: snapshots.reduce((sum, s) => sum + s.cumTaxes, 0),
