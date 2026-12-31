@@ -1,0 +1,7346 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "JEFFERSON",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "28226-006",
+   "coMuniCode": "28226",
+   "municipality": "FORT ATKINSON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2000-01-18",
+   "terminationDate": "2026-04-15",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 7000200,
+     "baseValue": 1135400,
+     "increment": 5864800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 7538300,
+     "baseValue": 1135400,
+     "increment": 6402900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 8519300,
+     "baseValue": 1135400,
+     "increment": 7383900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 8550300,
+     "baseValue": 1135400,
+     "increment": 7414900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 8207900,
+     "baseValue": 1135400,
+     "increment": 7072500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 9400200,
+     "baseValue": 1135400,
+     "increment": 8264800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2759691,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 329000,
+     "debtInterest": 58408,
+     "totalExpenditures": 393058,
+     "taxIncrement": 167543,
+     "debtProceeds": 0,
+     "totalRevenue": 621599,
+     "futureProjectCosts": 2011314,
+     "futureProjectRevenue": 5169025,
+     "endingBalance": -2531150,
+     "surplus": 626561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2531150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 329000,
+     "debtInterest": 49085,
+     "totalExpenditures": 378448,
+     "taxIncrement": 107758,
+     "debtProceeds": 0,
+     "totalRevenue": 599690,
+     "futureProjectCosts": 1737666,
+     "futureProjectRevenue": 4047574,
+     "endingBalance": -2309908,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2309908,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 346362,
+     "debtInterest": 32235,
+     "totalExpenditures": 393713,
+     "taxIncrement": 132605,
+     "debtProceeds": 0,
+     "totalRevenue": 875781,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1827840,
+     "surplus": -1827840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1827840,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 358895,
+     "debtInterest": 24738,
+     "totalExpenditures": 383783,
+     "taxIncrement": 136417,
+     "debtProceeds": 0,
+     "totalRevenue": 579674,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1631949,
+     "surplus": -1631949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1631949,
+     "capitalExpenditures": 0,
+     "adminCosts": 6812,
+     "debtPrincipal": 366448,
+     "debtInterest": 16813,
+     "totalExpenditures": 551370,
+     "taxIncrement": 146887,
+     "debtProceeds": 0,
+     "totalRevenue": 631525,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1551794,
+     "surplus": -1551794,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1551794,
+     "capitalExpenditures": 0,
+     "adminCosts": 12958,
+     "debtPrincipal": 288663,
+     "debtInterest": 0,
+     "totalExpenditures": 301771,
+     "taxIncrement": 166372,
+     "debtProceeds": 0,
+     "totalRevenue": 1037290,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -816275,
+     "surplus": -816275,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -816304,
+     "capitalExpenditures": 0,
+     "adminCosts": 8028,
+     "debtPrincipal": 44050,
+     "debtInterest": 0,
+     "totalExpenditures": 52228,
+     "taxIncrement": 150650,
+     "debtProceeds": 0,
+     "totalRevenue": 1949667,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1081135,
+     "surplus": 1081135,
+     "worksheetIncrement": 150651,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 23440
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 50990
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 71313
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4907
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1081135,
+     "capitalExpenditures": 0,
+     "adminCosts": 22282,
+     "debtPrincipal": 43050,
+     "debtInterest": 0,
+     "totalExpenditures": 276023,
+     "taxIncrement": 137071,
+     "debtProceeds": 0,
+     "totalRevenue": 495915,
+     "futureProjectCosts": 7000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1301027,
+     "surplus": 1294027,
+     "worksheetIncrement": 137070,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 20520
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 48264
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 63804
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4483
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28226-007",
+   "coMuniCode": "28226",
+   "municipality": "FORT ATKINSON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2000-01-18",
+   "terminationDate": "2026-04-15",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 29471200,
+     "baseValue": 11587900,
+     "increment": 17883300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 31758700,
+     "baseValue": 11587900,
+     "increment": 20170800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 34337000,
+     "baseValue": 11587900,
+     "increment": 22749100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 33919900,
+     "baseValue": 11587900,
+     "increment": 22332000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 31307800,
+     "baseValue": 11239400,
+     "increment": 20068400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 34980700,
+     "baseValue": 11239400,
+     "increment": 23741300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 6046,
+     "capitalExpenditures": 1750,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 36450,
+     "totalExpenditures": 317182,
+     "taxIncrement": 312488,
+     "debtProceeds": 0,
+     "totalRevenue": 316934,
+     "futureProjectCosts": 3648099,
+     "futureProjectRevenue": 5775537,
+     "endingBalance": 5798,
+     "surplus": 2133236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5798,
+     "capitalExpenditures": 1132,
+     "adminCosts": 0,
+     "debtPrincipal": 205000,
+     "debtInterest": 30375,
+     "totalExpenditures": 384657,
+     "taxIncrement": 383487,
+     "debtProceeds": 0,
+     "totalRevenue": 389450,
+     "futureProjectCosts": 2905634,
+     "futureProjectRevenue": 2895042,
+     "endingBalance": 10591,
+     "surplus": -1,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 10591,
+     "capitalExpenditures": 6649,
+     "adminCosts": 0,
+     "debtPrincipal": 215000,
+     "debtInterest": 24075,
+     "totalExpenditures": 422874,
+     "taxIncrement": 410254,
+     "debtProceeds": 0,
+     "totalRevenue": 414769,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2486,
+     "surplus": 2486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2486,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 225000,
+     "debtInterest": 17475,
+     "totalExpenditures": 423198,
+     "taxIncrement": 416208,
+     "debtProceeds": 0,
+     "totalRevenue": 419260,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1452,
+     "surplus": -1452,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1452,
+     "capitalExpenditures": 0,
+     "adminCosts": 6778,
+     "debtPrincipal": 230000,
+     "debtInterest": 10650,
+     "totalExpenditures": 469019,
+     "taxIncrement": 462733,
+     "debtProceeds": 0,
+     "totalRevenue": 470469,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2,
+     "surplus": -2,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2,
+     "capitalExpenditures": 0,
+     "adminCosts": 16737,
+     "debtPrincipal": 243600,
+     "debtInterest": 0,
+     "totalExpenditures": 512747,
+     "taxIncrement": 512578,
+     "debtProceeds": 0,
+     "totalRevenue": 516381,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3632,
+     "surplus": 3632,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3633,
+     "capitalExpenditures": 0,
+     "adminCosts": 8788,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 454641,
+     "taxIncrement": 453726,
+     "debtProceeds": 0,
+     "totalRevenue": 460867,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9859,
+     "surplus": 9859,
+     "worksheetIncrement": 453726,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 70598
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 153570
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 214779
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 14779
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 9859,
+     "capitalExpenditures": 0,
+     "adminCosts": 18871,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 132187,
+     "taxIncrement": 388941,
+     "debtProceeds": 0,
+     "totalRevenue": 404462,
+     "futureProjectCosts": 6500,
+     "futureProjectRevenue": 0,
+     "endingBalance": 282134,
+     "surplus": 275634,
+     "worksheetIncrement": 388941,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 58225
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 136951
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 181044
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 12721
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28226-008",
+   "coMuniCode": "28226",
+   "municipality": "FORT ATKINSON",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2009-09-15",
+   "terminationDate": "2025-04-15",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 60192900,
+     "baseValue": 28584200,
+     "increment": 31608700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 65204300,
+     "baseValue": 28584200,
+     "increment": 36620100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 76321300,
+     "baseValue": 28584200,
+     "increment": 47737100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 76334300,
+     "baseValue": 28584200,
+     "increment": 47750100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 84729700,
+     "baseValue": 27537000,
+     "increment": 57192700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3057,
+     "capitalExpenditures": 1121268,
+     "adminCosts": 0,
+     "debtPrincipal": 54479,
+     "debtInterest": 3711,
+     "totalExpenditures": 1399718,
+     "taxIncrement": 299240,
+     "debtProceeds": 1201002,
+     "totalRevenue": 1511350,
+     "futureProjectCosts": 7690792,
+     "futureProjectRevenue": 6324211,
+     "endingBalance": 114689,
+     "surplus": -1251892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 114689,
+     "capitalExpenditures": 3751,
+     "adminCosts": 0,
+     "debtPrincipal": 138300,
+     "debtInterest": 45924,
+     "totalExpenditures": 522652,
+     "taxIncrement": 418512,
+     "debtProceeds": 0,
+     "totalRevenue": 426803,
+     "futureProjectCosts": 8014094,
+     "futureProjectRevenue": 8292894,
+     "endingBalance": 18840,
+     "surplus": 297640,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 18840,
+     "capitalExpenditures": 56,
+     "adminCosts": 0,
+     "debtPrincipal": 113300,
+     "debtInterest": 38406,
+     "totalExpenditures": 551912,
+     "taxIncrement": 630637,
+     "debtProceeds": 0,
+     "totalRevenue": 638960,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 105888,
+     "surplus": 105888,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 105888,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 118300,
+     "debtInterest": 35221,
+     "totalExpenditures": 404069,
+     "taxIncrement": 735545,
+     "debtProceeds": 0,
+     "totalRevenue": 746295,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 448114,
+     "surplus": 448114,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 448114,
+     "capitalExpenditures": 0,
+     "adminCosts": 6777,
+     "debtPrincipal": 118300,
+     "debtInterest": 31949,
+     "totalExpenditures": 449715,
+     "taxIncrement": 840093,
+     "debtProceeds": 0,
+     "totalRevenue": 851729,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 850128,
+     "surplus": 850128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 850128,
+     "capitalExpenditures": 0,
+     "adminCosts": 24343,
+     "debtPrincipal": 146888,
+     "debtInterest": 0,
+     "totalExpenditures": 674555,
+     "taxIncrement": 1075602,
+     "debtProceeds": 0,
+     "totalRevenue": 1130757,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1306330,
+     "surplus": 1306330,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1306330,
+     "capitalExpenditures": 0,
+     "adminCosts": 8028,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2347912,
+     "taxIncrement": 970153,
+     "debtProceeds": 0,
+     "totalRevenue": 1041582,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 970153,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 150952
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 328362
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 459239
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 31600
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28226-009",
+   "coMuniCode": "28226",
+   "municipality": "FORT ATKINSON",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2022-10-18",
+   "terminationDate": "2043-10-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 24822800,
+     "baseValue": 23689600,
+     "increment": 1133200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 27590700,
+     "baseValue": 23689600,
+     "increment": 3901100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 28379300,
+     "baseValue": 23689600,
+     "increment": 4689700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -17750,
+     "capitalExpenditures": 0,
+     "adminCosts": 8027,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 260758,
+     "taxIncrement": 0,
+     "debtProceeds": 3500000,
+     "totalRevenue": 3576790,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3298282,
+     "surplus": 3298282,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3298281,
+     "capitalExpenditures": 0,
+     "adminCosts": 10636,
+     "debtPrincipal": 175000,
+     "debtInterest": 0,
+     "totalExpenditures": 4962220,
+     "taxIncrement": 21962,
+     "debtProceeds": 0,
+     "totalRevenue": 98308,
+     "futureProjectCosts": 573901,
+     "futureProjectRevenue": 447258,
+     "endingBalance": -1565631,
+     "surplus": -1692274,
+     "worksheetIncrement": 21962,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 3288
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 7733
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 10223
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 718
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28226-010",
+   "coMuniCode": "28226",
+   "municipality": "FORT ATKINSON",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2022-10-18",
+   "terminationDate": "2050-10-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 25729900,
+     "baseValue": 23751700,
+     "increment": 1978200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 30148100,
+     "baseValue": 23751700,
+     "increment": 6396400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 24065000,
+     "baseValue": 23751700,
+     "increment": 313300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -17308,
+     "capitalExpenditures": 8028,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8178,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -25486,
+     "surplus": -25486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -25486,
+     "capitalExpenditures": 0,
+     "adminCosts": 8646,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8796,
+     "taxIncrement": 38339,
+     "debtProceeds": 0,
+     "totalRevenue": 38604,
+     "futureProjectCosts": 84900,
+     "futureProjectRevenue": 115058,
+     "endingBalance": 4322,
+     "surplus": 34480,
+     "worksheetIncrement": 38339,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 5739
+      },
+      {
+       "kind": "municipal",
+       "name": "FORT ATKINSON",
+       "amount": 13500
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FORT ATKINSON",
+       "amount": 17846
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1254
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28012-001A",
+   "coMuniCode": "28012",
+   "municipality": "IXONIA",
+   "muniType": "TOWN",
+   "tidNumber": "001A",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2023-11-13",
+   "terminationDate": "2044-11-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 34909600,
+     "baseValue": 31977200,
+     "increment": 2932400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 35905700,
+     "baseValue": 31977200,
+     "increment": 3928500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -57819,
+     "capitalExpenditures": 0,
+     "adminCosts": 2639,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 449795,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 58182097,
+     "futureProjectRevenue": 58689711,
+     "endingBalance": -507614,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-004",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2000-04-18",
+   "terminationDate": "2027-04-18",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 82869,
+     "capitalExpenditures": 1700,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27152,
+     "taxIncrement": 26992,
+     "debtProceeds": 0,
+     "totalRevenue": 28936,
+     "futureProjectCosts": 14324,
+     "futureProjectRevenue": 0,
+     "endingBalance": 84653,
+     "surplus": 70329,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 84653,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32043,
+     "taxIncrement": 40625,
+     "debtProceeds": 0,
+     "totalRevenue": 43588,
+     "futureProjectCosts": 35000,
+     "futureProjectRevenue": 40000,
+     "endingBalance": 96198,
+     "surplus": 101198,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28241-005",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2001-05-02",
+   "terminationDate": "2031-05-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 34548800,
+     "baseValue": 21437300,
+     "increment": 13111500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 35026600,
+     "baseValue": 21437300,
+     "increment": 13589300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 40017200,
+     "baseValue": 21437300,
+     "increment": 18579900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 45585900,
+     "baseValue": 21437300,
+     "increment": 24148600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 50648500,
+     "baseValue": 21437300,
+     "increment": 29211200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 53044300,
+     "baseValue": 18934600,
+     "increment": 34109700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 53324800,
+     "baseValue": 18934600,
+     "increment": 34390200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 228472,
+     "capitalExpenditures": 69493,
+     "adminCosts": 5000,
+     "debtPrincipal": 70000,
+     "debtInterest": 5048,
+     "totalExpenditures": 221548,
+     "taxIncrement": 210509,
+     "debtProceeds": 0,
+     "totalRevenue": 221999,
+     "futureProjectCosts": 30145,
+     "futureProjectRevenue": 0,
+     "endingBalance": 228923,
+     "surplus": 198778,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 228923,
+     "capitalExpenditures": 662437,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 0,
+     "totalExpenditures": 847752,
+     "taxIncrement": 244320,
+     "debtProceeds": 865000,
+     "totalRevenue": 1172913,
+     "futureProjectCosts": 1089900,
+     "futureProjectRevenue": 347500,
+     "endingBalance": 554084,
+     "surplus": -188316,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 587700,
+     "capitalExpenditures": 585277,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 0,
+     "totalExpenditures": 847300,
+     "taxIncrement": 262542,
+     "debtProceeds": 0,
+     "totalRevenue": 288625,
+     "futureProjectCosts": 343000,
+     "futureProjectRevenue": 343000,
+     "endingBalance": 29025,
+     "surplus": 29025,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 29025,
+     "capitalExpenditures": 28582,
+     "adminCosts": 0,
+     "debtPrincipal": 170000,
+     "debtInterest": 11647,
+     "totalExpenditures": 290029,
+     "taxIncrement": 306878,
+     "debtProceeds": 0,
+     "totalRevenue": 347292,
+     "futureProjectCosts": 303025,
+     "futureProjectRevenue": 303025,
+     "endingBalance": 86288,
+     "surplus": 86288,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 86288,
+     "capitalExpenditures": 323963,
+     "adminCosts": 0,
+     "debtPrincipal": 180000,
+     "debtInterest": 30596,
+     "totalExpenditures": 687577,
+     "taxIncrement": 305699,
+     "debtProceeds": 375000,
+     "totalRevenue": 831876,
+     "futureProjectCosts": 413300,
+     "futureProjectRevenue": 413300,
+     "endingBalance": 230587,
+     "surplus": 230587,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 230587,
+     "capitalExpenditures": 5587,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 26590,
+     "totalExpenditures": 279758,
+     "taxIncrement": 391370,
+     "debtProceeds": 0,
+     "totalRevenue": 436066,
+     "futureProjectCosts": 457225,
+     "futureProjectRevenue": 457225,
+     "endingBalance": 386895,
+     "surplus": 386895,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 386895,
+     "capitalExpenditures": 6854,
+     "adminCosts": 5000,
+     "debtPrincipal": 210000,
+     "debtInterest": 19000,
+     "totalExpenditures": 296043,
+     "taxIncrement": 438739,
+     "debtProceeds": 0,
+     "totalRevenue": 483315,
+     "futureProjectCosts": 515325,
+     "futureProjectRevenue": 515325,
+     "endingBalance": 574167,
+     "surplus": 574167,
+     "worksheetIncrement": 474552,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 70580
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 151606
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 201778
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 14775
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 574167,
+     "capitalExpenditures": 1985,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 13550,
+     "totalExpenditures": 308794,
+     "taxIncrement": 549400,
+     "debtProceeds": 0,
+     "totalRevenue": 614500,
+     "futureProjectCosts": 625775,
+     "futureProjectRevenue": 625775,
+     "endingBalance": 879873,
+     "surplus": 879873,
+     "worksheetIncrement": 549400,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 84751
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 185398
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 260735
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 18516
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-006",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2008-11-17",
+   "terminationDate": "2028-11-17",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 7752000,
+     "baseValue": 0,
+     "increment": 7752000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 8104300,
+     "baseValue": 0,
+     "increment": 8104300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 7827600,
+     "baseValue": 0,
+     "increment": 7827600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 9346900,
+     "baseValue": 0,
+     "increment": 9346900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 95196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 256282,
+     "taxIncrement": 208311,
+     "debtProceeds": 0,
+     "totalRevenue": 212192,
+     "futureProjectCosts": 32565,
+     "futureProjectRevenue": 0,
+     "endingBalance": 51106,
+     "surplus": 18541,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 51106,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134658,
+     "taxIncrement": 193582,
+     "debtProceeds": 0,
+     "totalRevenue": 197562,
+     "futureProjectCosts": 185950,
+     "futureProjectRevenue": 129150,
+     "endingBalance": 114010,
+     "surplus": 57210,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 114010,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 128715,
+     "taxIncrement": 181240,
+     "debtProceeds": 0,
+     "totalRevenue": 182265,
+     "futureProjectCosts": 129250,
+     "futureProjectRevenue": 174350,
+     "endingBalance": 167560,
+     "surplus": 212660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 167560,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 124946,
+     "taxIncrement": 181040,
+     "debtProceeds": 0,
+     "totalRevenue": 181040,
+     "futureProjectCosts": 173980,
+     "futureProjectRevenue": 173980,
+     "endingBalance": 223654,
+     "surplus": 223654,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 223654,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 127268,
+     "taxIncrement": 182311,
+     "debtProceeds": 0,
+     "totalRevenue": 187313,
+     "futureProjectCosts": 157450,
+     "futureProjectRevenue": 157450,
+     "endingBalance": 283699,
+     "surplus": 283699,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 283699,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 124866,
+     "taxIncrement": 164882,
+     "debtProceeds": 0,
+     "totalRevenue": 178896,
+     "futureProjectCosts": 195525,
+     "futureProjectRevenue": 195525,
+     "endingBalance": 337729,
+     "surplus": 337729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28241-007",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2012-02-21",
+   "terminationDate": "2032-02-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 10573500,
+     "baseValue": 18200,
+     "increment": 10555300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 10700700,
+     "baseValue": 18200,
+     "increment": 10682500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 12487200,
+     "baseValue": 18200,
+     "increment": 12469000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 12523100,
+     "baseValue": 18200,
+     "increment": 12504900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 18676900,
+     "baseValue": 18200,
+     "increment": 18658700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 17154800,
+     "baseValue": 10500,
+     "increment": 17144300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 18731700,
+     "baseValue": 10500,
+     "increment": 18721200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 115322,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40228,
+     "debtInterest": 29644,
+     "totalExpenditures": 140222,
+     "taxIncrement": 214942,
+     "debtProceeds": 0,
+     "totalRevenue": 218713,
+     "futureProjectCosts": 1700,
+     "futureProjectRevenue": 0,
+     "endingBalance": 193813,
+     "surplus": 192113,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 193813,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41737,
+     "debtInterest": 0,
+     "totalExpenditures": 171803,
+     "taxIncrement": 250935,
+     "debtProceeds": 0,
+     "totalRevenue": 258280,
+     "futureProjectCosts": 75025,
+     "futureProjectRevenue": 254925,
+     "endingBalance": 280290,
+     "surplus": 460190,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 280290,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 43229,
+     "debtInterest": 0,
+     "totalExpenditures": 159099,
+     "taxIncrement": 244530,
+     "debtProceeds": 0,
+     "totalRevenue": 248728,
+     "futureProjectCosts": 131875,
+     "futureProjectRevenue": 242600,
+     "endingBalance": 369919,
+     "surplus": 480644,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 369919,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 44923,
+     "debtInterest": 24949,
+     "totalExpenditures": 133566,
+     "taxIncrement": 247050,
+     "debtProceeds": 0,
+     "totalRevenue": 251107,
+     "futureProjectCosts": 231300,
+     "futureProjectRevenue": 231300,
+     "endingBalance": 487460,
+     "surplus": 487460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 487460,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 46608,
+     "debtInterest": 23264,
+     "totalExpenditures": 133366,
+     "taxIncrement": 240309,
+     "debtProceeds": 0,
+     "totalRevenue": 253947,
+     "futureProjectCosts": 253675,
+     "futureProjectRevenue": 253675,
+     "endingBalance": 608041,
+     "surplus": 608041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 608041,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 48356,
+     "debtInterest": 21516,
+     "totalExpenditures": 133566,
+     "taxIncrement": 262649,
+     "debtProceeds": 0,
+     "totalRevenue": 300094,
+     "futureProjectCosts": 275400,
+     "futureProjectRevenue": 275400,
+     "endingBalance": 774569,
+     "surplus": 774569,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 774569,
+     "capitalExpenditures": 550000,
+     "adminCosts": 0,
+     "debtPrincipal": 50115,
+     "debtInterest": 19757,
+     "totalExpenditures": 697686,
+     "taxIncrement": 259421,
+     "debtProceeds": 0,
+     "totalRevenue": 298711,
+     "futureProjectCosts": 333400,
+     "futureProjectRevenue": 333400,
+     "endingBalance": 375594,
+     "surplus": 375594,
+     "worksheetIncrement": 245738,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 41733
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 89643
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 119309
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 8736
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 375594,
+     "capitalExpenditures": 104000,
+     "adminCosts": 0,
+     "debtPrincipal": 52048,
+     "debtInterest": 17823,
+     "totalExpenditures": 644943,
+     "taxIncrement": 350930,
+     "debtProceeds": 0,
+     "totalRevenue": 364066,
+     "futureProjectCosts": 301950,
+     "futureProjectRevenue": 301950,
+     "endingBalance": 94717,
+     "surplus": 94717,
+     "worksheetIncrement": 350930,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 54135
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 118423
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 166545
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 11827
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-008",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2015-09-15",
+   "terminationDate": "2035-09-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 1611600,
+     "baseValue": 873200,
+     "increment": 738400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 1303600,
+     "baseValue": 873200,
+     "increment": 430400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 1521600,
+     "baseValue": 873200,
+     "increment": 648400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 3526200,
+     "baseValue": 873200,
+     "increment": 2653000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 9244600,
+     "baseValue": 873200,
+     "increment": 8371400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 10767600,
+     "baseValue": 873200,
+     "increment": 9894400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 15751300,
+     "baseValue": 873200,
+     "increment": 14878100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -157472,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 5927,
+     "debtProceeds": 0,
+     "totalRevenue": 6043,
+     "futureProjectCosts": 10555,
+     "futureProjectRevenue": 0,
+     "endingBalance": -153279,
+     "surplus": -163834,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -153279,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 21031,
+     "debtProceeds": 0,
+     "totalRevenue": 21266,
+     "futureProjectCosts": 17375,
+     "futureProjectRevenue": 1950,
+     "endingBalance": -133863,
+     "surplus": -149288,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -133863,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11186,
+     "taxIncrement": 17077,
+     "debtProceeds": 0,
+     "totalRevenue": 17196,
+     "futureProjectCosts": 1950,
+     "futureProjectRevenue": 16725,
+     "endingBalance": -127853,
+     "surplus": -113078,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -127853,
+     "capitalExpenditures": 1787641,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 79784,
+     "totalExpenditures": 1869125,
+     "taxIncrement": 17282,
+     "debtProceeds": 2534250,
+     "totalRevenue": 2856288,
+     "futureProjectCosts": 299675,
+     "futureProjectRevenue": 299675,
+     "endingBalance": 859310,
+     "surplus": 859310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 859310,
+     "capitalExpenditures": 279831,
+     "adminCosts": 0,
+     "debtPrincipal": 20850,
+     "debtInterest": 51124,
+     "totalExpenditures": 358305,
+     "taxIncrement": 9682,
+     "debtProceeds": 0,
+     "totalRevenue": 390753,
+     "futureProjectCosts": 138000,
+     "futureProjectRevenue": 138000,
+     "endingBalance": 891758,
+     "surplus": 891758,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 891758,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 69873,
+     "debtInterest": 51351,
+     "totalExpenditures": 127924,
+     "taxIncrement": 13658,
+     "debtProceeds": 0,
+     "totalRevenue": 99661,
+     "futureProjectCosts": 175775,
+     "futureProjectRevenue": 175775,
+     "endingBalance": 863495,
+     "surplus": 863495,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 863495,
+     "capitalExpenditures": 4190,
+     "adminCosts": 0,
+     "debtPrincipal": 120631,
+     "debtInterest": 48194,
+     "totalExpenditures": 179715,
+     "taxIncrement": 55038,
+     "debtProceeds": 0,
+     "totalRevenue": 124424,
+     "futureProjectCosts": 172650,
+     "futureProjectRevenue": 172650,
+     "endingBalance": 808204,
+     "surplus": 808204,
+     "worksheetIncrement": 52135,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 8854
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 19018
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 25312
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1854
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 808204,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 121494,
+     "debtInterest": 44331,
+     "totalExpenditures": 182842,
+     "taxIncrement": 157448,
+     "debtProceeds": 0,
+     "totalRevenue": 273326,
+     "futureProjectCosts": 196925,
+     "futureProjectRevenue": 196925,
+     "endingBalance": 898688,
+     "surplus": 898688,
+     "worksheetIncrement": 157448,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 24288
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 53132
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 74722
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 5306
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-009",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2019-02-19",
+   "terminationDate": "2040-02-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 15200,
+     "baseValue": 15100,
+     "increment": 100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 3846600,
+     "baseValue": 15100,
+     "increment": 3831500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 6057000,
+     "baseValue": 15100,
+     "increment": 6041900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 6166700,
+     "baseValue": 15100,
+     "increment": 6151600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 9852300,
+     "baseValue": 15100,
+     "increment": 9837200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 9816400,
+     "baseValue": 15100,
+     "increment": 9801300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 10060500,
+     "baseValue": 15100,
+     "increment": 10045400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -686967,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2650,
+     "futureProjectRevenue": 225,
+     "endingBalance": -687117,
+     "surplus": -689542,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -687117,
+     "capitalExpenditures": 2702,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2702,
+     "taxIncrement": 2,
+     "debtProceeds": 0,
+     "totalRevenue": 2,
+     "futureProjectCosts": 81925,
+     "futureProjectRevenue": 81925,
+     "endingBalance": -689817,
+     "surplus": -689817,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -689817,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69423,
+     "taxIncrement": 86192,
+     "debtProceeds": 0,
+     "totalRevenue": 86584,
+     "futureProjectCosts": 120850,
+     "futureProjectRevenue": 120850,
+     "endingBalance": -672656,
+     "surplus": -672656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -672656,
+     "capitalExpenditures": 647570,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 42750,
+     "totalExpenditures": 774238,
+     "taxIncrement": 127267,
+     "debtProceeds": 845000,
+     "totalRevenue": 1152385,
+     "futureProjectCosts": 129225,
+     "futureProjectRevenue": 129225,
+     "endingBalance": -294509,
+     "surplus": -294509,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -294509,
+     "capitalExpenditures": 126983,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 38353,
+     "totalExpenditures": 275777,
+     "taxIncrement": 127618,
+     "debtProceeds": 0,
+     "totalRevenue": 187735,
+     "futureProjectCosts": 167400,
+     "futureProjectRevenue": 167400,
+     "endingBalance": -382551,
+     "surplus": -382551,
+     "worksheetIncrement": 120887,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 20530
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 44098
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 58692
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4298
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -382551,
+     "capitalExpenditures": 3034,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 29983,
+     "totalExpenditures": 176757,
+     "taxIncrement": 185017,
+     "debtProceeds": 0,
+     "totalRevenue": 204240,
+     "futureProjectCosts": 171300,
+     "futureProjectRevenue": 171300,
+     "endingBalance": -355068,
+     "surplus": -355068,
+     "worksheetIncrement": 185017,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 28541
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 62435
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 87805
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6236
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-010",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2022-09-20",
+   "terminationDate": "2042-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 9850600,
+     "baseValue": 7777800,
+     "increment": 2072800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 6757100,
+     "baseValue": 7777800,
+     "increment": -1020700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 8186700,
+     "baseValue": 5963000,
+     "increment": 2223700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 8421200,
+     "baseValue": 5963000,
+     "increment": 2458200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -16500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 42725,
+     "futureProjectRevenue": 42725,
+     "endingBalance": -16650,
+     "surplus": -16650,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -16650,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14928,
+     "taxIncrement": 43001,
+     "debtProceeds": 0,
+     "totalRevenue": 43811,
+     "futureProjectCosts": 7950,
+     "futureProjectRevenue": 7950,
+     "endingBalance": 12233,
+     "surplus": 12233,
+     "worksheetIncrement": 40733,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 6918
+      },
+      {
+       "kind": "municipal",
+       "name": "JEFFERSON",
+       "amount": 14859
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JEFFERSON",
+       "amount": 19776
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1448
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 12233,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6817,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 69601,
+     "futureProjectCosts": 566100,
+     "futureProjectRevenue": 566100,
+     "endingBalance": 75017,
+     "surplus": 75017,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-011",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2024-03-13",
+   "terminationDate": "2045-03-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 8008800,
+     "baseValue": 0,
+     "increment": 8008800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 41260800,
+     "baseValue": 0,
+     "increment": 41260800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 4207180,
+     "capitalExpenditures": 3646636,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 506186,
+     "totalExpenditures": 4165322,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 127717,
+     "futureProjectCosts": 3579875,
+     "futureProjectRevenue": 3579875,
+     "endingBalance": 169575,
+     "surplus": 169575,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28241-012",
+   "coMuniCode": "28241",
+   "municipality": "JEFFERSON",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "28141-002",
+   "coMuniCode": "28141",
+   "municipality": "JOHNSON CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "1994-07-07",
+   "terminationDate": "2031-07-07",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 84533400,
+     "baseValue": 11378800,
+     "increment": 73154600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 100370200,
+     "baseValue": 11378800,
+     "increment": 88991400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1107863,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 886975,
+     "debtInterest": 152481,
+     "totalExpenditures": 1043856,
+     "taxIncrement": 1449904,
+     "debtProceeds": 0,
+     "totalRevenue": 1502791,
+     "futureProjectCosts": 5301267,
+     "futureProjectRevenue": 3734469,
+     "endingBalance": 1566798,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1566798,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1278650,
+     "debtInterest": 134513,
+     "totalExpenditures": 1414777,
+     "taxIncrement": 1479668,
+     "debtProceeds": 0,
+     "totalRevenue": 1587670,
+     "futureProjectCosts": 3890069,
+     "futureProjectRevenue": 2150378,
+     "endingBalance": 1739691,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1739693,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2585000,
+     "debtInterest": 92100,
+     "totalExpenditures": 2680710,
+     "taxIncrement": 1480468,
+     "debtProceeds": 0,
+     "totalRevenue": 1572653,
+     "futureProjectCosts": 3873653,
+     "futureProjectRevenue": 3242017,
+     "endingBalance": 631636,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 631636,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 385000,
+     "debtInterest": 27821,
+     "totalExpenditures": 416766,
+     "taxIncrement": 1592874,
+     "debtProceeds": 0,
+     "totalRevenue": 1689349,
+     "futureProjectCosts": 3861583,
+     "futureProjectRevenue": 1957364,
+     "endingBalance": 1904219,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28141-003",
+   "coMuniCode": "28141",
+   "municipality": "JOHNSON CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "1995-09-25",
+   "terminationDate": "2032-09-25",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 57898900,
+     "baseValue": 701400,
+     "increment": 57197500
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 59342100,
+     "baseValue": 701400,
+     "increment": 58640700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -454487,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 933025,
+     "debtInterest": 185572,
+     "totalExpenditures": 1124334,
+     "taxIncrement": 1405131,
+     "debtProceeds": 0,
+     "totalRevenue": 1778499,
+     "futureProjectCosts": 7643874,
+     "futureProjectRevenue": 7444196,
+     "endingBalance": 199678,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 199678,
+     "capitalExpenditures": 0,
+     "adminCosts": 11,
+     "debtPrincipal": 1921350,
+     "debtInterest": 166894,
+     "totalExpenditures": 2089472,
+     "taxIncrement": 1437850,
+     "debtProceeds": 0,
+     "totalRevenue": 1702572,
+     "futureProjectCosts": 5345989,
+     "futureProjectRevenue": 5533211,
+     "endingBalance": -187222,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -187222,
+     "capitalExpenditures": 0,
+     "adminCosts": 4,
+     "debtPrincipal": 645000,
+     "debtInterest": 120600,
+     "totalExpenditures": 766542,
+     "taxIncrement": 1401674,
+     "debtProceeds": 0,
+     "totalRevenue": 1430441,
+     "futureProjectCosts": 2988123,
+     "futureProjectRevenue": 2511446,
+     "endingBalance": 476677,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 476677,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 655000,
+     "debtInterest": 103634,
+     "totalExpenditures": 759561,
+     "taxIncrement": 1245423,
+     "debtProceeds": 0,
+     "totalRevenue": 1269361,
+     "futureProjectCosts": 2264644,
+     "futureProjectRevenue": 1278167,
+     "endingBalance": 986477,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28141-004",
+   "coMuniCode": "28141",
+   "municipality": "JOHNSON CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2041-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 15551900,
+     "baseValue": 14106800,
+     "increment": 1445100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 21534700,
+     "baseValue": 14106800,
+     "increment": 7427900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 17980500,
+     "baseValue": 13624700,
+     "increment": 4355800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 21225100,
+     "baseValue": 13624700,
+     "increment": 7600400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 37430900,
+     "baseValue": 13624700,
+     "increment": 23806200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 402943,
+     "adminCosts": 1940,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 429109,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 11795375,
+     "futureProjectRevenue": 12224484,
+     "endingBalance": -429109,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -429109,
+     "capitalExpenditures": 0,
+     "adminCosts": 14758,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43518,
+     "taxIncrement": 29012,
+     "debtProceeds": 0,
+     "totalRevenue": 298428,
+     "futureProjectCosts": 11842595,
+     "futureProjectRevenue": 15624348,
+     "endingBalance": -174199,
+     "surplus": 3607554,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -174199,
+     "capitalExpenditures": 24060,
+     "adminCosts": 71704,
+     "debtPrincipal": 0,
+     "debtInterest": 6832,
+     "totalExpenditures": 200973,
+     "taxIncrement": 147194,
+     "debtProceeds": 0,
+     "totalRevenue": 184892,
+     "futureProjectCosts": 13840332,
+     "futureProjectRevenue": 14030612,
+     "endingBalance": -190280,
+     "surplus": 0,
+     "worksheetIncrement": 147194,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 23482
+      },
+      {
+       "kind": "municipal",
+       "name": "JOHNSON CREEK",
+       "amount": 32783
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JOHNSON CREEK",
+       "amount": 86014
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4915
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -190280,
+     "capitalExpenditures": 113891,
+     "adminCosts": 55766,
+     "debtPrincipal": 0,
+     "debtInterest": 16598,
+     "totalExpenditures": 259428,
+     "taxIncrement": 78364,
+     "debtProceeds": 683391,
+     "totalRevenue": 801230,
+     "futureProjectCosts": 14303770,
+     "futureProjectRevenue": 13952248,
+     "endingBalance": 351522,
+     "surplus": 0,
+     "worksheetIncrement": 78364,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 12638
+      },
+      {
+       "kind": "municipal",
+       "name": "JOHNSON CREEK",
+       "amount": 17978
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF JOHNSON CREEK",
+       "amount": 44987
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2761
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28141-005",
+   "coMuniCode": "28141",
+   "municipality": "JOHNSON CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 21633600,
+     "baseValue": 19930600,
+     "increment": 1703000
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "28141-006",
+   "coMuniCode": "28141",
+   "municipality": "JOHNSON CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 2534900,
+     "baseValue": 2404700,
+     "increment": 130200
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "28246-002",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "1998-01-06",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 33195900,
+     "baseValue": 11445700,
+     "increment": 21750200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -110499,
+     "capitalExpenditures": 0,
+     "adminCosts": 27,
+     "debtPrincipal": 230000,
+     "debtInterest": 23746,
+     "totalExpenditures": 254123,
+     "taxIncrement": 403562,
+     "debtProceeds": 0,
+     "totalRevenue": 408684,
+     "futureProjectCosts": 985113,
+     "futureProjectRevenue": 211046,
+     "endingBalance": 44062,
+     "surplus": -730005,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 44062,
+     "capitalExpenditures": 0,
+     "adminCosts": 9,
+     "debtPrincipal": 230000,
+     "debtInterest": 18525,
+     "totalExpenditures": 248884,
+     "taxIncrement": 371852,
+     "debtProceeds": 0,
+     "totalRevenue": 384788,
+     "futureProjectCosts": 611590,
+     "futureProjectRevenue": 283874,
+     "endingBalance": 179966,
+     "surplus": -147750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 179966,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 280000,
+     "debtInterest": 9928,
+     "totalExpenditures": 292002,
+     "taxIncrement": 413306,
+     "debtProceeds": 0,
+     "totalRevenue": 444671,
+     "futureProjectCosts": 262174,
+     "futureProjectRevenue": 376828,
+     "endingBalance": 332635,
+     "surplus": 447289,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28246-003",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2006-08-15",
+   "terminationDate": "2033-08-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 11134300,
+     "baseValue": 6993800,
+     "increment": 4140500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 12227600,
+     "baseValue": 6993800,
+     "increment": 5233800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 13645200,
+     "baseValue": 6993800,
+     "increment": 6651400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 14549100,
+     "baseValue": 6993800,
+     "increment": 7555300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 15140500,
+     "baseValue": 6036800,
+     "increment": 9103700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 15707400,
+     "baseValue": 6036800,
+     "increment": 9670600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 17286300,
+     "baseValue": 6036800,
+     "increment": 11249500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 138745,
+     "capitalExpenditures": 4465,
+     "adminCosts": 0,
+     "debtPrincipal": 81004,
+     "debtInterest": 4143,
+     "totalExpenditures": 165559,
+     "taxIncrement": 79822,
+     "debtProceeds": 0,
+     "totalRevenue": 88257,
+     "futureProjectCosts": 144864,
+     "futureProjectRevenue": 124170,
+     "endingBalance": 61443,
+     "surplus": 40749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 61443,
+     "capitalExpenditures": 0,
+     "adminCosts": 133,
+     "debtPrincipal": 80995,
+     "debtInterest": 2407,
+     "totalExpenditures": 86157,
+     "taxIncrement": 59244,
+     "debtProceeds": 0,
+     "totalRevenue": 68037,
+     "futureProjectCosts": 62945,
+     "futureProjectRevenue": 106268,
+     "endingBalance": 43323,
+     "surplus": 86646,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 43323,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 798,
+     "totalExpenditures": 115246,
+     "taxIncrement": 100456,
+     "debtProceeds": 0,
+     "totalRevenue": 108704,
+     "futureProjectCosts": 77446,
+     "futureProjectRevenue": 114227,
+     "endingBalance": 36781,
+     "surplus": 73562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 36781,
+     "capitalExpenditures": 520464,
+     "adminCosts": 1280,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 557315,
+     "taxIncrement": 86127,
+     "debtProceeds": 400000,
+     "totalRevenue": 495636,
+     "futureProjectCosts": 498600,
+     "futureProjectRevenue": 496000,
+     "endingBalance": -24898,
+     "surplus": -27498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -24898,
+     "capitalExpenditures": 0,
+     "adminCosts": 200,
+     "debtPrincipal": 39259,
+     "debtInterest": 6083,
+     "totalExpenditures": 57592,
+     "taxIncrement": 106801,
+     "debtProceeds": 0,
+     "totalRevenue": 116322,
+     "futureProjectCosts": 45600,
+     "futureProjectRevenue": 95000,
+     "endingBalance": 33832,
+     "surplus": 83232,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 33832,
+     "capitalExpenditures": 0,
+     "adminCosts": 200,
+     "debtPrincipal": 36325,
+     "debtInterest": 9018,
+     "totalExpenditures": 63589,
+     "taxIncrement": 124110,
+     "debtProceeds": 0,
+     "totalRevenue": 141412,
+     "futureProjectCosts": 45850,
+     "futureProjectRevenue": 105670,
+     "endingBalance": 111655,
+     "surplus": 171475,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 111655,
+     "capitalExpenditures": 0,
+     "adminCosts": 167,
+     "debtPrincipal": 36985,
+     "debtInterest": 8401,
+     "totalExpenditures": 45553,
+     "taxIncrement": 133792,
+     "debtProceeds": 0,
+     "totalRevenue": 156392,
+     "futureProjectCosts": 45536,
+     "futureProjectRevenue": 110700,
+     "endingBalance": 222494,
+     "surplus": 287658,
+     "worksheetIncrement": 133792,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 23884
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 45248
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 59660
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 5000
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 222494,
+     "capitalExpenditures": 0,
+     "adminCosts": 96,
+     "debtPrincipal": 37848,
+     "debtInterest": 7494,
+     "totalExpenditures": 162403,
+     "taxIncrement": 147042,
+     "debtProceeds": 0,
+     "totalRevenue": 176424,
+     "futureProjectCosts": 366275,
+     "futureProjectRevenue": 159698,
+     "endingBalance": 236515,
+     "surplus": 29938,
+     "worksheetIncrement": 147042,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 26413
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 49323
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 65536
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 5770
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-004",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2006-07-18",
+   "terminationDate": "2032-07-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 26484500,
+     "baseValue": 8565400,
+     "increment": 17919100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 27430500,
+     "baseValue": 8565400,
+     "increment": 18865100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 29675100,
+     "baseValue": 8565400,
+     "increment": 21109700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 32469400,
+     "baseValue": 8565400,
+     "increment": 23904000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 32558600,
+     "baseValue": 7894500,
+     "increment": 24664100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 31420200,
+     "baseValue": 7894500,
+     "increment": 23525700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 31779400,
+     "baseValue": 7894500,
+     "increment": 23884900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 67961,
+     "capitalExpenditures": 153151,
+     "adminCosts": 144,
+     "debtPrincipal": 278527,
+     "debtInterest": 116027,
+     "totalExpenditures": 550978,
+     "taxIncrement": 412300,
+     "debtProceeds": 0,
+     "totalRevenue": 422891,
+     "futureProjectCosts": 4362544,
+     "futureProjectRevenue": 188073,
+     "endingBalance": -60126,
+     "surplus": -4234597,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -60126,
+     "capitalExpenditures": 12774,
+     "adminCosts": 0,
+     "debtPrincipal": 326865,
+     "debtInterest": 111312,
+     "totalExpenditures": 452455,
+     "taxIncrement": 387697,
+     "debtProceeds": 0,
+     "totalRevenue": 401628,
+     "futureProjectCosts": 3929880,
+     "futureProjectRevenue": 137718,
+     "endingBalance": -110953,
+     "surplus": -3903115,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -110953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 335334,
+     "debtInterest": 100927,
+     "totalExpenditures": 455356,
+     "taxIncrement": 377096,
+     "debtProceeds": 0,
+     "totalRevenue": 390364,
+     "futureProjectCosts": 4511280,
+     "futureProjectRevenue": 87362,
+     "endingBalance": -175945,
+     "surplus": -4599863,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -175945,
+     "capitalExpenditures": 0,
+     "adminCosts": 854,
+     "debtPrincipal": 350000,
+     "debtInterest": 89078,
+     "totalExpenditures": 459512,
+     "taxIncrement": 372738,
+     "debtProceeds": 0,
+     "totalRevenue": 388314,
+     "futureProjectCosts": 482100,
+     "futureProjectRevenue": 386700,
+     "endingBalance": -247143,
+     "surplus": -342543,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -247143,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 365000,
+     "debtInterest": 81665,
+     "totalExpenditures": 466745,
+     "taxIncrement": 384960,
+     "debtProceeds": 0,
+     "totalRevenue": 402016,
+     "futureProjectCosts": 499500,
+     "futureProjectRevenue": 503900,
+     "endingBalance": -311872,
+     "surplus": -307472,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -311872,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 410000,
+     "debtInterest": 69290,
+     "totalExpenditures": 549097,
+     "taxIncrement": 393892,
+     "debtProceeds": 0,
+     "totalRevenue": 417890,
+     "futureProjectCosts": 465350,
+     "futureProjectRevenue": 406600,
+     "endingBalance": -443079,
+     "surplus": -501829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -443078,
+     "capitalExpenditures": 0,
+     "adminCosts": 167,
+     "debtPrincipal": 410000,
+     "debtInterest": 55780,
+     "totalExpenditures": 515947,
+     "taxIncrement": 423301,
+     "debtProceeds": 0,
+     "totalRevenue": 451890,
+     "futureProjectCosts": 481590,
+     "futureProjectRevenue": 442600,
+     "endingBalance": -507135,
+     "surplus": -546125,
+     "worksheetIncrement": 423301,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 75568
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 143159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 188755
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 15819
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -507135,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 440000,
+     "debtInterest": 41164,
+     "totalExpenditures": 482241,
+     "taxIncrement": 398372,
+     "debtProceeds": 0,
+     "totalRevenue": 456248,
+     "futureProjectCosts": 525850,
+     "futureProjectRevenue": 449007,
+     "endingBalance": -533128,
+     "surplus": -609971,
+     "worksheetIncrement": 398372,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 71559
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 133627
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 177552
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 15634
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-005",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2014-04-15",
+   "terminationDate": "2041-04-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 4552300,
+     "baseValue": 5932900,
+     "increment": -1380600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 6451400,
+     "baseValue": 4388700,
+     "increment": 2062700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 12742800,
+     "baseValue": 4388700,
+     "increment": 8354100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 24729900,
+     "baseValue": 4388700,
+     "increment": 20341200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 35517400,
+     "baseValue": 4127600,
+     "increment": 31389800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 45808100,
+     "baseValue": 4127600,
+     "increment": 41680500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 52153500,
+     "baseValue": 4127600,
+     "increment": 48025900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -30270,
+     "capitalExpenditures": 196,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 569,
+     "totalExpenditures": 1115,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 326,
+     "futureProjectCosts": 31117,
+     "futureProjectRevenue": 58,
+     "endingBalance": -31059,
+     "surplus": -62118,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -31059,
+     "capitalExpenditures": 191739,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2751,
+     "totalExpenditures": 217483,
+     "taxIncrement": 0,
+     "debtProceeds": 25000,
+     "totalRevenue": 33309,
+     "futureProjectCosts": 215616,
+     "futureProjectRevenue": 383,
+     "endingBalance": -215233,
+     "surplus": -430466,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -215233,
+     "capitalExpenditures": 467567,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 997,
+     "totalExpenditures": 1361782,
+     "taxIncrement": 0,
+     "debtProceeds": 870000,
+     "totalRevenue": 1583953,
+     "futureProjectCosts": 1289868,
+     "futureProjectRevenue": 61071,
+     "endingBalance": 6938,
+     "surplus": -1221859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 6939,
+     "capitalExpenditures": 22000,
+     "adminCosts": 595,
+     "debtPrincipal": 5000,
+     "debtInterest": 23440,
+     "totalExpenditures": 163968,
+     "taxIncrement": 0,
+     "debtProceeds": 100000,
+     "totalRevenue": 124093,
+     "futureProjectCosts": 599600,
+     "futureProjectRevenue": 539300,
+     "endingBalance": -32936,
+     "surplus": -93236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -32935,
+     "capitalExpenditures": 0,
+     "adminCosts": 200,
+     "debtPrincipal": 71167,
+     "debtInterest": 20415,
+     "totalExpenditures": 934197,
+     "taxIncrement": 42091,
+     "debtProceeds": 700000,
+     "totalRevenue": 747977,
+     "futureProjectCosts": 647600,
+     "futureProjectRevenue": 650300,
+     "endingBalance": -219155,
+     "surplus": -216455,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -219155,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 72121,
+     "debtInterest": 23562,
+     "totalExpenditures": 196348,
+     "taxIncrement": 155882,
+     "debtProceeds": 0,
+     "totalRevenue": 163542,
+     "futureProjectCosts": 143610,
+     "futureProjectRevenue": 163300,
+     "endingBalance": -251961,
+     "surplus": -232271,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -251961,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 106117,
+     "debtInterest": 37644,
+     "totalExpenditures": 707510,
+     "taxIncrement": 360210,
+     "debtProceeds": 463000,
+     "totalRevenue": 835232,
+     "futureProjectCosts": 203740,
+     "futureProjectRevenue": 370000,
+     "endingBalance": -124239,
+     "surplus": 42021,
+     "worksheetIncrement": 360210,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 64305
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 121822
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 160622
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 13461
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -124239,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 134641,
+     "debtInterest": 74443,
+     "totalExpenditures": 209552,
+     "taxIncrement": 507005,
+     "debtProceeds": 0,
+     "totalRevenue": 533996,
+     "futureProjectCosts": 156090,
+     "futureProjectRevenue": 508894,
+     "endingBalance": 200205,
+     "surplus": 553009,
+     "worksheetIncrement": 507005,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 91072
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 170066
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 225970
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 19897
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-006",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2014-08-05",
+   "terminationDate": "2034-08-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 4114500,
+     "baseValue": 3312200,
+     "increment": 802300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 5849700,
+     "baseValue": 3312200,
+     "increment": 2537500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 6539900,
+     "baseValue": 3312200,
+     "increment": 3227700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 7086500,
+     "baseValue": 3312200,
+     "increment": 3774300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 7166400,
+     "baseValue": 2947800,
+     "increment": 4218600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 7178700,
+     "baseValue": 2947800,
+     "increment": 4230900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 7173100,
+     "baseValue": 2947800,
+     "increment": 4225300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -28537,
+     "capitalExpenditures": 30,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 741,
+     "totalExpenditures": 106523,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 197,
+     "futureProjectCosts": 68855,
+     "futureProjectRevenue": 439,
+     "endingBalance": -134863,
+     "surplus": -203279,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -134863,
+     "capitalExpenditures": 566242,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7308,
+     "totalExpenditures": 632407,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 25418,
+     "futureProjectCosts": 742495,
+     "futureProjectRevenue": 643,
+     "endingBalance": -741852,
+     "surplus": -1483704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -741852,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6307,
+     "totalExpenditures": 6907,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 197,
+     "futureProjectCosts": 749402,
+     "futureProjectRevenue": 840,
+     "endingBalance": -748562,
+     "surplus": -1497124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -748562,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16689,
+     "debtProceeds": 0,
+     "totalRevenue": 70823,
+     "futureProjectCosts": 17500,
+     "futureProjectRevenue": 17000,
+     "endingBalance": -677889,
+     "surplus": -678389,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -677889,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3344,
+     "taxIncrement": 51780,
+     "debtProceeds": 0,
+     "totalRevenue": 53066,
+     "futureProjectCosts": 45000,
+     "futureProjectRevenue": 45000,
+     "endingBalance": -628167,
+     "surplus": -628167,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -628167,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 60227,
+     "debtProceeds": 0,
+     "totalRevenue": 66473,
+     "futureProjectCosts": 45150,
+     "futureProjectRevenue": 48850,
+     "endingBalance": -561844,
+     "surplus": -558144,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -561844,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 167,
+     "taxIncrement": 66837,
+     "debtProceeds": 0,
+     "totalRevenue": 77209,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 68000,
+     "endingBalance": -484802,
+     "surplus": -416952,
+     "worksheetIncrement": 66837,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 11932
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 22604
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 29803
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2498
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -484802,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 168,
+     "taxIncrement": 68138,
+     "debtProceeds": 0,
+     "totalRevenue": 82310,
+     "futureProjectCosts": 200,
+     "futureProjectRevenue": 73247,
+     "endingBalance": -402660,
+     "surplus": -329613,
+     "worksheetIncrement": 68138,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 12239
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 22856
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 30369
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2674
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-007",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2019-09-17",
+   "terminationDate": "2039-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 11494300,
+     "baseValue": 9657200,
+     "increment": 1837100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 11962900,
+     "baseValue": 9657200,
+     "increment": 2305700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 13748500,
+     "baseValue": 9657200,
+     "increment": 4091300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 14969100,
+     "baseValue": 9657200,
+     "increment": 5311900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 14941900,
+     "baseValue": 9010000,
+     "increment": 5931900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 12940300,
+     "baseValue": 9010000,
+     "increment": 3930300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 15054800,
+     "baseValue": 9010000,
+     "increment": 6044800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4214,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4214,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4214,
+     "surplus": -8428,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -4213,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2787,
+     "taxIncrement": 38214,
+     "debtProceeds": 0,
+     "totalRevenue": 38225,
+     "futureProjectCosts": 1845,
+     "futureProjectRevenue": 66931,
+     "endingBalance": 31225,
+     "surplus": 96311,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 31225,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2018,
+     "taxIncrement": 47050,
+     "debtProceeds": 0,
+     "totalRevenue": 48354,
+     "futureProjectCosts": 6800,
+     "futureProjectRevenue": 45000,
+     "endingBalance": 77561,
+     "surplus": 115761,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 77561,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2826,
+     "taxIncrement": 76341,
+     "debtProceeds": 0,
+     "totalRevenue": 83718,
+     "futureProjectCosts": 68200,
+     "futureProjectRevenue": 68350,
+     "endingBalance": 158453,
+     "surplus": 158603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 158452,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 167,
+     "taxIncrement": 94065,
+     "debtProceeds": 0,
+     "totalRevenue": 107043,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 96000,
+     "endingBalance": 265328,
+     "surplus": 361178,
+     "worksheetIncrement": 94065,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 16792
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 31813
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 41945
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3515
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 265327,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 277,
+     "taxIncrement": 95811,
+     "debtProceeds": 0,
+     "totalRevenue": 132736,
+     "futureProjectCosts": 500,
+     "futureProjectRevenue": 120831,
+     "endingBalance": 397786,
+     "surplus": 518117,
+     "worksheetIncrement": 95811,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 17210
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 32138
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 42703
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3760
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-008",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2020-11-17",
+   "terminationDate": "2048-11-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 25905600,
+     "baseValue": 23060500,
+     "increment": 2845100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 30262000,
+     "baseValue": 23060500,
+     "increment": 7201500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 32583200,
+     "baseValue": 22251400,
+     "increment": 10331800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 34911700,
+     "baseValue": 22251400,
+     "increment": 12660300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 40153400,
+     "baseValue": 22251400,
+     "increment": 17902000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -19797,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 176705,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 31000,
+     "futureProjectRevenue": 45000,
+     "endingBalance": -196502,
+     "surplus": -182502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -196502,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100150,
+     "taxIncrement": 53088,
+     "debtProceeds": 0,
+     "totalRevenue": 55224,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 91800,
+     "endingBalance": -241428,
+     "surplus": -149778,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -241428,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 167,
+     "taxIncrement": 127527,
+     "debtProceeds": 0,
+     "totalRevenue": 136591,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 130000,
+     "endingBalance": -105004,
+     "surplus": 24846,
+     "worksheetIncrement": 127527,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 22766
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 43129
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 56866
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4766
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -105005,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 556,
+     "taxIncrement": 166878,
+     "debtProceeds": 0,
+     "totalRevenue": 307948,
+     "futureProjectCosts": 200,
+     "futureProjectRevenue": 294105,
+     "endingBalance": 202387,
+     "surplus": 496292,
+     "worksheetIncrement": 166878,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 29976
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE MILLS",
+       "amount": 55976
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE MILLS AREA",
+       "amount": 74377
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6549
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28246-009",
+   "coMuniCode": "28246",
+   "municipality": "LAKE MILLS",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2024-05-07",
+   "terminationDate": "2045-05-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 13041500,
+     "baseValue": 12015800,
+     "increment": 1025700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 15953800,
+     "baseValue": 12015800,
+     "increment": 3938000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -15717,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1557,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 16780,
+     "endingBalance": -17274,
+     "surplus": -644,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28171-003",
+   "coMuniCode": "28171",
+   "municipality": "PALMYRA",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2006-01-17",
+   "terminationDate": "2032-01-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 8215700,
+     "baseValue": 442200,
+     "increment": 7773500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 8998000,
+     "baseValue": 442200,
+     "increment": 8555800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 8671100,
+     "baseValue": 442200,
+     "increment": 8228900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 9431300,
+     "baseValue": 442200,
+     "increment": 8989100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 7578100,
+     "baseValue": 442200,
+     "increment": 7135900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 7937600,
+     "baseValue": 442200,
+     "increment": 7495400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 8471100,
+     "baseValue": 442200,
+     "increment": 8028900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 93314,
+     "capitalExpenditures": 8039,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 3150,
+     "totalExpenditures": 61219,
+     "taxIncrement": 227991,
+     "debtProceeds": 0,
+     "totalRevenue": 258585,
+     "futureProjectCosts": 2668598,
+     "futureProjectRevenue": 2377918,
+     "endingBalance": 290680,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 895042,
+     "capitalExpenditures": 161439,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 2700,
+     "totalExpenditures": 207601,
+     "taxIncrement": 230258,
+     "debtProceeds": 0,
+     "totalRevenue": 276447,
+     "futureProjectCosts": 5776319,
+     "futureProjectRevenue": 4812431,
+     "endingBalance": 963888,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 962887,
+     "capitalExpenditures": 0,
+     "adminCosts": 12510,
+     "debtPrincipal": 35000,
+     "debtInterest": 2180,
+     "totalExpenditures": 49840,
+     "taxIncrement": 221268,
+     "debtProceeds": 0,
+     "totalRevenue": 246057,
+     "futureProjectCosts": 5776319,
+     "futureProjectRevenue": 4617215,
+     "endingBalance": 1159104,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1159256,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 30000,
+     "debtInterest": 1600,
+     "totalExpenditures": 32250,
+     "taxIncrement": 173670,
+     "debtProceeds": 0,
+     "totalRevenue": 191322,
+     "futureProjectCosts": 2155000,
+     "futureProjectRevenue": 1910370,
+     "endingBalance": 1318328,
+     "surplus": 1073698,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1318478,
+     "capitalExpenditures": 0,
+     "adminCosts": 1026,
+     "debtPrincipal": 65000,
+     "debtInterest": 650,
+     "totalExpenditures": 1171826,
+     "taxIncrement": 177646,
+     "debtProceeds": 0,
+     "totalRevenue": 197694,
+     "futureProjectCosts": 106850,
+     "futureProjectRevenue": 192907,
+     "endingBalance": 344346,
+     "surplus": 430403,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 344346,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 105185,
+     "taxIncrement": 146711,
+     "debtProceeds": 0,
+     "totalRevenue": 178469,
+     "futureProjectCosts": 1794406,
+     "futureProjectRevenue": 1376776,
+     "endingBalance": 417630,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 417631,
+     "capitalExpenditures": 1648,
+     "adminCosts": 0,
+     "debtPrincipal": 116054,
+     "debtInterest": 0,
+     "totalExpenditures": 117702,
+     "taxIncrement": 147801,
+     "debtProceeds": 0,
+     "totalRevenue": 189727,
+     "futureProjectCosts": 115000,
+     "futureProjectRevenue": 190000,
+     "endingBalance": 489656,
+     "surplus": 564656,
+     "worksheetIncrement": 147801,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 28417
+      },
+      {
+       "kind": "municipal",
+       "name": "PALMYRA",
+       "amount": 63675
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PALMYRA-EAGLE AREA",
+       "amount": 53458
+      },
+      {
+       "kind": "technical",
+       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
+       "amount": 2251
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 489656,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 94446,
+     "taxIncrement": 113983,
+     "debtProceeds": 0,
+     "totalRevenue": 184530,
+     "futureProjectCosts": 115000,
+     "futureProjectRevenue": 900000,
+     "endingBalance": 579740,
+     "surplus": 1364740,
+     "worksheetIncrement": 114056,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 20690
+      },
+      {
+       "kind": "municipal",
+       "name": "PALMYRA",
+       "amount": 47728
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PALMYRA-EAGLE AREA",
+       "amount": 43731
+      },
+      {
+       "kind": "technical",
+       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
+       "amount": 1834
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28171-004",
+   "coMuniCode": "28171",
+   "municipality": "PALMYRA",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2023-09-05",
+   "terminationDate": "2043-09-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 13649200,
+     "baseValue": 11981000,
+     "increment": 1668200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 15240600,
+     "baseValue": 11981000,
+     "increment": 3259600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 15857800,
+     "baseValue": 11981000,
+     "increment": 3876800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -31060,
+     "capitalExpenditures": 28041,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28041,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59101,
+     "surplus": -84101,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -59101,
+     "capitalExpenditures": 288073,
+     "adminCosts": 199,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 473089,
+     "taxIncrement": 26737,
+     "debtProceeds": 5435000,
+     "totalRevenue": 5692769,
+     "futureProjectCosts": 10000000,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 5160579,
+     "surplus": 160579,
+     "worksheetIncrement": 26663,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 4853
+      },
+      {
+       "kind": "municipal",
+       "name": "PALMYRA",
+       "amount": 11196
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PALMYRA-EAGLE AREA",
+       "amount": 10258
+      },
+      {
+       "kind": "technical",
+       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
+       "amount": 430
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28290-001",
+   "coMuniCode": "28290",
+   "municipality": "WATERLOO",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2005-09-15",
+   "terminationDate": "2025-09-15",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 381907,
+     "capitalExpenditures": 40437,
+     "adminCosts": 24503,
+     "debtPrincipal": 60000,
+     "debtInterest": 13110,
+     "totalExpenditures": 928548,
+     "taxIncrement": 195999,
+     "debtProceeds": 0,
+     "totalRevenue": 707137,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 160496,
+     "surplus": 160496,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28290-002",
+   "coMuniCode": "28290",
+   "municipality": "WATERLOO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2011-07-21",
+   "terminationDate": "2038-07-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 10696000,
+     "baseValue": 7158000,
+     "increment": 3538000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 12966700,
+     "baseValue": 7158000,
+     "increment": 5808700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 9933900,
+     "baseValue": 7158000,
+     "increment": 2775900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 12530800,
+     "baseValue": 7158000,
+     "increment": 5372800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 16389300,
+     "baseValue": 6927600,
+     "increment": 9461700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 10826700,
+     "baseValue": 6927600,
+     "increment": 3899100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 14633800,
+     "baseValue": 6927600,
+     "increment": 7706200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -804973,
+     "capitalExpenditures": 2380,
+     "adminCosts": 0,
+     "debtPrincipal": 87826,
+     "debtInterest": 15524,
+     "totalExpenditures": 196416,
+     "taxIncrement": 60894,
+     "debtProceeds": 0,
+     "totalRevenue": 933660,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -67729,
+     "surplus": -67729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -67729,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90240,
+     "debtInterest": 13110,
+     "totalExpenditures": 148233,
+     "taxIncrement": 43357,
+     "debtProceeds": 0,
+     "totalRevenue": 1162915,
+     "futureProjectCosts": 129350,
+     "futureProjectRevenue": 60894,
+     "endingBalance": 946953,
+     "surplus": 878497,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 946953,
+     "capitalExpenditures": 19099,
+     "adminCosts": 26581,
+     "debtPrincipal": 92693,
+     "debtInterest": 10657,
+     "totalExpenditures": 554673,
+     "taxIncrement": 51248,
+     "debtProceeds": 0,
+     "totalRevenue": 89880,
+     "futureProjectCosts": 204076,
+     "futureProjectRevenue": 134245,
+     "endingBalance": 482160,
+     "surplus": 412329,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 482160,
+     "capitalExpenditures": 104296,
+     "adminCosts": 26581,
+     "debtPrincipal": 293747,
+     "debtInterest": 6528,
+     "totalExpenditures": 439425,
+     "taxIncrement": 81308,
+     "debtProceeds": 58893,
+     "totalRevenue": 372602,
+     "futureProjectCosts": 78125,
+     "futureProjectRevenue": 203253,
+     "endingBalance": 415337,
+     "surplus": 540465,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 415337,
+     "capitalExpenditures": 15288,
+     "adminCosts": 25000,
+     "debtPrincipal": 58893,
+     "debtInterest": 829,
+     "totalExpenditures": 136183,
+     "taxIncrement": 124528,
+     "debtProceeds": 0,
+     "totalRevenue": 265021,
+     "futureProjectCosts": 71604,
+     "futureProjectRevenue": 153774,
+     "endingBalance": 544175,
+     "surplus": 626345,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 544175,
+     "capitalExpenditures": 14643,
+     "adminCosts": 12750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 68829,
+     "taxIncrement": 51857,
+     "debtProceeds": 0,
+     "totalRevenue": 162083,
+     "futureProjectCosts": 9344,
+     "futureProjectRevenue": 196307,
+     "endingBalance": 637429,
+     "surplus": 824392,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 637429,
+     "capitalExpenditures": 6975,
+     "adminCosts": 14789,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49018,
+     "taxIncrement": 98700,
+     "debtProceeds": 0,
+     "totalRevenue": 142600,
+     "futureProjectCosts": 32530,
+     "futureProjectRevenue": 211592,
+     "endingBalance": 731011,
+     "surplus": 910073,
+     "worksheetIncrement": 98700,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 16985
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 36876
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 41283
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3556
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 731011,
+     "capitalExpenditures": 664,
+     "adminCosts": 15380,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 38177,
+     "taxIncrement": 162649,
+     "debtProceeds": 0,
+     "totalRevenue": 217496,
+     "futureProjectCosts": 81216,
+     "futureProjectRevenue": 88661,
+     "endingBalance": 910330,
+     "surplus": 917775,
+     "worksheetIncrement": 162649,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 27451
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 59720
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 69480
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 5998
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28290-003",
+   "coMuniCode": "28290",
+   "municipality": "WATERLOO",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2012-04-19",
+   "terminationDate": "2038-04-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 5406100,
+     "baseValue": 1583100,
+     "increment": 3823000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 5626000,
+     "baseValue": 1583100,
+     "increment": 4042900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 5592600,
+     "baseValue": 1583100,
+     "increment": 4009500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 6196700,
+     "baseValue": 1583100,
+     "increment": 4613600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 6496600,
+     "baseValue": 1574100,
+     "increment": 4922500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 6484400,
+     "baseValue": 1574100,
+     "increment": 4910300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 7233100,
+     "baseValue": 1574100,
+     "increment": 5659000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -122360,
+     "capitalExpenditures": 479941,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1620,
+     "totalExpenditures": 549546,
+     "taxIncrement": 31104,
+     "debtProceeds": 0,
+     "totalRevenue": 31416,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -640490,
+     "surplus": -640490,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -640490,
+     "capitalExpenditures": 22919,
+     "adminCosts": 0,
+     "debtPrincipal": 1038283,
+     "debtInterest": 61890,
+     "totalExpenditures": 1130172,
+     "taxIncrement": 18973,
+     "debtProceeds": 919615,
+     "totalRevenue": 1021190,
+     "futureProjectCosts": 89149,
+     "futureProjectRevenue": 1300000,
+     "endingBalance": -749472,
+     "surplus": 461379,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -749472,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 919615,
+     "debtInterest": 49855,
+     "totalExpenditures": 1046454,
+     "taxIncrement": 89163,
+     "debtProceeds": 1725000,
+     "totalRevenue": 1843189,
+     "futureProjectCosts": 95528,
+     "futureProjectRevenue": 109219,
+     "endingBalance": 47263,
+     "surplus": 60954,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 47263,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 42338,
+     "totalExpenditures": 96477,
+     "taxIncrement": 87858,
+     "debtProceeds": 0,
+     "totalRevenue": 111609,
+     "futureProjectCosts": 101718,
+     "futureProjectRevenue": 110598,
+     "endingBalance": 62395,
+     "surplus": 71275,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 62395,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60000,
+     "debtInterest": 41568,
+     "totalExpenditures": 108008,
+     "taxIncrement": 86672,
+     "debtProceeds": 0,
+     "totalRevenue": 114058,
+     "futureProjectCosts": 92745,
+     "futureProjectRevenue": 97697,
+     "endingBalance": 68445,
+     "surplus": 73397,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 68445,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 40553,
+     "totalExpenditures": 113180,
+     "taxIncrement": 74902,
+     "debtProceeds": 0,
+     "totalRevenue": 107416,
+     "futureProjectCosts": 98421,
+     "futureProjectRevenue": 104960,
+     "endingBalance": 62681,
+     "surplus": 69220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 62681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 39320,
+     "totalExpenditures": 121133,
+     "taxIncrement": 84753,
+     "debtProceeds": 0,
+     "totalRevenue": 116656,
+     "futureProjectCosts": 122573,
+     "futureProjectRevenue": 117974,
+     "endingBalance": 58204,
+     "surplus": 53605,
+     "worksheetIncrement": 84753,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 14585
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 31665
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 35450
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3053
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 58204,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 37923,
+     "totalExpenditures": 119488,
+     "taxIncrement": 84619,
+     "debtProceeds": 0,
+     "totalRevenue": 119576,
+     "futureProjectCosts": 126005,
+     "futureProjectRevenue": 111959,
+     "endingBalance": 58292,
+     "surplus": 44246,
+     "worksheetIncrement": 84619,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 14282
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 31069
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 36148
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3120
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28290-004",
+   "coMuniCode": "28290",
+   "municipality": "WATERLOO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2013-12-05",
+   "terminationDate": "2033-12-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 3541800,
+     "baseValue": 2320100,
+     "increment": 1221700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 2805900,
+     "baseValue": 2320100,
+     "increment": 485800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 5118300,
+     "baseValue": 2320100,
+     "increment": 2798200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 4529800,
+     "baseValue": 2320100,
+     "increment": 2209700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 5811000,
+     "baseValue": 2019900,
+     "increment": 3791100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 3691000,
+     "baseValue": 2019900,
+     "increment": 1671100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 5010500,
+     "baseValue": 2019900,
+     "increment": 2990600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1428,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 638,
+     "taxIncrement": 22008,
+     "debtProceeds": 0,
+     "totalRevenue": 22240,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 20174,
+     "surplus": 20174,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 20174,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 249,
+     "taxIncrement": 21170,
+     "debtProceeds": 0,
+     "totalRevenue": 21491,
+     "futureProjectCosts": 650,
+     "futureProjectRevenue": 22236,
+     "endingBalance": 41416,
+     "surplus": 63002,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 41416,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 568,
+     "taxIncrement": 25891,
+     "debtProceeds": 0,
+     "totalRevenue": 26129,
+     "futureProjectCosts": 2343,
+     "futureProjectRevenue": 28360,
+     "endingBalance": 66977,
+     "surplus": 92994,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 66977,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2343,
+     "taxIncrement": 28076,
+     "debtProceeds": 0,
+     "totalRevenue": 29597,
+     "futureProjectCosts": 22650,
+     "futureProjectRevenue": 29042,
+     "endingBalance": 94231,
+     "surplus": 100623,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 94231,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29275,
+     "taxIncrement": 10415,
+     "debtProceeds": 0,
+     "totalRevenue": 11336,
+     "futureProjectCosts": 26981,
+     "futureProjectRevenue": 51059,
+     "endingBalance": 76292,
+     "surplus": 100370,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 76292,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26980,
+     "taxIncrement": 52273,
+     "debtProceeds": 0,
+     "totalRevenue": 53194,
+     "futureProjectCosts": 18744,
+     "futureProjectRevenue": 38959,
+     "endingBalance": 102506,
+     "surplus": 122721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 102506,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24350,
+     "taxIncrement": 40593,
+     "debtProceeds": 0,
+     "totalRevenue": 41514,
+     "futureProjectCosts": 11650,
+     "futureProjectRevenue": 68315,
+     "endingBalance": 119670,
+     "surplus": 176335,
+     "worksheetIncrement": 40593,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 6986
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 15166
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 16979
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1462
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 119670,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1451,
+     "taxIncrement": 65170,
+     "debtProceeds": 0,
+     "totalRevenue": 68998,
+     "futureProjectCosts": 1650,
+     "futureProjectRevenue": 30015,
+     "endingBalance": 187217,
+     "surplus": 215582,
+     "worksheetIncrement": 65170,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 10999
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 23929
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 27839
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2403
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28290-005",
+   "coMuniCode": "28290",
+   "municipality": "WATERLOO",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2023-02-16",
+   "terminationDate": "2044-02-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 8458400,
+     "baseValue": 7170500,
+     "increment": 1287900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 7632100,
+     "baseValue": 7170500,
+     "increment": 461600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 9532700,
+     "baseValue": 7170500,
+     "increment": 2362200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -32612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1638,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1450,
+     "futureProjectRevenue": 22140,
+     "endingBalance": -34250,
+     "surplus": -13560,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -34250,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3020,
+     "taxIncrement": 22139,
+     "debtProceeds": 0,
+     "totalRevenue": 22139,
+     "futureProjectCosts": 2500,
+     "futureProjectRevenue": 22139,
+     "endingBalance": -15131,
+     "surplus": 4508,
+     "worksheetIncrement": 22139,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 3737
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERLOO",
+       "amount": 8129
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERLOO",
+       "amount": 9457
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 816
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28291-004",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "5D",
+   "tidTypeDesc": "Industrial Post-04 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2005-08-16",
+   "terminationDate": "2035-08-16",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 42891400,
+     "baseValue": 1047600,
+     "increment": 41843800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 44631100,
+     "baseValue": 1047600,
+     "increment": 43583500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 44869000,
+     "baseValue": 1047600,
+     "increment": 43821400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 62551200,
+     "baseValue": 1047600,
+     "increment": 61503600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 55903100,
+     "baseValue": 1045800,
+     "increment": 54857300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1710450,
+     "capitalExpenditures": 29952,
+     "adminCosts": 0,
+     "debtPrincipal": 490000,
+     "debtInterest": 88590,
+     "totalExpenditures": 616494,
+     "taxIncrement": 492349,
+     "debtProceeds": 0,
+     "totalRevenue": 1059886,
+     "futureProjectCosts": 4300000,
+     "futureProjectRevenue": 4000000,
+     "endingBalance": 2153842,
+     "surplus": 1853842,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2153842,
+     "capitalExpenditures": 0,
+     "adminCosts": 2613,
+     "debtPrincipal": 480000,
+     "debtInterest": 78613,
+     "totalExpenditures": 662094,
+     "taxIncrement": 761996,
+     "debtProceeds": 0,
+     "totalRevenue": 829822,
+     "futureProjectCosts": 4220000,
+     "futureProjectRevenue": 5600000,
+     "endingBalance": 2321570,
+     "surplus": 3701570,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2321570,
+     "capitalExpenditures": 0,
+     "adminCosts": 2740,
+     "debtPrincipal": 475000,
+     "debtInterest": 68988,
+     "totalExpenditures": 639868,
+     "taxIncrement": 817829,
+     "debtProceeds": 0,
+     "totalRevenue": 841453,
+     "futureProjectCosts": 3556247,
+     "futureProjectRevenue": 2400000,
+     "endingBalance": 2523155,
+     "surplus": 1366908,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2523155,
+     "capitalExpenditures": 0,
+     "adminCosts": 2810,
+     "debtPrincipal": 475000,
+     "debtInterest": 59313,
+     "totalExpenditures": 626484,
+     "taxIncrement": 948358,
+     "debtProceeds": 0,
+     "totalRevenue": 949754,
+     "futureProjectCosts": 3047420,
+     "futureProjectRevenue": 3974356,
+     "endingBalance": 2846425,
+     "surplus": 3773361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2846425,
+     "capitalExpenditures": 0,
+     "adminCosts": 2809,
+     "debtPrincipal": 610000,
+     "debtInterest": 48263,
+     "totalExpenditures": 748361,
+     "taxIncrement": 989827,
+     "debtProceeds": 0,
+     "totalRevenue": 1027048,
+     "futureProjectCosts": 2209700,
+     "futureProjectRevenue": 3120600,
+     "endingBalance": 3125112,
+     "surplus": 4036012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3125112,
+     "capitalExpenditures": 0,
+     "adminCosts": 2974,
+     "debtPrincipal": 620000,
+     "debtInterest": 35763,
+     "totalExpenditures": 734750,
+     "taxIncrement": 856770,
+     "debtProceeds": 0,
+     "totalRevenue": 1026634,
+     "futureProjectCosts": 1439593,
+     "futureProjectRevenue": 2024631,
+     "endingBalance": 3416996,
+     "surplus": 4002034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3416996,
+     "capitalExpenditures": 101294,
+     "adminCosts": 2953,
+     "debtPrincipal": 615000,
+     "debtInterest": 22544,
+     "totalExpenditures": 815160,
+     "taxIncrement": 1056824,
+     "debtProceeds": 0,
+     "totalRevenue": 1269433,
+     "futureProjectCosts": 754666,
+     "futureProjectRevenue": 998989,
+     "endingBalance": 3871269,
+     "surplus": 4115592,
+     "worksheetIncrement": 1056825,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 188332
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 434436
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 393354
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 40702
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28291-005",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2005-08-16",
+   "terminationDate": "2032-08-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 62516800,
+     "baseValue": 39631000,
+     "increment": 22885800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 61892600,
+     "baseValue": 39631000,
+     "increment": 22261600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 76977700,
+     "baseValue": 39631000,
+     "increment": 37346700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 44144100,
+     "baseValue": 39631000,
+     "increment": 4513100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 62039900,
+     "baseValue": 37580000,
+     "increment": 24459900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 70254700,
+     "baseValue": 37580000,
+     "increment": 32674700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 69156400,
+     "baseValue": 37580000,
+     "increment": 31576400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3661890,
+     "capitalExpenditures": 1640746,
+     "adminCosts": 0,
+     "debtPrincipal": 225569,
+     "debtInterest": 214655,
+     "totalExpenditures": 2220896,
+     "taxIncrement": 475008,
+     "debtProceeds": 0,
+     "totalRevenue": 975197,
+     "futureProjectCosts": 7450000,
+     "futureProjectRevenue": 5700000,
+     "endingBalance": 2416191,
+     "surplus": 666191,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2416191,
+     "capitalExpenditures": 715314,
+     "adminCosts": 2979,
+     "debtPrincipal": 397480,
+     "debtInterest": 201694,
+     "totalExpenditures": 1503648,
+     "taxIncrement": 460534,
+     "debtProceeds": 0,
+     "totalRevenue": 540602,
+     "futureProjectCosts": 7150000,
+     "futureProjectRevenue": 6500000,
+     "endingBalance": 1453145,
+     "surplus": 803145,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1453145,
+     "capitalExpenditures": 0,
+     "adminCosts": 1293,
+     "debtPrincipal": 3585499,
+     "debtInterest": 238820,
+     "totalExpenditures": 3997244,
+     "taxIncrement": 500027,
+     "debtProceeds": 3222300,
+     "totalRevenue": 3766771,
+     "futureProjectCosts": 5614218,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 1222672,
+     "surplus": 608454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1222672,
+     "capitalExpenditures": 0,
+     "adminCosts": 702,
+     "debtPrincipal": 450000,
+     "debtInterest": 107078,
+     "totalExpenditures": 720803,
+     "taxIncrement": 518690,
+     "debtProceeds": 0,
+     "totalRevenue": 557252,
+     "futureProjectCosts": 2005177,
+     "futureProjectRevenue": 2267442,
+     "endingBalance": 1059121,
+     "surplus": 1321386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1059121,
+     "capitalExpenditures": 0,
+     "adminCosts": 653,
+     "debtPrincipal": 325000,
+     "debtInterest": 58386,
+     "totalExpenditures": 554080,
+     "taxIncrement": 505584,
+     "debtProceeds": 0,
+     "totalRevenue": 550509,
+     "futureProjectCosts": 3076719,
+     "futureProjectRevenue": 4665346,
+     "endingBalance": 1055550,
+     "surplus": 2644177,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1055548,
+     "capitalExpenditures": 0,
+     "adminCosts": 757,
+     "debtPrincipal": 340000,
+     "debtInterest": 52600,
+     "totalExpenditures": 428823,
+     "taxIncrement": 730181,
+     "debtProceeds": 0,
+     "totalRevenue": 821661,
+     "futureProjectCosts": 2877747,
+     "futureProjectRevenue": 4788080,
+     "endingBalance": 1448386,
+     "surplus": 3358719,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1448386,
+     "capitalExpenditures": 0,
+     "adminCosts": 644,
+     "debtPrincipal": 320000,
+     "debtInterest": 46068,
+     "totalExpenditures": 402354,
+     "taxIncrement": 77549,
+     "debtProceeds": 0,
+     "totalRevenue": 168353,
+     "futureProjectCosts": 2370920,
+     "futureProjectRevenue": 3529799,
+     "endingBalance": 1214385,
+     "surplus": 2373264,
+     "worksheetIncrement": 77549,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 13820
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 31878
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 28864
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2987
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1214385,
+     "capitalExpenditures": 232402,
+     "adminCosts": 2358,
+     "debtPrincipal": 320000,
+     "debtInterest": 39758,
+     "totalExpenditures": 618125,
+     "taxIncrement": 421153,
+     "debtProceeds": 0,
+     "totalRevenue": 554234,
+     "futureProjectCosts": 1959905,
+     "futureProjectRevenue": 3293637,
+     "endingBalance": 1150494,
+     "surplus": 2484226,
+     "worksheetIncrement": 400843,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 72082
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 178927
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 153854
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 16290
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28291-006",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2005-08-16",
+   "terminationDate": "2032-08-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 3542100,
+     "baseValue": 225800,
+     "increment": 3316300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 3596000,
+     "baseValue": 225800,
+     "increment": 3370200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 3783000,
+     "baseValue": 225800,
+     "increment": 3557200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 4780000,
+     "baseValue": 225800,
+     "increment": 4554200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 4581800,
+     "baseValue": 225800,
+     "increment": 4356000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 3538800,
+     "baseValue": 225800,
+     "increment": 3313000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 4532500,
+     "baseValue": 225800,
+     "increment": 4306700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -14794,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 19200,
+     "totalExpenditures": 69350,
+     "taxIncrement": 67607,
+     "debtProceeds": 0,
+     "totalRevenue": 67607,
+     "futureProjectCosts": 675000,
+     "futureProjectRevenue": 737000,
+     "endingBalance": -16537,
+     "surplus": 45463,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -16537,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 18075,
+     "totalExpenditures": 68225,
+     "taxIncrement": 71001,
+     "debtProceeds": 0,
+     "totalRevenue": 71427,
+     "futureProjectCosts": 606000,
+     "futureProjectRevenue": 710000,
+     "endingBalance": -13335,
+     "surplus": 90665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -13335,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 16825,
+     "totalExpenditures": 66975,
+     "taxIncrement": 73208,
+     "debtProceeds": 0,
+     "totalRevenue": 73208,
+     "futureProjectCosts": 539107,
+     "futureProjectRevenue": 803000,
+     "endingBalance": -7102,
+     "surplus": 256791,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -7102,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 15450,
+     "totalExpenditures": 66026,
+     "taxIncrement": 75161,
+     "debtProceeds": 0,
+     "totalRevenue": 75161,
+     "futureProjectCosts": 472007,
+     "futureProjectRevenue": 475243,
+     "endingBalance": 2033,
+     "surplus": 5269,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2033,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 13875,
+     "totalExpenditures": 69025,
+     "taxIncrement": 76541,
+     "debtProceeds": 0,
+     "totalRevenue": 76541,
+     "futureProjectCosts": 403132,
+     "futureProjectRevenue": 400275,
+     "endingBalance": 9549,
+     "surplus": 6692,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 9549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 12700,
+     "totalExpenditures": 67850,
+     "taxIncrement": 69548,
+     "debtProceeds": 0,
+     "totalRevenue": 69548,
+     "futureProjectCosts": 352257,
+     "futureProjectRevenue": 598251,
+     "endingBalance": 11247,
+     "surplus": 257241,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 11247,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 10996,
+     "totalExpenditures": 66146,
+     "taxIncrement": 78255,
+     "debtProceeds": 0,
+     "totalRevenue": 78255,
+     "futureProjectCosts": 286587,
+     "futureProjectRevenue": 598252,
+     "endingBalance": 23356,
+     "surplus": 335021,
+     "worksheetIncrement": 78255,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 13945
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 32169
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 29127
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3014
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 21659,
+     "capitalExpenditures": 0,
+     "adminCosts": 1670,
+     "debtPrincipal": 70000,
+     "debtInterest": 8995,
+     "totalExpenditures": 80815,
+     "taxIncrement": 71385,
+     "debtProceeds": 0,
+     "totalRevenue": 71385,
+     "futureProjectCosts": 211814,
+     "futureProjectRevenue": 464357,
+     "endingBalance": 12229,
+     "surplus": 264772,
+     "worksheetIncrement": 71385,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 12218
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 30328
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 26078
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2761
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28291-007",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2016-04-04",
+   "terminationDate": "2044-04-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 45525600,
+     "baseValue": 42443600,
+     "increment": 3082000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 46458400,
+     "baseValue": 42443600,
+     "increment": 4014800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 47130000,
+     "baseValue": 42443600,
+     "increment": 4686400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 61318700,
+     "baseValue": 42443600,
+     "increment": 18875100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 68501200,
+     "baseValue": 37025100,
+     "increment": 31476100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 79381800,
+     "baseValue": 37025100,
+     "increment": 42356700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 73396100,
+     "baseValue": 37025100,
+     "increment": 36371000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -42542,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39323,
+     "taxIncrement": 22117,
+     "debtProceeds": 0,
+     "totalRevenue": 22117,
+     "futureProjectCosts": 11410000,
+     "futureProjectRevenue": 11480000,
+     "endingBalance": -59748,
+     "surplus": 10252,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -59748,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 53761,
+     "taxIncrement": 40428,
+     "debtProceeds": 0,
+     "totalRevenue": 51793,
+     "futureProjectCosts": 11360000,
+     "futureProjectRevenue": 11430000,
+     "endingBalance": -61716,
+     "surplus": 8284,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -61716,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 61809,
+     "taxIncrement": 54303,
+     "debtProceeds": 0,
+     "totalRevenue": 85289,
+     "futureProjectCosts": 11299100,
+     "futureProjectRevenue": 11375000,
+     "endingBalance": -38236,
+     "surplus": 37664,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -38236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 65673,
+     "taxIncrement": 69851,
+     "debtProceeds": 0,
+     "totalRevenue": 120458,
+     "futureProjectCosts": 1201619,
+     "futureProjectRevenue": 2949381,
+     "endingBalance": 16549,
+     "surplus": 1764311,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 16549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 66559,
+     "taxIncrement": 91180,
+     "debtProceeds": 0,
+     "totalRevenue": 122166,
+     "futureProjectCosts": 756023,
+     "futureProjectRevenue": 3072901,
+     "endingBalance": 72156,
+     "surplus": 2389034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 72156,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59632,
+     "taxIncrement": 91626,
+     "debtProceeds": 0,
+     "totalRevenue": 122612,
+     "futureProjectCosts": 1624325,
+     "futureProjectRevenue": 3380927,
+     "endingBalance": 135136,
+     "surplus": 1891738,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 135136,
+     "capitalExpenditures": 0,
+     "adminCosts": 693,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60015,
+     "taxIncrement": 324333,
+     "debtProceeds": 0,
+     "totalRevenue": 355319,
+     "futureProjectCosts": 1128399,
+     "futureProjectRevenue": 4159590,
+     "endingBalance": 430440,
+     "surplus": 3461631,
+     "worksheetIncrement": 324333,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 57798
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 133326
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 120718
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 12491
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 367460,
+     "capitalExpenditures": 0,
+     "adminCosts": 11022,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 82722,
+     "taxIncrement": 515823,
+     "debtProceeds": 0,
+     "totalRevenue": 615095,
+     "futureProjectCosts": 1089385,
+     "futureProjectRevenue": 9318553,
+     "endingBalance": 899833,
+     "surplus": 9129001,
+     "worksheetIncrement": 515823,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 88286
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 219147
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 188438
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 19952
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28291-008",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2021-03-16",
+   "terminationDate": "2049-03-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 14736200,
+     "baseValue": 15938900,
+     "increment": -1202700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 22268300,
+     "baseValue": 15938900,
+     "increment": 6329400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 19856500,
+     "baseValue": 15938900,
+     "increment": 3917600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 24956400,
+     "baseValue": 15938900,
+     "increment": 9017500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 24836400,
+     "baseValue": 15938900,
+     "increment": 8897500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -24132,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 251,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 61591033,
+     "futureProjectRevenue": 65137950,
+     "endingBalance": -24383,
+     "surplus": 3522534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24383,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3137,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 15145000,
+     "futureProjectRevenue": 28106148,
+     "endingBalance": -27520,
+     "surplus": 12933628,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -27520,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4784,
+     "taxIncrement": 108759,
+     "debtProceeds": 0,
+     "totalRevenue": 108759,
+     "futureProjectCosts": 2860000,
+     "futureProjectRevenue": 5161995,
+     "endingBalance": 76455,
+     "surplus": 2378450,
+     "worksheetIncrement": 108759,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 19381
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 44708
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 40481
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4189
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 79592,
+     "capitalExpenditures": 0,
+     "adminCosts": 47351,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47501,
+     "taxIncrement": 64201,
+     "debtProceeds": 0,
+     "totalRevenue": 71538,
+     "futureProjectCosts": 2860000,
+     "futureProjectRevenue": 5458698,
+     "endingBalance": 103629,
+     "surplus": 2702327,
+     "worksheetIncrement": 64201,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 10988
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 27276
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 23454
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2483
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28291-009",
+   "coMuniCode": "28291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 21513500,
+     "baseValue": 13647200,
+     "increment": 7866300
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "28292-004",
+   "coMuniCode": "28292",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "1990-10-10",
+   "terminationDate": "2022-03-16",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1990,
+     "currentValue": 31559200,
+     "baseValue": 968200,
+     "increment": 30591000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1990,
+     "currentValue": 33862500,
+     "baseValue": 1936400,
+     "increment": 31926100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -603953,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 1115000,
+     "debtInterest": 248658,
+     "totalExpenditures": 1439408,
+     "taxIncrement": 1829828,
+     "debtProceeds": 0,
+     "totalRevenue": 2093942,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 50581,
+     "surplus": 50581,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 50581,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 875000,
+     "debtInterest": 215295,
+     "totalExpenditures": 1165445,
+     "taxIncrement": 1819613,
+     "debtProceeds": 0,
+     "totalRevenue": 2096836,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 981972,
+     "surplus": 981972,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 981972,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 1850000,
+     "debtInterest": 187717,
+     "totalExpenditures": 2147996,
+     "taxIncrement": 2028041,
+     "debtProceeds": 0,
+     "totalRevenue": 2260857,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1094833,
+     "surplus": 1094833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1094833,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2060000,
+     "debtInterest": 173795,
+     "totalExpenditures": 3308898,
+     "taxIncrement": 2028288,
+     "debtProceeds": 0,
+     "totalRevenue": 2214065,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28292-005",
+   "coMuniCode": "28292",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 14700,
+     "baseValue": 14500,
+     "increment": 200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -30253,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11911,
+     "debtProceeds": 0,
+     "totalRevenue": 11911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18492,
+     "surplus": -18492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -18492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10139,
+     "debtProceeds": 0,
+     "totalRevenue": 10285,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8357,
+     "surplus": -8357,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -8357,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12118,
+     "debtProceeds": 0,
+     "totalRevenue": 12565,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4058,
+     "surplus": 4058,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28292-008",
+   "coMuniCode": "28292",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 640900,
+     "baseValue": 503700,
+     "increment": 137200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 19392,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 743,
+     "debtProceeds": 0,
+     "totalRevenue": 1051,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 20293,
+     "surplus": 20293,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 20293,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 549,
+     "debtProceeds": 0,
+     "totalRevenue": 947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21090,
+     "surplus": 21090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 21090,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 1637,
+     "debtProceeds": 0,
+     "totalRevenue": 1734,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22674,
+     "surplus": 22674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "28292-010",
+   "coMuniCode": "28292",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 5104200,
+     "baseValue": 4876300,
+     "increment": 227900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 5712400,
+     "baseValue": 4876300,
+     "increment": 836100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 5567600,
+     "baseValue": 4876300,
+     "increment": 691300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 5851400,
+     "baseValue": 4777200,
+     "increment": 1074200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 6119900,
+     "baseValue": 4777200,
+     "increment": 1342700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -18659,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 289,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 6656139,
+     "futureProjectRevenue": 6675088,
+     "endingBalance": -18948,
+     "surplus": 1,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -18948,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2024,
+     "taxIncrement": 4503,
+     "debtProceeds": 0,
+     "totalRevenue": 4503,
+     "futureProjectCosts": 2910416,
+     "futureProjectRevenue": 3124399,
+     "endingBalance": -16469,
+     "surplus": 197514,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -16469,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 83164,
+     "taxIncrement": 238133,
+     "debtProceeds": 0,
+     "totalRevenue": 238133,
+     "futureProjectCosts": 4506983,
+     "futureProjectRevenue": 4689697,
+     "endingBalance": 138500,
+     "surplus": 321214,
+     "worksheetIncrement": 238133,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 2643
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 87623
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 107031
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 553
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 32584
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 7699
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 138500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 122437,
+     "taxIncrement": 110160,
+     "debtProceeds": 0,
+     "totalRevenue": 110160,
+     "futureProjectCosts": 4622021,
+     "futureProjectRevenue": 6605950,
+     "endingBalance": 126223,
+     "surplus": 2110152,
+     "worksheetIncrement": 110160,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 2006
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 42327
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 48257
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 438
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 13774
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 3358
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "28292-014",
+   "coMuniCode": "28292",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 26035300,
+     "baseValue": 22919700,
+     "increment": 3115600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 33921200,
+     "baseValue": 22919700,
+     "increment": 11001500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 27860600,
+     "baseValue": 22919700,
+     "increment": 4940900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 34961000,
+     "baseValue": 22914100,
+     "increment": 12046900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 43286800,
+     "baseValue": 22914100,
+     "increment": 20372700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10710,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 288,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1216795,
+     "futureProjectRevenue": 1227793,
+     "endingBalance": -10998,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10998,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49953,
+     "taxIncrement": 61563,
+     "debtProceeds": 0,
+     "totalRevenue": 61563,
+     "futureProjectCosts": 4190298,
+     "futureProjectRevenue": 4416988,
+     "endingBalance": 612,
+     "surplus": 227302,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119850,
+     "taxIncrement": 350164,
+     "debtProceeds": 0,
+     "totalRevenue": 350164,
+     "futureProjectCosts": 9026464,
+     "futureProjectRevenue": 9131600,
+     "endingBalance": 230926,
+     "surplus": 336062,
+     "worksheetIncrement": 350164,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 34779
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 126221
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 154177
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7280
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 22411
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 5296
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 230926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 551027,
+     "taxIncrement": 158134,
+     "debtProceeds": 0,
+     "totalRevenue": 158134,
+     "futureProjectCosts": 9452460,
+     "futureProjectRevenue": 12104721,
+     "endingBalance": -161967,
+     "surplus": 2490294,
+     "worksheetIncrement": 158134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 14335
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 59734
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 68104
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3132
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 10314
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 2515
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

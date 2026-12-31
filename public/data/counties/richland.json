@@ -1,0 +1,890 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "RICHLAND",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "52146-003",
+   "coMuniCode": "52146",
+   "municipality": "LONE ROCK",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RICHLAND",
+   "createdDate": "2024-03-12",
+   "terminationDate": "2045-03-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 11663600,
+     "baseValue": 5996100,
+     "increment": 5667500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 5996100,
+     "baseValue": 5996100,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -14745,
+     "capitalExpenditures": 415086,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 415236,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 23465156,
+     "futureProjectRevenue": 28588978,
+     "endingBalance": -429981,
+     "surplus": 4693841,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "52276-004",
+   "coMuniCode": "52276",
+   "municipality": "RICHLAND CENTER",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RICHLAND",
+   "createdDate": "1995-09-20",
+   "terminationDate": "2022-02-02",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 19620800,
+     "baseValue": 15091600,
+     "increment": 4529200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 20968800,
+     "baseValue": 15091600,
+     "increment": 5877200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -315383,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 6853,
+     "totalExpenditures": 8203,
+     "taxIncrement": 83341,
+     "debtProceeds": 0,
+     "totalRevenue": 91107,
+     "futureProjectCosts": 23628,
+     "futureProjectRevenue": 436685,
+     "endingBalance": -232479,
+     "surplus": 180578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -232479,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 4747,
+     "totalExpenditures": 7397,
+     "taxIncrement": 73822,
+     "debtProceeds": 0,
+     "totalRevenue": 87852,
+     "futureProjectCosts": 15848,
+     "futureProjectRevenue": 429581,
+     "endingBalance": -152024,
+     "surplus": 261709,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -152024,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 2461,
+     "totalExpenditures": 3111,
+     "taxIncrement": 95703,
+     "debtProceeds": 0,
+     "totalRevenue": 107849,
+     "futureProjectCosts": 10532,
+     "futureProjectRevenue": 359107,
+     "endingBalance": -47286,
+     "surplus": 301289,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -47286,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 591,
+     "totalExpenditures": 5441,
+     "taxIncrement": 108202,
+     "debtProceeds": 0,
+     "totalRevenue": 118471,
+     "futureProjectCosts": 220536,
+     "futureProjectRevenue": 154792,
+     "endingBalance": 65744,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "52276-006",
+   "coMuniCode": "52276",
+   "municipality": "RICHLAND CENTER",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RICHLAND",
+   "createdDate": "2017-09-05",
+   "terminationDate": "2044-09-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 4724300,
+     "baseValue": 28300,
+     "increment": 4696000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 5097700,
+     "baseValue": 28300,
+     "increment": 5069400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 5499400,
+     "baseValue": 28300,
+     "increment": 5471100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 6061500,
+     "baseValue": 28300,
+     "increment": 6033200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 6344600,
+     "baseValue": 28300,
+     "increment": 6316300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 6114600,
+     "baseValue": 28300,
+     "increment": 6086300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 8995700,
+     "baseValue": 28300,
+     "increment": 8967400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 707895,
+     "capitalExpenditures": 815497,
+     "adminCosts": 6000,
+     "debtPrincipal": 0,
+     "debtInterest": 24807,
+     "totalExpenditures": 930699,
+     "taxIncrement": 0,
+     "debtProceeds": 315000,
+     "totalRevenue": 322497,
+     "futureProjectCosts": 1953485,
+     "futureProjectRevenue": 5011405,
+     "endingBalance": 99693,
+     "surplus": 3157613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 99693,
+     "capitalExpenditures": 2810,
+     "adminCosts": 4400,
+     "debtPrincipal": 261176,
+     "debtInterest": 22422,
+     "totalExpenditures": 292958,
+     "taxIncrement": 1582,
+     "debtProceeds": 0,
+     "totalRevenue": 1582,
+     "futureProjectCosts": 1203436,
+     "futureProjectRevenue": 5170197,
+     "endingBalance": -191683,
+     "surplus": 3775078,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -191683,
+     "capitalExpenditures": 0,
+     "adminCosts": 2400,
+     "debtPrincipal": 39818,
+     "debtInterest": 27622,
+     "totalExpenditures": 69990,
+     "taxIncrement": 50570,
+     "debtProceeds": 0,
+     "totalRevenue": 81758,
+     "futureProjectCosts": 1167716,
+     "futureProjectRevenue": 5142785,
+     "endingBalance": -179915,
+     "surplus": 3795154,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -179915,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 14006,
+     "debtInterest": 25249,
+     "totalExpenditures": 45605,
+     "taxIncrement": 112187,
+     "debtProceeds": 0,
+     "totalRevenue": 122830,
+     "futureProjectCosts": 1110594,
+     "futureProjectRevenue": 5062305,
+     "endingBalance": -102690,
+     "surplus": 3849021,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -102690,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 45000,
+     "debtInterest": 23333,
+     "totalExpenditures": 90721,
+     "taxIncrement": 124883,
+     "debtProceeds": 0,
+     "totalRevenue": 130204,
+     "futureProjectCosts": 1038730,
+     "futureProjectRevenue": 4909813,
+     "endingBalance": -63207,
+     "surplus": 3807876,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -63207,
+     "capitalExpenditures": 9100,
+     "adminCosts": 8000,
+     "debtPrincipal": 50000,
+     "debtInterest": 21067,
+     "totalExpenditures": 92068,
+     "taxIncrement": 127712,
+     "debtProceeds": 0,
+     "totalRevenue": 170533,
+     "futureProjectCosts": 1094525,
+     "futureProjectRevenue": 3327874,
+     "endingBalance": 15258,
+     "surplus": 2248607,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 15258,
+     "capitalExpenditures": 0,
+     "adminCosts": 7650,
+     "debtPrincipal": 50000,
+     "debtInterest": 19575,
+     "totalExpenditures": 90200,
+     "taxIncrement": 130478,
+     "debtProceeds": 0,
+     "totalRevenue": 130832,
+     "futureProjectCosts": 1068800,
+     "futureProjectRevenue": 1012910,
+     "endingBalance": 55890,
+     "surplus": 0,
+     "worksheetIncrement": 130478,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 34358
+      },
+      {
+       "kind": "municipal",
+       "name": "RICHLAND CENTER",
+       "amount": 35509
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICHLAND",
+       "amount": 55023
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 5588
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 55890,
+     "capitalExpenditures": 0,
+     "adminCosts": 8500,
+     "debtPrincipal": 50000,
+     "debtInterest": 18525,
+     "totalExpenditures": 83310,
+     "taxIncrement": 128985,
+     "debtProceeds": 0,
+     "totalRevenue": 129772,
+     "futureProjectCosts": 8290067,
+     "futureProjectRevenue": 8187715,
+     "endingBalance": 102352,
+     "surplus": 0,
+     "worksheetIncrement": 128984,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 32306
+      },
+      {
+       "kind": "municipal",
+       "name": "RICHLAND CENTER",
+       "amount": 35975
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICHLAND",
+       "amount": 55349
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 5355
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "52186-003",
+   "coMuniCode": "52186",
+   "municipality": "VIOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RICHLAND",
+   "createdDate": "1995-06-22",
+   "terminationDate": "2025-06-22",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 1227900,
+     "baseValue": 660900,
+     "increment": 567000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 1308500,
+     "baseValue": 660900,
+     "increment": 647600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 1347400,
+     "baseValue": 660900,
+     "increment": 686500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 1590600,
+     "baseValue": 660900,
+     "increment": 929700
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 1725300,
+     "baseValue": 660900,
+     "increment": 1064400
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 2062100,
+     "baseValue": 660900,
+     "increment": 1401200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -69446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2531,
+     "totalExpenditures": 2781,
+     "taxIncrement": 7852,
+     "debtProceeds": 0,
+     "totalRevenue": 7950,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 39475,
+     "endingBalance": -64277,
+     "surplus": -24802,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -64277,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2274,
+     "totalExpenditures": 2524,
+     "taxIncrement": 9124,
+     "debtProceeds": 0,
+     "totalRevenue": 9236,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 36394,
+     "endingBalance": -57565,
+     "surplus": -21171,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -57565,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2303,
+     "totalExpenditures": 2553,
+     "taxIncrement": 9000,
+     "debtProceeds": 0,
+     "totalRevenue": 9369,
+     "futureProjectCosts": 12805,
+     "futureProjectRevenue": 36925,
+     "endingBalance": -50749,
+     "surplus": -26629,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -50749,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2034,
+     "totalExpenditures": 2184,
+     "taxIncrement": 11958,
+     "debtProceeds": 0,
+     "totalRevenue": 12583,
+     "futureProjectCosts": 9065,
+     "futureProjectRevenue": 27674,
+     "endingBalance": -40350,
+     "surplus": -21741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -40350,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1613,
+     "totalExpenditures": 1763,
+     "taxIncrement": 26424,
+     "debtProceeds": 0,
+     "totalRevenue": 26792,
+     "futureProjectCosts": 6263,
+     "futureProjectRevenue": 26369,
+     "endingBalance": -15321,
+     "surplus": 4785,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -28532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1141,
+     "totalExpenditures": 1541,
+     "taxIncrement": 12156,
+     "debtProceeds": 0,
+     "totalRevenue": 12525,
+     "futureProjectCosts": 11920,
+     "futureProjectRevenue": 29468,
+     "endingBalance": -17548,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -17549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 702,
+     "totalExpenditures": 1113,
+     "taxIncrement": 14550,
+     "debtProceeds": 0,
+     "totalRevenue": 14919,
+     "futureProjectCosts": 10806,
+     "futureProjectRevenue": 14549,
+     "endingBalance": -3743,
+     "surplus": 0,
+     "worksheetIncrement": 14550,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 5295
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 3028
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 5366
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 861
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3744,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 396,
+     "taxIncrement": 15960,
+     "debtProceeds": 0,
+     "totalRevenue": 17746,
+     "futureProjectCosts": 36892,
+     "futureProjectRevenue": 23286,
+     "endingBalance": 13606,
+     "surplus": 0,
+     "worksheetIncrement": 15960,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 5444
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 2859
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 6755
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 902
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "52186-006",
+   "coMuniCode": "52186",
+   "municipality": "VIOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RICHLAND",
+   "createdDate": "2019-07-18",
+   "terminationDate": "2039-07-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 643800,
+     "baseValue": 586000,
+     "increment": 57800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 707500,
+     "baseValue": 586000,
+     "increment": 121500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 774200,
+     "baseValue": 586000,
+     "increment": 188200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 975800,
+     "baseValue": 586000,
+     "increment": 389800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 2044200,
+     "baseValue": 586000,
+     "increment": 1458200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 2341000,
+     "baseValue": 586000,
+     "increment": 1755000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 2964100,
+     "baseValue": 586000,
+     "increment": 2378100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -6285,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 251,
+     "totalExpenditures": 401,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1372593,
+     "futureProjectRevenue": 2173356,
+     "endingBalance": -6686,
+     "surplus": 794077,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -6686,
+     "capitalExpenditures": 2230,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 267,
+     "totalExpenditures": 3440,
+     "taxIncrement": 1219,
+     "debtProceeds": 0,
+     "totalRevenue": 1219,
+     "futureProjectCosts": 1372118,
+     "futureProjectRevenue": 2043548,
+     "endingBalance": -8907,
+     "surplus": 662523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -8907,
+     "capitalExpenditures": 44852,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 339,
+     "totalExpenditures": 47053,
+     "taxIncrement": 2479,
+     "debtProceeds": 0,
+     "totalRevenue": 2479,
+     "futureProjectCosts": 1651465,
+     "futureProjectRevenue": 1657082,
+     "endingBalance": -53481,
+     "surplus": -47864,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -53481,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2139,
+     "totalExpenditures": 5518,
+     "taxIncrement": 3333,
+     "debtProceeds": 0,
+     "totalRevenue": 11034,
+     "futureProjectCosts": 1532503,
+     "futureProjectRevenue": 1585682,
+     "endingBalance": -47965,
+     "surplus": 5214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -47965,
+     "capitalExpenditures": 1851,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1919,
+     "totalExpenditures": 5621,
+     "taxIncrement": 6100,
+     "debtProceeds": 0,
+     "totalRevenue": 6100,
+     "futureProjectCosts": 1518373,
+     "futureProjectRevenue": 1579582,
+     "endingBalance": -47486,
+     "surplus": 13723,
+     "worksheetIncrement": 6100,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 2220
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 1269
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 2250
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 361
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -47486,
+     "capitalExpenditures": 489,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1899,
+     "totalExpenditures": 17076,
+     "taxIncrement": 21864,
+     "debtProceeds": 0,
+     "totalRevenue": 33804,
+     "futureProjectCosts": 1549130,
+     "futureProjectRevenue": 1552098,
+     "endingBalance": -30758,
+     "surplus": -27790,
+     "worksheetIncrement": 21864,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RICHLAND",
+       "amount": 7458
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 3916
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 9254
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1236
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

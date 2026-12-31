@@ -1,0 +1,1793 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "OCONTO",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [
+  {
+   "id": "42266-003",
+   "year": 2024,
+   "reason": "DOR certified no increment for the 2023 levy"
+  }
+ ],
+ "districts": [
+  {
+   "id": "42231-002",
+   "coMuniCode": "42231",
+   "municipality": "GILLETT",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "1993-09-29",
+   "terminationDate": "2023-09-29",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 1329000,
+     "baseValue": 47700,
+     "increment": 1281300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1993,
+     "currentValue": 1427200,
+     "baseValue": 47700,
+     "increment": 1379500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1993,
+     "currentValue": 1067000,
+     "baseValue": 47700,
+     "increment": 1019300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1993,
+     "currentValue": 1664800,
+     "baseValue": 47700,
+     "increment": 1617100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -310038,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 21150,
+     "debtInterest": 8169,
+     "totalExpenditures": 29769,
+     "taxIncrement": 32528,
+     "debtProceeds": 0,
+     "totalRevenue": 32528,
+     "futureProjectCosts": 60501,
+     "futureProjectRevenue": 130112,
+     "endingBalance": -307279,
+     "surplus": -237668,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -307279,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 23500,
+     "debtInterest": 7365,
+     "totalExpenditures": 31528,
+     "taxIncrement": 28620,
+     "debtProceeds": 0,
+     "totalRevenue": 28620,
+     "futureProjectCosts": 28327,
+     "futureProjectRevenue": 114480,
+     "endingBalance": -310187,
+     "surplus": -224034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -310187,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20394,
+     "debtInterest": 5069,
+     "totalExpenditures": 26144,
+     "taxIncrement": 31672,
+     "debtProceeds": 0,
+     "totalRevenue": 31766,
+     "futureProjectCosts": 6824,
+     "futureProjectRevenue": 99399,
+     "endingBalance": -304565,
+     "surplus": -211990,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -304566,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 690,
+     "taxIncrement": 33039,
+     "debtProceeds": 0,
+     "totalRevenue": 33133,
+     "futureProjectCosts": 6155,
+     "futureProjectRevenue": 65904,
+     "endingBalance": -272123,
+     "surplus": -212374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -272123,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 32858,
+     "debtProceeds": 0,
+     "totalRevenue": 39034,
+     "futureProjectCosts": 5465,
+     "futureProjectRevenue": 32952,
+     "endingBalance": -233239,
+     "surplus": -205752,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -233239,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 94,
+     "totalExpenditures": 244,
+     "taxIncrement": 20177,
+     "debtProceeds": 0,
+     "totalRevenue": 203661,
+     "futureProjectCosts": 4920,
+     "futureProjectRevenue": 34742,
+     "endingBalance": -29822,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "42231-003",
+   "coMuniCode": "42231",
+   "municipality": "GILLETT",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2000-09-07",
+   "terminationDate": "2034-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 10601300,
+     "baseValue": 7370500,
+     "increment": 3230800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 11179200,
+     "baseValue": 7370500,
+     "increment": 3808700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 10652200,
+     "baseValue": 7370500,
+     "increment": 3281700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 13791200,
+     "baseValue": 7370500,
+     "increment": 6420700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 13356800,
+     "baseValue": 6393100,
+     "increment": 6963700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 14794600,
+     "baseValue": 6393100,
+     "increment": 8401500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 15442700,
+     "baseValue": 6393100,
+     "increment": 9049600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -65097,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 53460,
+     "debtInterest": 20647,
+     "totalExpenditures": 74557,
+     "taxIncrement": 70016,
+     "debtProceeds": 0,
+     "totalRevenue": 70016,
+     "futureProjectCosts": 654952,
+     "futureProjectRevenue": 770176,
+     "endingBalance": -69638,
+     "surplus": 45586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -69638,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 59400,
+     "debtInterest": 18616,
+     "totalExpenditures": 84816,
+     "taxIncrement": 80465,
+     "debtProceeds": 0,
+     "totalRevenue": 80465,
+     "futureProjectCosts": 561016,
+     "futureProjectRevenue": 1206975,
+     "endingBalance": -73989,
+     "surplus": 571970,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -73989,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70796,
+     "debtInterest": 17596,
+     "totalExpenditures": 89219,
+     "taxIncrement": 74568,
+     "debtProceeds": 0,
+     "totalRevenue": 75079,
+     "futureProjectCosts": 470002,
+     "futureProjectRevenue": 1051106,
+     "endingBalance": -88129,
+     "surplus": 492975,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -88129,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 17987,
+     "totalExpenditures": 113822,
+     "taxIncrement": 83309,
+     "debtProceeds": 0,
+     "totalRevenue": 83820,
+     "futureProjectCosts": 354862,
+     "futureProjectRevenue": 1185977,
+     "endingBalance": -118131,
+     "surplus": 712984,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -118131,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 310689,
+     "debtInterest": 5688,
+     "totalExpenditures": 316528,
+     "taxIncrement": 90718,
+     "debtProceeds": 157675,
+     "totalRevenue": 255991,
+     "futureProjectCosts": 175653,
+     "futureProjectRevenue": 1094748,
+     "endingBalance": -178668,
+     "surplus": 740427,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -178668,
+     "capitalExpenditures": 1643470,
+     "adminCosts": 0,
+     "debtPrincipal": 107329,
+     "debtInterest": 5334,
+     "totalExpenditures": 1756283,
+     "taxIncrement": 64961,
+     "debtProceeds": 1284782,
+     "totalRevenue": 1357342,
+     "futureProjectCosts": 1755379,
+     "futureProjectRevenue": 1600962,
+     "endingBalance": -577609,
+     "surplus": -732026,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -577609,
+     "capitalExpenditures": 0,
+     "adminCosts": 332,
+     "debtPrincipal": 359203,
+     "debtInterest": 76889,
+     "totalExpenditures": 437600,
+     "taxIncrement": 137943,
+     "debtProceeds": 318416,
+     "totalRevenue": 756359,
+     "futureProjectCosts": 1650719,
+     "futureProjectRevenue": 1236970,
+     "endingBalance": -258850,
+     "surplus": -672599,
+     "worksheetIncrement": 137943,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 22255
+      },
+      {
+       "kind": "municipal",
+       "name": "GILLETT",
+       "amount": 62410
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GILLETT",
+       "amount": 49422
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3856
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -258850,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115529,
+     "debtInterest": 66031,
+     "totalExpenditures": 182340,
+     "taxIncrement": 123697,
+     "debtProceeds": 0,
+     "totalRevenue": 516510,
+     "futureProjectCosts": 1468229,
+     "futureProjectRevenue": 1567890,
+     "endingBalance": 75320,
+     "surplus": 174981,
+     "worksheetIncrement": 123697,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 20999
+      },
+      {
+       "kind": "municipal",
+       "name": "GILLETT",
+       "amount": 57497
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GILLETT",
+       "amount": 41280
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3921
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42231-004",
+   "coMuniCode": "42231",
+   "municipality": "GILLETT",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2022-09-15",
+   "terminationDate": "2042-09-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 6345500,
+     "baseValue": 4302000,
+     "increment": 2043500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 6688500,
+     "baseValue": 4298800,
+     "increment": 2389700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 7626700,
+     "baseValue": 4298800,
+     "increment": 3327900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 8911300,
+     "baseValue": 4298800,
+     "increment": 4612500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -15000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1539862,
+     "futureProjectRevenue": 1531657,
+     "endingBalance": -15150,
+     "surplus": -23355,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -15150,
+     "capitalExpenditures": 0,
+     "adminCosts": 1920,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2378,
+     "taxIncrement": 43903,
+     "debtProceeds": 0,
+     "totalRevenue": 43903,
+     "futureProjectCosts": 1567229,
+     "futureProjectRevenue": 1461582,
+     "endingBalance": 26375,
+     "surplus": -79272,
+     "worksheetIncrement": 43903,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 7083
+      },
+      {
+       "kind": "municipal",
+       "name": "GILLETT",
+       "amount": 19863
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GILLETT",
+       "amount": 15730
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1227
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 26375,
+     "capitalExpenditures": 0,
+     "adminCosts": 925,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1705,
+     "taxIncrement": 42449,
+     "debtProceeds": 0,
+     "totalRevenue": 48098,
+     "futureProjectCosts": 136574,
+     "futureProjectRevenue": 1069181,
+     "endingBalance": 72768,
+     "surplus": 1005375,
+     "worksheetIncrement": 42449,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 7206
+      },
+      {
+       "kind": "municipal",
+       "name": "GILLETT",
+       "amount": 19731
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GILLETT",
+       "amount": 14166
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1346
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42146-001",
+   "coMuniCode": "42146",
+   "municipality": "LENA",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2020-02-03",
+   "terminationDate": "2048-02-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 780100,
+     "baseValue": 184700,
+     "increment": 595400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 913700,
+     "baseValue": 184700,
+     "increment": 729000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 1097600,
+     "baseValue": 184700,
+     "increment": 912900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 1145400,
+     "baseValue": 184700,
+     "increment": 960700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 1267000,
+     "baseValue": 184700,
+     "increment": 1082300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 1390200,
+     "baseValue": 184700,
+     "increment": 1205500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -22890,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4150,
+     "taxIncrement": 13162,
+     "debtProceeds": 0,
+     "totalRevenue": 13165,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -13875,
+     "surplus": -13875,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -13875,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10150,
+     "taxIncrement": 13057,
+     "debtProceeds": 0,
+     "totalRevenue": 13135,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10890,
+     "surplus": -10890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24052,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10150,
+     "taxIncrement": 13328,
+     "debtProceeds": 0,
+     "totalRevenue": 13595,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20607,
+     "surplus": -20607,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -20606,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10150,
+     "taxIncrement": 14082,
+     "debtProceeds": 0,
+     "totalRevenue": 14555,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16201,
+     "surplus": -16201,
+     "worksheetIncrement": 14082,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 3164
+      },
+      {
+       "kind": "municipal",
+       "name": "LENA",
+       "amount": 5567
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LENA",
+       "amount": 4803
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 548
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -16201,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10150,
+     "taxIncrement": 13583,
+     "debtProceeds": 0,
+     "totalRevenue": 13862,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12489,
+     "surplus": -12489,
+     "worksheetIncrement": 13583,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 2897
+      },
+      {
+       "kind": "municipal",
+       "name": "LENA",
+       "amount": 5090
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LENA",
+       "amount": 5055
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 541
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42146-002",
+   "coMuniCode": "42146",
+   "municipality": "LENA",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2024-09-18",
+   "terminationDate": "2044-09-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 719700,
+     "baseValue": 78200,
+     "increment": 641500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 2677300,
+     "baseValue": 78200,
+     "increment": 2599100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -2661,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 101,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2710,
+     "surplus": -2710,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42265-002",
+   "coMuniCode": "42265",
+   "municipality": "OCONTO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "1998-04-21",
+   "terminationDate": "2021-04-21",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 11100,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 208333,
+     "debtInterest": 15313,
+     "totalExpenditures": 223796,
+     "taxIncrement": 230809,
+     "debtProceeds": 0,
+     "totalRevenue": 234468,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21772,
+     "surplus": 21772,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "42265-003",
+   "coMuniCode": "42265",
+   "municipality": "OCONTO",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2007-08-01",
+   "terminationDate": "2027-08-01",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 14234300,
+     "baseValue": 13416200,
+     "increment": 818100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 15047400,
+     "baseValue": 13416200,
+     "increment": 1631200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -12477,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12410,
+     "debtProceeds": 0,
+     "totalRevenue": 12936,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 309,
+     "surplus": 309,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 309,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 8947,
+     "debtProceeds": 0,
+     "totalRevenue": 9486,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9645,
+     "surplus": 9645,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 14768,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 23376,
+     "debtProceeds": 0,
+     "totalRevenue": 23915,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 38683,
+     "surplus": 38683,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 38683,
+     "capitalExpenditures": 200000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200150,
+     "taxIncrement": 19626,
+     "debtProceeds": 0,
+     "totalRevenue": 270122,
+     "futureProjectCosts": 158655,
+     "futureProjectRevenue": 50000,
+     "endingBalance": 108655,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "42265-004",
+   "coMuniCode": "42265",
+   "municipality": "OCONTO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2009-12-01",
+   "terminationDate": "2029-12-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 6699400,
+     "baseValue": 1428600,
+     "increment": 5270800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 8656300,
+     "baseValue": 1428600,
+     "increment": 7227700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 9558600,
+     "baseValue": 1428600,
+     "increment": 8130000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 10492800,
+     "baseValue": 1428600,
+     "increment": 9064200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 9524200,
+     "baseValue": 1340100,
+     "increment": 8184100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 13341900,
+     "baseValue": 1340100,
+     "increment": 12001800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 12193300,
+     "baseValue": 1340100,
+     "increment": 10853200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 377193,
+     "capitalExpenditures": 0,
+     "adminCosts": 271,
+     "debtPrincipal": 61379,
+     "debtInterest": 36688,
+     "totalExpenditures": 548338,
+     "taxIncrement": 60055,
+     "debtProceeds": 0,
+     "totalRevenue": 61099,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -110046,
+     "surplus": -110046,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -110046,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 62415,
+     "debtInterest": 31105,
+     "totalExpenditures": 110173,
+     "taxIncrement": 54875,
+     "debtProceeds": 0,
+     "totalRevenue": 80239,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -139980,
+     "surplus": -139980,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -345810,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 33717,
+     "totalExpenditures": 50148,
+     "taxIncrement": 198404,
+     "debtProceeds": 0,
+     "totalRevenue": 199473,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -196485,
+     "surplus": -196485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -196485,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 33717,
+     "totalExpenditures": 50491,
+     "taxIncrement": 126442,
+     "debtProceeds": 0,
+     "totalRevenue": 139423,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 1107553,
+     "endingBalance": -107553,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -107552,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 430888,
+     "debtInterest": 33717,
+     "totalExpenditures": 482098,
+     "taxIncrement": 168859,
+     "debtProceeds": 0,
+     "totalRevenue": 169928,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 919722,
+     "endingBalance": -419722,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -419722,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 452432,
+     "debtInterest": 44969,
+     "totalExpenditures": 497551,
+     "taxIncrement": 175831,
+     "debtProceeds": 0,
+     "totalRevenue": 190744,
+     "futureProjectCosts": 1000,
+     "futureProjectRevenue": 727529,
+     "endingBalance": -726529,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -726528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 688,
+     "taxIncrement": 172736,
+     "debtProceeds": 0,
+     "totalRevenue": 186896,
+     "futureProjectCosts": 750,
+     "futureProjectRevenue": 541070,
+     "endingBalance": -540320,
+     "surplus": 0,
+     "worksheetIncrement": 172736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 31417
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONTO",
+       "amount": 65536
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONTO",
+       "amount": 70339
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5444
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -540320,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 139093,
+     "debtProceeds": 0,
+     "totalRevenue": 145547,
+     "futureProjectCosts": 600,
+     "futureProjectRevenue": 395523,
+     "endingBalance": -394923,
+     "surplus": 0,
+     "worksheetIncrement": 139093,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 24679
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONTO",
+       "amount": 53605
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONTO",
+       "amount": 56201
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4608
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42265-005",
+   "coMuniCode": "42265",
+   "municipality": "OCONTO",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2022-03-15",
+   "terminationDate": "2043-03-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 15179600,
+     "baseValue": 11259800,
+     "increment": 3919800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 13993800,
+     "baseValue": 11108700,
+     "increment": 2885100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 24787200,
+     "baseValue": 11108700,
+     "increment": 13678500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 22702500,
+     "baseValue": 11108700,
+     "increment": 11593800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -10400,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 376,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1510776,
+     "endingBalance": -10776,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -10776,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 74700,
+     "debtProceeds": 0,
+     "totalRevenue": 74700,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1436226,
+     "endingBalance": 63774,
+     "surplus": 0,
+     "worksheetIncrement": 74700,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 13587
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONTO",
+       "amount": 28341
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONTO",
+       "amount": 30418
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2354
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 63774,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 556,
+     "taxIncrement": 49034,
+     "debtProceeds": 0,
+     "totalRevenue": 54339,
+     "futureProjectCosts": 3717557,
+     "futureProjectRevenue": 3600000,
+     "endingBalance": 117557,
+     "surplus": 0,
+     "worksheetIncrement": 49034,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 8700
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONTO",
+       "amount": 18897
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONTO",
+       "amount": 19812
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1625
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42266-002",
+   "coMuniCode": "42266",
+   "municipality": "OCONTO FALLS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "1992-09-22",
+   "terminationDate": "2019-09-22",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -264920,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 439744,
+     "debtInterest": 49655,
+     "totalExpenditures": 494549,
+     "taxIncrement": 697631,
+     "debtProceeds": 0,
+     "totalRevenue": 706549,
+     "futureProjectCosts": 425900,
+     "futureProjectRevenue": 636000,
+     "endingBalance": -52920,
+     "surplus": 157180,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "42266-003",
+   "coMuniCode": "42266",
+   "municipality": "OCONTO FALLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2023-09-25",
+   "terminationDate": "2043-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 26778300,
+     "baseValue": 26472800,
+     "increment": 305500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 32038600,
+     "baseValue": 26472800,
+     "increment": 5565800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 27205300,
+     "baseValue": 26472800,
+     "increment": 732500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -29722,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29722,
+     "taxIncrement": 305500,
+     "debtProceeds": 0,
+     "totalRevenue": 305500,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 246056,
+     "surplus": 246056,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -23912,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14813,
+     "taxIncrement": 5105,
+     "debtProceeds": 0,
+     "totalRevenue": 5105,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -33620,
+     "surplus": -33620,
+     "worksheetIncrement": 5105,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 921
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONTO FALLS",
+       "amount": 1829
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONTO FALLS",
+       "amount": 2183
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 172
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42181-001",
+   "coMuniCode": "42181",
+   "municipality": "SURING",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2000-09-13",
+   "terminationDate": "2034-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 2703800,
+     "baseValue": 1449235,
+     "increment": 1254565
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 2970500,
+     "baseValue": 1449235,
+     "increment": 1521265
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 3576700,
+     "baseValue": 1449235,
+     "increment": 2127465
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 4631700,
+     "baseValue": 1449235,
+     "increment": 3182465
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 5677800,
+     "baseValue": 1324135,
+     "increment": 4353665
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 5859600,
+     "baseValue": 1324135,
+     "increment": 4535465
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 5015700,
+     "baseValue": 1324135,
+     "increment": 3691565
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 20978,
+     "capitalExpenditures": 2090,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3000,
+     "taxIncrement": 29101,
+     "debtProceeds": 0,
+     "totalRevenue": 29222,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 47200,
+     "surplus": 47200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 47200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12250,
+     "debtInterest": 17137,
+     "totalExpenditures": 32450,
+     "taxIncrement": 26966,
+     "debtProceeds": 0,
+     "totalRevenue": 26966,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 41716,
+     "surplus": 41716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 41716,
+     "capitalExpenditures": 0,
+     "adminCosts": 75,
+     "debtPrincipal": 23327,
+     "debtInterest": 12980,
+     "totalExpenditures": 37232,
+     "taxIncrement": 27072,
+     "debtProceeds": 0,
+     "totalRevenue": 32072,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36556,
+     "surplus": 36556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 36556,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19091,
+     "debtInterest": 10296,
+     "totalExpenditures": 33620,
+     "taxIncrement": 35972,
+     "debtProceeds": 0,
+     "totalRevenue": 35972,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 38908,
+     "surplus": 38908,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 38908,
+     "capitalExpenditures": 0,
+     "adminCosts": 2425,
+     "debtPrincipal": 20138,
+     "debtInterest": 9249,
+     "totalExpenditures": 31962,
+     "taxIncrement": 43029,
+     "debtProceeds": 0,
+     "totalRevenue": 43029,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 49975,
+     "surplus": 49975,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 49975,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20943,
+     "debtInterest": 8444,
+     "totalExpenditures": 29537,
+     "taxIncrement": 56494,
+     "debtProceeds": 0,
+     "totalRevenue": 56494,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 76932,
+     "surplus": 76932,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 76932,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 21760,
+     "debtInterest": 7628,
+     "totalExpenditures": 29538,
+     "taxIncrement": 68251,
+     "debtProceeds": 0,
+     "totalRevenue": 68251,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 115645,
+     "surplus": 115645,
+     "worksheetIncrement": 63249,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 11903
+      },
+      {
+       "kind": "municipal",
+       "name": "SURING",
+       "amount": 35706
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SURING",
+       "amount": 18579
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2063
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 115645,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 22651,
+     "debtInterest": 6737,
+     "totalExpenditures": 29538,
+     "taxIncrement": 82082,
+     "debtProceeds": 0,
+     "totalRevenue": 82082,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 168189,
+     "surplus": 168189,
+     "worksheetIncrement": 74407,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OCONTO",
+       "amount": 14483
+      },
+      {
+       "kind": "municipal",
+       "name": "SURING",
+       "amount": 43190
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SURING",
+       "amount": 21705
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2704
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "42181-002",
+   "coMuniCode": "42181",
+   "municipality": "SURING",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OCONTO",
+   "createdDate": "2024-09-10",
+   "terminationDate": "2044-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 726000,
+     "baseValue": 702300,
+     "increment": 23700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 794100,
+     "baseValue": 702300,
+     "increment": 91800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -21955,
+     "capitalExpenditures": 1803,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1803,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1566978,
+     "futureProjectRevenue": 0,
+     "endingBalance": -23758,
+     "surplus": -1590736,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

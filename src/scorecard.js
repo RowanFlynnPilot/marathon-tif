@@ -1,5 +1,10 @@
-// Pure derivations over the raw contract in public/data/districts.json.
+// Pure derivations over the raw contract in public/data/counties/*.json.
 // Raw facts live in the JSON; everything the UI displays derives here.
+
+// DOR writes counties in capitals: "FOND DU LAC", "ST CROIX".
+export function countyName(county) {
+  return titleCase(county).replace(" Du ", " du ").replace(/^St /, "St. ");
+}
 
 export const VERDICTS = {
   ahead: { label: "Ahead", blurb: "Filed projection covers remaining costs" },
@@ -15,7 +20,9 @@ export function snapshot(district) {
   const val = last(district.values);
 
   let verdict;
-  if (district.status === "terminated") {
+  if (!fin) {
+    verdict = null; // created since the last filing season: nothing to judge yet
+  } else if (district.status === "terminated") {
     verdict = "closed";
   } else if (
     fin.futureProjectCosts === 0 &&
@@ -44,7 +51,7 @@ export function snapshot(district) {
     taxIncrement: fin ? fin.taxIncrement : null,
     outlook: verdict === "ahead" || verdict === "short" ? fin.surplus : null,
     cumTaxes,
-    firstFinYear: district.financials[0].year,
+    firstFinYear: fin ? district.financials[0].year : null,
     growth: val && val.baseValue > 0 ? val.currentValue / val.baseValue : null,
     termYear,
     // Filings carry the *scheduled* statutory termination; a terminated
@@ -59,17 +66,20 @@ export function snapshot(district) {
 
 export function toplines(snapshots, latestValueYear) {
   const active = snapshots.filter((s) => s.status === "active");
+  const reported = active.filter((s) => s.fin);
   return {
     year: latestValueYear,
     activeCount: active.length,
+    reportedCount: reported.length,
     lockedIncrement: active.reduce(
       (sum, s) => sum + (s.val && s.val.year === latestValueYear ? s.val.increment : 0),
       0
     ),
-    taxCollected: active.reduce((sum, s) => sum + s.fin.taxIncrement, 0),
+    taxCollected: reported.reduce((sum, s) => sum + s.fin.taxIncrement, 0),
     // Values are certified each fall; the filings that report taxes arrive the
     // next year. From fall to summer the latest tax year trails the value year.
-    taxYear: Math.max(...active.map((s) => s.fin.year)),
+    // Null where no active district has filed yet.
+    taxYear: reported.length ? Math.max(...reported.map((s) => s.fin.year)) : null,
     // All districts, including since-closed ones — those taxes were still
     // diverted while they were open.
     cumTaxCollected: snapshots.reduce((sum, s) => sum + s.cumTaxes, 0),
@@ -80,6 +90,42 @@ export function toplines(snapshots, latestValueYear) {
 export function multiple(n) {
   if (n === null || n === undefined) return "—";
   return `${n >= 100 ? Math.round(n) : n.toFixed(1)}×`;
+}
+
+const JURISDICTION_ORDER = ["school", "municipal", "county", "technical", "special"];
+
+// DOR's names are upper case and abbreviated ("SCH D OF WAUSAU", "NORTH
+// CENTRAL TECHNICAL COLLEGE WAUS"); this spells them out for readers.
+function jurisdictionLabel({ kind, name }, muniType) {
+  switch (kind) {
+    case "school":
+      return `${titleCase(name.replace(/^(UHS|SCH) D OF /, "").replace(/ \([^)]*\)/, "").replace(/ U HIGH$/, " UNION HIGH")).replace(/^D C /, "D.C. ")} School District`;
+    case "municipal":
+      return `${titleCase(muniType)} of ${titleCase(name)}`;
+    case "county":
+      return `${countyName(name)} County`;
+    case "technical":
+      return titleCase(name.replace(/ [A-Z]{4}$/, "")).replace(/-[a-z]/g, (m) => m.toUpperCase());
+    default:
+      return titleCase(name);
+  }
+}
+
+// The latest filing that can be split by jurisdiction, or null: worksheets
+// begin with the 2023 levy, reported in 2024.
+export function jurisdictionSplit(district) {
+  const fin = last(district.financials.filter((f) => f.jurisdictions));
+  if (!fin) return null;
+  return {
+    year: fin.year,
+    total: fin.taxIncrement,
+    worksheetIncrement: fin.worksheetIncrement,
+    parts: fin.jurisdictions
+      .map((j) => ({ ...j, label: jurisdictionLabel(j, district.muniType) }))
+      .sort((a, b) =>
+        JURISDICTION_ORDER.indexOf(a.kind) - JURISDICTION_ORDER.indexOf(b.kind) ||
+        b.amount - a.amount),
+  };
 }
 
 // key extracts the sort value; desc is the default direction. Rows whose
@@ -134,4 +180,23 @@ export function titleCase(s) {
     .split(" ")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(" ");
+}
+
+// The statewide table: one row per county from data/index.json. Shares are of
+// districts that have filed a report; a county with none sorts last.
+export const COUNTY_SORTS = {
+  increment: (c) => c.increment,
+  short: (c) => (c.reportedCount ? c.shortCount / c.reportedCount : null),
+};
+
+export function rankCounties(counties, sortKey) {
+  const key = COUNTY_SORTS[sortKey];
+  return [...counties].sort((a, b) =>
+    (key(b) ?? -1) - (key(a) ?? -1) ||
+    b.shortCount - a.shortCount ||
+    a.county.localeCompare(b.county));
+}
+
+export function percent(part, whole) {
+  return whole ? `${Math.round((part / whole) * 100)}%` : "—";
 }

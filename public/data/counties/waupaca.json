@@ -1,0 +1,4182 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "WAUPACA",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "68211-008",
+   "coMuniCode": "68211",
+   "municipality": "CLINTONVILLE",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2018-02-13",
+   "terminationDate": "2039-02-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 4117600,
+     "baseValue": 781200,
+     "increment": 3336400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 4427000,
+     "baseValue": 781200,
+     "increment": 3645800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 4777800,
+     "baseValue": 781200,
+     "increment": 3996600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 5580700,
+     "baseValue": 781200,
+     "increment": 4799500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 8793700,
+     "baseValue": 781200,
+     "increment": 8012500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 8377100,
+     "baseValue": 781200,
+     "increment": 7595900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 16944900,
+     "baseValue": 781200,
+     "increment": 16163700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -37209,
+     "capitalExpenditures": 0,
+     "adminCosts": 14200,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14200,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 915800,
+     "futureProjectRevenue": 1624231,
+     "endingBalance": -51409,
+     "surplus": 657022,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -51409,
+     "capitalExpenditures": 0,
+     "adminCosts": 16884,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20986,
+     "taxIncrement": 37000,
+     "debtProceeds": 0,
+     "totalRevenue": 37000,
+     "futureProjectCosts": 1031745,
+     "futureProjectRevenue": 2027516,
+     "endingBalance": -35395,
+     "surplus": 960376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -35395,
+     "capitalExpenditures": 0,
+     "adminCosts": 18539,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 176188,
+     "taxIncrement": 94767,
+     "debtProceeds": 105000,
+     "totalRevenue": 199767,
+     "futureProjectCosts": 855557,
+     "futureProjectRevenue": 1827749,
+     "endingBalance": -11816,
+     "surplus": 960376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -11816,
+     "capitalExpenditures": 0,
+     "adminCosts": 11074,
+     "debtPrincipal": 6795,
+     "debtInterest": 0,
+     "totalExpenditures": 39579,
+     "taxIncrement": 100272,
+     "debtProceeds": 0,
+     "totalRevenue": 100272,
+     "futureProjectCosts": 815978,
+     "futureProjectRevenue": 1727477,
+     "endingBalance": 48877,
+     "surplus": 960376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 48877,
+     "capitalExpenditures": 0,
+     "adminCosts": 14075,
+     "debtPrincipal": 5000,
+     "debtInterest": 1125,
+     "totalExpenditures": 165334,
+     "taxIncrement": 108327,
+     "debtProceeds": 0,
+     "totalRevenue": 108327,
+     "futureProjectCosts": 650644,
+     "futureProjectRevenue": 1619150,
+     "endingBalance": -8130,
+     "surplus": 960376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -8130,
+     "capitalExpenditures": 0,
+     "adminCosts": 14105,
+     "debtPrincipal": 15000,
+     "debtInterest": 513,
+     "totalExpenditures": 93260,
+     "taxIncrement": 118943,
+     "debtProceeds": 0,
+     "totalRevenue": 118943,
+     "futureProjectCosts": 557384,
+     "futureProjectRevenue": 1500207,
+     "endingBalance": 17553,
+     "surplus": 960376,
+     "worksheetIncrement": 118943,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 23054
+      },
+      {
+       "kind": "special",
+       "name": "PIGEON LAKE PRO & REHAB DISTRICT",
+       "amount": 701
+      },
+      {
+       "kind": "municipal",
+       "name": "CLINTONVILLE",
+       "amount": 40098
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLINTONVILLE",
+       "amount": 51547
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3543
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 17553,
+     "capitalExpenditures": 0,
+     "adminCosts": 16670,
+     "debtPrincipal": 15000,
+     "debtInterest": 1675,
+     "totalExpenditures": 93987,
+     "taxIncrement": 179029,
+     "debtProceeds": 0,
+     "totalRevenue": 179029,
+     "futureProjectCosts": 463397,
+     "futureProjectRevenue": 1321178,
+     "endingBalance": 102595,
+     "surplus": 960376,
+     "worksheetIncrement": 193645,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 32143
+      },
+      {
+       "kind": "special",
+       "name": "PIGEON LAKE PRO & REHAB DISTRICT",
+       "amount": 976
+      },
+      {
+       "kind": "municipal",
+       "name": "CLINTONVILLE",
+       "amount": 61044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLINTONVILLE",
+       "amount": 79568
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 5298
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68211-009",
+   "coMuniCode": "68211",
+   "municipality": "CLINTONVILLE",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2018-09-11",
+   "terminationDate": "2038-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 6785800,
+     "baseValue": 4630300,
+     "increment": 2155500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 7060100,
+     "baseValue": 4630300,
+     "increment": 2429800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 7343800,
+     "baseValue": 4630300,
+     "increment": 2713500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 8226100,
+     "baseValue": 4630300,
+     "increment": 3595800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 9019600,
+     "baseValue": 4630300,
+     "increment": 4389300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 9764400,
+     "baseValue": 4630300,
+     "increment": 5134100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 6759700,
+     "baseValue": 4630300,
+     "increment": 2129400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -37110,
+     "capitalExpenditures": 0,
+     "adminCosts": 14721,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14721,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1285279,
+     "futureProjectRevenue": 2678156,
+     "endingBalance": -51831,
+     "surplus": 1341046,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -51831,
+     "capitalExpenditures": 0,
+     "adminCosts": 18180,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18180,
+     "taxIncrement": 33101,
+     "debtProceeds": 0,
+     "totalRevenue": 33101,
+     "futureProjectCosts": 1535074,
+     "futureProjectRevenue": 3884420,
+     "endingBalance": -36910,
+     "surplus": 2312436,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 36910,
+     "capitalExpenditures": 0,
+     "adminCosts": 18613,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 142345,
+     "taxIncrement": 61281,
+     "debtProceeds": 115000,
+     "totalRevenue": 176281,
+     "futureProjectCosts": 1392729,
+     "futureProjectRevenue": 3708139,
+     "endingBalance": 70846,
+     "surplus": 2386256,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 70846,
+     "capitalExpenditures": 0,
+     "adminCosts": 11444,
+     "debtPrincipal": 7023,
+     "debtInterest": 0,
+     "totalExpenditures": 18617,
+     "taxIncrement": 66828,
+     "debtProceeds": 0,
+     "totalRevenue": 66828,
+     "futureProjectCosts": 1374112,
+     "futureProjectRevenue": 3641311,
+     "endingBalance": 119057,
+     "surplus": 2386256,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 119057,
+     "capitalExpenditures": 0,
+     "adminCosts": 12771,
+     "debtPrincipal": 10000,
+     "debtInterest": 1250,
+     "totalExpenditures": 49127,
+     "taxIncrement": 73549,
+     "debtProceeds": 0,
+     "totalRevenue": 73549,
+     "futureProjectCosts": 1324985,
+     "futureProjectRevenue": 3567762,
+     "endingBalance": 143479,
+     "surplus": 2386256,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 143479,
+     "capitalExpenditures": 0,
+     "adminCosts": 14027,
+     "debtPrincipal": 30000,
+     "debtInterest": 525,
+     "totalExpenditures": 58180,
+     "taxIncrement": 89112,
+     "debtProceeds": 400000,
+     "totalRevenue": 489112,
+     "futureProjectCosts": 1266805,
+     "futureProjectRevenue": 3078650,
+     "endingBalance": 574411,
+     "surplus": 2386256,
+     "worksheetIncrement": 89112,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 17272
+      },
+      {
+       "kind": "special",
+       "name": "PIGEON LAKE PRO & REHAB DISTRICT",
+       "amount": 525
+      },
+      {
+       "kind": "municipal",
+       "name": "CLINTONVILLE",
+       "amount": 30042
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLINTONVILLE",
+       "amount": 38619
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2654
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 574411,
+     "capitalExpenditures": 0,
+     "adminCosts": 16670,
+     "debtPrincipal": 30000,
+     "debtInterest": 26945,
+     "totalExpenditures": 89243,
+     "taxIncrement": 88214,
+     "debtProceeds": 0,
+     "totalRevenue": 88214,
+     "futureProjectCosts": 1177562,
+     "futureProjectRevenue": 2990436,
+     "endingBalance": 573382,
+     "surplus": 2386256,
+     "worksheetIncrement": 106080,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 15838
+      },
+      {
+       "kind": "special",
+       "name": "PIGEON LAKE PRO & REHAB DISTRICT",
+       "amount": 481
+      },
+      {
+       "kind": "municipal",
+       "name": "CLINTONVILLE",
+       "amount": 30078
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLINTONVILLE",
+       "amount": 39206
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2611
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68126-001",
+   "coMuniCode": "68126",
+   "municipality": "FREMONT",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2021-08-10",
+   "terminationDate": "2041-08-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 75200,
+     "baseValue": 336800,
+     "increment": -261600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 6143600,
+     "baseValue": 336800,
+     "increment": 5806800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 5726200,
+     "baseValue": 336800,
+     "increment": 5389400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 4403800,
+     "baseValue": 336800,
+     "increment": 4067000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 4105000,
+     "baseValue": 336800,
+     "increment": 3768200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 18000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19300,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1145000,
+     "futureProjectRevenue": 1317429,
+     "endingBalance": -19300,
+     "surplus": 153129,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -19300,
+     "capitalExpenditures": 0,
+     "adminCosts": 2673,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2673,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -21973,
+     "surplus": -21973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -21973,
+     "capitalExpenditures": 0,
+     "adminCosts": 2900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76697,
+     "taxIncrement": 108708,
+     "debtProceeds": 0,
+     "totalRevenue": 108708,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10038,
+     "surplus": 10038,
+     "worksheetIncrement": 108708,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 27957
+      },
+      {
+       "kind": "municipal",
+       "name": "FREMONT",
+       "amount": 19152
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 57313
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 4286
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 10038,
+     "capitalExpenditures": 0,
+     "adminCosts": 2650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 75191,
+     "taxIncrement": 93629,
+     "debtProceeds": 0,
+     "totalRevenue": 106343,
+     "futureProjectCosts": 739661,
+     "futureProjectRevenue": 0,
+     "endingBalance": 41190,
+     "surplus": -698471,
+     "worksheetIncrement": 93629,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 23438
+      },
+      {
+       "kind": "municipal",
+       "name": "FREMONT",
+       "amount": 16499
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 49838
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3854
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68251-002",
+   "coMuniCode": "68251",
+   "municipality": "MANAWA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2015-11-13",
+   "terminationDate": "2036-11-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 5080100,
+     "baseValue": 2392700,
+     "increment": 2687400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 5202400,
+     "baseValue": 2392700,
+     "increment": 2809700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 5087100,
+     "baseValue": 2392700,
+     "increment": 2694400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 5545300,
+     "baseValue": 2392700,
+     "increment": 3152600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 6145600,
+     "baseValue": 2316800,
+     "increment": 3828800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 6146700,
+     "baseValue": 2316800,
+     "increment": 3829900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 6335500,
+     "baseValue": 2316800,
+     "increment": 4018700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2675,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 14717,
+     "debtInterest": 18095,
+     "totalExpenditures": 35828,
+     "taxIncrement": 65382,
+     "debtProceeds": 0,
+     "totalRevenue": 65823,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32670,
+     "surplus": 32670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 32669,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 16201,
+     "debtInterest": 16611,
+     "totalExpenditures": 35762,
+     "taxIncrement": 73090,
+     "debtProceeds": 0,
+     "totalRevenue": 77320,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 74227,
+     "surplus": 74227,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 74227,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 399082,
+     "debtInterest": 31036,
+     "totalExpenditures": 433068,
+     "taxIncrement": 69931,
+     "debtProceeds": 400000,
+     "totalRevenue": 472325,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 113484,
+     "surplus": 113484,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 113484,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 14368,
+     "totalExpenditures": 31819,
+     "taxIncrement": 79560,
+     "debtProceeds": 0,
+     "totalRevenue": 79560,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 161225,
+     "surplus": 161225,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 161225,
+     "capitalExpenditures": 43281,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9940,
+     "totalExpenditures": 75671,
+     "taxIncrement": 74824,
+     "debtProceeds": 0,
+     "totalRevenue": 74917,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 160471,
+     "surplus": 160471,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 160471,
+     "capitalExpenditures": 46246,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 9590,
+     "totalExpenditures": 76505,
+     "taxIncrement": 64013,
+     "debtProceeds": 0,
+     "totalRevenue": 73747,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 157713,
+     "surplus": 157713,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 157713,
+     "capitalExpenditures": 800246,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 40382,
+     "totalExpenditures": 868302,
+     "taxIncrement": 63835,
+     "debtProceeds": 805000,
+     "totalRevenue": 950553,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 239964,
+     "surplus": 239964,
+     "worksheetIncrement": 63835,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 15178
+      },
+      {
+       "kind": "municipal",
+       "name": "MANAWA",
+       "amount": 24257
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANAWA",
+       "amount": 22073
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2327
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 239964,
+     "capitalExpenditures": 209207,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 60256,
+     "totalExpenditures": 297236,
+     "taxIncrement": 76524,
+     "debtProceeds": 0,
+     "totalRevenue": 101126,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 43854,
+     "surplus": 43854,
+     "worksheetIncrement": 76524,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 16651
+      },
+      {
+       "kind": "municipal",
+       "name": "MANAWA",
+       "amount": 30312
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANAWA",
+       "amount": 26823
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2738
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68251-003",
+   "coMuniCode": "68251",
+   "municipality": "MANAWA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2018-02-19",
+   "terminationDate": "2039-02-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2806000,
+     "baseValue": 2362600,
+     "increment": 443400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 3253700,
+     "baseValue": 2362600,
+     "increment": 891100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 3284800,
+     "baseValue": 2362600,
+     "increment": 922200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 3864700,
+     "baseValue": 2362600,
+     "increment": 1502100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 4199700,
+     "baseValue": 2196300,
+     "increment": 2003400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 4335300,
+     "baseValue": 2196300,
+     "increment": 2139000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 5067500,
+     "baseValue": 2196300,
+     "increment": 2871200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 28638,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12860,
+     "debtInterest": 13131,
+     "totalExpenditures": 29384,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -746,
+     "surplus": -746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -746,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 334140,
+     "debtInterest": 26904,
+     "totalExpenditures": 363494,
+     "taxIncrement": 16496,
+     "debtProceeds": 335000,
+     "totalRevenue": 578464,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 214224,
+     "surplus": 214224,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 214224,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 12666,
+     "totalExpenditures": 25115,
+     "taxIncrement": 12378,
+     "debtProceeds": 0,
+     "totalRevenue": 12378,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 201487,
+     "surplus": 201487,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 201487,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 8822,
+     "totalExpenditures": 26272,
+     "taxIncrement": 22971,
+     "debtProceeds": 0,
+     "totalRevenue": 22971,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 198186,
+     "surplus": 198186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 198186,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 8559,
+     "totalExpenditures": 24140,
+     "taxIncrement": 21910,
+     "debtProceeds": 0,
+     "totalRevenue": 21910,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 195956,
+     "surplus": 195956,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 195956,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 8278,
+     "totalExpenditures": 25952,
+     "taxIncrement": 30415,
+     "debtProceeds": 0,
+     "totalRevenue": 30415,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 200419,
+     "surplus": 200419,
+     "worksheetIncrement": 30415,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 7232
+      },
+      {
+       "kind": "municipal",
+       "name": "MANAWA",
+       "amount": 11557
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANAWA",
+       "amount": 10517
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 1109
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 200419,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 7978,
+     "totalExpenditures": 25643,
+     "taxIncrement": 40041,
+     "debtProceeds": 0,
+     "totalRevenue": 45902,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 220678,
+     "surplus": 220678,
+     "worksheetIncrement": 40041,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 8713
+      },
+      {
+       "kind": "municipal",
+       "name": "MANAWA",
+       "amount": 15860
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANAWA",
+       "amount": 14035
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 1433
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68252-002",
+   "coMuniCode": "68252",
+   "municipality": "MARION",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "1995-09-28",
+   "terminationDate": "2022-09-28",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -425518,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13949,
+     "totalExpenditures": 14399,
+     "taxIncrement": 164445,
+     "debtProceeds": 0,
+     "totalRevenue": 191128,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -248789,
+     "surplus": -248789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -248789,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 11243,
+     "totalExpenditures": 11693,
+     "taxIncrement": 188621,
+     "debtProceeds": 0,
+     "totalRevenue": 223410,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -37072,
+     "surplus": -37072,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68028-001C",
+   "coMuniCode": "68028",
+   "municipality": "MATTESON",
+   "muniType": "TOWN",
+   "tidNumber": "001C",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2005-03-15",
+   "terminationDate": "2028-03-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 10000,
+     "baseValue": 0,
+     "increment": 10000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 12000,
+     "baseValue": 0,
+     "increment": 12000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 214,
+     "debtProceeds": 0,
+     "totalRevenue": 214,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 64,
+     "surplus": 64,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 209,
+     "debtProceeds": 0,
+     "totalRevenue": 209,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59,
+     "surplus": 59,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 209,
+     "debtProceeds": 0,
+     "totalRevenue": 209,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59,
+     "surplus": 59,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 212,
+     "debtProceeds": 0,
+     "totalRevenue": 212,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 62,
+     "surplus": 62,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68261-004",
+   "coMuniCode": "68261",
+   "municipality": "NEW LONDON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2021-08-10",
+   "terminationDate": "2041-08-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2296600,
+     "baseValue": 1956900,
+     "increment": 339700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 4771500,
+     "baseValue": 1956900,
+     "increment": 2814600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 9267900,
+     "baseValue": 1956900,
+     "increment": 7311000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 7873300,
+     "baseValue": 1956900,
+     "increment": 5916400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 7534900,
+     "baseValue": 1956900,
+     "increment": 5578000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -25399,
+     "capitalExpenditures": 14503,
+     "adminCosts": 3198,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18501,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1977502,
+     "futureProjectRevenue": 2029494,
+     "endingBalance": -43900,
+     "surplus": 8092,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -43900,
+     "capitalExpenditures": 0,
+     "adminCosts": 3577,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4477,
+     "taxIncrement": 6741,
+     "debtProceeds": 0,
+     "totalRevenue": 6741,
+     "futureProjectCosts": 911623,
+     "futureProjectRevenue": 953259,
+     "endingBalance": -41636,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -41636,
+     "capitalExpenditures": 135795,
+     "adminCosts": 8305,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 153337,
+     "taxIncrement": 16174,
+     "debtProceeds": 0,
+     "totalRevenue": 16174,
+     "futureProjectCosts": 758287,
+     "futureProjectRevenue": 937086,
+     "endingBalance": -178799,
+     "surplus": 0,
+     "worksheetIncrement": 54119,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 4040
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LONDON",
+       "amount": 6505
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LONDON",
+       "amount": 5008
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 621
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -178799,
+     "capitalExpenditures": 386000,
+     "adminCosts": 59239,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 492459,
+     "taxIncrement": 126035,
+     "debtProceeds": 386000,
+     "totalRevenue": 557641,
+     "futureProjectCosts": 731943,
+     "futureProjectRevenue": 845560,
+     "endingBalance": -113617,
+     "surplus": 0,
+     "worksheetIncrement": 126035,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 31724
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LONDON",
+       "amount": 50118
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LONDON",
+       "amount": 38964
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 5229
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68261-005",
+   "coMuniCode": "68261",
+   "municipality": "NEW LONDON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2021-09-14",
+   "terminationDate": "2041-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 3275100,
+     "baseValue": 2953000,
+     "increment": 322100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 4301600,
+     "baseValue": 3460500,
+     "increment": 841100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 6502800,
+     "baseValue": 3353900,
+     "increment": 3148900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 19552600,
+     "baseValue": 3441800,
+     "increment": 16110800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 22725700,
+     "baseValue": 3441800,
+     "increment": 19283900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -21283,
+     "capitalExpenditures": 259289,
+     "adminCosts": 4195,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 265284,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3105615,
+     "futureProjectRevenue": 3392182,
+     "endingBalance": -286567,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -286567,
+     "capitalExpenditures": 2513108,
+     "adminCosts": 35412,
+     "debtPrincipal": 0,
+     "debtInterest": 81754,
+     "totalExpenditures": 3001244,
+     "taxIncrement": 6392,
+     "debtProceeds": 2495000,
+     "totalRevenue": 3523564,
+     "futureProjectCosts": 3085000,
+     "futureProjectRevenue": 2849247,
+     "endingBalance": 235753,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 235753,
+     "capitalExpenditures": 810230,
+     "adminCosts": 33156,
+     "debtPrincipal": 0,
+     "debtInterest": 141500,
+     "totalExpenditures": 1075051,
+     "taxIncrement": 54117,
+     "debtProceeds": 0,
+     "totalRevenue": 808064,
+     "futureProjectCosts": 5563756,
+     "futureProjectRevenue": 5594990,
+     "endingBalance": -31234,
+     "surplus": 0,
+     "worksheetIncrement": 16173,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 13519
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LONDON",
+       "amount": 21764
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LONDON",
+       "amount": 16756
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2078
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -33232,
+     "capitalExpenditures": 79770,
+     "adminCosts": 11679,
+     "debtPrincipal": 0,
+     "debtInterest": 110150,
+     "totalExpenditures": 216019,
+     "taxIncrement": 54284,
+     "debtProceeds": 0,
+     "totalRevenue": 54284,
+     "futureProjectCosts": 5347738,
+     "futureProjectRevenue": 5542705,
+     "endingBalance": -194967,
+     "surplus": 0,
+     "worksheetIncrement": 54284,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 13664
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LONDON",
+       "amount": 21586
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LONDON",
+       "amount": 16782
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2252
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68261-007",
+   "coMuniCode": "68261",
+   "municipality": "NEW LONDON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2024-08-20",
+   "terminationDate": "2044-08-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 3220000,
+     "baseValue": 557100,
+     "increment": 2662900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 2743000,
+     "baseValue": 557100,
+     "increment": 2185900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -14257,
+     "capitalExpenditures": 0,
+     "adminCosts": 2867,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 3017,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2996704,
+     "futureProjectRevenue": 3013978,
+     "endingBalance": -17274,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68291-003",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2000-04-21",
+   "terminationDate": "2033-04-21",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 19246000,
+     "baseValue": 1912500,
+     "increment": 17333500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 19448300,
+     "baseValue": 1912500,
+     "increment": 17535800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 47655,
+     "adminCosts": 37009,
+     "debtPrincipal": 1282458,
+     "debtInterest": 62611,
+     "totalExpenditures": 1471191,
+     "taxIncrement": 322688,
+     "debtProceeds": 885000,
+     "totalRevenue": 1471191,
+     "futureProjectCosts": 3345544,
+     "futureProjectRevenue": 3345544,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 37804,
+     "debtPrincipal": 434034,
+     "debtInterest": 44726,
+     "totalExpenditures": 545147,
+     "taxIncrement": 354097,
+     "debtProceeds": 0,
+     "totalRevenue": 545147,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -37009,
+     "capitalExpenditures": 0,
+     "adminCosts": 37000,
+     "debtPrincipal": 453453,
+     "debtInterest": 24972,
+     "totalExpenditures": 621004,
+     "taxIncrement": 378012,
+     "debtProceeds": 0,
+     "totalRevenue": 658013,
+     "futureProjectCosts": 1885759,
+     "futureProjectRevenue": 1885759,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 37000,
+     "debtPrincipal": 458109,
+     "debtInterest": 17586,
+     "totalExpenditures": 540577,
+     "taxIncrement": 409869,
+     "debtProceeds": 0,
+     "totalRevenue": 540577,
+     "futureProjectCosts": 921861,
+     "futureProjectRevenue": 921861,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68291-004",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2000-04-21",
+   "terminationDate": "2034-06-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 32240600,
+     "baseValue": 2901600,
+     "increment": 29339000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 32925300,
+     "baseValue": 2901600,
+     "increment": 30023700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 37007400,
+     "baseValue": 2901600,
+     "increment": 34105800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 43386800,
+     "baseValue": 2901600,
+     "increment": 40485200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 49195300,
+     "baseValue": 2901600,
+     "increment": 46293700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 53121400,
+     "baseValue": 2901600,
+     "increment": 50219800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 56888100,
+     "baseValue": 2901600,
+     "increment": 53986500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1194499,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 545211,
+     "debtInterest": 20630,
+     "totalExpenditures": 971888,
+     "taxIncrement": 712414,
+     "debtProceeds": 330000,
+     "totalRevenue": 1076851,
+     "futureProjectCosts": 7037305,
+     "futureProjectRevenue": 5737843,
+     "endingBalance": 1299462,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1299462,
+     "capitalExpenditures": 0,
+     "adminCosts": 7560,
+     "debtPrincipal": 117341,
+     "debtInterest": 13404,
+     "totalExpenditures": 307936,
+     "taxIncrement": 724721,
+     "debtProceeds": 0,
+     "totalRevenue": 734786,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1726312,
+     "surplus": 1726312,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 658219,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 124054,
+     "debtInterest": 5429,
+     "totalExpenditures": 387201,
+     "taxIncrement": 660700,
+     "debtProceeds": 0,
+     "totalRevenue": 666582,
+     "futureProjectCosts": 5135409,
+     "futureProjectRevenue": 4197809,
+     "endingBalance": 937600,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 937600,
+     "capitalExpenditures": 0,
+     "adminCosts": 10250,
+     "debtPrincipal": 94379,
+     "debtInterest": 4602,
+     "totalExpenditures": 619102,
+     "taxIncrement": 693753,
+     "debtProceeds": 0,
+     "totalRevenue": 695451,
+     "futureProjectCosts": 705241,
+     "futureProjectRevenue": 705241,
+     "endingBalance": 1013949,
+     "surplus": 1013949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2098035,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 70000,
+     "debtInterest": 2345,
+     "totalExpenditures": 643158,
+     "taxIncrement": 680569,
+     "debtProceeds": 0,
+     "totalRevenue": 686451,
+     "futureProjectCosts": 5516655,
+     "futureProjectRevenue": 8072546,
+     "endingBalance": 2141328,
+     "surplus": 4697219,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2141328,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 70000,
+     "debtInterest": 802,
+     "totalExpenditures": 388091,
+     "taxIncrement": 666830,
+     "debtProceeds": 0,
+     "totalRevenue": 672712,
+     "futureProjectCosts": 4164160,
+     "futureProjectRevenue": 8222047,
+     "endingBalance": 2425949,
+     "surplus": 6483836,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2425949,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 115350,
+     "taxIncrement": 742914,
+     "debtProceeds": 0,
+     "totalRevenue": 748796,
+     "futureProjectCosts": 3797024,
+     "futureProjectRevenue": 8074870,
+     "endingBalance": 3059395,
+     "surplus": 7337241,
+     "worksheetIncrement": 742914,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 194467
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 754
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 315008
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 202799
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 29886
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3059395,
+     "capitalExpenditures": 0,
+     "adminCosts": 8250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 211770,
+     "taxIncrement": 801605,
+     "debtProceeds": 0,
+     "totalRevenue": 836278,
+     "futureProjectCosts": 7253901,
+     "futureProjectRevenue": 7962552,
+     "endingBalance": 3683903,
+     "surplus": 4392554,
+     "worksheetIncrement": 801605,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 200877
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 818
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 337633
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 229168
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 33109
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68291-005",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2000-04-21",
+   "terminationDate": "2033-04-21",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 24119,
+     "adminCosts": 29381,
+     "debtPrincipal": 232975,
+     "debtInterest": 8030,
+     "totalExpenditures": 299933,
+     "taxIncrement": 22462,
+     "debtProceeds": 0,
+     "totalRevenue": 299933,
+     "futureProjectCosts": 23158,
+     "futureProjectRevenue": 23158,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68291-006",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2000-09-19",
+   "terminationDate": "2033-04-21",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 35779500,
+     "baseValue": 10906600,
+     "increment": 24872900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 36335900,
+     "baseValue": 10906600,
+     "increment": 25429300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 22630,
+     "debtPrincipal": 55000,
+     "debtInterest": 1116,
+     "totalExpenditures": 587619,
+     "taxIncrement": 670864,
+     "debtProceeds": 0,
+     "totalRevenue": 711814,
+     "futureProjectCosts": 2541993,
+     "futureProjectRevenue": 2635989,
+     "endingBalance": 124195,
+     "surplus": 218191,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 124195,
+     "capitalExpenditures": 0,
+     "adminCosts": 15123,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 205074,
+     "taxIncrement": 629585,
+     "debtProceeds": 0,
+     "totalRevenue": 635736,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 554857,
+     "surplus": 554857,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 532227,
+     "capitalExpenditures": 22019,
+     "adminCosts": 22630,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 315515,
+     "taxIncrement": 595262,
+     "debtProceeds": 0,
+     "totalRevenue": 599505,
+     "futureProjectCosts": 1874193,
+     "futureProjectRevenue": 1057976,
+     "endingBalance": 816217,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 816217,
+     "capitalExpenditures": 0,
+     "adminCosts": 15440,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 460950,
+     "taxIncrement": 588147,
+     "debtProceeds": 0,
+     "totalRevenue": 590483,
+     "futureProjectCosts": 596582,
+     "futureProjectRevenue": 596582,
+     "endingBalance": 945750,
+     "surplus": 945750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68291-008",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2001-06-19",
+   "terminationDate": "2034-06-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 12379200,
+     "baseValue": 1772600,
+     "increment": 10606600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 14425400,
+     "baseValue": 1772600,
+     "increment": 12652800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 19606600,
+     "baseValue": 1772600,
+     "increment": 17834000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 26169000,
+     "baseValue": 1712500,
+     "increment": 24456500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 29063500,
+     "baseValue": 1712500,
+     "increment": 27351000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 32566900,
+     "baseValue": 1712500,
+     "increment": 30854400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 36813300,
+     "baseValue": 1712500,
+     "increment": 35100800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -7603994,
+     "capitalExpenditures": 244232,
+     "adminCosts": 37009,
+     "debtPrincipal": 830000,
+     "debtInterest": 105724,
+     "totalExpenditures": 1230713,
+     "taxIncrement": 146227,
+     "debtProceeds": 705000,
+     "totalRevenue": 1277002,
+     "futureProjectCosts": 2890435,
+     "futureProjectRevenue": 7347230,
+     "endingBalance": -7557705,
+     "surplus": -3100910,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -7557705,
+     "capitalExpenditures": 82570,
+     "adminCosts": 37804,
+     "debtPrincipal": 125000,
+     "debtInterest": 117419,
+     "totalExpenditures": 364528,
+     "taxIncrement": 156481,
+     "debtProceeds": 0,
+     "totalRevenue": 364528,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -7557705,
+     "surplus": -7557705,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -234752,
+     "capitalExpenditures": 0,
+     "adminCosts": 37009,
+     "debtPrincipal": 2075000,
+     "debtInterest": 97740,
+     "totalExpenditures": 2210050,
+     "taxIncrement": 159162,
+     "debtProceeds": 1935000,
+     "totalRevenue": 2329067,
+     "futureProjectCosts": 5392038,
+     "futureProjectRevenue": 5507773,
+     "endingBalance": -115735,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -115735,
+     "capitalExpenditures": 0,
+     "adminCosts": 37134,
+     "debtPrincipal": 460000,
+     "debtInterest": 51128,
+     "totalExpenditures": 549773,
+     "taxIncrement": 250805,
+     "debtProceeds": 0,
+     "totalRevenue": 549773,
+     "futureProjectCosts": 637494,
+     "futureProjectRevenue": 637494,
+     "endingBalance": -115735,
+     "surplus": -115735,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -7513501,
+     "capitalExpenditures": 0,
+     "adminCosts": 37009,
+     "debtPrincipal": 460000,
+     "debtInterest": 58106,
+     "totalExpenditures": 563300,
+     "taxIncrement": 286810,
+     "debtProceeds": 0,
+     "totalRevenue": 563300,
+     "futureProjectCosts": 2031283,
+     "futureProjectRevenue": 9544784,
+     "endingBalance": -7513501,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -7513501,
+     "capitalExpenditures": 0,
+     "adminCosts": 37009,
+     "debtPrincipal": 470000,
+     "debtInterest": 36898,
+     "totalExpenditures": 546243,
+     "taxIncrement": 348687,
+     "debtProceeds": 0,
+     "totalRevenue": 546240,
+     "futureProjectCosts": 1490174,
+     "futureProjectRevenue": 9003678,
+     "endingBalance": -7513504,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -7513504,
+     "capitalExpenditures": 0,
+     "adminCosts": 37009,
+     "debtPrincipal": 485000,
+     "debtInterest": 22275,
+     "totalExpenditures": 549086,
+     "taxIncrement": 448783,
+     "debtProceeds": 0,
+     "totalRevenue": 549086,
+     "futureProjectCosts": 935590,
+     "futureProjectRevenue": 8449094,
+     "endingBalance": -7513504,
+     "surplus": 0,
+     "worksheetIncrement": 448783,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 117474
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 455
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 190292
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 122508
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 18054
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -7513504,
+     "capitalExpenditures": 0,
+     "adminCosts": 37009,
+     "debtPrincipal": 500000,
+     "debtInterest": 7500,
+     "totalExpenditures": 547231,
+     "taxIncrement": 473600,
+     "debtProceeds": 0,
+     "totalRevenue": 547234,
+     "futureProjectCosts": 367606,
+     "futureProjectRevenue": 7881107,
+     "endingBalance": -7513501,
+     "surplus": 0,
+     "worksheetIncrement": 473600,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 118681
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 484
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 199478
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 135396
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 19561
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68291-009",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2001-06-19",
+   "terminationDate": "2024-06-19",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 1749500,
+     "baseValue": 2208100,
+     "increment": -458600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 1749300,
+     "baseValue": 2208100,
+     "increment": -458800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 211771,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150228,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 56546,
+     "futureProjectCosts": 95041,
+     "futureProjectRevenue": 3324,
+     "endingBalance": 118089,
+     "surplus": 26372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 118089,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1727,
+     "futureProjectCosts": 119866,
+     "futureProjectRevenue": 1700,
+     "endingBalance": 118166,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 118167,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119894,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1727,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1077,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1727,
+     "taxIncrement": 1727,
+     "debtProceeds": 0,
+     "totalRevenue": 1727,
+     "futureProjectCosts": 1727,
+     "futureProjectRevenue": 1727,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68291-010",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2001-06-19",
+   "terminationDate": "2028-06-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 2861500,
+     "baseValue": 281800,
+     "increment": 2579700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 2896500,
+     "baseValue": 281800,
+     "increment": 2614700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 3228100,
+     "baseValue": 281800,
+     "increment": 2946300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 3669500,
+     "baseValue": 281800,
+     "increment": 3387700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 4735900,
+     "baseValue": 281800,
+     "increment": 4454100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 4940600,
+     "baseValue": 281800,
+     "increment": 4658800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 8254700,
+     "baseValue": 281800,
+     "increment": 7972900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 66969,
+     "capitalExpenditures": 103953,
+     "adminCosts": 22630,
+     "debtPrincipal": 90000,
+     "debtInterest": 12243,
+     "totalExpenditures": 235206,
+     "taxIncrement": 87036,
+     "debtProceeds": 0,
+     "totalRevenue": 235205,
+     "futureProjectCosts": 372403,
+     "futureProjectRevenue": 351436,
+     "endingBalance": 66968,
+     "surplus": 46001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 66968,
+     "capitalExpenditures": 0,
+     "adminCosts": 7560,
+     "debtPrincipal": 95000,
+     "debtInterest": 9165,
+     "totalExpenditures": 115439,
+     "taxIncrement": 87390,
+     "debtProceeds": 0,
+     "totalRevenue": 88095,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39624,
+     "surplus": 39624,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 16994,
+     "capitalExpenditures": 0,
+     "adminCosts": 22630,
+     "debtPrincipal": 100000,
+     "debtInterest": 5675,
+     "totalExpenditures": 135689,
+     "taxIncrement": 74491,
+     "debtProceeds": 0,
+     "totalRevenue": 195539,
+     "futureProjectCosts": 1300994,
+     "futureProjectRevenue": 1224150,
+     "endingBalance": 76844,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 76844,
+     "capitalExpenditures": 0,
+     "adminCosts": 10250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 276724,
+     "taxIncrement": 61000,
+     "debtProceeds": 0,
+     "totalRevenue": 276724,
+     "futureProjectCosts": 57547,
+     "futureProjectRevenue": 57547,
+     "endingBalance": 76844,
+     "surplus": 76844,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 21404,
+     "adminCosts": 10250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 573908,
+     "taxIncrement": 59269,
+     "debtProceeds": 0,
+     "totalRevenue": 573908,
+     "futureProjectCosts": 279173,
+     "futureProjectRevenue": 353459,
+     "endingBalance": 0,
+     "surplus": 74286,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 10250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 171926,
+     "taxIncrement": 57606,
+     "debtProceeds": 0,
+     "totalRevenue": 171926,
+     "futureProjectCosts": 121295,
+     "futureProjectRevenue": 310976,
+     "endingBalance": 0,
+     "surplus": 189681,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 10500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 70851,
+     "taxIncrement": 62165,
+     "debtProceeds": 0,
+     "totalRevenue": 70851,
+     "futureProjectCosts": 61900,
+     "futureProjectRevenue": 313720,
+     "endingBalance": 0,
+     "surplus": 251820,
+     "worksheetIncrement": 62165,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 16272
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 63
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 26359
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 16970
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2501
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 10500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 212750,
+     "taxIncrement": 77126,
+     "debtProceeds": 0,
+     "totalRevenue": 212750,
+     "futureProjectCosts": 235863,
+     "futureProjectRevenue": 235863,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 77126,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 19327
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 79
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 32485
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 22049
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3186
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68291-011",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2022-05-17",
+   "terminationDate": "2042-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 15679500,
+     "baseValue": 12361300,
+     "increment": 3318200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 15788700,
+     "baseValue": 12361300,
+     "increment": 3427400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 18806500,
+     "baseValue": 12361300,
+     "increment": 6445200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 22792900,
+     "baseValue": 12361300,
+     "increment": 10431600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -8922,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5912,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 7277,
+     "futureProjectCosts": 18503993,
+     "futureProjectRevenue": 30427306,
+     "endingBalance": -7557,
+     "surplus": 11915756,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -7556,
+     "capitalExpenditures": 0,
+     "adminCosts": 15000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26420,
+     "taxIncrement": 60890,
+     "debtProceeds": 0,
+     "totalRevenue": 65032,
+     "futureProjectCosts": 18627573,
+     "futureProjectRevenue": 29705088,
+     "endingBalance": 31056,
+     "surplus": 11108571,
+     "worksheetIncrement": 60890,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 15939
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 62
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 25818
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 16622
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2449
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 31056,
+     "capitalExpenditures": 0,
+     "adminCosts": 30000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 45060,
+     "taxIncrement": 59348,
+     "debtProceeds": 0,
+     "totalRevenue": 72585,
+     "futureProjectCosts": 14667450,
+     "futureProjectRevenue": 29933754,
+     "endingBalance": 58581,
+     "surplus": 15324885,
+     "worksheetIncrement": 59348,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 14872
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 61
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 24997
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 16967
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2451
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68291-012",
+   "coMuniCode": "68291",
+   "municipality": "WAUPACA",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2022-05-17",
+   "terminationDate": "2042-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 928400,
+     "baseValue": 818600,
+     "increment": 109800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 854500,
+     "baseValue": 818600,
+     "increment": 35900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 985400,
+     "baseValue": 818600,
+     "increment": 166800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 1364400,
+     "baseValue": 818600,
+     "increment": 545800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -7750,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2000,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 902100,
+     "futureProjectRevenue": 1194083,
+     "endingBalance": -9750,
+     "surplus": 282233,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -9750,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2476,
+     "taxIncrement": 2015,
+     "debtProceeds": 0,
+     "totalRevenue": 2015,
+     "futureProjectCosts": 971668,
+     "futureProjectRevenue": 1190675,
+     "endingBalance": -10211,
+     "surplus": 208796,
+     "worksheetIncrement": 2015,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 528
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 2
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 854
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 550
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 81
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -10211,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2250,
+     "taxIncrement": 622,
+     "debtProceeds": 0,
+     "totalRevenue": 980,
+     "futureProjectCosts": 987874,
+     "futureProjectRevenue": 587267,
+     "endingBalance": -11481,
+     "surplus": -412088,
+     "worksheetIncrement": 622,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 156
+      },
+      {
+       "kind": "special",
+       "name": "C WAUPACA PUBLIC INLAND LAKES PRO & REHAB DIST",
+       "amount": 0
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPACA",
+       "amount": 262
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPACA",
+       "amount": 178
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 26
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68042-001T",
+   "coMuniCode": "68042",
+   "municipality": "WEYAUWEGA",
+   "muniType": "TOWN",
+   "tidNumber": "001T",
+   "tidType": "7A",
+   "tidTypeDesc": "Ag",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2005-09-28",
+   "terminationDate": "2021-09-28",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 7029400,
+     "baseValue": 1668700,
+     "increment": 5360700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 7429700,
+     "baseValue": 1668700,
+     "increment": 5761000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 10453,
+     "capitalExpenditures": 0,
+     "adminCosts": 90,
+     "debtPrincipal": 90000,
+     "debtInterest": 11040,
+     "totalExpenditures": 101280,
+     "taxIncrement": 104485,
+     "debtProceeds": 0,
+     "totalRevenue": 110751,
+     "futureProjectCosts": 304610,
+     "futureProjectRevenue": 306000,
+     "endingBalance": 19924,
+     "surplus": 21314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 15920,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 8610,
+     "totalExpenditures": 98760,
+     "taxIncrement": 102591,
+     "debtProceeds": 0,
+     "totalRevenue": 102591,
+     "futureProjectCosts": 206000,
+     "futureProjectRevenue": 206000,
+     "endingBalance": 19751,
+     "surplus": 19751,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 200000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 6000,
+     "totalExpenditures": 206150,
+     "taxIncrement": 94305,
+     "debtProceeds": 0,
+     "totalRevenue": 94305,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 206000,
+     "endingBalance": 88155,
+     "surplus": 294155,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1507817,
+     "adminCosts": 831,
+     "debtPrincipal": 1785000,
+     "debtInterest": 334383,
+     "totalExpenditures": 3965524,
+     "taxIncrement": 1230608,
+     "debtProceeds": 1785000,
+     "totalRevenue": 3965524,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68292-004",
+   "coMuniCode": "68292",
+   "municipality": "WEYAUWEGA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2001-09-27",
+   "terminationDate": "2027-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 5351800,
+     "baseValue": 458800,
+     "increment": 4893000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 6516300,
+     "baseValue": 458800,
+     "increment": 6057500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 7801500,
+     "baseValue": 458800,
+     "increment": 7342700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 7724800,
+     "baseValue": 458800,
+     "increment": 7266000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 11213700,
+     "baseValue": 458800,
+     "increment": 10754900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 11091000,
+     "baseValue": 458800,
+     "increment": 10632200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 11545100,
+     "baseValue": 458800,
+     "increment": 11086300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1206437,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 21910,
+     "debtInterest": 3235,
+     "totalExpenditures": 36217,
+     "taxIncrement": 92391,
+     "debtProceeds": 0,
+     "totalRevenue": 95354,
+     "futureProjectCosts": 149090,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1147300,
+     "surplus": -1296390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1147297,
+     "capitalExpenditures": 0,
+     "adminCosts": 1340,
+     "debtPrincipal": 21910,
+     "debtInterest": 0,
+     "totalExpenditures": 31173,
+     "taxIncrement": 91231,
+     "debtProceeds": 0,
+     "totalRevenue": 95519,
+     "futureProjectCosts": 149090,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1082951,
+     "surplus": -1232041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1082143,
+     "capitalExpenditures": 0,
+     "adminCosts": 282,
+     "debtPrincipal": 21910,
+     "debtInterest": 1625,
+     "totalExpenditures": 28087,
+     "taxIncrement": 113630,
+     "debtProceeds": 0,
+     "totalRevenue": 114458,
+     "futureProjectCosts": 149090,
+     "futureProjectRevenue": 0,
+     "endingBalance": -995772,
+     "surplus": -1144862,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -995772,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 24345,
+     "debtInterest": 699,
+     "totalExpenditures": 30694,
+     "taxIncrement": 126396,
+     "debtProceeds": 0,
+     "totalRevenue": 126520,
+     "futureProjectCosts": 155552,
+     "futureProjectRevenue": 625912,
+     "endingBalance": -899946,
+     "surplus": -429586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -899947,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 4869,
+     "debtInterest": 100,
+     "totalExpenditures": 11893,
+     "taxIncrement": 149744,
+     "debtProceeds": 0,
+     "totalRevenue": 152392,
+     "futureProjectCosts": 939187,
+     "futureProjectRevenue": 523671,
+     "endingBalance": -759448,
+     "surplus": -1174964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -759448,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7174,
+     "taxIncrement": 170683,
+     "debtProceeds": 0,
+     "totalRevenue": 179253,
+     "futureProjectCosts": 782265,
+     "futureProjectRevenue": 349051,
+     "endingBalance": -587369,
+     "surplus": -1020583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -586949,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9250,
+     "taxIncrement": 170857,
+     "debtProceeds": 0,
+     "totalRevenue": 180227,
+     "futureProjectCosts": 648923,
+     "futureProjectRevenue": 708731,
+     "endingBalance": -415972,
+     "surplus": -356164,
+     "worksheetIncrement": 170857,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 34982
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 58795
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 71716
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 5364
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -415972,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6488,
+     "taxIncrement": 236244,
+     "debtProceeds": 0,
+     "totalRevenue": 245671,
+     "futureProjectCosts": 345172,
+     "futureProjectRevenue": 700645,
+     "endingBalance": -176789,
+     "surplus": 178684,
+     "worksheetIncrement": 236244,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 46773
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 82325
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 99454
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 7692
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68292-005",
+   "coMuniCode": "68292",
+   "municipality": "WEYAUWEGA",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2007-01-11",
+   "terminationDate": "2027-01-11",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 2332900,
+     "baseValue": 1858800,
+     "increment": 474100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 2593200,
+     "baseValue": 1858800,
+     "increment": 734400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 2981000,
+     "baseValue": 1858800,
+     "increment": 1122200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 2973400,
+     "baseValue": 1858800,
+     "increment": 1114600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -78722,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1500,
+     "taxIncrement": 5172,
+     "debtProceeds": 0,
+     "totalRevenue": 5172,
+     "futureProjectCosts": 2020107,
+     "futureProjectRevenue": 0,
+     "endingBalance": -75050,
+     "surplus": -2095157,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -75050,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1500,
+     "taxIncrement": 7257,
+     "debtProceeds": 0,
+     "totalRevenue": 7295,
+     "futureProjectCosts": 2020107,
+     "futureProjectRevenue": 0,
+     "endingBalance": -69255,
+     "surplus": -2089362,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -69255,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1500,
+     "taxIncrement": 10638,
+     "debtProceeds": 0,
+     "totalRevenue": 10638,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -60117,
+     "surplus": -60117,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -60117,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1538,
+     "taxIncrement": 12247,
+     "debtProceeds": 0,
+     "totalRevenue": 12247,
+     "futureProjectCosts": 4500,
+     "futureProjectRevenue": 56913,
+     "endingBalance": -49408,
+     "surplus": 3005,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -49408,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1815,
+     "taxIncrement": 18155,
+     "debtProceeds": 0,
+     "totalRevenue": 18155,
+     "futureProjectCosts": 3800,
+     "futureProjectRevenue": 130429,
+     "endingBalance": -33068,
+     "surplus": 93561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -33068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1920,
+     "taxIncrement": 26086,
+     "debtProceeds": 0,
+     "totalRevenue": 26086,
+     "futureProjectCosts": 1900,
+     "futureProjectRevenue": 25909,
+     "endingBalance": -8902,
+     "surplus": 15107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "68292-006",
+   "coMuniCode": "68292",
+   "municipality": "WEYAUWEGA",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2015-02-09",
+   "terminationDate": "2035-02-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 10873300,
+     "baseValue": 6611000,
+     "increment": 4262300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 10958100,
+     "baseValue": 6611000,
+     "increment": 4347100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 10958400,
+     "baseValue": 6611000,
+     "increment": 4347400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 11149200,
+     "baseValue": 6611000,
+     "increment": 4538200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 10167900,
+     "baseValue": 6611000,
+     "increment": 3556900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 10168700,
+     "baseValue": 6611000,
+     "increment": 3557700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 10174800,
+     "baseValue": 6611000,
+     "increment": 3563800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -142950,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 23308,
+     "totalExpenditures": 41758,
+     "taxIncrement": 116421,
+     "debtProceeds": 0,
+     "totalRevenue": 116421,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -68287,
+     "surplus": -68287,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -145810,
+     "capitalExpenditures": 0,
+     "adminCosts": 16899,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 89999,
+     "taxIncrement": 112442,
+     "debtProceeds": 0,
+     "totalRevenue": 113405,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -122404,
+     "surplus": -122404,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -132404,
+     "capitalExpenditures": 0,
+     "adminCosts": 16932,
+     "debtPrincipal": 80000,
+     "debtInterest": 0,
+     "totalExpenditures": 100032,
+     "taxIncrement": 104475,
+     "debtProceeds": 0,
+     "totalRevenue": 104726,
+     "futureProjectCosts": 2020107,
+     "futureProjectRevenue": 0,
+     "endingBalance": -127710,
+     "surplus": -2147817,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -127710,
+     "capitalExpenditures": 0,
+     "adminCosts": 17773,
+     "debtPrincipal": 0,
+     "debtInterest": 81891,
+     "totalExpenditures": 103331,
+     "taxIncrement": 110104,
+     "debtProceeds": 0,
+     "totalRevenue": 110210,
+     "futureProjectCosts": 1451295,
+     "futureProjectRevenue": 1572126,
+     "endingBalance": -120831,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -120831,
+     "capitalExpenditures": 0,
+     "adminCosts": 18143,
+     "debtPrincipal": 0,
+     "debtInterest": 86155,
+     "totalExpenditures": 107713,
+     "taxIncrement": 107462,
+     "debtProceeds": 0,
+     "totalRevenue": 107713,
+     "futureProjectCosts": 1201533,
+     "futureProjectRevenue": 1313733,
+     "endingBalance": -120831,
+     "surplus": -8631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -120831,
+     "capitalExpenditures": 0,
+     "adminCosts": 17017,
+     "debtPrincipal": 0,
+     "debtInterest": 80646,
+     "totalExpenditures": 101308,
+     "taxIncrement": 101057,
+     "debtProceeds": 0,
+     "totalRevenue": 101308,
+     "futureProjectCosts": 1900,
+     "futureProjectRevenue": 25909,
+     "endingBalance": -120831,
+     "surplus": -96822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -120831,
+     "capitalExpenditures": 0,
+     "adminCosts": 18876,
+     "debtPrincipal": 0,
+     "debtInterest": 84338,
+     "totalExpenditures": 105214,
+     "taxIncrement": 106714,
+     "debtProceeds": 0,
+     "totalRevenue": 106965,
+     "futureProjectCosts": 764546,
+     "futureProjectRevenue": 859445,
+     "endingBalance": -119080,
+     "surplus": -24181,
+     "worksheetIncrement": 106714,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 21849
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 36723
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 44792
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3350
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -119080,
+     "capitalExpenditures": 0,
+     "adminCosts": 10703,
+     "debtPrincipal": 0,
+     "debtInterest": 78686,
+     "totalExpenditures": 93138,
+     "taxIncrement": 78131,
+     "debtProceeds": 0,
+     "totalRevenue": 103963,
+     "futureProjectCosts": 931559,
+     "futureProjectRevenue": 1039813,
+     "endingBalance": -108255,
+     "surplus": -1,
+     "worksheetIncrement": 78131,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 15469
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 27226
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 32892
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2544
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "68292-007",
+   "coMuniCode": "68292",
+   "municipality": "WEYAUWEGA",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUPACA",
+   "createdDate": "2015-09-21",
+   "terminationDate": "2035-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 1411100,
+     "baseValue": 749700,
+     "increment": 661400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 1504700,
+     "baseValue": 749700,
+     "increment": 755000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 1781500,
+     "baseValue": 749700,
+     "increment": 1031800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 1792500,
+     "baseValue": 749700,
+     "increment": 1042800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 1233800,
+     "baseValue": 749700,
+     "increment": 484100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 1626600,
+     "baseValue": 749700,
+     "increment": 876900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 1627400,
+     "baseValue": 749700,
+     "increment": 877700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 92916,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1700,
+     "taxIncrement": 60866,
+     "debtProceeds": 0,
+     "totalRevenue": 60866,
+     "futureProjectCosts": 1377626,
+     "futureProjectRevenue": 0,
+     "endingBalance": 152082,
+     "surplus": -1225544,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -33750,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1700,
+     "taxIncrement": 16042,
+     "debtProceeds": 0,
+     "totalRevenue": 16997,
+     "futureProjectCosts": 1377626,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18453,
+     "surplus": -1396079,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -18453,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1700,
+     "taxIncrement": 17285,
+     "debtProceeds": 0,
+     "totalRevenue": 30058,
+     "futureProjectCosts": 1377626,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9905,
+     "surplus": -1367721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 9905,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1700,
+     "taxIncrement": 17085,
+     "debtProceeds": 0,
+     "totalRevenue": 41675,
+     "futureProjectCosts": 342428,
+     "futureProjectRevenue": 292548,
+     "endingBalance": 49880,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 49880,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2016,
+     "taxIncrement": 18664,
+     "debtProceeds": 0,
+     "totalRevenue": 31437,
+     "futureProjectCosts": 415083,
+     "futureProjectRevenue": 335782,
+     "endingBalance": 79301,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 79301,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2071,
+     "taxIncrement": 23984,
+     "debtProceeds": 0,
+     "totalRevenue": 36757,
+     "futureProjectCosts": 1181507,
+     "futureProjectRevenue": 1285076,
+     "endingBalance": 113987,
+     "surplus": 217556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 113987,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3925,
+     "taxIncrement": 24521,
+     "debtProceeds": 0,
+     "totalRevenue": 37294,
+     "futureProjectCosts": 24852,
+     "futureProjectRevenue": 127606,
+     "endingBalance": 147356,
+     "surplus": 250110,
+     "worksheetIncrement": 24521,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 5021
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 8438
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 10292
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 770
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 147356,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2174,
+     "taxIncrement": 10634,
+     "debtProceeds": 0,
+     "totalRevenue": 28085,
+     "futureProjectCosts": 43175,
+     "futureProjectRevenue": 211833,
+     "endingBalance": 173267,
+     "surplus": 341925,
+     "worksheetIncrement": 10634,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUPACA",
+       "amount": 2105
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYAUWEGA",
+       "amount": 3706
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEYAUWEGA-FREMONT",
+       "amount": 4477
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 346
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

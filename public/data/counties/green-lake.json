@@ -1,0 +1,2396 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "GREEN LAKE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "24206-001E",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2004-03-19",
+   "terminationDate": "2027-03-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 939500,
+     "baseValue": 615300,
+     "increment": 324200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 1015500,
+     "baseValue": 615300,
+     "increment": 400200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 1069500,
+     "baseValue": 615300,
+     "increment": 454200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 1059200,
+     "baseValue": 615300,
+     "increment": 443900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 1029400,
+     "baseValue": 615300,
+     "increment": 414100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 1422400,
+     "baseValue": 615300,
+     "increment": 807100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 1779700,
+     "baseValue": 615300,
+     "increment": 1164400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -23017,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 15280,
+     "debtInterest": 500,
+     "totalExpenditures": 16240,
+     "taxIncrement": 7880,
+     "debtProceeds": 0,
+     "totalRevenue": 11800,
+     "futureProjectCosts": 54487,
+     "futureProjectRevenue": 104853,
+     "endingBalance": -27457,
+     "surplus": 22909,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -27457,
+     "capitalExpenditures": 0,
+     "adminCosts": 312,
+     "debtPrincipal": 9116,
+     "debtInterest": 620,
+     "totalExpenditures": 10198,
+     "taxIncrement": 7635,
+     "debtProceeds": 0,
+     "totalRevenue": 11714,
+     "futureProjectCosts": 67330,
+     "futureProjectRevenue": 89536,
+     "endingBalance": -25941,
+     "surplus": -3735,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -25941,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 7212,
+     "debtInterest": 2125,
+     "totalExpenditures": 9797,
+     "taxIncrement": 7176,
+     "debtProceeds": 0,
+     "totalRevenue": 11199,
+     "futureProjectCosts": 60068,
+     "futureProjectRevenue": 83300,
+     "endingBalance": -24539,
+     "surplus": -1307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -24539,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9078,
+     "debtInterest": 249,
+     "totalExpenditures": 9789,
+     "taxIncrement": 7535,
+     "debtProceeds": 0,
+     "totalRevenue": 11551,
+     "futureProjectCosts": 50075,
+     "futureProjectRevenue": 71400,
+     "endingBalance": -22777,
+     "surplus": -1452,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -22777,
+     "capitalExpenditures": 0,
+     "adminCosts": 450,
+     "debtPrincipal": 9047,
+     "debtInterest": 311,
+     "totalExpenditures": 9824,
+     "taxIncrement": 9244,
+     "debtProceeds": 0,
+     "totalRevenue": 13267,
+     "futureProjectCosts": 38860,
+     "futureProjectRevenue": 68173,
+     "endingBalance": -19334,
+     "surplus": 9979,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -19334,
+     "capitalExpenditures": 0,
+     "adminCosts": 450,
+     "debtPrincipal": 9166,
+     "debtInterest": 560,
+     "totalExpenditures": 10192,
+     "taxIncrement": 9619,
+     "debtProceeds": 0,
+     "totalRevenue": 13642,
+     "futureProjectCosts": 29308,
+     "futureProjectRevenue": 49350,
+     "endingBalance": -15884,
+     "surplus": 4158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -15884,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8415,
+     "debtInterest": 661,
+     "totalExpenditures": 9242,
+     "taxIncrement": 5901,
+     "debtProceeds": 0,
+     "totalRevenue": 9916,
+     "futureProjectCosts": 20066,
+     "futureProjectRevenue": 39434,
+     "endingBalance": -15210,
+     "surplus": 4158,
+     "worksheetIncrement": 8322,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 1654
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 1787
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 2276
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 184
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -12781,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8815,
+     "debtInterest": 403,
+     "totalExpenditures": 9368,
+     "taxIncrement": 7212,
+     "debtProceeds": 0,
+     "totalRevenue": 12387,
+     "futureProjectCosts": 10243,
+     "futureProjectRevenue": 35165,
+     "endingBalance": -9762,
+     "surplus": 15160,
+     "worksheetIncrement": 7212,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 1965
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 2453
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 2566
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 228
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24206-002E",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "002E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2007-07-11",
+   "terminationDate": "2030-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 928700,
+     "baseValue": 105000,
+     "increment": 823700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 982700,
+     "baseValue": 105000,
+     "increment": 877700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 485500,
+     "baseValue": 105000,
+     "increment": 380500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 507000,
+     "baseValue": 105000,
+     "increment": 402000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 876900,
+     "baseValue": 105000,
+     "increment": 771900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 105000,
+     "baseValue": 105000,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 365700,
+     "baseValue": 105000,
+     "increment": 260700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 400,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17460,
+     "taxIncrement": 17490,
+     "debtProceeds": 0,
+     "totalRevenue": 17494,
+     "futureProjectCosts": 227565,
+     "futureProjectRevenue": 260445,
+     "endingBalance": 434,
+     "surplus": 33314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 434,
+     "capitalExpenditures": 0,
+     "adminCosts": 312,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17462,
+     "taxIncrement": 17454,
+     "debtProceeds": 0,
+     "totalRevenue": 17595,
+     "futureProjectCosts": 157389,
+     "futureProjectRevenue": 228658,
+     "endingBalance": 567,
+     "surplus": 71836,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 567,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19960,
+     "taxIncrement": 19450,
+     "debtProceeds": 0,
+     "totalRevenue": 19452,
+     "futureProjectCosts": 179120,
+     "futureProjectRevenue": 190100,
+     "endingBalance": 59,
+     "surplus": 11039,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 59,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18962,
+     "taxIncrement": 19144,
+     "debtProceeds": 0,
+     "totalRevenue": 19144,
+     "futureProjectCosts": 179120,
+     "futureProjectRevenue": 185000,
+     "endingBalance": 241,
+     "surplus": 6121,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 241,
+     "capitalExpenditures": 0,
+     "adminCosts": 465,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 465,
+     "taxIncrement": 20273,
+     "debtProceeds": 0,
+     "totalRevenue": 20317,
+     "futureProjectCosts": 202550,
+     "futureProjectRevenue": 182457,
+     "endingBalance": 20093,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 20093,
+     "capitalExpenditures": 0,
+     "adminCosts": 450,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 466,
+     "taxIncrement": 8058,
+     "debtProceeds": 0,
+     "totalRevenue": 8395,
+     "futureProjectCosts": 113389,
+     "futureProjectRevenue": 60292,
+     "endingBalance": 28022,
+     "surplus": -25075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 28022,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 166,
+     "taxIncrement": 2824,
+     "debtProceeds": 0,
+     "totalRevenue": 2824,
+     "futureProjectCosts": 113223,
+     "futureProjectRevenue": 57468,
+     "endingBalance": 30680,
+     "surplus": -25075,
+     "worksheetIncrement": 7537,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 792
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 855
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 1089
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 88
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 35393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13444,
+     "debtProceeds": 0,
+     "totalRevenue": 13444,
+     "futureProjectCosts": 93808,
+     "futureProjectRevenue": 0,
+     "endingBalance": 48687,
+     "surplus": -45121,
+     "worksheetIncrement": 13443,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 3662
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 4574
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 4783
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 425
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24206-009",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "1991-08-27",
+   "terminationDate": "2021-08-27",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1991,
+     "currentValue": 729700,
+     "baseValue": 129300,
+     "increment": 600400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1991,
+     "currentValue": 778800,
+     "baseValue": 129300,
+     "increment": 649500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -123279,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 2352,
+     "totalExpenditures": 2812,
+     "taxIncrement": 11802,
+     "debtProceeds": 0,
+     "totalRevenue": 11820,
+     "futureProjectCosts": 5953,
+     "futureProjectRevenue": 47505,
+     "endingBalance": -114271,
+     "surplus": -72719,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -114271,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2550,
+     "totalExpenditures": 3012,
+     "taxIncrement": 11858,
+     "debtProceeds": 0,
+     "totalRevenue": 11992,
+     "futureProjectCosts": 4310,
+     "futureProjectRevenue": 39448,
+     "endingBalance": -105291,
+     "surplus": -70153,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -105291,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1731,
+     "totalExpenditures": 2191,
+     "taxIncrement": 13131,
+     "debtProceeds": 0,
+     "totalRevenue": 13222,
+     "futureProjectCosts": 4124,
+     "futureProjectRevenue": 26580,
+     "endingBalance": -94260,
+     "surplus": -71804,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -94260,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2762,
+     "taxIncrement": 13954,
+     "debtProceeds": 0,
+     "totalRevenue": 82020,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 15002,
+     "endingBalance": -15002,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "24206-014",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2006-09-20",
+   "terminationDate": "2026-09-20",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3393200,
+     "baseValue": 192300,
+     "increment": 3200900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -27390,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 460,
+     "taxIncrement": 64555,
+     "debtProceeds": 0,
+     "totalRevenue": 64839,
+     "futureProjectCosts": 152525,
+     "futureProjectRevenue": 584325,
+     "endingBalance": 36989,
+     "surplus": 468789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 36989,
+     "capitalExpenditures": 0,
+     "adminCosts": 312,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 101958,
+     "taxIncrement": 64920,
+     "debtProceeds": 0,
+     "totalRevenue": 65886,
+     "futureProjectCosts": 4000,
+     "futureProjectRevenue": 582125,
+     "endingBalance": 917,
+     "surplus": 579042,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 917,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13135,
+     "taxIncrement": 72750,
+     "debtProceeds": 0,
+     "totalRevenue": 73172,
+     "futureProjectCosts": 462,
+     "futureProjectRevenue": 73165,
+     "endingBalance": 60954,
+     "surplus": 133657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "24206-015",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2008-09-23",
+   "terminationDate": "2035-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 13632100,
+     "baseValue": 12491500,
+     "increment": 1140600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 14493500,
+     "baseValue": 12491500,
+     "increment": 2002000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 16966100,
+     "baseValue": 12491500,
+     "increment": 4474600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 17232200,
+     "baseValue": 12491500,
+     "increment": 4740700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 28929700,
+     "baseValue": 12491500,
+     "increment": 16438200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 12491500,
+     "baseValue": 12491500,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 12491500,
+     "baseValue": 12491500,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 114554,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 460,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 22729,
+     "futureProjectCosts": 9000,
+     "futureProjectRevenue": 429938,
+     "endingBalance": 136823,
+     "surplus": 557761,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 136823,
+     "capitalExpenditures": 84550,
+     "adminCosts": 312,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 85012,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 105973,
+     "futureProjectCosts": 8500,
+     "futureProjectRevenue": 571981,
+     "endingBalance": 157784,
+     "surplus": 721265,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 157784,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 460,
+     "taxIncrement": 11423,
+     "debtProceeds": 0,
+     "totalRevenue": 34577,
+     "futureProjectCosts": 900000,
+     "futureProjectRevenue": 708100,
+     "endingBalance": 191901,
+     "surplus": 1,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 191901,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30004,
+     "taxIncrement": 26509,
+     "debtProceeds": 0,
+     "totalRevenue": 48979,
+     "futureProjectCosts": 884375,
+     "futureProjectRevenue": 673500,
+     "endingBalance": 210876,
+     "surplus": 1,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 240419,
+     "capitalExpenditures": 124696,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 124696,
+     "taxIncrement": 46243,
+     "debtProceeds": 0,
+     "totalRevenue": 77915,
+     "futureProjectCosts": 200000,
+     "futureProjectRevenue": 1690399,
+     "endingBalance": 193638,
+     "surplus": 1684037,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 193638,
+     "capitalExpenditures": 0,
+     "adminCosts": 450,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 83768,
+     "taxIncrement": 94763,
+     "debtProceeds": 0,
+     "totalRevenue": 141468,
+     "futureProjectCosts": 1695600,
+     "futureProjectRevenue": 1444300,
+     "endingBalance": 251338,
+     "surplus": 38,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 251338,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 132574,
+     "taxIncrement": 96009,
+     "debtProceeds": 0,
+     "totalRevenue": 118233,
+     "futureProjectCosts": 1563026,
+     "futureProjectRevenue": 1326077,
+     "endingBalance": 236997,
+     "surplus": 48,
+     "worksheetIncrement": 88877,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 26919
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 29073
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 37029
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2988
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 229700,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 78824,
+     "taxIncrement": 286272,
+     "debtProceeds": 0,
+     "totalRevenue": 327163,
+     "futureProjectCosts": 2192368,
+     "futureProjectRevenue": 1714329,
+     "endingBalance": 478039,
+     "surplus": 0,
+     "worksheetIncrement": 286271,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 77987
+      },
+      {
+       "kind": "municipal",
+       "name": "BERLIN",
+       "amount": 97387
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BERLIN AREA",
+       "amount": 101850
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 9048
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24206-016",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2024-03-12",
+   "terminationDate": "2045-03-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 3221000,
+     "baseValue": 2387500,
+     "increment": 833500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 3669500,
+     "baseValue": 2387500,
+     "increment": 1282000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -290544,
+     "capitalExpenditures": 280369,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 293831,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2095264,
+     "futureProjectRevenue": 2679639,
+     "endingBalance": -584375,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24206-017",
+   "coMuniCode": "24206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 4736100,
+     "baseValue": 3650400,
+     "increment": 1085700
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "24231-003",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2005-09-12",
+   "terminationDate": "2035-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 26377300,
+     "baseValue": 8995800,
+     "increment": 17381500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 24756200,
+     "baseValue": 8995800,
+     "increment": 15760400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 30548000,
+     "baseValue": 8995800,
+     "increment": 21552200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 35818600,
+     "baseValue": 8995800,
+     "increment": 26822800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 35013800,
+     "baseValue": 8779500,
+     "increment": 26234300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 36532600,
+     "baseValue": 8779500,
+     "increment": 27753100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 45017200,
+     "baseValue": 8369500,
+     "increment": 36647700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 226623,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 426712,
+     "debtInterest": 181319,
+     "totalExpenditures": 609756,
+     "taxIncrement": 252447,
+     "debtProceeds": 0,
+     "totalRevenue": 572193,
+     "futureProjectCosts": 7558440,
+     "futureProjectRevenue": 7369380,
+     "endingBalance": 189060,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 189061,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 433089,
+     "debtInterest": 174904,
+     "totalExpenditures": 609393,
+     "taxIncrement": 299165,
+     "debtProceeds": 0,
+     "totalRevenue": 626090,
+     "futureProjectCosts": 6759278,
+     "futureProjectRevenue": 7713807,
+     "endingBalance": 205758,
+     "surplus": 1160287,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 205758,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 444431,
+     "debtInterest": 164871,
+     "totalExpenditures": 612804,
+     "taxIncrement": 283622,
+     "debtProceeds": 0,
+     "totalRevenue": 2138178,
+     "futureProjectCosts": 6146977,
+     "futureProjectRevenue": 5642550,
+     "endingBalance": 1731132,
+     "surplus": 1226705,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1731132,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 460996,
+     "debtInterest": 155482,
+     "totalExpenditures": 619977,
+     "taxIncrement": 300664,
+     "debtProceeds": 0,
+     "totalRevenue": 449296,
+     "futureProjectCosts": 5717678,
+     "futureProjectRevenue": 5008570,
+     "endingBalance": 1560451,
+     "surplus": 851343,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1560451,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 462534,
+     "debtInterest": 145151,
+     "totalExpenditures": 611772,
+     "taxIncrement": 278974,
+     "debtProceeds": 0,
+     "totalRevenue": 356732,
+     "futureProjectCosts": 4917478,
+     "futureProjectRevenue": 5492812,
+     "endingBalance": 1305411,
+     "surplus": 1880745,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1305411,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 479128,
+     "debtInterest": 133842,
+     "totalExpenditures": 615595,
+     "taxIncrement": 343744,
+     "debtProceeds": 0,
+     "totalRevenue": 438287,
+     "futureProjectCosts": 4301507,
+     "futureProjectRevenue": 5890696,
+     "endingBalance": 1128103,
+     "surplus": 2717292,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1128103,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 510714,
+     "debtInterest": 121248,
+     "totalExpenditures": 634437,
+     "taxIncrement": 382780,
+     "debtProceeds": 0,
+     "totalRevenue": 475478,
+     "futureProjectCosts": 3844555,
+     "futureProjectRevenue": 4159594,
+     "endingBalance": 969144,
+     "surplus": 1284183,
+     "worksheetIncrement": 382780,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 140991
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 122408
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 103729
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 15652
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 969144,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 802498,
+     "debtInterest": 106904,
+     "totalExpenditures": 916065,
+     "taxIncrement": 316105,
+     "debtProceeds": 0,
+     "totalRevenue": 432592,
+     "futureProjectCosts": 2932528,
+     "futureProjectRevenue": 3834582,
+     "endingBalance": 485671,
+     "surplus": 1387725,
+     "worksheetIncrement": 316105,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 124462
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 86904
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 90299
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 14440
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24231-004",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2009-07-13",
+   "terminationDate": "2036-07-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 177900,
+     "baseValue": 237700,
+     "increment": -59800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 176800,
+     "baseValue": 237700,
+     "increment": -60900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 196700,
+     "baseValue": 237700,
+     "increment": -41000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 211900,
+     "baseValue": 237700,
+     "increment": -25800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 196700,
+     "baseValue": 237700,
+     "increment": -41000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 195300,
+     "baseValue": 237700,
+     "increment": -42400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 627600,
+     "baseValue": 237700,
+     "increment": 389900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 54911,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 975,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 20750,
+     "futureProjectRevenue": 0,
+     "endingBalance": 53936,
+     "surplus": 33186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -55886,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1400,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 19500,
+     "futureProjectRevenue": 0,
+     "endingBalance": -57286,
+     "surplus": -76786,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -57286,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1450,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 20450,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58736,
+     "surplus": -79186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -58736,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1450,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 19000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -60186,
+     "surplus": -79186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -60186,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2050,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 21750,
+     "futureProjectRevenue": 0,
+     "endingBalance": -62236,
+     "surplus": -83986,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -62236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 21750,
+     "futureProjectRevenue": 0,
+     "endingBalance": -63436,
+     "surplus": -85186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -63436,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 13200,
+     "futureProjectRevenue": 0,
+     "endingBalance": -64486,
+     "surplus": -77686,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -64486,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2211,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 13200,
+     "futureProjectRevenue": 0,
+     "endingBalance": -66697,
+     "surplus": -79897,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24231-005",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2020-08-24",
+   "terminationDate": "2047-08-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 5486000,
+     "baseValue": 5673600,
+     "increment": -187600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 14347800,
+     "baseValue": 5673600,
+     "increment": 8674200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 14904800,
+     "baseValue": 5673600,
+     "increment": 9231200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 18069600,
+     "baseValue": 5673600,
+     "increment": 12396000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 18442100,
+     "baseValue": 5673600,
+     "increment": 12768500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 19130300,
+     "baseValue": 5673600,
+     "increment": 13456700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -40620,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7175,
+     "totalExpenditures": 3053482,
+     "taxIncrement": 0,
+     "debtProceeds": 3075000,
+     "totalRevenue": 3328105,
+     "futureProjectCosts": 4432000,
+     "futureProjectRevenue": 5588420,
+     "endingBalance": 234003,
+     "surplus": 1390423,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 234003,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12300,
+     "totalExpenditures": 12500,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 756,
+     "futureProjectCosts": 4617278,
+     "futureProjectRevenue": 5588420,
+     "endingBalance": 222259,
+     "surplus": 1193401,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 222259,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12300,
+     "totalExpenditures": 13975,
+     "taxIncrement": 138348,
+     "debtProceeds": 0,
+     "totalRevenue": 142371,
+     "futureProjectCosts": 5092794,
+     "futureProjectRevenue": 5204591,
+     "endingBalance": 350655,
+     "surplus": 462452,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 350655,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 3075000,
+     "debtInterest": 67496,
+     "totalExpenditures": 3223879,
+     "taxIncrement": 131736,
+     "debtProceeds": 2855000,
+     "totalRevenue": 3027155,
+     "futureProjectCosts": 4024385,
+     "futureProjectRevenue": 4328890,
+     "endingBalance": 153931,
+     "surplus": 458436,
+     "worksheetIncrement": 131736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 48523
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 42127
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 35699
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 5387
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 153931,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 139497,
+     "totalExpenditures": 226707,
+     "taxIncrement": 149363,
+     "debtProceeds": 0,
+     "totalRevenue": 221249,
+     "futureProjectCosts": 3796538,
+     "futureProjectRevenue": 4175496,
+     "endingBalance": 148473,
+     "surplus": 527431,
+     "worksheetIncrement": 149363,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 58810
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 41063
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 42667
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6823
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24231-006",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2021-09-13",
+   "terminationDate": "2048-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 750500,
+     "baseValue": 628700,
+     "increment": 121800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 780700,
+     "baseValue": 628700,
+     "increment": 152000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 2199600,
+     "baseValue": 628700,
+     "increment": 1570900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 2177300,
+     "baseValue": 628700,
+     "increment": 1548600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 3116200,
+     "baseValue": 628700,
+     "increment": 2487500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -20640,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10321,
+     "futureProjectCosts": 77600,
+     "futureProjectRevenue": 52461,
+     "endingBalance": -10319,
+     "surplus": -35458,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10319,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 1943,
+     "debtProceeds": 0,
+     "totalRevenue": 1963,
+     "futureProjectCosts": 75350,
+     "futureProjectRevenue": 56394,
+     "endingBalance": -9556,
+     "surplus": -28512,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -9556,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 2169,
+     "debtProceeds": 0,
+     "totalRevenue": 2192,
+     "futureProjectCosts": 2358750,
+     "futureProjectRevenue": 2580578,
+     "endingBalance": -8414,
+     "surplus": 213414,
+     "worksheetIncrement": 2169,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 799
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 693
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 588
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 89
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -8414,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2813,
+     "taxIncrement": 18928,
+     "debtProceeds": 0,
+     "totalRevenue": 19527,
+     "futureProjectCosts": 2347550,
+     "futureProjectRevenue": 2561649,
+     "endingBalance": 8300,
+     "surplus": 222399,
+     "worksheetIncrement": 18928,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 7452
+      },
+      {
+       "kind": "municipal",
+       "name": "GREEN LAKE",
+       "amount": 5204
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREEN LAKE",
+       "amount": 5407
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 865
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24231-007",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2024-09-16",
+   "terminationDate": "2044-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 2356600,
+     "baseValue": 2190500,
+     "increment": 166100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 5791600,
+     "baseValue": 2190500,
+     "increment": 3601100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -4052,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18144,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10016,
+     "futureProjectCosts": 3767915,
+     "futureProjectRevenue": 4904350,
+     "endingBalance": -12180,
+     "surplus": 1124255,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "24231-008",
+   "coMuniCode": "24231",
+   "municipality": "GREEN LAKE",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 7734800,
+     "baseValue": 6866300,
+     "increment": 868500
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "24251-001",
+   "coMuniCode": "24251",
+   "municipality": "MARKESAN",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "1995-01-16",
+   "terminationDate": "2025-01-16",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 5354200,
+     "baseValue": 1326500,
+     "increment": 4027700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 5759500,
+     "baseValue": 1326500,
+     "increment": 4433000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 6625000,
+     "baseValue": 1326500,
+     "increment": 5298500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 8324800,
+     "baseValue": 1326500,
+     "increment": 6998300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 8958800,
+     "baseValue": 1178400,
+     "increment": 7780400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -561448,
+     "capitalExpenditures": 0,
+     "adminCosts": 12566,
+     "debtPrincipal": 0,
+     "debtInterest": 30121,
+     "totalExpenditures": 46247,
+     "taxIncrement": 62680,
+     "debtProceeds": 0,
+     "totalRevenue": 63159,
+     "futureProjectCosts": 61051,
+     "futureProjectRevenue": 674143,
+     "endingBalance": -544536,
+     "surplus": 68556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -544536,
+     "capitalExpenditures": 0,
+     "adminCosts": 520,
+     "debtPrincipal": 0,
+     "debtInterest": 13613,
+     "totalExpenditures": 17228,
+     "taxIncrement": 95262,
+     "debtProceeds": 0,
+     "totalRevenue": 96335,
+     "futureProjectCosts": 51130,
+     "futureProjectRevenue": 580848,
+     "endingBalance": -465429,
+     "surplus": 64289,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -465429,
+     "capitalExpenditures": 0,
+     "adminCosts": 904,
+     "debtPrincipal": 0,
+     "debtInterest": 11636,
+     "totalExpenditures": 14931,
+     "taxIncrement": 92190,
+     "debtProceeds": 0,
+     "totalRevenue": 96710,
+     "futureProjectCosts": 36254,
+     "futureProjectRevenue": 517950,
+     "endingBalance": -383650,
+     "surplus": 98046,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -383650,
+     "capitalExpenditures": 0,
+     "adminCosts": 560,
+     "debtPrincipal": 0,
+     "debtInterest": 9591,
+     "totalExpenditures": 12487,
+     "taxIncrement": 95562,
+     "debtProceeds": 0,
+     "totalRevenue": 103590,
+     "futureProjectCosts": 28710,
+     "futureProjectRevenue": 418241,
+     "endingBalance": -292547,
+     "surplus": 96984,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -292547,
+     "capitalExpenditures": 0,
+     "adminCosts": 640,
+     "debtPrincipal": 0,
+     "debtInterest": 11702,
+     "totalExpenditures": 15105,
+     "taxIncrement": 100078,
+     "debtProceeds": 0,
+     "totalRevenue": 104561,
+     "futureProjectCosts": 25068,
+     "futureProjectRevenue": 310613,
+     "endingBalance": -203091,
+     "surplus": 82454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -203091,
+     "capitalExpenditures": 0,
+     "adminCosts": 1070,
+     "debtPrincipal": 0,
+     "debtInterest": 8124,
+     "totalExpenditures": 11914,
+     "taxIncrement": 99055,
+     "debtProceeds": 0,
+     "totalRevenue": 103538,
+     "futureProjectCosts": 13273,
+     "futureProjectRevenue": 254035,
+     "endingBalance": -111467,
+     "surplus": 129295,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -111467,
+     "capitalExpenditures": 0,
+     "adminCosts": 364,
+     "debtPrincipal": 0,
+     "debtInterest": 4459,
+     "totalExpenditures": 7873,
+     "taxIncrement": 122534,
+     "debtProceeds": 0,
+     "totalRevenue": 127017,
+     "futureProjectCosts": 144293,
+     "futureProjectRevenue": 136616,
+     "endingBalance": 7677,
+     "surplus": 0,
+     "worksheetIncrement": 122535,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 36785
+      },
+      {
+       "kind": "municipal",
+       "name": "MARKESAN",
+       "amount": 39866
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARKESAN",
+       "amount": 41799
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4084
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "24271-002",
+   "coMuniCode": "24271",
+   "municipality": "PRINCETON",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "GREEN LAKE",
+   "createdDate": "2001-09-25",
+   "terminationDate": "2034-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 10068500,
+     "baseValue": 5110600,
+     "increment": 4957900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 8281700,
+     "baseValue": 5110600,
+     "increment": 3171100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 8584700,
+     "baseValue": 5110600,
+     "increment": 3474100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 11150300,
+     "baseValue": 5110600,
+     "increment": 6039700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 10534100,
+     "baseValue": 4801300,
+     "increment": 5732800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 11580900,
+     "baseValue": 4801300,
+     "increment": 6779600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 11054200,
+     "baseValue": 4801300,
+     "increment": 6252900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -803715,
+     "capitalExpenditures": 0,
+     "adminCosts": 6250,
+     "debtPrincipal": 0,
+     "debtInterest": 15818,
+     "totalExpenditures": 72068,
+     "taxIncrement": 46273,
+     "debtProceeds": 0,
+     "totalRevenue": 71855,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -803928,
+     "surplus": -803928,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -803928,
+     "capitalExpenditures": 0,
+     "adminCosts": 5843,
+     "debtPrincipal": 55000,
+     "debtInterest": 14505,
+     "totalExpenditures": 75348,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 26841,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -852435,
+     "surplus": -852435,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -852435,
+     "capitalExpenditures": 0,
+     "adminCosts": 6334,
+     "debtPrincipal": 55000,
+     "debtInterest": 12924,
+     "totalExpenditures": 74258,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 74107,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -852586,
+     "surplus": -852586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -852586,
+     "capitalExpenditures": 0,
+     "adminCosts": 7905,
+     "debtPrincipal": 60000,
+     "debtInterest": 11055,
+     "totalExpenditures": 78960,
+     "taxIncrement": 132208,
+     "debtProceeds": 0,
+     "totalRevenue": 191325,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -740221,
+     "surplus": -740221,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -740221,
+     "capitalExpenditures": 0,
+     "adminCosts": 9460,
+     "debtPrincipal": 65000,
+     "debtInterest": 8910,
+     "totalExpenditures": 83370,
+     "taxIncrement": 84384,
+     "debtProceeds": 0,
+     "totalRevenue": 92484,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -731107,
+     "surplus": -731107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -731107,
+     "capitalExpenditures": 0,
+     "adminCosts": 7491,
+     "debtPrincipal": 65000,
+     "debtInterest": 6570,
+     "totalExpenditures": 79211,
+     "taxIncrement": 79008,
+     "debtProceeds": 0,
+     "totalRevenue": 79008,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -731310,
+     "surplus": -731310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -731310,
+     "capitalExpenditures": 0,
+     "adminCosts": 8034,
+     "debtPrincipal": 65000,
+     "debtInterest": 4100,
+     "totalExpenditures": 77284,
+     "taxIncrement": 114158,
+     "debtProceeds": 0,
+     "totalRevenue": 114158,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -694436,
+     "surplus": -694436,
+     "worksheetIncrement": 114158,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 31747
+      },
+      {
+       "kind": "municipal",
+       "name": "PRINCETON",
+       "amount": 46422
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRINCETON",
+       "amount": 32465
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3524
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -863831,
+     "capitalExpenditures": 0,
+     "adminCosts": 7368,
+     "debtPrincipal": 70000,
+     "debtInterest": 1400,
+     "totalExpenditures": 78918,
+     "taxIncrement": 102474,
+     "debtProceeds": 0,
+     "totalRevenue": 121289,
+     "futureProjectCosts": 101500,
+     "futureProjectRevenue": 1212895,
+     "endingBalance": -821460,
+     "surplus": 289935,
+     "worksheetIncrement": 102474,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GREEN LAKE",
+       "amount": 27198
+      },
+      {
+       "kind": "municipal",
+       "name": "PRINCETON",
+       "amount": 43130
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRINCETON",
+       "amount": 28991
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3155
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

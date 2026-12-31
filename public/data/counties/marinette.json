@@ -1,0 +1,4603 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "MARINETTE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [
+  {
+   "id": "38271-002",
+   "year": 2024,
+   "reason": "DOR certified no increment for the 2023 levy"
+  }
+ ],
+ "districts": [
+  {
+   "id": "38111-001",
+   "coMuniCode": "38111",
+   "municipality": "COLEMAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2005-04-19",
+   "terminationDate": "2025-04-19",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 6733300,
+     "baseValue": 2604100,
+     "increment": 4129200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 7383700,
+     "baseValue": 2604100,
+     "increment": 4779600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 8239300,
+     "baseValue": 2604100,
+     "increment": 5635200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 8348300,
+     "baseValue": 2604100,
+     "increment": 5744200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 8662700,
+     "baseValue": 2421700,
+     "increment": 6241000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -391544,
+     "capitalExpenditures": 840,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 14518,
+     "totalExpenditures": 15358,
+     "taxIncrement": 100637,
+     "debtProceeds": 0,
+     "totalRevenue": 101760,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 305142,
+     "endingBalance": -305142,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 184858,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 13155,
+     "totalExpenditures": 53835,
+     "taxIncrement": 100526,
+     "debtProceeds": 0,
+     "totalRevenue": 103074,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 234097,
+     "surplus": 234097,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 234097,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 11762,
+     "totalExpenditures": 52442,
+     "taxIncrement": 103433,
+     "debtProceeds": 0,
+     "totalRevenue": 107891,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 289546,
+     "surplus": 289546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 289546,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 16703,
+     "totalExpenditures": 17383,
+     "taxIncrement": 92490,
+     "debtProceeds": 15000,
+     "totalRevenue": 113858,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 386021,
+     "surplus": 386021,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 386021,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 1558,
+     "totalExpenditures": 107208,
+     "taxIncrement": 100069,
+     "debtProceeds": 0,
+     "totalRevenue": 114527,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 393340,
+     "surplus": 393340,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 393340,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 1085,
+     "totalExpenditures": 107048,
+     "taxIncrement": 102844,
+     "debtProceeds": 0,
+     "totalRevenue": 107302,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 393594,
+     "surplus": 393594,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 393594,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 823,
+     "totalExpenditures": 106995,
+     "taxIncrement": 95143,
+     "debtProceeds": 0,
+     "totalRevenue": 99601,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 386200,
+     "surplus": 386200,
+     "worksheetIncrement": 95142,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 21681
+      },
+      {
+       "kind": "municipal",
+       "name": "COLEMAN",
+       "amount": 29527
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 40485
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3450
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "38111-002",
+   "coMuniCode": "38111",
+   "municipality": "COLEMAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2017-07-26",
+   "terminationDate": "2037-07-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 2611400,
+     "baseValue": 431900,
+     "increment": 2179500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 2593100,
+     "baseValue": 431900,
+     "increment": 2161200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 2573300,
+     "baseValue": 431900,
+     "increment": 2141400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 2575000,
+     "baseValue": 431900,
+     "increment": 2143100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 2429700,
+     "baseValue": 365500,
+     "increment": 2064200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 3546900,
+     "baseValue": 365500,
+     "increment": 3181400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 3786500,
+     "baseValue": 365500,
+     "increment": 3421000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -698505,
+     "capitalExpenditures": 5098,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5098,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 3000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 700603,
+     "endingBalance": -700603,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 162499,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 45307,
+     "totalExpenditures": 254717,
+     "taxIncrement": 13773,
+     "debtProceeds": 0,
+     "totalRevenue": 16773,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 75445,
+     "endingBalance": -75445,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -75445,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 33561,
+     "debtInterest": 34619,
+     "totalExpenditures": 68858,
+     "taxIncrement": 42391,
+     "debtProceeds": 0,
+     "totalRevenue": 45391,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 98912,
+     "endingBalance": -98912,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -98912,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 34998,
+     "debtInterest": 59498,
+     "totalExpenditures": 116379,
+     "taxIncrement": 48819,
+     "debtProceeds": 25457,
+     "totalRevenue": 77276,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 138015,
+     "endingBalance": -138015,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -138015,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 11118,
+     "totalExpenditures": 650382,
+     "taxIncrement": 45248,
+     "debtProceeds": 500000,
+     "totalRevenue": 546748,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 241649,
+     "endingBalance": -241649,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -241649,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 28371,
+     "totalExpenditures": 237037,
+     "taxIncrement": 39081,
+     "debtProceeds": 0,
+     "totalRevenue": 166359,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -312327,
+     "surplus": -312327,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -312327,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 28595,
+     "totalExpenditures": 112485,
+     "taxIncrement": 35496,
+     "debtProceeds": 0,
+     "totalRevenue": 36996,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -387816,
+     "surplus": -387816,
+     "worksheetIncrement": 35496,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 8089
+      },
+      {
+       "kind": "municipal",
+       "name": "COLEMAN",
+       "amount": 11016
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 15104
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1287
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -387816,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100257,
+     "debtInterest": 29173,
+     "totalExpenditures": 200690,
+     "taxIncrement": 30930,
+     "debtProceeds": 0,
+     "totalRevenue": 144871,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -443635,
+     "surplus": -443635,
+     "worksheetIncrement": 30930,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 6275
+      },
+      {
+       "kind": "municipal",
+       "name": "COLEMAN",
+       "amount": 10461
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 13032
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1162
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38111-003",
+   "coMuniCode": "38111",
+   "municipality": "COLEMAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2018-07-25",
+   "terminationDate": "2038-07-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 161700,
+     "baseValue": 115800,
+     "increment": 45900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 224300,
+     "baseValue": 115800,
+     "increment": 108500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 328400,
+     "baseValue": 115800,
+     "increment": 212600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 296100,
+     "baseValue": 115800,
+     "increment": 180300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 328800,
+     "baseValue": 115800,
+     "increment": 213000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 344200,
+     "baseValue": 115800,
+     "increment": 228400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 365800,
+     "baseValue": 115800,
+     "increment": 250000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -24420,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8092,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 32512,
+     "endingBalance": -32512,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -32512,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2391,
+     "taxIncrement": 1455,
+     "debtProceeds": 0,
+     "totalRevenue": 1455,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 33448,
+     "endingBalance": -33448,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -33448,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2217,
+     "taxIncrement": 1028,
+     "debtProceeds": 0,
+     "totalRevenue": 1028,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 34637,
+     "endingBalance": -34637,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -34637,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3665,
+     "taxIncrement": 2272,
+     "debtProceeds": 0,
+     "totalRevenue": 2272,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 36030,
+     "endingBalance": -36030,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -36030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2542,
+     "taxIncrement": 3880,
+     "debtProceeds": 0,
+     "totalRevenue": 3880,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -34692,
+     "surplus": -34692,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -34692,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2751,
+     "taxIncrement": 2986,
+     "debtProceeds": 0,
+     "totalRevenue": 2986,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -34457,
+     "surplus": -34457,
+     "worksheetIncrement": 2986,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 680
+      },
+      {
+       "kind": "municipal",
+       "name": "COLEMAN",
+       "amount": 927
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 1271
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 108
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -34457,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 951,
+     "taxIncrement": 3192,
+     "debtProceeds": 0,
+     "totalRevenue": 3192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -32216,
+     "surplus": -32216,
+     "worksheetIncrement": 3192,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 648
+      },
+      {
+       "kind": "municipal",
+       "name": "COLEMAN",
+       "amount": 1079
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 1345
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 120
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38121-001",
+   "coMuniCode": "38121",
+   "municipality": "CRIVITZ",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2001-08-21",
+   "terminationDate": "2024-08-21",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 22280400,
+     "baseValue": 4285600,
+     "increment": 17994800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 25968300,
+     "baseValue": 4285600,
+     "increment": 21682700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 29452300,
+     "baseValue": 4285600,
+     "increment": 25166700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 36564600,
+     "baseValue": 4285600,
+     "increment": 32279000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 125231,
+     "capitalExpenditures": 11094,
+     "adminCosts": 88343,
+     "debtPrincipal": 192000,
+     "debtInterest": 44600,
+     "totalExpenditures": 339687,
+     "taxIncrement": 308394,
+     "debtProceeds": 0,
+     "totalRevenue": 370440,
+     "futureProjectCosts": 2027696,
+     "futureProjectRevenue": 1871712,
+     "endingBalance": 155984,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 125231,
+     "capitalExpenditures": 143846,
+     "adminCosts": 86282,
+     "debtPrincipal": 192000,
+     "debtInterest": 40760,
+     "totalExpenditures": 478354,
+     "taxIncrement": 311592,
+     "debtProceeds": 0,
+     "totalRevenue": 356803,
+     "futureProjectCosts": 1658640,
+     "futureProjectRevenue": 1791035,
+     "endingBalance": 3680,
+     "surplus": 136075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 34433,
+     "capitalExpenditures": 0,
+     "adminCosts": 83040,
+     "debtPrincipal": 192000,
+     "debtInterest": 35000,
+     "totalExpenditures": 315540,
+     "taxIncrement": 358208,
+     "debtProceeds": 0,
+     "totalRevenue": 387526,
+     "futureProjectCosts": 1313440,
+     "futureProjectRevenue": 1432000,
+     "endingBalance": 106419,
+     "surplus": 224979,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 106418,
+     "capitalExpenditures": 0,
+     "adminCosts": 73598,
+     "debtPrincipal": 208000,
+     "debtInterest": 29240,
+     "totalExpenditures": 314488,
+     "taxIncrement": 352027,
+     "debtProceeds": 0,
+     "totalRevenue": 366995,
+     "futureProjectCosts": 978200,
+     "futureProjectRevenue": 1056000,
+     "endingBalance": 158925,
+     "surplus": 236725,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 249977,
+     "capitalExpenditures": 0,
+     "adminCosts": 76669,
+     "debtPrincipal": 208000,
+     "debtInterest": 23000,
+     "totalExpenditures": 311662,
+     "taxIncrement": 285351,
+     "debtProceeds": 0,
+     "totalRevenue": 329007,
+     "futureProjectCosts": 505200,
+     "futureProjectRevenue": 294914,
+     "endingBalance": 267322,
+     "surplus": 57036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 353038,
+     "capitalExpenditures": 0,
+     "adminCosts": 79674,
+     "debtPrincipal": 224000,
+     "debtInterest": 16240,
+     "totalExpenditures": 319914,
+     "taxIncrement": 402606,
+     "debtProceeds": 0,
+     "totalRevenue": 410960,
+     "futureProjectCosts": 239733,
+     "futureProjectRevenue": 522888,
+     "endingBalance": 444084,
+     "surplus": 727239,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "38121-002",
+   "coMuniCode": "38121",
+   "municipality": "CRIVITZ",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2024-05-01",
+   "terminationDate": "2045-05-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 7334200,
+     "baseValue": 7983500,
+     "increment": -649300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 13683500,
+     "baseValue": 7983500,
+     "increment": 5700000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 2479111,
+     "capitalExpenditures": 234235,
+     "adminCosts": 198366,
+     "debtPrincipal": 0,
+     "debtInterest": 105460,
+     "totalExpenditures": 1817395,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 44422,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 706138,
+     "surplus": 706138,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-003",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "1991-07-02",
+   "terminationDate": "2018-07-02",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 441695,
+     "capitalExpenditures": 975703,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1011873,
+     "taxIncrement": 244192,
+     "debtProceeds": 0,
+     "totalRevenue": 627089,
+     "futureProjectCosts": 273079,
+     "futureProjectRevenue": 250664,
+     "endingBalance": 56911,
+     "surplus": 34496,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "38251-006",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2001-11-06",
+   "terminationDate": "2028-11-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 10821500,
+     "baseValue": 323100,
+     "increment": 10498400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 12162300,
+     "baseValue": 323100,
+     "increment": 11839200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 14214000,
+     "baseValue": 323100,
+     "increment": 13890900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 17887600,
+     "baseValue": 323100,
+     "increment": 17564500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 22243200,
+     "baseValue": 323100,
+     "increment": 21920100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 18166800,
+     "baseValue": 323100,
+     "increment": 17843700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 23007500,
+     "baseValue": 323100,
+     "increment": 22684400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 143077,
+     "taxIncrement": 141427,
+     "debtProceeds": 0,
+     "totalRevenue": 141427,
+     "futureProjectCosts": 332894,
+     "futureProjectRevenue": 437226,
+     "endingBalance": -1414,
+     "surplus": 102918,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1414,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15124,
+     "totalExpenditures": 145892,
+     "taxIncrement": 147744,
+     "debtProceeds": 0,
+     "totalRevenue": 147744,
+     "futureProjectCosts": 204659,
+     "futureProjectRevenue": 329484,
+     "endingBalance": 438,
+     "surplus": 125263,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 438,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8594,
+     "totalExpenditures": 166051,
+     "taxIncrement": 162588,
+     "debtProceeds": 0,
+     "totalRevenue": 162674,
+     "futureProjectCosts": 463900,
+     "futureProjectRevenue": 467456,
+     "endingBalance": -2939,
+     "surplus": 617,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -2940,
+     "capitalExpenditures": 63613,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 894,
+     "totalExpenditures": 84134,
+     "taxIncrement": 233727,
+     "debtProceeds": 0,
+     "totalRevenue": 233949,
+     "futureProjectCosts": 1538958,
+     "futureProjectRevenue": 1402362,
+     "endingBalance": 146875,
+     "surplus": 10279,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 146875,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17391,
+     "taxIncrement": 256493,
+     "debtProceeds": 0,
+     "totalRevenue": 260163,
+     "futureProjectCosts": 1750000,
+     "futureProjectRevenue": 1661704,
+     "endingBalance": 389647,
+     "surplus": 301351,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 389647,
+     "capitalExpenditures": 1998954,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2000754,
+     "taxIncrement": 276124,
+     "debtProceeds": 0,
+     "totalRevenue": 287219,
+     "futureProjectCosts": 9000,
+     "futureProjectRevenue": 1642385,
+     "endingBalance": -1323888,
+     "surplus": 309497,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1323738,
+     "capitalExpenditures": 114471,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 116121,
+     "taxIncrement": 328477,
+     "debtProceeds": 0,
+     "totalRevenue": 328477,
+     "futureProjectCosts": 16600,
+     "futureProjectRevenue": 1313908,
+     "endingBalance": -1111382,
+     "surplus": 185926,
+     "worksheetIncrement": 328477,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 66296
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 129844
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 121788
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 10549
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1111382,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 396947,
+     "debtProceeds": 0,
+     "totalRevenue": 400635,
+     "futureProjectCosts": 5550,
+     "futureProjectRevenue": 972368,
+     "endingBalance": -712597,
+     "surplus": 254221,
+     "worksheetIncrement": 396947,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 66633
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 172931
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 145040
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 12343
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-007",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2005-02-01",
+   "terminationDate": "2032-02-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 5696000,
+     "baseValue": 2893700,
+     "increment": 2802300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 6033800,
+     "baseValue": 2893700,
+     "increment": 3140100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 6459400,
+     "baseValue": 2893700,
+     "increment": 3565700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 7154100,
+     "baseValue": 2893700,
+     "increment": 4260400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 8863600,
+     "baseValue": 2755800,
+     "increment": 6107800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 7994900,
+     "baseValue": 2755800,
+     "increment": 5239100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 9136400,
+     "baseValue": 2755800,
+     "increment": 6380600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 21291,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 10730,
+     "totalExpenditures": 57580,
+     "taxIncrement": 53755,
+     "debtProceeds": 0,
+     "totalRevenue": 53950,
+     "futureProjectCosts": 392199,
+     "futureProjectRevenue": 378000,
+     "endingBalance": 17661,
+     "surplus": 3462,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 17661,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 10008,
+     "totalExpenditures": 55209,
+     "taxIncrement": 57803,
+     "debtProceeds": 0,
+     "totalRevenue": 58025,
+     "futureProjectCosts": 335741,
+     "futureProjectRevenue": 348650,
+     "endingBalance": 20477,
+     "surplus": 33386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 20477,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 8761,
+     "totalExpenditures": 57424,
+     "taxIncrement": 57336,
+     "debtProceeds": 0,
+     "totalRevenue": 57885,
+     "futureProjectCosts": 290393,
+     "futureProjectRevenue": 290765,
+     "endingBalance": 20938,
+     "surplus": 21310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 20938,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 7605,
+     "totalExpenditures": 54555,
+     "taxIncrement": 62388,
+     "debtProceeds": 0,
+     "totalRevenue": 62422,
+     "futureProjectCosts": 227300,
+     "futureProjectRevenue": 249688,
+     "endingBalance": 28805,
+     "surplus": 51193,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 28805,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 6188,
+     "totalExpenditures": 58138,
+     "taxIncrement": 68029,
+     "debtProceeds": 0,
+     "totalRevenue": 68877,
+     "futureProjectCosts": 179813,
+     "futureProjectRevenue": 283516,
+     "endingBalance": 39544,
+     "surplus": 143247,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 39544,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 4550,
+     "totalExpenditures": 56850,
+     "taxIncrement": 70879,
+     "debtProceeds": 0,
+     "totalRevenue": 72824,
+     "futureProjectCosts": 828263,
+     "futureProjectRevenue": 801640,
+     "endingBalance": 55518,
+     "surplus": 28895,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 55670,
+     "capitalExpenditures": 0,
+     "adminCosts": 1700,
+     "debtPrincipal": 50000,
+     "debtInterest": 2800,
+     "totalExpenditures": 54650,
+     "taxIncrement": 79675,
+     "debtProceeds": 0,
+     "totalRevenue": 81822,
+     "futureProjectCosts": 715000,
+     "futureProjectRevenue": 649312,
+     "endingBalance": 82842,
+     "surplus": 17154,
+     "worksheetIncrement": 79674,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 16080
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 31495
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 29541
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2559
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 82842,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 962,
+     "totalExpenditures": 57812,
+     "taxIncrement": 110605,
+     "debtProceeds": 0,
+     "totalRevenue": 118806,
+     "futureProjectCosts": 335704,
+     "futureProjectRevenue": 191868,
+     "endingBalance": 143836,
+     "surplus": 0,
+     "worksheetIncrement": 110605,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 18567
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 48185
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 40414
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3439
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-008",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2007-07-23",
+   "terminationDate": "2027-07-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 8395300,
+     "baseValue": 1434700,
+     "increment": 6960600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 8791400,
+     "baseValue": 1434700,
+     "increment": 7356700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 9197900,
+     "baseValue": 1434700,
+     "increment": 7763200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 10163800,
+     "baseValue": 1434700,
+     "increment": 8729100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 12596400,
+     "baseValue": 1308500,
+     "increment": 11287900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 8502800,
+     "baseValue": 1308500,
+     "increment": 7194300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 11577100,
+     "baseValue": 1308500,
+     "increment": 10268600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 224532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 34220,
+     "totalExpenditures": 264370,
+     "taxIncrement": 105483,
+     "debtProceeds": 0,
+     "totalRevenue": 111242,
+     "futureProjectCosts": 1255438,
+     "futureProjectRevenue": 1184034,
+     "endingBalance": 71404,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 71404,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 24188,
+     "totalExpenditures": 119566,
+     "taxIncrement": 112414,
+     "debtProceeds": 30819,
+     "totalRevenue": 150126,
+     "futureProjectCosts": 1135873,
+     "futureProjectRevenue": 1193060,
+     "endingBalance": 101964,
+     "surplus": 159151,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 101964,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 22675,
+     "totalExpenditures": 126138,
+     "taxIncrement": 152050,
+     "debtProceeds": 0,
+     "totalRevenue": 153686,
+     "futureProjectCosts": 1010736,
+     "futureProjectRevenue": 1039374,
+     "endingBalance": 129512,
+     "surplus": 158150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 129512,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 20575,
+     "totalExpenditures": 132325,
+     "taxIncrement": 154965,
+     "debtProceeds": 0,
+     "totalRevenue": 155262,
+     "futureProjectCosts": 895100,
+     "futureProjectRevenue": 931575,
+     "endingBalance": 152449,
+     "surplus": 188924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 152449,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 18125,
+     "totalExpenditures": 135075,
+     "taxIncrement": 159381,
+     "debtProceeds": 0,
+     "totalRevenue": 164459,
+     "futureProjectCosts": 760025,
+     "futureProjectRevenue": 773675,
+     "endingBalance": 181833,
+     "surplus": 195483,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 181833,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 15569,
+     "totalExpenditures": 142669,
+     "taxIncrement": 154317,
+     "debtProceeds": 0,
+     "totalRevenue": 170594,
+     "futureProjectCosts": 619506,
+     "futureProjectRevenue": 653448,
+     "endingBalance": 209758,
+     "surplus": 243700,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 209908,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 12644,
+     "totalExpenditures": 149494,
+     "taxIncrement": 163244,
+     "debtProceeds": 0,
+     "totalRevenue": 181033,
+     "futureProjectCosts": 468950,
+     "futureProjectRevenue": 526089,
+     "endingBalance": 241447,
+     "surplus": 298586,
+     "worksheetIncrement": 163244,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 32947
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 64529
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 60525
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5243
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 241447,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 9375,
+     "totalExpenditures": 151425,
+     "taxIncrement": 204410,
+     "debtProceeds": 0,
+     "totalRevenue": 227863,
+     "futureProjectCosts": 316788,
+     "futureProjectRevenue": 289742,
+     "endingBalance": 317885,
+     "surplus": 290839,
+     "worksheetIncrement": 204411,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 34313
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 89052
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 74689
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 6356
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-009",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2009-04-08",
+   "terminationDate": "2036-04-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 1835600,
+     "baseValue": 312900,
+     "increment": 1522700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 2010900,
+     "baseValue": 312900,
+     "increment": 1698000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 2566900,
+     "baseValue": 312900,
+     "increment": 2254000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 2837500,
+     "baseValue": 312900,
+     "increment": 2524600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 3576700,
+     "baseValue": 312900,
+     "increment": 3263800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 1413900,
+     "baseValue": 312900,
+     "increment": 1101000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 2739700,
+     "baseValue": 312900,
+     "increment": 2426800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 11926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24954,
+     "taxIncrement": 25893,
+     "debtProceeds": 0,
+     "totalRevenue": 26391,
+     "futureProjectCosts": 342720,
+     "futureProjectRevenue": 366136,
+     "endingBalance": 13363,
+     "surplus": 36779,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 13363,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41341,
+     "taxIncrement": 46134,
+     "debtProceeds": 0,
+     "totalRevenue": 46984,
+     "futureProjectCosts": 306226,
+     "futureProjectRevenue": 328888,
+     "endingBalance": 19006,
+     "surplus": 41668,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 19006,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 31672,
+     "taxIncrement": 31344,
+     "debtProceeds": 0,
+     "totalRevenue": 31807,
+     "futureProjectCosts": 278645,
+     "futureProjectRevenue": 297082,
+     "endingBalance": 19141,
+     "surplus": 37578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 19141,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32260,
+     "taxIncrement": 33900,
+     "debtProceeds": 0,
+     "totalRevenue": 34138,
+     "futureProjectCosts": 233134,
+     "futureProjectRevenue": 273104,
+     "endingBalance": 21019,
+     "surplus": 60989,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 21019,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34858,
+     "taxIncrement": 36786,
+     "debtProceeds": 0,
+     "totalRevenue": 37256,
+     "futureProjectCosts": 191737,
+     "futureProjectRevenue": 268830,
+     "endingBalance": 23417,
+     "surplus": 100510,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 23417,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 38192,
+     "taxIncrement": 44805,
+     "debtProceeds": 0,
+     "totalRevenue": 46483,
+     "futureProjectCosts": 146337,
+     "futureProjectRevenue": 189576,
+     "endingBalance": 31708,
+     "surplus": 74947,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 31858,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 52206,
+     "taxIncrement": 47213,
+     "debtProceeds": 0,
+     "totalRevenue": 48615,
+     "futureProjectCosts": 94803,
+     "futureProjectRevenue": 120570,
+     "endingBalance": 28267,
+     "surplus": 54034,
+     "worksheetIncrement": 47213,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 9529
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 18663
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 17505
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1516
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 28267,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59076,
+     "taxIncrement": 59104,
+     "debtProceeds": 0,
+     "totalRevenue": 62273,
+     "futureProjectCosts": 44879,
+     "futureProjectRevenue": 65157,
+     "endingBalance": 31464,
+     "surplus": 51742,
+     "worksheetIncrement": 59104,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 9921
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 25749
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 21596
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1838
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-010",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2010-03-25",
+   "terminationDate": "2030-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 13581100,
+     "baseValue": 3500500,
+     "increment": 10080600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 13954400,
+     "baseValue": 3500500,
+     "increment": 10453900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 13947700,
+     "baseValue": 3500500,
+     "increment": 10447200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 16247300,
+     "baseValue": 3500500,
+     "increment": 12746800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 13337700,
+     "baseValue": 3500500,
+     "increment": 9837200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 14404700,
+     "baseValue": 3500500,
+     "increment": 10904200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 15045200,
+     "baseValue": 3500500,
+     "increment": 11544700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 150510,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 120650,
+     "taxIncrement": 602886,
+     "debtProceeds": 0,
+     "totalRevenue": 614062,
+     "futureProjectCosts": 2521097,
+     "futureProjectRevenue": 1890000,
+     "endingBalance": 643922,
+     "surplus": 12825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 643922,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 645467,
+     "taxIncrement": 235001,
+     "debtProceeds": 0,
+     "totalRevenue": 248674,
+     "futureProjectCosts": 421270,
+     "futureProjectRevenue": 746022,
+     "endingBalance": 247129,
+     "surplus": 571881,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 247129,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 215881,
+     "taxIncrement": 234910,
+     "debtProceeds": 0,
+     "totalRevenue": 240266,
+     "futureProjectCosts": 1716411,
+     "futureProjectRevenue": 1718216,
+     "endingBalance": 271514,
+     "surplus": 273319,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 271514,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 203733,
+     "taxIncrement": 224426,
+     "debtProceeds": 0,
+     "totalRevenue": 227339,
+     "futureProjectCosts": 2108720,
+     "futureProjectRevenue": 1818720,
+     "endingBalance": 295120,
+     "surplus": 5120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 295120,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 217323,
+     "taxIncrement": 226481,
+     "debtProceeds": 0,
+     "totalRevenue": 232127,
+     "futureProjectCosts": 1891395,
+     "futureProjectRevenue": 1661360,
+     "endingBalance": 309924,
+     "surplus": 79889,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 309924,
+     "capitalExpenditures": 395487,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 408757,
+     "taxIncrement": 207670,
+     "debtProceeds": 0,
+     "totalRevenue": 220474,
+     "futureProjectCosts": 1612600,
+     "futureProjectRevenue": 1684788,
+     "endingBalance": 121641,
+     "surplus": 193829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 121791,
+     "capitalExpenditures": 7972,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18272,
+     "taxIncrement": 238380,
+     "debtProceeds": 0,
+     "totalRevenue": 248470,
+     "futureProjectCosts": 2386746,
+     "futureProjectRevenue": 2214104,
+     "endingBalance": 351989,
+     "surplus": 179347,
+     "worksheetIncrement": 238380,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 48111
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 94230
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 88383
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 7656
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 351989,
+     "capitalExpenditures": 1266826,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1267176,
+     "taxIncrement": 178140,
+     "debtProceeds": 740000,
+     "totalRevenue": 991133,
+     "futureProjectCosts": 833846,
+     "futureProjectRevenue": 999588,
+     "endingBalance": 75946,
+     "surplus": 241688,
+     "worksheetIncrement": 178140,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 29903
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 77607
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 65091
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5539
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-011",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2011-09-06",
+   "terminationDate": "2031-09-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 34786400,
+     "baseValue": 15378700,
+     "increment": 19407700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 34625100,
+     "baseValue": 15378700,
+     "increment": 19246400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 53044100,
+     "baseValue": 15378700,
+     "increment": 37665400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 53828500,
+     "baseValue": 15378700,
+     "increment": 38449800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 51581500,
+     "baseValue": 13575100,
+     "increment": 38006400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 49774700,
+     "baseValue": 13575100,
+     "increment": 36199600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 53173400,
+     "baseValue": 13575100,
+     "increment": 39598300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 547400,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 90168,
+     "totalExpenditures": 297393,
+     "taxIncrement": 350245,
+     "debtProceeds": 0,
+     "totalRevenue": 409642,
+     "futureProjectCosts": 4045582,
+     "futureProjectRevenue": 3617432,
+     "endingBalance": 659649,
+     "surplus": 231499,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 659649,
+     "capitalExpenditures": 0,
+     "adminCosts": 25,
+     "debtPrincipal": 200000,
+     "debtInterest": 86688,
+     "totalExpenditures": 287663,
+     "taxIncrement": 403241,
+     "debtProceeds": 0,
+     "totalRevenue": 467139,
+     "futureProjectCosts": 3757920,
+     "futureProjectRevenue": 3150300,
+     "endingBalance": 839125,
+     "surplus": 231505,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 839125,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 82988,
+     "totalExpenditures": 307263,
+     "taxIncrement": 384886,
+     "debtProceeds": 0,
+     "totalRevenue": 435195,
+     "futureProjectCosts": 5477457,
+     "futureProjectRevenue": 5160000,
+     "endingBalance": 967057,
+     "surplus": 649600,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 967059,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 210000,
+     "debtInterest": 78988,
+     "totalExpenditures": 306263,
+     "taxIncrement": 432076,
+     "debtProceeds": 0,
+     "totalRevenue": 477674,
+     "futureProjectCosts": 5915210,
+     "futureProjectRevenue": 4776740,
+     "endingBalance": 1138470,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1138470,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 210000,
+     "debtInterest": 74702,
+     "totalExpenditures": 287052,
+     "taxIncrement": 416968,
+     "debtProceeds": 0,
+     "totalRevenue": 480114,
+     "futureProjectCosts": 8500000,
+     "futureProjectRevenue": 7487140,
+     "endingBalance": 1331532,
+     "surplus": 318672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1331532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 69812,
+     "totalExpenditures": 306112,
+     "taxIncrement": 748715,
+     "debtProceeds": 0,
+     "totalRevenue": 869193,
+     "futureProjectCosts": 7660747,
+     "futureProjectRevenue": 6112112,
+     "endingBalance": 1894613,
+     "surplus": 345978,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1894764,
+     "capitalExpenditures": 919560,
+     "adminCosts": 0,
+     "debtPrincipal": 225000,
+     "debtInterest": 64273,
+     "totalExpenditures": 1210907,
+     "taxIncrement": 719057,
+     "debtProceeds": 0,
+     "totalRevenue": 846248,
+     "futureProjectCosts": 6929695,
+     "futureProjectRevenue": 5418105,
+     "endingBalance": 1530105,
+     "surplus": 18515,
+     "worksheetIncrement": 719056,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 145125
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 284238
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 266601
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 23093
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1530105,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 230000,
+     "debtInterest": 58298,
+     "totalExpenditures": 2289298,
+     "taxIncrement": 688251,
+     "debtProceeds": 1780000,
+     "totalRevenue": 2682972,
+     "futureProjectCosts": 6599457,
+     "futureProjectRevenue": 4710378,
+     "endingBalance": 1923779,
+     "surplus": 34700,
+     "worksheetIncrement": 688251,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 115532
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 299838
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 251480
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 21401
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-012",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2012-04-04",
+   "terminationDate": "2039-04-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 3611500,
+     "baseValue": 1633900,
+     "increment": 1977600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 3436600,
+     "baseValue": 1633900,
+     "increment": 1802700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 3478200,
+     "baseValue": 1633900,
+     "increment": 1844300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 3530500,
+     "baseValue": 1633900,
+     "increment": 1896600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 3185900,
+     "baseValue": 1049700,
+     "increment": 2136200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 3440700,
+     "baseValue": 1049700,
+     "increment": 2391000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 3612800,
+     "baseValue": 1049700,
+     "increment": 2563100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -17862,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 6565,
+     "totalExpenditures": 37874,
+     "taxIncrement": 31831,
+     "debtProceeds": 0,
+     "totalRevenue": 37658,
+     "futureProjectCosts": 307463,
+     "futureProjectRevenue": 340200,
+     "endingBalance": -18078,
+     "surplus": 14659,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -18078,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 6160,
+     "totalExpenditures": 36310,
+     "taxIncrement": 25822,
+     "debtProceeds": 0,
+     "totalRevenue": 47312,
+     "futureProjectCosts": 284502,
+     "futureProjectRevenue": 308410,
+     "endingBalance": -7076,
+     "surplus": 16832,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -7076,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 5673,
+     "totalExpenditures": 40075,
+     "taxIncrement": 36495,
+     "debtProceeds": 0,
+     "totalRevenue": 42525,
+     "futureProjectCosts": 942630,
+     "futureProjectRevenue": 947256,
+     "endingBalance": -4626,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -4625,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 5110,
+     "totalExpenditures": 45086,
+     "taxIncrement": 44027,
+     "debtProceeds": 0,
+     "totalRevenue": 49996,
+     "futureProjectCosts": 900213,
+     "futureProjectRevenue": 899928,
+     "endingBalance": 285,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 285,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 4480,
+     "totalExpenditures": 40547,
+     "taxIncrement": 39055,
+     "debtProceeds": 0,
+     "totalRevenue": 45071,
+     "futureProjectCosts": 728550,
+     "futureProjectRevenue": 723741,
+     "endingBalance": 4809,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4809,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3790,
+     "totalExpenditures": 38674,
+     "taxIncrement": 36661,
+     "debtProceeds": 0,
+     "totalRevenue": 43093,
+     "futureProjectCosts": 552814,
+     "futureProjectRevenue": 662992,
+     "endingBalance": 9228,
+     "surplus": 119406,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 9377,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 3047,
+     "totalExpenditures": 36876,
+     "taxIncrement": 35469,
+     "debtProceeds": 0,
+     "totalRevenue": 41938,
+     "futureProjectCosts": 643485,
+     "futureProjectRevenue": 629046,
+     "endingBalance": 14439,
+     "surplus": 0,
+     "worksheetIncrement": 35469,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 7158
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 14021
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 13151
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1139
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 14439,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 2260,
+     "totalExpenditures": 38592,
+     "taxIncrement": 38684,
+     "debtProceeds": 0,
+     "totalRevenue": 53619,
+     "futureProjectCosts": 559396,
+     "futureProjectRevenue": 733408,
+     "endingBalance": 29466,
+     "surplus": 203478,
+     "worksheetIncrement": 38684,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 6493
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 16853
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 14135
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1203
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-013",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2016-01-05",
+   "terminationDate": "2044-01-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 16246600,
+     "baseValue": 4650700,
+     "increment": 11595900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 19233800,
+     "baseValue": 4650700,
+     "increment": 14583100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 20984000,
+     "baseValue": 4650700,
+     "increment": 16333300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 23729900,
+     "baseValue": 4650700,
+     "increment": 19079200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 26564600,
+     "baseValue": 3849200,
+     "increment": 22715400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 10124600,
+     "baseValue": 3849200,
+     "increment": 6275400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 20150200,
+     "baseValue": 3849200,
+     "increment": 16301000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2901,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55662,
+     "taxIncrement": 58876,
+     "debtProceeds": 0,
+     "totalRevenue": 59155,
+     "futureProjectCosts": 1104410,
+     "futureProjectRevenue": 1122632,
+     "endingBalance": 592,
+     "surplus": 18814,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 592,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 144489,
+     "taxIncrement": 161210,
+     "debtProceeds": 0,
+     "totalRevenue": 162544,
+     "futureProjectCosts": 959921,
+     "futureProjectRevenue": 997268,
+     "endingBalance": 18647,
+     "surplus": 55994,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 18648,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 223786,
+     "taxIncrement": 248484,
+     "debtProceeds": 0,
+     "totalRevenue": 249881,
+     "futureProjectCosts": 679003,
+     "futureProjectRevenue": 774483,
+     "endingBalance": 44743,
+     "surplus": 140223,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 44743,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 234095,
+     "taxIncrement": 258161,
+     "debtProceeds": 0,
+     "totalRevenue": 258443,
+     "futureProjectCosts": 439559,
+     "futureProjectRevenue": 631878,
+     "endingBalance": 69091,
+     "surplus": 261410,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 69091,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 286095,
+     "taxIncrement": 315939,
+     "debtProceeds": 0,
+     "totalRevenue": 317414,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 2221898,
+     "endingBalance": 100410,
+     "surplus": 322308,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 100410,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 171770,
+     "taxIncrement": 324674,
+     "debtProceeds": 0,
+     "totalRevenue": 334868,
+     "futureProjectCosts": 2310800,
+     "futureProjectRevenue": 2141442,
+     "endingBalance": 263508,
+     "surplus": 94150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 263659,
+     "capitalExpenditures": 7841,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 37935,
+     "taxIncrement": 356804,
+     "debtProceeds": 0,
+     "totalRevenue": 370521,
+     "futureProjectCosts": 1804950,
+     "futureProjectRevenue": 1234356,
+     "endingBalance": 596245,
+     "surplus": 25651,
+     "worksheetIncrement": 356803,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 72013
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 141042
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 132290
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 11459
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 596245,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 268635,
+     "taxIncrement": 411349,
+     "debtProceeds": 0,
+     "totalRevenue": 504605,
+     "futureProjectCosts": 1003300,
+     "futureProjectRevenue": 360480,
+     "endingBalance": 832215,
+     "surplus": 189395,
+     "worksheetIncrement": 411349,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 69050
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 179205
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 150303
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 12791
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-014",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2022-03-01",
+   "terminationDate": "2043-03-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 5115000,
+     "baseValue": 4466800,
+     "increment": 648200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 15088200,
+     "baseValue": 4380900,
+     "increment": 10707300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 12414000,
+     "baseValue": 4380900,
+     "increment": 8033100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 15064800,
+     "baseValue": 4380900,
+     "increment": 10683900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -2896,
+     "capitalExpenditures": 252151,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 252451,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1517510,
+     "futureProjectRevenue": 2262122,
+     "endingBalance": -255347,
+     "surplus": 489265,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -255196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 12122,
+     "debtProceeds": 0,
+     "totalRevenue": 12122,
+     "futureProjectCosts": 1312352,
+     "futureProjectRevenue": 1567488,
+     "endingBalance": -244724,
+     "surplus": 10412,
+     "worksheetIncrement": 12122,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 2447
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 4792
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 4494
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 389
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -244724,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 350,
+     "taxIncrement": 193897,
+     "debtProceeds": 0,
+     "totalRevenue": 195936,
+     "futureProjectCosts": 1349624,
+     "futureProjectRevenue": 1423760,
+     "endingBalance": -49138,
+     "surplus": 24998,
+     "worksheetIncrement": 193897,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 32548
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 84472
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 70848
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 6029
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-015",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-03-07",
+   "terminationDate": "2044-03-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 507400,
+     "baseValue": 3051800,
+     "increment": -2544400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 1091400,
+     "baseValue": 36500,
+     "increment": 1054900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 1293000,
+     "baseValue": 36500,
+     "increment": 1256500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -20073,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1800,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 5825265,
+     "futureProjectRevenue": 5923654,
+     "endingBalance": -21873,
+     "surplus": 76516,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -21873,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8769,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 5825265,
+     "futureProjectRevenue": 5923654,
+     "endingBalance": -30642,
+     "surplus": 67747,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-016",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-05-02",
+   "terminationDate": "2044-05-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 548100,
+     "baseValue": 222200,
+     "increment": 325900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 7363500,
+     "baseValue": 222200,
+     "increment": 7141300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 14770000,
+     "baseValue": 222200,
+     "increment": 14547800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -11415,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3764,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 12842409,
+     "futureProjectRevenue": 13169204,
+     "endingBalance": -15179,
+     "surplus": 311616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -11765,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 5902,
+     "debtProceeds": 0,
+     "totalRevenue": 267431,
+     "futureProjectCosts": 7345994,
+     "futureProjectRevenue": 7462549,
+     "endingBalance": 255666,
+     "surplus": 372221,
+     "worksheetIncrement": 5902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 991
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 2571
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 2157
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 183
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-017",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-06-06",
+   "terminationDate": "2043-06-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 14106600,
+     "baseValue": 10902500,
+     "increment": 3204100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 10902500,
+     "baseValue": 10902500,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 10902500,
+     "baseValue": 10902500,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -4855,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14213,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10605,
+     "futureProjectCosts": 8339874,
+     "futureProjectRevenue": 8376622,
+     "endingBalance": -8463,
+     "surplus": 28285,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -8463,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7798,
+     "taxIncrement": 58022,
+     "debtProceeds": 0,
+     "totalRevenue": 58857,
+     "futureProjectCosts": 12171942,
+     "futureProjectRevenue": 12151991,
+     "endingBalance": 42596,
+     "surplus": 22645,
+     "worksheetIncrement": 58022,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 9740
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 25277
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 21201
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1804
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-018",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-07-11",
+   "terminationDate": "2043-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 5868100,
+     "baseValue": 4498300,
+     "increment": 1369800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 4498300,
+     "baseValue": 4498300,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 18097700,
+     "baseValue": 4498300,
+     "increment": 13599400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -13475,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9138,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 7880,
+     "futureProjectCosts": 2793750,
+     "futureProjectRevenue": 3200366,
+     "endingBalance": -14733,
+     "surplus": 391883,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -14733,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 24805,
+     "debtProceeds": 0,
+     "totalRevenue": 36750,
+     "futureProjectCosts": 2548500,
+     "futureProjectRevenue": 2818182,
+     "endingBalance": 22017,
+     "surplus": 291699,
+     "worksheetIncrement": 24805,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 4164
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 10806
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 9064
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 771
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38251-019",
+   "coMuniCode": "38251",
+   "municipality": "MARINETTE",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-07-11",
+   "terminationDate": "2043-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 1150000,
+     "baseValue": 1147800,
+     "increment": 2200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 1337800,
+     "baseValue": 1147800,
+     "increment": 190000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 1361300,
+     "baseValue": 1147800,
+     "increment": 213500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -11791,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12494,
+     "futureProjectCosts": 2353760,
+     "futureProjectRevenue": 2544391,
+     "endingBalance": 553,
+     "surplus": 191184,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 553,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2298,
+     "taxIncrement": 40,
+     "debtProceeds": 0,
+     "totalRevenue": 349,
+     "futureProjectCosts": 3173760,
+     "futureProjectRevenue": 3220244,
+     "endingBalance": -1396,
+     "surplus": 45088,
+     "worksheetIncrement": 40,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 7
+      },
+      {
+       "kind": "municipal",
+       "name": "MARINETTE",
+       "amount": 17
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARINETTE",
+       "amount": 15
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38261-001",
+   "coMuniCode": "38261",
+   "municipality": "NIAGARA",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "1995-05-17",
+   "terminationDate": "2031-03-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 790200,
+     "baseValue": 0,
+     "increment": 790200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 676600,
+     "baseValue": 0,
+     "increment": 676600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 903000,
+     "baseValue": 0,
+     "increment": 903000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 1009200,
+     "baseValue": 0,
+     "increment": 1009200
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 1147200,
+     "baseValue": 0,
+     "increment": 1147200
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 1226500,
+     "baseValue": 0,
+     "increment": 1226500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 1288000,
+     "baseValue": 0,
+     "increment": 1288000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21023,
+     "taxIncrement": 21023,
+     "debtProceeds": 0,
+     "totalRevenue": 21023,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21318,
+     "taxIncrement": 21318,
+     "debtProceeds": 0,
+     "totalRevenue": 21318,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19672,
+     "taxIncrement": 19228,
+     "debtProceeds": 0,
+     "totalRevenue": 19672,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22361,
+     "taxIncrement": 21839,
+     "debtProceeds": 0,
+     "totalRevenue": 22361,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 17705,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18149,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 19906,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20350,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 20875,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21319,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 20783,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21227,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38261-002",
+   "coMuniCode": "38261",
+   "municipality": "NIAGARA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "1998-03-05",
+   "terminationDate": "2031-03-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 1009300,
+     "baseValue": 28500,
+     "increment": 980800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 999700,
+     "baseValue": 28500,
+     "increment": 971200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 1238100,
+     "baseValue": 28500,
+     "increment": 1209600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 5513000,
+     "baseValue": 28500,
+     "increment": 5484500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1998,
+     "currentValue": 8257800,
+     "baseValue": 28500,
+     "increment": 8229300
+    },
+    {
+     "year": 2025,
+     "baseYear": 1998,
+     "currentValue": 8808600,
+     "baseValue": 28500,
+     "increment": 8780100
+    },
+    {
+     "year": 2026,
+     "baseYear": 1998,
+     "currentValue": 9250900,
+     "baseValue": 28500,
+     "increment": 9222400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 78400,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 58275,
+     "debtInterest": 10767,
+     "totalExpenditures": 69342,
+     "taxIncrement": 31885,
+     "debtProceeds": 0,
+     "totalRevenue": 52908,
+     "futureProjectCosts": 472000,
+     "futureProjectRevenue": 410034,
+     "endingBalance": 61966,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 61966,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 72150,
+     "debtInterest": 9463,
+     "totalExpenditures": 81913,
+     "taxIncrement": 47445,
+     "debtProceeds": 0,
+     "totalRevenue": 69685,
+     "futureProjectCosts": 390500,
+     "futureProjectRevenue": 262000,
+     "endingBalance": 49738,
+     "surplus": -78762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 49738,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 124875,
+     "debtInterest": 7493,
+     "totalExpenditures": 132668,
+     "taxIncrement": 5896,
+     "debtProceeds": 0,
+     "totalRevenue": 27410,
+     "futureProjectCosts": 258118,
+     "futureProjectRevenue": 313638,
+     "endingBalance": -55520,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -55520,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 124875,
+     "debtInterest": 4995,
+     "totalExpenditures": 134926,
+     "taxIncrement": 27107,
+     "debtProceeds": 0,
+     "totalRevenue": 52596,
+     "futureProjectCosts": 127948,
+     "futureProjectRevenue": 265798,
+     "endingBalance": -137850,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -137850,
+     "capitalExpenditures": 0,
+     "adminCosts": 301,
+     "debtPrincipal": 124875,
+     "debtInterest": 1873,
+     "totalExpenditures": 152049,
+     "taxIncrement": 25414,
+     "debtProceeds": 0,
+     "totalRevenue": 45405,
+     "futureProjectCosts": 201200,
+     "futureProjectRevenue": 445694,
+     "endingBalance": -244494,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -244494,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 70900,
+     "taxIncrement": 26664,
+     "debtProceeds": 0,
+     "totalRevenue": 93466,
+     "futureProjectCosts": 201200,
+     "futureProjectRevenue": 423128,
+     "endingBalance": -221928,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -221928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 102801,
+     "taxIncrement": 113444,
+     "debtProceeds": 0,
+     "totalRevenue": 189107,
+     "futureProjectCosts": 351200,
+     "futureProjectRevenue": 486822,
+     "endingBalance": -135622,
+     "surplus": 0,
+     "worksheetIncrement": 113444,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 20701
+      },
+      {
+       "kind": "municipal",
+       "name": "NIAGARA",
+       "amount": 41720
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NIAGARA",
+       "amount": 47729
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3294
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -135622,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 102859,
+     "taxIncrement": 149085,
+     "debtProceeds": 0,
+     "totalRevenue": 274720,
+     "futureProjectCosts": 401500,
+     "futureProjectRevenue": 365261,
+     "endingBalance": 36239,
+     "surplus": 0,
+     "worksheetIncrement": 149085,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 25015
+      },
+      {
+       "kind": "municipal",
+       "name": "NIAGARA",
+       "amount": 54465
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NIAGARA",
+       "amount": 64971
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4634
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38271-002",
+   "coMuniCode": "38271",
+   "municipality": "PESHTIGO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2023-09-29",
+   "terminationDate": "2043-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 15167900,
+     "baseValue": 14035300,
+     "increment": 1132600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 16430000,
+     "baseValue": 14035300,
+     "increment": 2394700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 17667900,
+     "baseValue": 14035300,
+     "increment": 3632600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17650,
+     "taxIncrement": 16019,
+     "debtProceeds": 0,
+     "totalRevenue": 16019,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1631,
+     "surplus": -1631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -17650,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16019,
+     "debtProceeds": 0,
+     "totalRevenue": 16019,
+     "futureProjectCosts": 4605122,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1781,
+     "surplus": -4606903,
+     "worksheetIncrement": 16019,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 3443
+      },
+      {
+       "kind": "municipal",
+       "name": "PESHTIGO",
+       "amount": 3781
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PESHTIGO",
+       "amount": 8157
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 638
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38171-001",
+   "coMuniCode": "38171",
+   "municipality": "POUND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2014-11-12",
+   "terminationDate": "2034-11-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 564500,
+     "baseValue": 4100,
+     "increment": 560400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 571300,
+     "baseValue": 4100,
+     "increment": 567200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 560600,
+     "baseValue": 4100,
+     "increment": 556500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 612900,
+     "baseValue": 4100,
+     "increment": 608800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 565100,
+     "baseValue": 4100,
+     "increment": 561000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 599000,
+     "baseValue": 4100,
+     "increment": 594900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 716200,
+     "baseValue": 4100,
+     "increment": 712100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -656918,
+     "capitalExpenditures": 8195,
+     "adminCosts": 95,
+     "debtPrincipal": 186463,
+     "debtInterest": 8750,
+     "totalExpenditures": 243653,
+     "taxIncrement": 11992,
+     "debtProceeds": 0,
+     "totalRevenue": 11992,
+     "futureProjectCosts": 71496,
+     "futureProjectRevenue": 71496,
+     "endingBalance": -888579,
+     "surplus": -888579,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -151353,
+     "capitalExpenditures": 240,
+     "adminCosts": 0,
+     "debtPrincipal": 55540,
+     "debtInterest": 5482,
+     "totalExpenditures": 61412,
+     "taxIncrement": 12045,
+     "debtProceeds": 0,
+     "totalRevenue": 61067,
+     "futureProjectCosts": 71570,
+     "futureProjectRevenue": 20007,
+     "endingBalance": -151698,
+     "surplus": -203261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -151698,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 62667,
+     "debtInterest": 3903,
+     "totalExpenditures": 66720,
+     "taxIncrement": 12373,
+     "debtProceeds": 0,
+     "totalRevenue": 68972,
+     "futureProjectCosts": 63795,
+     "futureProjectRevenue": 19358,
+     "endingBalance": -149446,
+     "surplus": -193883,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -149446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 63800,
+     "debtInterest": 1088,
+     "totalExpenditures": 65038,
+     "taxIncrement": 13879,
+     "debtProceeds": 0,
+     "totalRevenue": 65466,
+     "futureProjectCosts": 22500,
+     "futureProjectRevenue": 22500,
+     "endingBalance": -149018,
+     "surplus": -149018,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -149018,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11429,
+     "debtProceeds": 0,
+     "totalRevenue": 23173,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 125995,
+     "endingBalance": -125995,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -125995,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11332,
+     "debtProceeds": 0,
+     "totalRevenue": 24385,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 101760,
+     "endingBalance": -101760,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -101760,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 8863,
+     "debtProceeds": 0,
+     "totalRevenue": 23574,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 78336,
+     "endingBalance": -78336,
+     "surplus": 0,
+     "worksheetIncrement": 11332,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 1797
+      },
+      {
+       "kind": "municipal",
+       "name": "POUND",
+       "amount": 3424
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 3356
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 286
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -78336,
+     "capitalExpenditures": 900,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 8671,
+     "debtProceeds": 0,
+     "totalRevenue": 17810,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 61576,
+     "endingBalance": -61576,
+     "surplus": 0,
+     "worksheetIncrement": 8863,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 1669
+      },
+      {
+       "kind": "municipal",
+       "name": "POUND",
+       "amount": 3228
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLEMAN",
+       "amount": 3465
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 309
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "38191-001",
+   "coMuniCode": "38191",
+   "municipality": "WAUSAUKEE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MARINETTE",
+   "createdDate": "2020-09-21",
+   "terminationDate": "2040-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 3267800,
+     "baseValue": 3095800,
+     "increment": 172000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 4537800,
+     "baseValue": 3095800,
+     "increment": 1442000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 5094600,
+     "baseValue": 3095800,
+     "increment": 1998800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 6166500,
+     "baseValue": 3007000,
+     "increment": 3159500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 6901300,
+     "baseValue": 3007000,
+     "increment": 3894300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 7186700,
+     "baseValue": 3007000,
+     "increment": 4179700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1470000,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -12650,
+     "surplus": -1282650,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 3068,
+     "adminCosts": 263,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3481,
+     "taxIncrement": 3481,
+     "debtProceeds": 0,
+     "totalRevenue": 3481,
+     "futureProjectCosts": 1470000,
+     "futureProjectRevenue": 352127,
+     "endingBalance": 0,
+     "surplus": -1117873,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 18938,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22937,
+     "taxIncrement": 25422,
+     "debtProceeds": 0,
+     "totalRevenue": 25422,
+     "futureProjectCosts": 1470000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 2485,
+     "surplus": 432485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2817,
+     "capitalExpenditures": 29931,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31175,
+     "taxIncrement": 33992,
+     "debtProceeds": 0,
+     "totalRevenue": 33992,
+     "futureProjectCosts": 1470000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 5634,
+     "surplus": 435634,
+     "worksheetIncrement": 33992,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 7544
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAUKEE",
+       "amount": 16426
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAUKEE",
+       "amount": 8821
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1201
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 5634,
+     "capitalExpenditures": 26304,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 52228,
+     "taxIncrement": 46594,
+     "debtProceeds": 0,
+     "totalRevenue": 46594,
+     "futureProjectCosts": 1470000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 0,
+     "surplus": 430000,
+     "worksheetIncrement": 46594,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARINETTE",
+       "amount": 9604
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAUKEE",
+       "amount": 22142
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAUKEE",
+       "amount": 13069
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1779
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

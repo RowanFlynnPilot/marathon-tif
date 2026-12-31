@@ -1,0 +1,3652 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "DUNN",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "17106-002",
+   "coMuniCode": "17106",
+   "municipality": "BOYCEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "1996-02-12",
+   "terminationDate": "2023-01-31",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 7545500,
+     "baseValue": 334900,
+     "increment": 7210600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 6761500,
+     "baseValue": 334900,
+     "increment": 6426600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 10918700,
+     "baseValue": 334900,
+     "increment": 10583800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2799839,
+     "capitalExpenditures": 0,
+     "adminCosts": 1250,
+     "debtPrincipal": 31068,
+     "debtInterest": 222242,
+     "totalExpenditures": 254560,
+     "taxIncrement": 130352,
+     "debtProceeds": 0,
+     "totalRevenue": 130357,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2924042,
+     "surplus": -2924042,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2924042,
+     "capitalExpenditures": 1100,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 234288,
+     "totalExpenditures": 260388,
+     "taxIncrement": 41697,
+     "debtProceeds": 0,
+     "totalRevenue": 41702,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3142728,
+     "surplus": -3142728,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3142728,
+     "capitalExpenditures": 900,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 243458,
+     "totalExpenditures": 244358,
+     "taxIncrement": 199925,
+     "debtProceeds": 0,
+     "totalRevenue": 199930,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3187156,
+     "surplus": -3187156,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3187156,
+     "capitalExpenditures": 900,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 249007,
+     "totalExpenditures": 249907,
+     "taxIncrement": 150020,
+     "debtProceeds": 0,
+     "totalRevenue": 150025,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3287038,
+     "surplus": -3287038,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -3187156,
+     "capitalExpenditures": 0,
+     "adminCosts": 1200,
+     "debtPrincipal": 0,
+     "debtInterest": 258165,
+     "totalExpenditures": 259365,
+     "taxIncrement": 121116,
+     "debtProceeds": 0,
+     "totalRevenue": 121121,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3325400,
+     "surplus": -3325400,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17106-003",
+   "coMuniCode": "17106",
+   "municipality": "BOYCEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2007-09-19",
+   "terminationDate": "2040-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 1628500,
+     "baseValue": 1520500,
+     "increment": 108000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 1634100,
+     "baseValue": 1520500,
+     "increment": 113600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 1247100,
+     "baseValue": 1520500,
+     "increment": -273400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 2012700,
+     "baseValue": 1520500,
+     "increment": 492200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 2089800,
+     "baseValue": 1520500,
+     "increment": 569300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 2270400,
+     "baseValue": 1520500,
+     "increment": 749900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 2160500,
+     "baseValue": 1520500,
+     "increment": 640000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -52267,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 4217,
+     "totalExpenditures": 5117,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -57372,
+     "surplus": -57372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -57372,
+     "capitalExpenditures": 8372,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4923,
+     "totalExpenditures": 13295,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -70655,
+     "surplus": -70655,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -70655,
+     "capitalExpenditures": 2836,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5766,
+     "totalExpenditures": 8602,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -79245,
+     "surplus": -79245,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -79244,
+     "capitalExpenditures": 901,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6285,
+     "totalExpenditures": 7186,
+     "taxIncrement": 2254,
+     "debtProceeds": 0,
+     "totalRevenue": 2266,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -84164,
+     "surplus": -84164,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -79244,
+     "capitalExpenditures": 0,
+     "adminCosts": 1200,
+     "debtPrincipal": 0,
+     "debtInterest": 6781,
+     "totalExpenditures": 7981,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -87213,
+     "surplus": -87213,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -87213,
+     "capitalExpenditures": 0,
+     "adminCosts": 2689,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3889,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 91090,
+     "endingBalance": -91090,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -91090,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 7269,
+     "debtProceeds": 0,
+     "totalRevenue": 7269,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 83971,
+     "endingBalance": -83971,
+     "surplus": 0,
+     "worksheetIncrement": 7268,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 2368
+      },
+      {
+       "kind": "municipal",
+       "name": "BOYCEVILLE",
+       "amount": 1395
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BOYCEVILLE COMMUNITY",
+       "amount": 3180
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 326
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -83971,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1145,
+     "taxIncrement": 8349,
+     "debtProceeds": 0,
+     "totalRevenue": 8349,
+     "futureProjectCosts": 20296,
+     "futureProjectRevenue": 97063,
+     "endingBalance": -76767,
+     "surplus": 0,
+     "worksheetIncrement": 8351,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 2567
+      },
+      {
+       "kind": "municipal",
+       "name": "BOYCEVILLE",
+       "amount": 1575
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BOYCEVILLE COMMUNITY",
+       "amount": 3830
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 377
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17106-004",
+   "coMuniCode": "17106",
+   "municipality": "BOYCEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2022-09-12",
+   "terminationDate": "2042-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 8723300,
+     "baseValue": 6886800,
+     "increment": 1836500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 9001100,
+     "baseValue": 6886800,
+     "increment": 2114300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 9882000,
+     "baseValue": 6886800,
+     "increment": 2995200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 9948600,
+     "baseValue": 6886800,
+     "increment": 3061800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 16200,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1084639,
+     "futureProjectRevenue": 1100839,
+     "endingBalance": -16200,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -16200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 70950,
+     "taxIncrement": 27115,
+     "debtProceeds": 0,
+     "totalRevenue": 27115,
+     "futureProjectCosts": 1013689,
+     "futureProjectRevenue": 1073724,
+     "endingBalance": -60035,
+     "surplus": 0,
+     "worksheetIncrement": 27117,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 8832
+      },
+      {
+       "kind": "municipal",
+       "name": "BOYCEVILLE",
+       "amount": 5203
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BOYCEVILLE COMMUNITY",
+       "amount": 11863
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1217
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -60035,
+     "capitalExpenditures": 300962,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 302550,
+     "taxIncrement": 31015,
+     "debtProceeds": 403000,
+     "totalRevenue": 434015,
+     "futureProjectCosts": 711139,
+     "futureProjectRevenue": 639709,
+     "endingBalance": 71430,
+     "surplus": 0,
+     "worksheetIncrement": 31014,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 9538
+      },
+      {
+       "kind": "municipal",
+       "name": "BOYCEVILLE",
+       "amount": 5850
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BOYCEVILLE COMMUNITY",
+       "amount": 14226
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1401
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17111-003",
+   "coMuniCode": "17111",
+   "municipality": "COLFAX",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2002-09-10",
+   "terminationDate": "2029-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 7948700,
+     "baseValue": 4436900,
+     "increment": 3511800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 8648700,
+     "baseValue": 4436900,
+     "increment": 4211800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 7860200,
+     "baseValue": 4436900,
+     "increment": 3423300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 10300200,
+     "baseValue": 4436900,
+     "increment": 5863300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 10673600,
+     "baseValue": 3964200,
+     "increment": 6709400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 11494000,
+     "baseValue": 3964200,
+     "increment": 7529800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 13602800,
+     "baseValue": 3964200,
+     "increment": 9638600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 175877,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 96164,
+     "debtInterest": 17239,
+     "totalExpenditures": 114803,
+     "taxIncrement": 84144,
+     "debtProceeds": 0,
+     "totalRevenue": 110958,
+     "futureProjectCosts": 483859,
+     "futureProjectRevenue": 311827,
+     "endingBalance": 172032,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 172032,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 97892,
+     "debtInterest": 15190,
+     "totalExpenditures": 115032,
+     "taxIncrement": 76690,
+     "debtProceeds": 0,
+     "totalRevenue": 106408,
+     "futureProjectCosts": 366456,
+     "futureProjectRevenue": 956508,
+     "endingBalance": 163408,
+     "surplus": 753460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 163408,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 99762,
+     "debtInterest": 11445,
+     "totalExpenditures": 113057,
+     "taxIncrement": 80790,
+     "debtProceeds": 0,
+     "totalRevenue": 127822,
+     "futureProjectCosts": 249553,
+     "futureProjectRevenue": 835428,
+     "endingBalance": 178173,
+     "surplus": 764048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 178173,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 106679,
+     "debtInterest": 9349,
+     "totalExpenditures": 117614,
+     "taxIncrement": 85409,
+     "debtProceeds": 0,
+     "totalRevenue": 146495,
+     "futureProjectCosts": 154150,
+     "futureProjectRevenue": 774670,
+     "endingBalance": 207054,
+     "surplus": 827574,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 207054,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 108603,
+     "debtInterest": 8299,
+     "totalExpenditures": 118827,
+     "taxIncrement": 97963,
+     "debtProceeds": 0,
+     "totalRevenue": 149690,
+     "futureProjectCosts": 641655,
+     "futureProjectRevenue": 403738,
+     "endingBalance": 237917,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 237917,
+     "capitalExpenditures": 389964,
+     "adminCosts": 0,
+     "debtPrincipal": 110709,
+     "debtInterest": 6087,
+     "totalExpenditures": 509143,
+     "taxIncrement": 69445,
+     "debtProceeds": 0,
+     "totalRevenue": 104638,
+     "futureProjectCosts": 128991,
+     "futureProjectRevenue": 295579,
+     "endingBalance": -166588,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -166588,
+     "capitalExpenditures": 255000,
+     "adminCosts": 0,
+     "debtPrincipal": 63248,
+     "debtInterest": 3336,
+     "totalExpenditures": 323726,
+     "taxIncrement": 102259,
+     "debtProceeds": 0,
+     "totalRevenue": 118964,
+     "futureProjectCosts": 65744,
+     "futureProjectRevenue": 437094,
+     "endingBalance": -371350,
+     "surplus": 0,
+     "worksheetIncrement": 102253,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 28199
+      },
+      {
+       "kind": "municipal",
+       "name": "COLFAX",
+       "amount": 38136
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLFAX",
+       "amount": 32037
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3887
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -371350,
+     "capitalExpenditures": 0,
+     "adminCosts": 8405,
+     "debtPrincipal": 65744,
+     "debtInterest": 1678,
+     "totalExpenditures": 75977,
+     "taxIncrement": 116820,
+     "debtProceeds": 255000,
+     "totalRevenue": 394706,
+     "futureProjectCosts": 313976,
+     "futureProjectRevenue": 366597,
+     "endingBalance": -52621,
+     "surplus": 0,
+     "worksheetIncrement": 116813,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 30266
+      },
+      {
+       "kind": "municipal",
+       "name": "COLFAX",
+       "amount": 43160
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLFAX",
+       "amount": 38947
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4447
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17111-004",
+   "coMuniCode": "17111",
+   "municipality": "COLFAX",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2006-02-22",
+   "terminationDate": "2026-02-22",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3814400,
+     "baseValue": 1876600,
+     "increment": 1937800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 4161500,
+     "baseValue": 1876600,
+     "increment": 2284900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 6300900,
+     "baseValue": 1876600,
+     "increment": 4424300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 1876600,
+     "baseValue": 1876600,
+     "increment": 0
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 3444400,
+     "baseValue": 1876600,
+     "increment": 1567800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 3893700,
+     "baseValue": 1876600,
+     "increment": 2017100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 10213,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27369,
+     "taxIncrement": 25969,
+     "debtProceeds": 0,
+     "totalRevenue": 26670,
+     "futureProjectCosts": 159660,
+     "futureProjectRevenue": 159660,
+     "endingBalance": 9514,
+     "surplus": 9514,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 9514,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30107,
+     "taxIncrement": 28157,
+     "debtProceeds": 0,
+     "totalRevenue": 35839,
+     "futureProjectCosts": 281515,
+     "futureProjectRevenue": 281515,
+     "endingBalance": 15246,
+     "surplus": 15246,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 15246,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 33087,
+     "taxIncrement": 30653,
+     "debtProceeds": 0,
+     "totalRevenue": 32055,
+     "futureProjectCosts": 299819,
+     "futureProjectRevenue": 299819,
+     "endingBalance": 14214,
+     "surplus": 14214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 14214,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55425,
+     "taxIncrement": 47128,
+     "debtProceeds": 120000,
+     "totalRevenue": 168296,
+     "futureProjectCosts": 166710,
+     "futureProjectRevenue": 166710,
+     "endingBalance": 127085,
+     "surplus": 127085,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 127085,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 120000,
+     "debtInterest": 2608,
+     "totalExpenditures": 177103,
+     "taxIncrement": 53145,
+     "debtProceeds": 0,
+     "totalRevenue": 54269,
+     "futureProjectCosts": 109607,
+     "futureProjectRevenue": 105356,
+     "endingBalance": 4251,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4251,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 37193,
+     "taxIncrement": 89746,
+     "debtProceeds": 0,
+     "totalRevenue": 90870,
+     "futureProjectCosts": 72414,
+     "futureProjectRevenue": 14486,
+     "endingBalance": 57928,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 57928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19359,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1124,
+     "futureProjectCosts": 53055,
+     "futureProjectRevenue": 13362,
+     "endingBalance": 39693,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 39693,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20772,
+     "taxIncrement": 27308,
+     "debtProceeds": 0,
+     "totalRevenue": 28432,
+     "futureProjectCosts": 83256,
+     "futureProjectRevenue": 35903,
+     "endingBalance": 47353,
+     "surplus": 0,
+     "worksheetIncrement": 27296,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 7075
+      },
+      {
+       "kind": "municipal",
+       "name": "COLFAX",
+       "amount": 10089
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLFAX",
+       "amount": 9104
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1040
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17111-005",
+   "coMuniCode": "17111",
+   "municipality": "COLFAX",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2021-09-13",
+   "terminationDate": "2041-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 5319900,
+     "baseValue": 4862100,
+     "increment": 457800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 6855800,
+     "baseValue": 4862100,
+     "increment": 1993700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 11446300,
+     "baseValue": 4539600,
+     "increment": 6906700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 15843300,
+     "baseValue": 4539600,
+     "increment": 11303700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 13567100,
+     "baseValue": 4539600,
+     "increment": 9027500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 308781,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 335305,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4310524,
+     "futureProjectRevenue": 4313249,
+     "endingBalance": -335305,
+     "surplus": -332580,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -335305,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8400,
+     "taxIncrement": 9283,
+     "debtProceeds": 0,
+     "totalRevenue": 9283,
+     "futureProjectCosts": 4302124,
+     "futureProjectRevenue": 4636546,
+     "endingBalance": -334422,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -334422,
+     "capitalExpenditures": 614326,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4115,
+     "totalExpenditures": 618591,
+     "taxIncrement": 34762,
+     "debtProceeds": 0,
+     "totalRevenue": 54762,
+     "futureProjectCosts": 4297859,
+     "futureProjectRevenue": 5196110,
+     "endingBalance": -898251,
+     "surplus": 0,
+     "worksheetIncrement": 34769,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 9586
+      },
+      {
+       "kind": "municipal",
+       "name": "COLFAX",
+       "amount": 12964
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLFAX",
+       "amount": 10891
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1321
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -898251,
+     "capitalExpenditures": 40418,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55054,
+     "taxIncrement": 120230,
+     "debtProceeds": 500648,
+     "totalRevenue": 657170,
+     "futureProjectCosts": 3628479,
+     "futureProjectRevenue": 3924614,
+     "endingBalance": -296135,
+     "surplus": 0,
+     "worksheetIncrement": 120248,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 31150
+      },
+      {
+       "kind": "municipal",
+       "name": "COLFAX",
+       "amount": 44420
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLFAX",
+       "amount": 40083
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4577
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17121-001",
+   "coMuniCode": "17121",
+   "municipality": "ELK MOUND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2007-08-21",
+   "terminationDate": "2027-08-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 4523000,
+     "baseValue": 2499700,
+     "increment": 2023300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 4504700,
+     "baseValue": 2499700,
+     "increment": 2005000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 4470400,
+     "baseValue": 2499700,
+     "increment": 1970700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 4471700,
+     "baseValue": 2499700,
+     "increment": 1972000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 4471800,
+     "baseValue": 2499700,
+     "increment": 1972100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 4471900,
+     "baseValue": 2499700,
+     "increment": 1972200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 4472000,
+     "baseValue": 2499700,
+     "increment": 1972300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -36756,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 9523,
+     "totalExpenditures": 25320,
+     "taxIncrement": 18207,
+     "debtProceeds": 0,
+     "totalRevenue": 18246,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -43830,
+     "surplus": -43830,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -43830,
+     "capitalExpenditures": 0,
+     "adminCosts": 873,
+     "debtPrincipal": 205000,
+     "debtInterest": 8923,
+     "totalExpenditures": 214796,
+     "taxIncrement": 33870,
+     "debtProceeds": 186000,
+     "totalRevenue": 220435,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -38191,
+     "surplus": -38191,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -38191,
+     "capitalExpenditures": 0,
+     "adminCosts": 974,
+     "debtPrincipal": 21000,
+     "debtInterest": 5117,
+     "totalExpenditures": 27091,
+     "taxIncrement": 38457,
+     "debtProceeds": 0,
+     "totalRevenue": 39021,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -26261,
+     "surplus": -26261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -26261,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 21000,
+     "debtInterest": 4193,
+     "totalExpenditures": 26093,
+     "taxIncrement": 47022,
+     "debtProceeds": 0,
+     "totalRevenue": 47586,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4768,
+     "surplus": -4768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -4768,
+     "capitalExpenditures": 0,
+     "adminCosts": 1896,
+     "debtPrincipal": 21000,
+     "debtInterest": 3658,
+     "totalExpenditures": 26554,
+     "taxIncrement": 45326,
+     "debtProceeds": 0,
+     "totalRevenue": 45891,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14569,
+     "surplus": 14569,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 14569,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 21000,
+     "debtInterest": 3127,
+     "totalExpenditures": 33377,
+     "taxIncrement": 39038,
+     "debtProceeds": 0,
+     "totalRevenue": 39604,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 20796,
+     "surplus": 20796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 20796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 2591,
+     "totalExpenditures": 29669,
+     "taxIncrement": 35259,
+     "debtProceeds": 0,
+     "totalRevenue": 35825,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 26952,
+     "surplus": 26952,
+     "worksheetIncrement": 35259,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 9980
+      },
+      {
+       "kind": "municipal",
+       "name": "ELK MOUND",
+       "amount": 13491
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELK MOUND AREA",
+       "amount": 10481
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1307
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 26952,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 1951,
+     "totalExpenditures": 28213,
+     "taxIncrement": 33758,
+     "debtProceeds": 0,
+     "totalRevenue": 34323,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 33062,
+     "surplus": 33062,
+     "worksheetIncrement": 33758,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 9359
+      },
+      {
+       "kind": "municipal",
+       "name": "ELK MOUND",
+       "amount": 12575
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELK MOUND AREA",
+       "amount": 10517
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1307
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17121-002",
+   "coMuniCode": "17121",
+   "municipality": "ELK MOUND",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2021-05-03",
+   "terminationDate": "2042-05-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 6894600,
+     "baseValue": 4512200,
+     "increment": 2382400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 15343600,
+     "baseValue": 4512200,
+     "increment": 10831400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 15381600,
+     "baseValue": 4512200,
+     "increment": 10869400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 18854900,
+     "baseValue": 4512200,
+     "increment": 14342700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 19027200,
+     "baseValue": 4512200,
+     "increment": 14515000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 4329,
+     "debtPrincipal": 400000,
+     "debtInterest": 17672,
+     "totalExpenditures": 651901,
+     "taxIncrement": 0,
+     "debtProceeds": 631408,
+     "totalRevenue": 635737,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16164,
+     "surplus": -16164,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -16164,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 28899,
+     "totalExpenditures": 234508,
+     "taxIncrement": 47193,
+     "debtProceeds": 200000,
+     "totalRevenue": 251354,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 682,
+     "surplus": 682,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 682,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 31444,
+     "totalExpenditures": 32634,
+     "taxIncrement": 193663,
+     "debtProceeds": 0,
+     "totalRevenue": 193663,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 161711,
+     "surplus": 161711,
+     "worksheetIncrement": 193663,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 54816
+      },
+      {
+       "kind": "municipal",
+       "name": "ELK MOUND",
+       "amount": 74098
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELK MOUND AREA",
+       "amount": 57569
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7180
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 161711,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 172,
+     "debtInterest": 31351,
+     "totalExpenditures": 166954,
+     "taxIncrement": 186061,
+     "debtProceeds": 0,
+     "totalRevenue": 187463,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 182220,
+     "surplus": 182220,
+     "worksheetIncrement": 186061,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 51581
+      },
+      {
+       "kind": "municipal",
+       "name": "ELK MOUND",
+       "amount": 69311
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELK MOUND AREA",
+       "amount": 57965
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7204
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17141-002",
+   "coMuniCode": "17141",
+   "municipality": "KNAPP",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "1997-08-12",
+   "terminationDate": "2020-08-12",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 117402,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 450,
+     "taxIncrement": 52659,
+     "debtProceeds": 0,
+     "totalRevenue": 52779,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 169731,
+     "surplus": 169731,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 169731,
+     "capitalExpenditures": 0,
+     "adminCosts": 4450,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4450,
+     "taxIncrement": 18345,
+     "debtProceeds": 0,
+     "totalRevenue": 18468,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 183749,
+     "surplus": 183749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17141-003",
+   "coMuniCode": "17141",
+   "municipality": "KNAPP",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2005-05-24",
+   "terminationDate": "2025-05-24",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 2805700,
+     "baseValue": 201200,
+     "increment": 2604500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 2952900,
+     "baseValue": 201200,
+     "increment": 2751700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 3657000,
+     "baseValue": 201200,
+     "increment": 3455800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 4631000,
+     "baseValue": 201200,
+     "increment": 4429800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 5014700,
+     "baseValue": 201200,
+     "increment": 4813500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 5308000,
+     "baseValue": 201200,
+     "increment": 5106800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -4629,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20757,
+     "debtInterest": 8014,
+     "totalExpenditures": 29221,
+     "taxIncrement": 43504,
+     "debtProceeds": 0,
+     "totalRevenue": 43603,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9753,
+     "surplus": 9753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 9753,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 22579,
+     "debtInterest": 6192,
+     "totalExpenditures": 29221,
+     "taxIncrement": 45712,
+     "debtProceeds": 0,
+     "totalRevenue": 55038,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 35570,
+     "surplus": 35570,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 35570,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 22757,
+     "debtInterest": 6014,
+     "totalExpenditures": 29571,
+     "taxIncrement": 58690,
+     "debtProceeds": 0,
+     "totalRevenue": 109486,
+     "futureProjectCosts": 170000,
+     "futureProjectRevenue": 54515,
+     "endingBalance": 115485,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 115485,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 24246,
+     "debtInterest": 4525,
+     "totalExpenditures": 29571,
+     "taxIncrement": 52330,
+     "debtProceeds": 0,
+     "totalRevenue": 93576,
+     "futureProjectCosts": 145754,
+     "futureProjectRevenue": 0,
+     "endingBalance": 179490,
+     "surplus": 33736,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 179490,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 24351,
+     "debtInterest": 4420,
+     "totalExpenditures": 29456,
+     "taxIncrement": 51827,
+     "debtProceeds": 0,
+     "totalRevenue": 51827,
+     "futureProjectCosts": 117403,
+     "futureProjectRevenue": 0,
+     "endingBalance": 201861,
+     "surplus": 84458,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 201861,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 24816,
+     "debtInterest": 3955,
+     "totalExpenditures": 29271,
+     "taxIncrement": 56776,
+     "debtProceeds": 0,
+     "totalRevenue": 56776,
+     "futureProjectCosts": 88587,
+     "futureProjectRevenue": 0,
+     "endingBalance": 229366,
+     "surplus": 140779,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 229336,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 26094,
+     "debtInterest": 2677,
+     "totalExpenditures": 29311,
+     "taxIncrement": 63644,
+     "debtProceeds": 0,
+     "totalRevenue": 63644,
+     "futureProjectCosts": 63008,
+     "futureProjectRevenue": 0,
+     "endingBalance": 263669,
+     "surplus": 200661,
+     "worksheetIncrement": 63644,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 22418
+      },
+      {
+       "kind": "municipal",
+       "name": "KNAPP",
+       "amount": 13077
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 25212
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2937
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 263699,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 54671,
+     "debtInterest": 2233,
+     "totalExpenditures": 57484,
+     "taxIncrement": 66070,
+     "debtProceeds": 0,
+     "totalRevenue": 66070,
+     "futureProjectCosts": 7500,
+     "futureProjectRevenue": 67919,
+     "endingBalance": 272285,
+     "surplus": 332704,
+     "worksheetIncrement": 66070,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 22843
+      },
+      {
+       "kind": "municipal",
+       "name": "KNAPP",
+       "amount": 13060
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 26977
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3190
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17251-011",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2001-09-17",
+   "terminationDate": "2022-03-21",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 92459000,
+     "baseValue": 6998100,
+     "increment": 85460900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 88007500,
+     "baseValue": 6998100,
+     "increment": 81009400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -223325,
+     "capitalExpenditures": 252122,
+     "adminCosts": 0,
+     "debtPrincipal": 56920,
+     "debtInterest": 10450,
+     "totalExpenditures": 351365,
+     "taxIncrement": 761235,
+     "debtProceeds": 0,
+     "totalRevenue": 783865,
+     "futureProjectCosts": 8187938,
+     "futureProjectRevenue": 7978763,
+     "endingBalance": 209175,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 209175,
+     "capitalExpenditures": 732029,
+     "adminCosts": 0,
+     "debtPrincipal": 51920,
+     "debtInterest": 9081,
+     "totalExpenditures": 1521147,
+     "taxIncrement": 1247317,
+     "debtProceeds": 0,
+     "totalRevenue": 1490579,
+     "futureProjectCosts": 6987830,
+     "futureProjectRevenue": 7110601,
+     "endingBalance": 178607,
+     "surplus": 301378,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 178607,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55797,
+     "debtInterest": 7686,
+     "totalExpenditures": 1297849,
+     "taxIncrement": 1130530,
+     "debtProceeds": 0,
+     "totalRevenue": 1151831,
+     "futureProjectCosts": 5269541,
+     "futureProjectRevenue": 5236952,
+     "endingBalance": 32589,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 32589,
+     "capitalExpenditures": 295033,
+     "adminCosts": 0,
+     "debtPrincipal": 60798,
+     "debtInterest": 6117,
+     "totalExpenditures": 1901571,
+     "taxIncrement": 1902588,
+     "debtProceeds": 0,
+     "totalRevenue": 1918265,
+     "futureProjectCosts": 1758035,
+     "futureProjectRevenue": 1708752,
+     "endingBalance": 49283,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17251-012",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2003-01-06",
+   "terminationDate": "2024-04-15",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 24416300,
+     "baseValue": 1671200,
+     "increment": 22745100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 26231700,
+     "baseValue": 1671200,
+     "increment": 24560500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 27938500,
+     "baseValue": 1671200,
+     "increment": 26267300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 46364700,
+     "baseValue": 1671200,
+     "increment": 44693500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -68013,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 15540,
+     "totalExpenditures": 442906,
+     "taxIncrement": 573777,
+     "debtProceeds": 0,
+     "totalRevenue": 577672,
+     "futureProjectCosts": 4117407,
+     "futureProjectRevenue": 4050654,
+     "endingBalance": 66753,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 66753,
+     "capitalExpenditures": 165436,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 14715,
+     "totalExpenditures": 649930,
+     "taxIncrement": 449152,
+     "debtProceeds": 0,
+     "totalRevenue": 1255704,
+     "futureProjectCosts": 2484050,
+     "futureProjectRevenue": 3805913,
+     "endingBalance": 672527,
+     "surplus": 1994390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 672527,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 13740,
+     "totalExpenditures": 1107214,
+     "taxIncrement": 455192,
+     "debtProceeds": 0,
+     "totalRevenue": 474550,
+     "futureProjectCosts": 1768917,
+     "futureProjectRevenue": 1729054,
+     "endingBalance": 39863,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 39863,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 12540,
+     "totalExpenditures": 554968,
+     "taxIncrement": 506367,
+     "debtProceeds": 0,
+     "totalRevenue": 522471,
+     "futureProjectCosts": 1700171,
+     "futureProjectRevenue": 1692805,
+     "endingBalance": 7366,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 7366,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 11180,
+     "totalExpenditures": 498065,
+     "taxIncrement": 515203,
+     "debtProceeds": 0,
+     "totalRevenue": 529531,
+     "futureProjectCosts": 996350,
+     "futureProjectRevenue": 957518,
+     "endingBalance": 38832,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 38832,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 9700,
+     "totalExpenditures": 187952,
+     "taxIncrement": 467342,
+     "debtProceeds": 0,
+     "totalRevenue": 481670,
+     "futureProjectCosts": 1064157,
+     "futureProjectRevenue": 731607,
+     "endingBalance": 332550,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "17251-013",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2003-12-10",
+   "terminationDate": "2036-12-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 4017300,
+     "baseValue": 161900,
+     "increment": 3855400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 3756400,
+     "baseValue": 161900,
+     "increment": 3594500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 5016800,
+     "baseValue": 161900,
+     "increment": 4854900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 24211500,
+     "baseValue": 161900,
+     "increment": 24049600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 21463300,
+     "baseValue": 5000,
+     "increment": 21458300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 21244000,
+     "baseValue": 5000,
+     "increment": 21239000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 21974300,
+     "baseValue": 5000,
+     "increment": 21969300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2844880,
+     "capitalExpenditures": 25414,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 52438,
+     "totalExpenditures": 201681,
+     "taxIncrement": 52741,
+     "debtProceeds": 0,
+     "totalRevenue": 432568,
+     "futureProjectCosts": 2206518,
+     "futureProjectRevenue": 10190631,
+     "endingBalance": -2613993,
+     "surplus": 5370120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2613993,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 130000,
+     "debtInterest": 48025,
+     "totalExpenditures": 181609,
+     "taxIncrement": 30867,
+     "debtProceeds": 0,
+     "totalRevenue": 537120,
+     "futureProjectCosts": 2242197,
+     "futureProjectRevenue": 9780740,
+     "endingBalance": -2258482,
+     "surplus": 5280061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2258482,
+     "capitalExpenditures": 91,
+     "adminCosts": 0,
+     "debtPrincipal": 210000,
+     "debtInterest": 45360,
+     "totalExpenditures": 296889,
+     "taxIncrement": 124244,
+     "debtProceeds": 0,
+     "totalRevenue": 1233024,
+     "futureProjectCosts": 1975217,
+     "futureProjectRevenue": 3386132,
+     "endingBalance": -1322347,
+     "surplus": 88568,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1322347,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 38275,
+     "totalExpenditures": 286937,
+     "taxIncrement": 85832,
+     "debtProceeds": 0,
+     "totalRevenue": 1629832,
+     "futureProjectCosts": 1500342,
+     "futureProjectRevenue": 2090665,
+     "endingBalance": 20548,
+     "surplus": 610871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 20548,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 225000,
+     "debtInterest": 30550,
+     "totalExpenditures": 762358,
+     "taxIncrement": 75401,
+     "debtProceeds": 0,
+     "totalRevenue": 658277,
+     "futureProjectCosts": 1187142,
+     "futureProjectRevenue": 964162,
+     "endingBalance": -83533,
+     "surplus": -306513,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -83532,
+     "capitalExpenditures": 94274,
+     "adminCosts": 0,
+     "debtPrincipal": 337850,
+     "debtInterest": 14671,
+     "totalExpenditures": 659423,
+     "taxIncrement": 86377,
+     "debtProceeds": 0,
+     "totalRevenue": 193070,
+     "futureProjectCosts": 510288,
+     "futureProjectRevenue": 1338430,
+     "endingBalance": -549885,
+     "surplus": 278257,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -549885,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70275,
+     "debtInterest": 0,
+     "totalExpenditures": 223951,
+     "taxIncrement": 385969,
+     "debtProceeds": 0,
+     "totalRevenue": 385969,
+     "futureProjectCosts": 525240,
+     "futureProjectRevenue": 1326354,
+     "endingBalance": -387867,
+     "surplus": 413247,
+     "worksheetIncrement": 385968,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 115659
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 117493
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 136874
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 15943
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -387867,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 73475,
+     "debtInterest": 0,
+     "totalExpenditures": 124268,
+     "taxIncrement": 332424,
+     "debtProceeds": 0,
+     "totalRevenue": 351293,
+     "futureProjectCosts": 135925,
+     "futureProjectRevenue": 983331,
+     "endingBalance": -160842,
+     "surplus": 686564,
+     "worksheetIncrement": 332424,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 96793
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 101145
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 120264
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 14222
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-014",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2004-09-07",
+   "terminationDate": "2036-12-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 11232700,
+     "baseValue": 7879600,
+     "increment": 3353100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 14213100,
+     "baseValue": 7958100,
+     "increment": 6255000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 13179500,
+     "baseValue": 7958100,
+     "increment": 5221400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 19413200,
+     "baseValue": 7958100,
+     "increment": 11455100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 18730600,
+     "baseValue": 7958100,
+     "increment": 10772500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 19416900,
+     "baseValue": 7958100,
+     "increment": 11458800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 21227900,
+     "baseValue": 7958100,
+     "increment": 13269800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 393368,
+     "capitalExpenditures": 324033,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 21306,
+     "totalExpenditures": 347762,
+     "taxIncrement": 42687,
+     "debtProceeds": 0,
+     "totalRevenue": 43930,
+     "futureProjectCosts": 1221635,
+     "futureProjectRevenue": 1999989,
+     "endingBalance": 89536,
+     "surplus": 867890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 89536,
+     "capitalExpenditures": 809306,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15750,
+     "totalExpenditures": 832493,
+     "taxIncrement": 67693,
+     "debtProceeds": 110069,
+     "totalRevenue": 680049,
+     "futureProjectCosts": 810033,
+     "futureProjectRevenue": 1410299,
+     "endingBalance": -62908,
+     "surplus": 537358,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -62908,
+     "capitalExpenditures": 32381,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 20213,
+     "totalExpenditures": 101448,
+     "taxIncrement": 10168,
+     "debtProceeds": 0,
+     "totalRevenue": 391089,
+     "futureProjectCosts": 979200,
+     "futureProjectRevenue": 2077957,
+     "endingBalance": 226733,
+     "surplus": 1325490,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 226733,
+     "capitalExpenditures": 1243,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 17850,
+     "totalExpenditures": 58785,
+     "taxIncrement": 74649,
+     "debtProceeds": 0,
+     "totalRevenue": 83927,
+     "futureProjectCosts": 921200,
+     "futureProjectRevenue": 2174678,
+     "endingBalance": 251875,
+     "surplus": 1505353,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 251875,
+     "capitalExpenditures": 4341,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 16800,
+     "totalExpenditures": 89954,
+     "taxIncrement": 131210,
+     "debtProceeds": 0,
+     "totalRevenue": 136993,
+     "futureProjectCosts": 859400,
+     "futureProjectRevenue": 1300850,
+     "endingBalance": 298914,
+     "surplus": 740364,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 298914,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 15600,
+     "totalExpenditures": 87400,
+     "taxIncrement": 92898,
+     "debtProceeds": 0,
+     "totalRevenue": 98681,
+     "futureProjectCosts": 793950,
+     "futureProjectRevenue": 1573064,
+     "endingBalance": 310195,
+     "surplus": 1089309,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 310195,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 14250,
+     "totalExpenditures": 61846,
+     "taxIncrement": 183841,
+     "debtProceeds": 0,
+     "totalRevenue": 189624,
+     "futureProjectCosts": 736615,
+     "futureProjectRevenue": 1407089,
+     "endingBalance": 437973,
+     "surplus": 1108447,
+     "worksheetIncrement": 183841,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 55089
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 55963
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 65195
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7594
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 437973,
+     "capitalExpenditures": 6485,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 12900,
+     "totalExpenditures": 90250,
+     "taxIncrement": 166883,
+     "debtProceeds": 0,
+     "totalRevenue": 183296,
+     "futureProjectCosts": 668715,
+     "futureProjectRevenue": 1429943,
+     "endingBalance": 531019,
+     "surplus": 1292247,
+     "worksheetIncrement": 166884,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 48592
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 50776
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 60375
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7140
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-015",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2005-02-07",
+   "terminationDate": "2032-02-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 42791700,
+     "baseValue": 22246100,
+     "increment": 20545600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 41106900,
+     "baseValue": 22246100,
+     "increment": 18860800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 43346100,
+     "baseValue": 22246100,
+     "increment": 21100000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 51398700,
+     "baseValue": 22246100,
+     "increment": 29152600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 54194500,
+     "baseValue": 21540000,
+     "increment": 32654500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 55173500,
+     "baseValue": 21540000,
+     "increment": 33633500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 57458500,
+     "baseValue": 21540000,
+     "increment": 35918500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -654624,
+     "capitalExpenditures": 27175,
+     "adminCosts": 0,
+     "debtPrincipal": 104016,
+     "debtInterest": 25842,
+     "totalExpenditures": 256519,
+     "taxIncrement": 510088,
+     "debtProceeds": 0,
+     "totalRevenue": 513527,
+     "futureProjectCosts": 4707937,
+     "futureProjectRevenue": 5483759,
+     "endingBalance": -397616,
+     "surplus": 378206,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -397616,
+     "capitalExpenditures": 10203,
+     "adminCosts": 0,
+     "debtPrincipal": 207004,
+     "debtInterest": 42033,
+     "totalExpenditures": 463155,
+     "taxIncrement": 344124,
+     "debtProceeds": 141137,
+     "totalRevenue": 877247,
+     "futureProjectCosts": 2893676,
+     "futureProjectRevenue": 5489735,
+     "endingBalance": 16476,
+     "surplus": 2612535,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 16476,
+     "capitalExpenditures": 163572,
+     "adminCosts": 0,
+     "debtPrincipal": 224295,
+     "debtInterest": 38274,
+     "totalExpenditures": 636282,
+     "taxIncrement": 332554,
+     "debtProceeds": 0,
+     "totalRevenue": 924946,
+     "futureProjectCosts": 2472357,
+     "futureProjectRevenue": 6264009,
+     "endingBalance": 305140,
+     "surplus": 4096792,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 305140,
+     "capitalExpenditures": 176453,
+     "adminCosts": 0,
+     "debtPrincipal": 229336,
+     "debtInterest": 30328,
+     "totalExpenditures": 1017022,
+     "taxIncrement": 457400,
+     "debtProceeds": 0,
+     "totalRevenue": 818583,
+     "futureProjectCosts": 1654418,
+     "futureProjectRevenue": 4514312,
+     "endingBalance": 106701,
+     "surplus": 2966595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 106701,
+     "capitalExpenditures": 76959,
+     "adminCosts": 0,
+     "debtPrincipal": 234458,
+     "debtInterest": 23965,
+     "totalExpenditures": 540158,
+     "taxIncrement": 395641,
+     "debtProceeds": 0,
+     "totalRevenue": 409054,
+     "futureProjectCosts": 1182870,
+     "futureProjectRevenue": 4170091,
+     "endingBalance": -24403,
+     "surplus": 2962818,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24403,
+     "capitalExpenditures": 58979,
+     "adminCosts": 0,
+     "debtPrincipal": 121635,
+     "debtInterest": 0,
+     "totalExpenditures": 257215,
+     "taxIncrement": 375407,
+     "debtProceeds": 0,
+     "totalRevenue": 388820,
+     "futureProjectCosts": 756386,
+     "futureProjectRevenue": 4331511,
+     "endingBalance": 107202,
+     "surplus": 3682327,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 107202,
+     "capitalExpenditures": 62075,
+     "adminCosts": 0,
+     "debtPrincipal": 120206,
+     "debtInterest": 0,
+     "totalExpenditures": 272940,
+     "taxIncrement": 467866,
+     "debtProceeds": 0,
+     "totalRevenue": 481279,
+     "futureProjectCosts": 929031,
+     "futureProjectRevenue": 4175231,
+     "endingBalance": 315541,
+     "surplus": 3561741,
+     "worksheetIncrement": 467866,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 140200
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 142423
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 165917
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 19326
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 315541,
+     "capitalExpenditures": 11210,
+     "adminCosts": 0,
+     "debtPrincipal": 106755,
+     "debtInterest": 11144,
+     "totalExpenditures": 226976,
+     "taxIncrement": 505871,
+     "debtProceeds": 0,
+     "totalRevenue": 541805,
+     "futureProjectCosts": 458280,
+     "futureProjectRevenue": 3884944,
+     "endingBalance": 630370,
+     "surplus": 4057034,
+     "worksheetIncrement": 505872,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 147296
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 153919
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 183013
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 21643
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-016",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2019-04-01",
+   "terminationDate": "2047-04-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 618500,
+     "baseValue": 560100,
+     "increment": 58400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 9241200,
+     "baseValue": 560100,
+     "increment": 8681100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 6120100,
+     "baseValue": 560100,
+     "increment": 5560000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 8343000,
+     "baseValue": 560100,
+     "increment": 7782900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 9614100,
+     "baseValue": 560100,
+     "increment": 9054000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 9623200,
+     "baseValue": 560100,
+     "increment": 9063100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 10481500,
+     "baseValue": 560100,
+     "increment": 9921400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 746399,
+     "taxIncrement": 0,
+     "debtProceeds": 775000,
+     "totalRevenue": 775000,
+     "futureProjectCosts": 1319251,
+     "futureProjectRevenue": 3918538,
+     "endingBalance": 28601,
+     "surplus": 2627888,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 28601,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 14097,
+     "debtInterest": 7049,
+     "totalExpenditures": 23731,
+     "taxIncrement": 1300,
+     "debtProceeds": 0,
+     "totalRevenue": 1300,
+     "futureProjectCosts": 1235785,
+     "futureProjectRevenue": 3832453,
+     "endingBalance": 6170,
+     "surplus": 2602838,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 6170,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 14098,
+     "totalExpenditures": 146053,
+     "taxIncrement": 182103,
+     "debtProceeds": 0,
+     "totalRevenue": 182103,
+     "futureProjectCosts": 1040195,
+     "futureProjectRevenue": 3017226,
+     "endingBalance": 42220,
+     "surplus": 2019251,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 42220,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 12898,
+     "totalExpenditures": 93698,
+     "taxIncrement": 98922,
+     "debtProceeds": 0,
+     "totalRevenue": 98922,
+     "futureProjectCosts": 980246,
+     "futureProjectRevenue": 2997768,
+     "endingBalance": 47444,
+     "surplus": 2064966,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 47444,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 11698,
+     "totalExpenditures": 169445,
+     "taxIncrement": 124907,
+     "debtProceeds": 0,
+     "totalRevenue": 124907,
+     "futureProjectCosts": 863266,
+     "futureProjectRevenue": 3152457,
+     "endingBalance": 2906,
+     "surplus": 2292097,
+     "worksheetIncrement": 124907,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 37430
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 38023
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 44295
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5159
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2907,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 10418,
+     "totalExpenditures": 124553,
+     "taxIncrement": 140261,
+     "debtProceeds": 0,
+     "totalRevenue": 140261,
+     "futureProjectCosts": 777420,
+     "futureProjectRevenue": 3077118,
+     "endingBalance": 18615,
+     "surplus": 2318313,
+     "worksheetIncrement": 140261,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 40840
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 42677
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 50743
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 6001
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-017",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2022-10-17",
+   "terminationDate": "2043-10-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 57147300,
+     "baseValue": 44013800,
+     "increment": 13133500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 65585500,
+     "baseValue": 44013800,
+     "increment": 21571700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 86926500,
+     "baseValue": 39703800,
+     "increment": 47222700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1299203,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15288,
+     "totalExpenditures": 1931063,
+     "taxIncrement": 0,
+     "debtProceeds": 505000,
+     "totalRevenue": 2385866,
+     "futureProjectCosts": 1629064,
+     "futureProjectRevenue": 3662262,
+     "endingBalance": 454803,
+     "surplus": 2488001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 444802,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25250,
+     "debtInterest": 16546,
+     "totalExpenditures": 69593,
+     "taxIncrement": 203459,
+     "debtProceeds": 0,
+     "totalRevenue": 203459,
+     "futureProjectCosts": 3931414,
+     "futureProjectRevenue": 5659487,
+     "endingBalance": 578668,
+     "surplus": 2306741,
+     "worksheetIncrement": 203459,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 59242
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 61905
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 73607
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8705
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-018",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2023-09-18",
+   "terminationDate": "2043-09-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 7275600,
+     "baseValue": 1495500,
+     "increment": 5780100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 7682700,
+     "baseValue": 1495500,
+     "increment": 6187200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 9967400,
+     "baseValue": 1495500,
+     "increment": 8471900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 685471,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2320881,
+     "futureProjectCosts": 165543,
+     "futureProjectRevenue": 1701317,
+     "endingBalance": 1635410,
+     "surplus": 3171184,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1635410,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 13591,
+     "taxIncrement": 89543,
+     "debtProceeds": 0,
+     "totalRevenue": 792203,
+     "futureProjectCosts": 90015,
+     "futureProjectRevenue": 1718748,
+     "endingBalance": 2414022,
+     "surplus": 4042755,
+     "worksheetIncrement": 89543,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 26072
+      },
+      {
+       "kind": "municipal",
+       "name": "MENOMONIE",
+       "amount": 27245
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MENOMONIE AREA",
+       "amount": 32395
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3831
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17251-019",
+   "coMuniCode": "17251",
+   "municipality": "MENOMONIE",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2024-04-15",
+   "terminationDate": "2052-04-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 42068300,
+     "baseValue": 36262600,
+     "increment": 5805700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 41034000,
+     "baseValue": 36262600,
+     "increment": 4771400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -22864,
+     "capitalExpenditures": 4900,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 16329,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -39193,
+     "surplus": -39193,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "17176-001",
+   "coMuniCode": "17176",
+   "municipality": "RIDGELAND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DUNN",
+   "createdDate": "2006-09-27",
+   "terminationDate": "2032-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 2804300,
+     "baseValue": 1614000,
+     "increment": 1190300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 2805800,
+     "baseValue": 1614000,
+     "increment": 1191800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 2812800,
+     "baseValue": 1614000,
+     "increment": 1198800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 3350300,
+     "baseValue": 1614000,
+     "increment": 1736300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 22314100,
+     "baseValue": 1614000,
+     "increment": 20700100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 1614000,
+     "baseValue": 1614000,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 1614000,
+     "baseValue": 1614000,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -84813,
+     "capitalExpenditures": 54205,
+     "adminCosts": 413,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 54618,
+     "taxIncrement": 21265,
+     "debtProceeds": 0,
+     "totalRevenue": 21265,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -118166,
+     "surplus": -118166,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -118166,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3847,
+     "taxIncrement": 22468,
+     "debtProceeds": 0,
+     "totalRevenue": 22468,
+     "futureProjectCosts": 55000,
+     "futureProjectRevenue": 154000,
+     "endingBalance": -99545,
+     "surplus": -545,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -99546,
+     "capitalExpenditures": 78101,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 78411,
+     "taxIncrement": 27984,
+     "debtProceeds": 0,
+     "totalRevenue": 27984,
+     "futureProjectCosts": 150000,
+     "futureProjectRevenue": 300000,
+     "endingBalance": -149973,
+     "surplus": 27,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -149973,
+     "capitalExpenditures": 24094,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24244,
+     "taxIncrement": 26834,
+     "debtProceeds": 0,
+     "totalRevenue": 26834,
+     "futureProjectCosts": 90000,
+     "futureProjectRevenue": 225000,
+     "endingBalance": -147383,
+     "surplus": -12383,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -147383,
+     "capitalExpenditures": 18952,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19102,
+     "taxIncrement": 25272,
+     "debtProceeds": 0,
+     "totalRevenue": 25272,
+     "futureProjectCosts": 90000,
+     "futureProjectRevenue": 225000,
+     "endingBalance": -141213,
+     "surplus": -6213,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -141213,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 71400,
+     "taxIncrement": 22613,
+     "debtProceeds": 0,
+     "totalRevenue": 22613,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -190000,
+     "surplus": -210000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -190000,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 28670,
+     "debtProceeds": 0,
+     "totalRevenue": 28670,
+     "futureProjectCosts": 100000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -161480,
+     "surplus": -261480,
+     "worksheetIncrement": 26853,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 9381
+      },
+      {
+       "kind": "municipal",
+       "name": "RIDGELAND",
+       "amount": 3141
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 14919
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1229
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -161480,
+     "capitalExpenditures": 85014,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 85164,
+     "taxIncrement": 305804,
+     "debtProceeds": 0,
+     "totalRevenue": 305804,
+     "futureProjectCosts": 147800,
+     "futureProjectRevenue": 100000,
+     "endingBalance": 59160,
+     "surplus": 11360,
+     "worksheetIncrement": 303987,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DUNN",
+       "amount": 98821
+      },
+      {
+       "kind": "municipal",
+       "name": "RIDGELAND",
+       "amount": 33530
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 159651
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 13802
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

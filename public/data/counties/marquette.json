@@ -1,0 +1,367 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "MARQUETTE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "39121-001",
+   "coMuniCode": "39121",
+   "municipality": "ENDEAVOR",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "MARQUETTE",
+   "createdDate": "1993-07-06",
+   "terminationDate": "2030-07-06",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 6359900,
+     "baseValue": 1159900,
+     "increment": 5200000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1993,
+     "currentValue": 7497300,
+     "baseValue": 1159900,
+     "increment": 6337400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1993,
+     "currentValue": 8729800,
+     "baseValue": 1159900,
+     "increment": 7569900
+    },
+    {
+     "year": 2023,
+     "baseYear": 1993,
+     "currentValue": 10362800,
+     "baseValue": 1159900,
+     "increment": 9202900
+    },
+    {
+     "year": 2024,
+     "baseYear": 1993,
+     "currentValue": 10833800,
+     "baseValue": 1159900,
+     "increment": 9673900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1993,
+     "currentValue": 10524100,
+     "baseValue": 1159900,
+     "increment": 9364200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 316298,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 52158,
+     "debtInterest": 53448,
+     "totalExpenditures": 106821,
+     "taxIncrement": 131938,
+     "debtProceeds": 0,
+     "totalRevenue": 132127,
+     "futureProjectCosts": 341604,
+     "futureProjectRevenue": 0,
+     "endingBalance": 341604,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 341604,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55006,
+     "debtInterest": 50600,
+     "totalExpenditures": 107163,
+     "taxIncrement": 126799,
+     "debtProceeds": 0,
+     "totalRevenue": 128288,
+     "futureProjectCosts": 1151909,
+     "futureProjectRevenue": 789180,
+     "endingBalance": 362729,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 362729,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 57160,
+     "debtInterest": 47725,
+     "totalExpenditures": 106663,
+     "taxIncrement": 122566,
+     "debtProceeds": 0,
+     "totalRevenue": 126301,
+     "futureProjectCosts": 1035722,
+     "futureProjectRevenue": 653355,
+     "endingBalance": 382367,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 382367,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60430,
+     "debtInterest": 44456,
+     "totalExpenditures": 105884,
+     "taxIncrement": 124785,
+     "debtProceeds": 0,
+     "totalRevenue": 130803,
+     "futureProjectCosts": 1003694,
+     "futureProjectRevenue": 596408,
+     "endingBalance": 407286,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 407286,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 63750,
+     "debtInterest": 41136,
+     "totalExpenditures": 105857,
+     "taxIncrement": 142040,
+     "debtProceeds": 0,
+     "totalRevenue": 145742,
+     "futureProjectCosts": 897543,
+     "futureProjectRevenue": 450372,
+     "endingBalance": 447171,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 447171,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 67253,
+     "debtInterest": 37633,
+     "totalExpenditures": 105036,
+     "taxIncrement": 147427,
+     "debtProceeds": 0,
+     "totalRevenue": 151129,
+     "futureProjectCosts": 783531,
+     "futureProjectRevenue": 290267,
+     "endingBalance": 493264,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 493263,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70856,
+     "debtInterest": 34030,
+     "totalExpenditures": 105036,
+     "taxIncrement": 164108,
+     "debtProceeds": 0,
+     "totalRevenue": 170650,
+     "futureProjectCosts": 676647,
+     "futureProjectRevenue": 117770,
+     "endingBalance": 558877,
+     "surplus": 0,
+     "worksheetIncrement": 164108,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARQUETTE",
+       "amount": 53991
+      },
+      {
+       "kind": "municipal",
+       "name": "ENDEAVOR",
+       "amount": 42256
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 61771
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6090
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 558877,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 74844,
+     "debtInterest": 30042,
+     "totalExpenditures": 106636,
+     "taxIncrement": 173656,
+     "debtProceeds": 0,
+     "totalRevenue": 183583,
+     "futureProjectCosts": 798401,
+     "futureProjectRevenue": 162577,
+     "endingBalance": 635824,
+     "surplus": 0,
+     "worksheetIncrement": 173656,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARQUETTE",
+       "amount": 49845
+      },
+      {
+       "kind": "municipal",
+       "name": "ENDEAVOR",
+       "amount": 39832
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 77847
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6132
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "39191-001",
+   "coMuniCode": "39191",
+   "municipality": "WESTFIELD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MARQUETTE",
+   "createdDate": "1993-08-25",
+   "terminationDate": "2021-08-11",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 13440900,
+     "baseValue": 2748500,
+     "increment": 10692400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1993,
+     "currentValue": 14550000,
+     "baseValue": 2748500,
+     "increment": 11801500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 221376,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 266692,
+     "debtInterest": 16937,
+     "totalExpenditures": 287279,
+     "taxIncrement": 246757,
+     "debtProceeds": 0,
+     "totalRevenue": 315786,
+     "futureProjectCosts": 587303,
+     "futureProjectRevenue": 458352,
+     "endingBalance": 249883,
+     "surplus": 120932,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 249884,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 82392,
+     "debtInterest": 9982,
+     "totalExpenditures": 246024,
+     "taxIncrement": 229176,
+     "debtProceeds": 0,
+     "totalRevenue": 234496,
+     "futureProjectCosts": 348880,
+     "futureProjectRevenue": 242302,
+     "endingBalance": 238356,
+     "surplus": 131778,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 240085,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 187343,
+     "debtInterest": 7656,
+     "totalExpenditures": 265360,
+     "taxIncrement": 242302,
+     "debtProceeds": 0,
+     "totalRevenue": 245196,
+     "futureProjectCosts": 115563,
+     "futureProjectRevenue": 262888,
+     "endingBalance": 219921,
+     "surplus": 367246,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 219921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 67938,
+     "debtInterest": 1868,
+     "totalExpenditures": 121630,
+     "taxIncrement": 260165,
+     "debtProceeds": 0,
+     "totalRevenue": 261861,
+     "futureProjectCosts": 1985,
+     "futureProjectRevenue": 0,
+     "endingBalance": 360152,
+     "surplus": 358167,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  }
+ ]
+}

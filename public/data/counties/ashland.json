@@ -1,0 +1,604 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "ASHLAND",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "02201-006",
+   "coMuniCode": "02201",
+   "municipality": "ASHLAND",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ASHLAND",
+   "createdDate": "1994-09-13",
+   "terminationDate": "2031-09-13",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 17286100,
+     "baseValue": 5659600,
+     "increment": 11626500
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 17323600,
+     "baseValue": 5659600,
+     "increment": 11664000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 18320300,
+     "baseValue": 5659600,
+     "increment": 12660700
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 21374100,
+     "baseValue": 5659600,
+     "increment": 15714500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 13101,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19766,
+     "debtInterest": 675,
+     "totalExpenditures": 271595,
+     "taxIncrement": 264339,
+     "debtProceeds": 0,
+     "totalRevenue": 271595,
+     "futureProjectCosts": 1709971,
+     "futureProjectRevenue": 1696870,
+     "endingBalance": 13101,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 13101,
+     "capitalExpenditures": 0,
+     "adminCosts": 39,
+     "debtPrincipal": 6982,
+     "debtInterest": 140,
+     "totalExpenditures": 312408,
+     "taxIncrement": 282811,
+     "debtProceeds": 0,
+     "totalRevenue": 299307,
+     "futureProjectCosts": 1287342,
+     "futureProjectRevenue": 1287342,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 331443,
+     "taxIncrement": 321836,
+     "debtProceeds": 0,
+     "totalRevenue": 331443,
+     "futureProjectCosts": 902532,
+     "futureProjectRevenue": 902532,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 299194,
+     "taxIncrement": 291744,
+     "debtProceeds": 0,
+     "totalRevenue": 299194,
+     "futureProjectCosts": 961575,
+     "futureProjectRevenue": 961575,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 321349,
+     "taxIncrement": 311426,
+     "debtProceeds": 0,
+     "totalRevenue": 321349,
+     "futureProjectCosts": 565344,
+     "futureProjectRevenue": 565344,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 293597,
+     "taxIncrement": 282672,
+     "debtProceeds": 0,
+     "totalRevenue": 293597,
+     "futureProjectCosts": 328601,
+     "futureProjectRevenue": 328601,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "02201-009",
+   "coMuniCode": "02201",
+   "municipality": "ASHLAND",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "ASHLAND",
+   "createdDate": "2006-08-08",
+   "terminationDate": "2036-08-08",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 10774000,
+     "baseValue": 2359600,
+     "increment": 8414400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 10555900,
+     "baseValue": 2359600,
+     "increment": 8196300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 12431400,
+     "baseValue": 2359600,
+     "increment": 10071800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 14971400,
+     "baseValue": 2359600,
+     "increment": 12611800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2274977,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 336877,
+     "debtInterest": 26369,
+     "totalExpenditures": 418017,
+     "taxIncrement": 105629,
+     "debtProceeds": 114370,
+     "totalRevenue": 616446,
+     "futureProjectCosts": 1596273,
+     "futureProjectRevenue": 3672821,
+     "endingBalance": -2076548,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2076548,
+     "capitalExpenditures": 0,
+     "adminCosts": 38,
+     "debtPrincipal": 351759,
+     "debtInterest": 23637,
+     "totalExpenditures": 409256,
+     "taxIncrement": 187743,
+     "debtProceeds": 0,
+     "totalRevenue": 495111,
+     "futureProjectCosts": 560820,
+     "futureProjectRevenue": 2551513,
+     "endingBalance": -1990693,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1990693,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 14216,
+     "totalExpenditures": 155697,
+     "taxIncrement": 233444,
+     "debtProceeds": 0,
+     "totalRevenue": 567443,
+     "futureProjectCosts": 572960,
+     "futureProjectRevenue": 2151907,
+     "endingBalance": -1578947,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1578947,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 562,
+     "totalExpenditures": 36559,
+     "taxIncrement": 211142,
+     "debtProceeds": 0,
+     "totalRevenue": 513329,
+     "futureProjectCosts": 217954,
+     "futureProjectRevenue": 1320131,
+     "endingBalance": -1102177,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1102177,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2443,
+     "totalExpenditures": 33765,
+     "taxIncrement": 218839,
+     "debtProceeds": 0,
+     "totalRevenue": 542745,
+     "futureProjectCosts": 148988,
+     "futureProjectRevenue": 742185,
+     "endingBalance": -593197,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -593197,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5344,
+     "totalExpenditures": 33091,
+     "taxIncrement": 224870,
+     "debtProceeds": 0,
+     "totalRevenue": 521024,
+     "futureProjectCosts": 153132,
+     "futureProjectRevenue": 258396,
+     "endingBalance": -105264,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "02201-010",
+   "coMuniCode": "02201",
+   "municipality": "ASHLAND",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ASHLAND",
+   "createdDate": "2017-05-30",
+   "terminationDate": "2044-05-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 6643000,
+     "baseValue": 2709200,
+     "increment": 3933800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 6803500,
+     "baseValue": 2709200,
+     "increment": 4094300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 9700700,
+     "baseValue": 4396300,
+     "increment": 5304400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 11708100,
+     "baseValue": 4396300,
+     "increment": 7311800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 12140300,
+     "baseValue": 3937900,
+     "increment": 8202400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 13564100,
+     "baseValue": 3937900,
+     "increment": 9626200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 11635100,
+     "baseValue": 3937900,
+     "increment": 7697200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 863,
+     "totalExpenditures": 519760,
+     "taxIncrement": 0,
+     "debtProceeds": 550000,
+     "totalRevenue": 813000,
+     "futureProjectCosts": 3635000,
+     "futureProjectRevenue": 3341760,
+     "endingBalance": 293240,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 293240,
+     "capitalExpenditures": 0,
+     "adminCosts": 38,
+     "debtPrincipal": 0,
+     "debtInterest": 36,
+     "totalExpenditures": 302874,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3147972,
+     "futureProjectRevenue": 3157606,
+     "endingBalance": -9634,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -9634,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41900,
+     "debtInterest": 33573,
+     "totalExpenditures": 75623,
+     "taxIncrement": 99308,
+     "debtProceeds": 0,
+     "totalRevenue": 99325,
+     "futureProjectCosts": 3229605,
+     "futureProjectRevenue": 3215537,
+     "endingBalance": 14068,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 14068,
+     "capitalExpenditures": 178792,
+     "adminCosts": 0,
+     "debtPrincipal": 55149,
+     "debtInterest": 20324,
+     "totalExpenditures": 264974,
+     "taxIncrement": 98711,
+     "debtProceeds": 0,
+     "totalRevenue": 98711,
+     "futureProjectCosts": 2937464,
+     "futureProjectRevenue": 3089659,
+     "endingBalance": -152195,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -152195,
+     "capitalExpenditures": 11882,
+     "adminCosts": 0,
+     "debtPrincipal": 57354,
+     "debtInterest": 18723,
+     "totalExpenditures": 103109,
+     "taxIncrement": 109316,
+     "debtProceeds": 0,
+     "totalRevenue": 109376,
+     "futureProjectCosts": 4120957,
+     "futureProjectRevenue": 4266885,
+     "endingBalance": -145928,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -145928,
+     "capitalExpenditures": 5475,
+     "adminCosts": 0,
+     "debtPrincipal": 59648,
+     "debtInterest": 18095,
+     "totalExpenditures": 83368,
+     "taxIncrement": 118430,
+     "debtProceeds": 0,
+     "totalRevenue": 119399,
+     "futureProjectCosts": 3431521,
+     "futureProjectRevenue": 3541418,
+     "endingBalance": -109897,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -109897,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 61998,
+     "debtInterest": 16936,
+     "totalExpenditures": 79084,
+     "taxIncrement": 148242,
+     "debtProceeds": 0,
+     "totalRevenue": 150995,
+     "futureProjectCosts": 3207974,
+     "futureProjectRevenue": 3245960,
+     "endingBalance": -37986,
+     "surplus": 0,
+     "worksheetIncrement": 148242,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ASHLAND",
+       "amount": 39113
+      },
+      {
+       "kind": "municipal",
+       "name": "ASHLAND",
+       "amount": 55965
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ASHLAND",
+       "amount": 51324
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1840
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -37986,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 64515,
+     "debtInterest": 14540,
+     "totalExpenditures": 114644,
+     "taxIncrement": 141923,
+     "debtProceeds": 0,
+     "totalRevenue": 172929,
+     "futureProjectCosts": 2998843,
+     "futureProjectRevenue": 2978544,
+     "endingBalance": 20299,
+     "surplus": 0,
+     "worksheetIncrement": 141922,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ASHLAND",
+       "amount": 39121
+      },
+      {
+       "kind": "municipal",
+       "name": "ASHLAND",
+       "amount": 55030
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ASHLAND",
+       "amount": 45806
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1966
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "02201-011",
+   "coMuniCode": "02201",
+   "municipality": "ASHLAND",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ASHLAND",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 1171900,
+     "baseValue": 1652100,
+     "increment": -480200
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  }
+ ]
+}

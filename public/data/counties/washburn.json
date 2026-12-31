@@ -1,0 +1,1440 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "WASHBURN",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "65106-001",
+   "coMuniCode": "65106",
+   "municipality": "BIRCHWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "2004-09-07",
+   "terminationDate": "2038-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 3312600,
+     "baseValue": 1905000,
+     "increment": 1407600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 4907300,
+     "baseValue": 1905000,
+     "increment": 3002300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 4557500,
+     "baseValue": 1905000,
+     "increment": 2652500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 5121000,
+     "baseValue": 1905000,
+     "increment": 3216000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 4228700,
+     "baseValue": 1766800,
+     "increment": 2461900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 5400700,
+     "baseValue": 1766800,
+     "increment": 3633900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 6390800,
+     "baseValue": 1766800,
+     "increment": 4624000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -11855,
+     "capitalExpenditures": 0,
+     "adminCosts": 96,
+     "debtPrincipal": 12183,
+     "debtInterest": 5092,
+     "totalExpenditures": 17521,
+     "taxIncrement": 18565,
+     "debtProceeds": 0,
+     "totalRevenue": 18748,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10628,
+     "surplus": -10628,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -10628,
+     "capitalExpenditures": 0,
+     "adminCosts": 338,
+     "debtPrincipal": 12591,
+     "debtInterest": 4684,
+     "totalExpenditures": 17763,
+     "taxIncrement": 21737,
+     "debtProceeds": 0,
+     "totalRevenue": 22043,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6348,
+     "surplus": -6348,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -6348,
+     "capitalExpenditures": 0,
+     "adminCosts": 2012,
+     "debtPrincipal": 12955,
+     "debtInterest": 4344,
+     "totalExpenditures": 19311,
+     "taxIncrement": 31057,
+     "debtProceeds": 0,
+     "totalRevenue": 31737,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6078,
+     "surplus": 6078,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 6078,
+     "capitalExpenditures": 0,
+     "adminCosts": 1107,
+     "debtPrincipal": 13393,
+     "debtInterest": 3882,
+     "totalExpenditures": 18382,
+     "taxIncrement": 23091,
+     "debtProceeds": 0,
+     "totalRevenue": 24233,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11929,
+     "surplus": 11929,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 11929,
+     "capitalExpenditures": 0,
+     "adminCosts": 1071,
+     "debtPrincipal": 14042,
+     "debtInterest": 3233,
+     "totalExpenditures": 18346,
+     "taxIncrement": 68539,
+     "debtProceeds": 0,
+     "totalRevenue": 69269,
+     "futureProjectCosts": 100000,
+     "futureProjectRevenue": 40000,
+     "endingBalance": 62852,
+     "surplus": 2852,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 62852,
+     "capitalExpenditures": 0,
+     "adminCosts": 2319,
+     "debtPrincipal": 14372,
+     "debtInterest": 2903,
+     "totalExpenditures": 19594,
+     "taxIncrement": 43907,
+     "debtProceeds": 0,
+     "totalRevenue": 44764,
+     "futureProjectCosts": 188022,
+     "futureProjectRevenue": 100000,
+     "endingBalance": 88022,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 88022,
+     "capitalExpenditures": 0,
+     "adminCosts": 3401,
+     "debtPrincipal": 15324,
+     "debtInterest": 1951,
+     "totalExpenditures": 20676,
+     "taxIncrement": 48671,
+     "debtProceeds": 0,
+     "totalRevenue": 49616,
+     "futureProjectCosts": 200000,
+     "futureProjectRevenue": 100000,
+     "endingBalance": 116962,
+     "surplus": 16962,
+     "worksheetIncrement": 48671,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 11239
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRCHWOOD",
+       "amount": 22462
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BIRCHWOOD",
+       "amount": 14161
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 809
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 116963,
+     "capitalExpenditures": 0,
+     "adminCosts": 50723,
+     "debtPrincipal": 57321,
+     "debtInterest": 1936,
+     "totalExpenditures": 109980,
+     "taxIncrement": 30387,
+     "debtProceeds": 0,
+     "totalRevenue": 33425,
+     "futureProjectCosts": 300000,
+     "futureProjectRevenue": 270000,
+     "endingBalance": 40408,
+     "surplus": 10408,
+     "worksheetIncrement": 30387,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 7503
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRCHWOOD",
+       "amount": 12253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BIRCHWOOD",
+       "amount": 10041
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 590
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "65106-002",
+   "coMuniCode": "65106",
+   "municipality": "BIRCHWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "2005-07-05",
+   "terminationDate": "2045-07-05",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 2752700,
+     "baseValue": 2174300,
+     "increment": 578400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4063300,
+     "baseValue": 2174300,
+     "increment": 1889000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 3591100,
+     "baseValue": 2174300,
+     "increment": 1416800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 8482200,
+     "baseValue": 2174300,
+     "increment": 6307900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 7829400,
+     "baseValue": 2167800,
+     "increment": 5661600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -28060,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32415,
+     "debtInterest": 12685,
+     "totalExpenditures": 45250,
+     "taxIncrement": 16496,
+     "debtProceeds": 0,
+     "totalRevenue": 20880,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -52430,
+     "surplus": -52430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -52428,
+     "capitalExpenditures": 0,
+     "adminCosts": 209,
+     "debtPrincipal": 33500,
+     "debtInterest": 11599,
+     "totalExpenditures": 45458,
+     "taxIncrement": 14377,
+     "debtProceeds": 0,
+     "totalRevenue": 34705,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -63181,
+     "surplus": -63181,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -63181,
+     "capitalExpenditures": 0,
+     "adminCosts": 1767,
+     "debtPrincipal": 34485,
+     "debtInterest": 10678,
+     "totalExpenditures": 46930,
+     "taxIncrement": 15908,
+     "debtProceeds": 0,
+     "totalRevenue": 17438,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -92673,
+     "surplus": -92673,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -92673,
+     "capitalExpenditures": 0,
+     "adminCosts": 1062,
+     "debtPrincipal": 35646,
+     "debtInterest": 9454,
+     "totalExpenditures": 46162,
+     "taxIncrement": 9488,
+     "debtProceeds": 0,
+     "totalRevenue": 10498,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -128337,
+     "surplus": -128337,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -128337,
+     "capitalExpenditures": 0,
+     "adminCosts": 6531,
+     "debtPrincipal": 37323,
+     "debtInterest": 7777,
+     "totalExpenditures": 51631,
+     "taxIncrement": 77355,
+     "debtProceeds": 0,
+     "totalRevenue": 191894,
+     "futureProjectCosts": 250000,
+     "futureProjectRevenue": 240000,
+     "endingBalance": 11926,
+     "surplus": 1926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 11926,
+     "capitalExpenditures": 0,
+     "adminCosts": 2324,
+     "debtPrincipal": 38235,
+     "debtInterest": 6865,
+     "totalExpenditures": 47424,
+     "taxIncrement": 23453,
+     "debtProceeds": 0,
+     "totalRevenue": 69654,
+     "futureProjectCosts": 200000,
+     "futureProjectRevenue": 165844,
+     "endingBalance": 34156,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 34156,
+     "capitalExpenditures": 0,
+     "adminCosts": 12515,
+     "debtPrincipal": 40601,
+     "debtInterest": 4499,
+     "totalExpenditures": 57615,
+     "taxIncrement": 95464,
+     "debtProceeds": 0,
+     "totalRevenue": 149490,
+     "futureProjectCosts": 145000,
+     "futureProjectRevenue": 70000,
+     "endingBalance": 126031,
+     "surplus": 51031,
+     "worksheetIncrement": 95464,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 22043
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRCHWOOD",
+       "amount": 44058
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BIRCHWOOD",
+       "amount": 27776
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1587
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "65151-001",
+   "coMuniCode": "65151",
+   "municipality": "MINONG",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "1988-02-10",
+   "terminationDate": "2025-02-10",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 4864,
+     "capitalExpenditures": 0,
+     "adminCosts": 243,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6393,
+     "taxIncrement": 6755,
+     "debtProceeds": 0,
+     "totalRevenue": 6755,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5226,
+     "surplus": 5226,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5226,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6496,
+     "taxIncrement": 6380,
+     "debtProceeds": 0,
+     "totalRevenue": 6482,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5212,
+     "surplus": 5212,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "65151-002",
+   "coMuniCode": "65151",
+   "municipality": "MINONG",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "1997-09-08",
+   "terminationDate": "2025-02-10",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 153040,
+     "capitalExpenditures": 0,
+     "adminCosts": 764,
+     "debtPrincipal": 81612,
+     "debtInterest": 2841,
+     "totalExpenditures": 85367,
+     "taxIncrement": 91046,
+     "debtProceeds": 0,
+     "totalRevenue": 91241,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 158914,
+     "surplus": 158914,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 158914,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 58801,
+     "debtInterest": 779,
+     "totalExpenditures": 192312,
+     "taxIncrement": 85941,
+     "debtProceeds": 0,
+     "totalRevenue": 88417,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 55019,
+     "surplus": 55019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "65151-003",
+   "coMuniCode": "65151",
+   "municipality": "MINONG",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "2010-08-16",
+   "terminationDate": "2030-08-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 983600,
+     "baseValue": 84900,
+     "increment": 898700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 1129400,
+     "baseValue": 84900,
+     "increment": 1044500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 768400,
+     "baseValue": 84900,
+     "increment": 683500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 1194200,
+     "baseValue": 84900,
+     "increment": 1109300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 1255600,
+     "baseValue": 84900,
+     "increment": 1170700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 1425600,
+     "baseValue": 84900,
+     "increment": 1340700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 1432000,
+     "baseValue": 84900,
+     "increment": 1347100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 6095,
+     "capitalExpenditures": 0,
+     "adminCosts": 278,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9801,
+     "taxIncrement": 12497,
+     "debtProceeds": 0,
+     "totalRevenue": 12559,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 8853,
+     "surplus": 8853,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 8853,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10242,
+     "taxIncrement": 12995,
+     "debtProceeds": 0,
+     "totalRevenue": 13246,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11857,
+     "surplus": 11857,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 11857,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10537,
+     "taxIncrement": 13603,
+     "debtProceeds": 0,
+     "totalRevenue": 13888,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 15208,
+     "surplus": 15208,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 15208,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 13288,
+     "debtProceeds": 0,
+     "totalRevenue": 13351,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27909,
+     "surplus": 27909,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 27909,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16916,
+     "debtProceeds": 0,
+     "totalRevenue": 17201,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 44960,
+     "surplus": 44960,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 44960,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1819,
+     "taxIncrement": 9903,
+     "debtProceeds": 0,
+     "totalRevenue": 10188,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 53329,
+     "surplus": 53329,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 53329,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1065,
+     "taxIncrement": 15255,
+     "debtProceeds": 0,
+     "totalRevenue": 15540,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67804,
+     "surplus": 67804,
+     "worksheetIncrement": 15255,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 3302
+      },
+      {
+       "kind": "municipal",
+       "name": "MINONG",
+       "amount": 8368
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHWOOD (MINONG)",
+       "amount": 3306
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 279
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 67804,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 14719,
+     "debtProceeds": 0,
+     "totalRevenue": 15380,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 81834,
+     "surplus": 81834,
+     "worksheetIncrement": 14719,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 3257
+      },
+      {
+       "kind": "municipal",
+       "name": "MINONG",
+       "amount": 7310
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHWOOD (MINONG)",
+       "amount": 3871
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 281
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "65151-004",
+   "coMuniCode": "65151",
+   "municipality": "MINONG",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "2019-08-05",
+   "terminationDate": "2039-08-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 282200,
+     "baseValue": 267400,
+     "increment": 14800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 333900,
+     "baseValue": 267400,
+     "increment": 66500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 1892300,
+     "baseValue": 944400,
+     "increment": 947900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 2501100,
+     "baseValue": 944400,
+     "increment": 1556700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 2671000,
+     "baseValue": 933000,
+     "increment": 1738000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 3032800,
+     "baseValue": 933000,
+     "increment": 2099800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 3045500,
+     "baseValue": 933000,
+     "increment": 2112500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -150,
+     "surplus": -150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7714,
+     "taxIncrement": 219,
+     "debtProceeds": 0,
+     "totalRevenue": 219,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -7645,
+     "surplus": -7645,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -7645,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 1077,
+     "debtProceeds": 0,
+     "totalRevenue": 1077,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6718,
+     "surplus": -6718,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -6718,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1817,
+     "taxIncrement": 13734,
+     "debtProceeds": 0,
+     "totalRevenue": 13734,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5199,
+     "surplus": 5199,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 5199,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1065,
+     "taxIncrement": 21407,
+     "debtProceeds": 0,
+     "totalRevenue": 21407,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25541,
+     "surplus": 25541,
+     "worksheetIncrement": 21407,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 4633
+      },
+      {
+       "kind": "municipal",
+       "name": "MINONG",
+       "amount": 11743
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHWOOD (MINONG)",
+       "amount": 4640
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 391
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 25541,
+     "capitalExpenditures": 31783,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 33133,
+     "taxIncrement": 21851,
+     "debtProceeds": 0,
+     "totalRevenue": 22110,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14518,
+     "surplus": 14518,
+     "worksheetIncrement": 21851,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WASHBURN",
+       "amount": 4835
+      },
+      {
+       "kind": "municipal",
+       "name": "MINONG",
+       "amount": 10852
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHWOOD (MINONG)",
+       "amount": 5747
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 417
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "65282-002",
+   "coMuniCode": "65282",
+   "municipality": "SHELL LAKE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "1996-05-28",
+   "terminationDate": "2029-05-28",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 37297600,
+     "baseValue": 5595700,
+     "increment": 31701900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -257355,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 374556,
+     "debtInterest": 50664,
+     "totalExpenditures": 426370,
+     "taxIncrement": 443217,
+     "debtProceeds": 0,
+     "totalRevenue": 461696,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -222029,
+     "surplus": -222029,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -222029,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 381436,
+     "debtInterest": 37933,
+     "totalExpenditures": 419519,
+     "taxIncrement": 486703,
+     "debtProceeds": 0,
+     "totalRevenue": 506179,
+     "futureProjectCosts": 200000,
+     "futureProjectRevenue": 968430,
+     "endingBalance": -135369,
+     "surplus": 633061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -135369,
+     "capitalExpenditures": 0,
+     "adminCosts": 3150,
+     "debtPrincipal": 176427,
+     "debtInterest": 16210,
+     "totalExpenditures": 195787,
+     "taxIncrement": 484215,
+     "debtProceeds": 0,
+     "totalRevenue": 502559,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 657779,
+     "endingBalance": 171403,
+     "surplus": 824182,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "65281-003",
+   "coMuniCode": "65281",
+   "municipality": "SPOONER",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "1996-09-03",
+   "terminationDate": "2029-09-03",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 15441800,
+     "baseValue": 618700,
+     "increment": 14823100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 17080100,
+     "baseValue": 618700,
+     "increment": 16461400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 19953500,
+     "baseValue": 618700,
+     "increment": 19334800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 21266500,
+     "baseValue": 618700,
+     "increment": 20647800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -214685,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 34662,
+     "debtInterest": 11338,
+     "totalExpenditures": 136363,
+     "taxIncrement": 345932,
+     "debtProceeds": 0,
+     "totalRevenue": 351844,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 796,
+     "surplus": 796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 337101,
+     "taxIncrement": 331407,
+     "debtProceeds": 0,
+     "totalRevenue": 336305,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 345680,
+     "taxIncrement": 338775,
+     "debtProceeds": 0,
+     "totalRevenue": 345680,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 345680,
+     "taxIncrement": 338775,
+     "debtProceeds": 0,
+     "totalRevenue": 345680,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 358700,
+     "taxIncrement": 351795,
+     "debtProceeds": 0,
+     "totalRevenue": 358700,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 382781,
+     "taxIncrement": 375876,
+     "debtProceeds": 0,
+     "totalRevenue": 382781,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "65281-004",
+   "coMuniCode": "65281",
+   "municipality": "SPOONER",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WASHBURN",
+   "createdDate": "2003-09-02",
+   "terminationDate": "2036-09-02",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 10218000,
+     "baseValue": 178000,
+     "increment": 10040000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 11236700,
+     "baseValue": 178000,
+     "increment": 11058700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 12296600,
+     "baseValue": 178000,
+     "increment": 12118600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 13292900,
+     "baseValue": 178000,
+     "increment": 13114900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1961382,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 95258,
+     "debtInterest": 92983,
+     "totalExpenditures": 189891,
+     "taxIncrement": 234791,
+     "debtProceeds": 0,
+     "totalRevenue": 303823,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1847450,
+     "surplus": -1847450,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1847450,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 77447,
+     "debtInterest": 86393,
+     "totalExpenditures": 165590,
+     "taxIncrement": 232122,
+     "debtProceeds": 0,
+     "totalRevenue": 570197,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1442843,
+     "surplus": -1442843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1442843,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 79302,
+     "debtInterest": 68312,
+     "totalExpenditures": 147764,
+     "taxIncrement": 227932,
+     "debtProceeds": 0,
+     "totalRevenue": 581687,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1008920,
+     "surplus": -1008920,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1008920,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 81251,
+     "debtInterest": 48990,
+     "totalExpenditures": 130391,
+     "taxIncrement": 237059,
+     "debtProceeds": 0,
+     "totalRevenue": 609519,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -529792,
+     "surplus": -529792,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -529792,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 83247,
+     "debtInterest": 27829,
+     "totalExpenditures": 112226,
+     "taxIncrement": 236335,
+     "debtProceeds": 0,
+     "totalRevenue": 602109,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -39909,
+     "surplus": -39909,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -39909,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85262,
+     "debtInterest": 6218,
+     "totalExpenditures": 92630,
+     "taxIncrement": 235591,
+     "debtProceeds": 0,
+     "totalRevenue": 625446,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 492907,
+     "surplus": 492907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  }
+ ]
+}

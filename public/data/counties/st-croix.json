@@ -1,0 +1,6593 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "ST CROIX",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "55106-005",
+   "coMuniCode": "55106",
+   "municipality": "BALDWIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1995-09-29",
+   "terminationDate": "2035-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 3387200,
+     "baseValue": 22500,
+     "increment": 3364700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 3258100,
+     "baseValue": 22500,
+     "increment": 3235600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 3517000,
+     "baseValue": 22500,
+     "increment": 3494500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 3758000,
+     "baseValue": 22500,
+     "increment": 3735500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 3734400,
+     "baseValue": 22500,
+     "increment": 3711900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 4772000,
+     "baseValue": 22500,
+     "increment": 4749500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 3999600,
+     "baseValue": 22500,
+     "increment": 3977100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 71414,
+     "taxIncrement": 70745,
+     "debtProceeds": 0,
+     "totalRevenue": 71414,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 360605,
+     "adminCosts": 3033,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 426254,
+     "taxIncrement": 66062,
+     "debtProceeds": 0,
+     "totalRevenue": 67161,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -359093,
+     "surplus": -359093,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -359093,
+     "capitalExpenditures": 0,
+     "adminCosts": 3070,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 63828,
+     "taxIncrement": 63133,
+     "debtProceeds": 0,
+     "totalRevenue": 422921,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 66789,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 66789,
+     "taxIncrement": 66094,
+     "debtProceeds": 0,
+     "totalRevenue": 66789,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 66789,
+     "surplus": 66789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1833,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55784,
+     "taxIncrement": 55089,
+     "debtProceeds": 0,
+     "totalRevenue": 55784,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 945,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56138,
+     "taxIncrement": 55443,
+     "debtProceeds": 0,
+     "totalRevenue": 56138,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 4762,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60681,
+     "taxIncrement": 59986,
+     "debtProceeds": 0,
+     "totalRevenue": 60681,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 59986,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 10136
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 23332
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 25578
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 940
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1095,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59746,
+     "taxIncrement": 57411,
+     "debtProceeds": 0,
+     "totalRevenue": 59746,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 57411,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 9569
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 22826
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 24126
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 890
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55106-006",
+   "coMuniCode": "55106",
+   "municipality": "BALDWIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2005-09-25",
+   "terminationDate": "2045-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 14348800,
+     "baseValue": 12224500,
+     "increment": 2124300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 16038800,
+     "baseValue": 12224500,
+     "increment": 3814300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 14030900,
+     "baseValue": 12224500,
+     "increment": 1806400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 17663700,
+     "baseValue": 12224500,
+     "increment": 5439200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 18726300,
+     "baseValue": 12224500,
+     "increment": 6501800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 19351200,
+     "baseValue": 12224500,
+     "increment": 7126700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 19942600,
+     "baseValue": 12224500,
+     "increment": 7718100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -82588,
+     "capitalExpenditures": 0,
+     "adminCosts": 1175,
+     "debtPrincipal": 0,
+     "debtInterest": 1377,
+     "totalExpenditures": 2552,
+     "taxIncrement": 27002,
+     "debtProceeds": 0,
+     "totalRevenue": 32566,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -52574,
+     "surplus": -52574,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -52574,
+     "capitalExpenditures": 0,
+     "adminCosts": 3033,
+     "debtPrincipal": 0,
+     "debtInterest": 286,
+     "totalExpenditures": 3319,
+     "taxIncrement": 9738,
+     "debtProceeds": 0,
+     "totalRevenue": 15609,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -40284,
+     "surplus": -40284,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -40284,
+     "capitalExpenditures": 44048,
+     "adminCosts": 3070,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47118,
+     "taxIncrement": 27336,
+     "debtProceeds": 0,
+     "totalRevenue": 36389,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51013,
+     "surplus": -51013,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 53560,
+     "capitalExpenditures": 2680,
+     "adminCosts": 2805,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5485,
+     "taxIncrement": 41729,
+     "debtProceeds": 0,
+     "totalRevenue": 53560,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 101635,
+     "surplus": 101635,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2938,
+     "capitalExpenditures": 5327,
+     "adminCosts": 6963,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12290,
+     "taxIncrement": 64942,
+     "debtProceeds": 0,
+     "totalRevenue": 73995,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 58767,
+     "surplus": 58767,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 58766,
+     "capitalExpenditures": 157918,
+     "adminCosts": 1095,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 159013,
+     "taxIncrement": 28660,
+     "debtProceeds": 124448,
+     "totalRevenue": 162161,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 61914,
+     "surplus": 61914,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 61914,
+     "capitalExpenditures": 38735,
+     "adminCosts": 4762,
+     "debtPrincipal": 23400,
+     "debtInterest": 5523,
+     "totalExpenditures": 72420,
+     "taxIncrement": 87345,
+     "debtProceeds": 0,
+     "totalRevenue": 96398,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 85892,
+     "surplus": 85892,
+     "worksheetIncrement": 87345,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 14759
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 33974
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 37244
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1368
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 85892,
+     "capitalExpenditures": 15024,
+     "adminCosts": 1095,
+     "debtPrincipal": 23940,
+     "debtInterest": 2734,
+     "totalExpenditures": 42793,
+     "taxIncrement": 100562,
+     "debtProceeds": 0,
+     "totalRevenue": 120264,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 163363,
+     "surplus": 163363,
+     "worksheetIncrement": 100562,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 16761
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 39982
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 42260
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1559
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55106-007",
+   "coMuniCode": "55106",
+   "municipality": "BALDWIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2007-09-12",
+   "terminationDate": "2047-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 12926400,
+     "baseValue": 5002200,
+     "increment": 7924200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 14399400,
+     "baseValue": 5002200,
+     "increment": 9397200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 17353000,
+     "baseValue": 5002200,
+     "increment": 12350800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 21632100,
+     "baseValue": 5002200,
+     "increment": 16629900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 23591500,
+     "baseValue": 5002200,
+     "increment": 18589300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 24224400,
+     "baseValue": 5002200,
+     "increment": 19222200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 24965700,
+     "baseValue": 5002200,
+     "increment": 19963500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 669486,
+     "capitalExpenditures": 34577,
+     "adminCosts": 2550,
+     "debtPrincipal": 121844,
+     "debtInterest": 42777,
+     "totalExpenditures": 201748,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 78762,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 546500,
+     "surplus": 546500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 546500,
+     "capitalExpenditures": 15005,
+     "adminCosts": 7519,
+     "debtPrincipal": 123306,
+     "debtInterest": 39036,
+     "totalExpenditures": 184866,
+     "taxIncrement": 318334,
+     "debtProceeds": 0,
+     "totalRevenue": 391834,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 753468,
+     "surplus": 753468,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 753468,
+     "capitalExpenditures": 22404,
+     "adminCosts": 31582,
+     "debtPrincipal": 128414,
+     "debtInterest": 36229,
+     "totalExpenditures": 480454,
+     "taxIncrement": 132689,
+     "debtProceeds": 0,
+     "totalRevenue": 195592,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 468606,
+     "surplus": 468606,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1073831,
+     "capitalExpenditures": 33419,
+     "adminCosts": 15078,
+     "debtPrincipal": 983541,
+     "debtInterest": 19735,
+     "totalExpenditures": 1051773,
+     "taxIncrement": 155658,
+     "debtProceeds": 850000,
+     "totalRevenue": 1073831,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1095889,
+     "surplus": 1095889,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 490655,
+     "capitalExpenditures": 14140,
+     "adminCosts": 5891,
+     "debtPrincipal": 139665,
+     "debtInterest": 20017,
+     "totalExpenditures": 179713,
+     "taxIncrement": 159995,
+     "debtProceeds": 50001,
+     "totalRevenue": 267618,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 578560,
+     "surplus": 578560,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 214511,
+     "capitalExpenditures": 266910,
+     "adminCosts": 2250,
+     "debtPrincipal": 141793,
+     "debtInterest": 13707,
+     "totalExpenditures": 497371,
+     "taxIncrement": 195956,
+     "debtProceeds": 290287,
+     "totalRevenue": 598351,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 315491,
+     "surplus": 315491,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 318365,
+     "capitalExpenditures": 202398,
+     "adminCosts": 7363,
+     "debtPrincipal": 245020,
+     "debtInterest": 20597,
+     "totalExpenditures": 475378,
+     "taxIncrement": 267050,
+     "debtProceeds": 178244,
+     "totalRevenue": 515565,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 358552,
+     "surplus": 358552,
+     "worksheetIncrement": 267050,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 45126
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 103872
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 113869
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 4183
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 358552,
+     "capitalExpenditures": 1642,
+     "adminCosts": 2352,
+     "debtPrincipal": 249473,
+     "debtInterest": 20254,
+     "totalExpenditures": 273721,
+     "taxIncrement": 287516,
+     "debtProceeds": 0,
+     "totalRevenue": 358302,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 443133,
+     "surplus": 443133,
+     "worksheetIncrement": 287516,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 47922
+      },
+      {
+       "kind": "municipal",
+       "name": "BALDWIN",
+       "amount": 114314
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 120824
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 4456
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55231-003",
+   "coMuniCode": "55231",
+   "municipality": "GLENWOOD CITY",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2000-03-13",
+   "terminationDate": "2027-03-13",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 21481,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1550,
+     "taxIncrement": 39748,
+     "debtProceeds": 0,
+     "totalRevenue": 39748,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59679,
+     "surplus": 59679,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55231-004",
+   "coMuniCode": "55231",
+   "municipality": "GLENWOOD CITY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2021-11-15",
+   "terminationDate": "2049-11-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 73300,
+     "baseValue": 0,
+     "increment": 73300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 74100,
+     "baseValue": 0,
+     "increment": 74100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -120,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12853,
+     "totalExpenditures": 19862,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19982,
+     "surplus": -19982,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -19982,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13335,
+     "totalExpenditures": 15430,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35412,
+     "surplus": -35412,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -35412,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12579,
+     "totalExpenditures": 14262,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -49674,
+     "surplus": -49674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55136-003",
+   "coMuniCode": "55136",
+   "municipality": "HAMMOND",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1993-09-20",
+   "terminationDate": "2020-09-20",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 23967,
+     "taxIncrement": 23946,
+     "debtProceeds": 0,
+     "totalRevenue": 23967,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 34110,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34132,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 22,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55136-004",
+   "coMuniCode": "55136",
+   "municipality": "HAMMOND",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1993-09-20",
+   "terminationDate": "2020-09-20",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39031,
+     "taxIncrement": 39022,
+     "debtProceeds": 0,
+     "totalRevenue": 39031,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 33172,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 33182,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55136-005",
+   "coMuniCode": "55136",
+   "municipality": "HAMMOND",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1995-09-18",
+   "terminationDate": "2022-09-18",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 15896800,
+     "baseValue": 142600,
+     "increment": 15754200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 13234200,
+     "baseValue": 142600,
+     "increment": 13091600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 17035200,
+     "baseValue": 142600,
+     "increment": 16892600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1078387,
+     "capitalExpenditures": 0,
+     "adminCosts": 4000,
+     "debtPrincipal": 85736,
+     "debtInterest": 60818,
+     "totalExpenditures": 150554,
+     "taxIncrement": 251490,
+     "debtProceeds": 0,
+     "totalRevenue": 311565,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -917376,
+     "surplus": -917376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -917376,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 31684,
+     "debtInterest": 53126,
+     "totalExpenditures": 88160,
+     "taxIncrement": 236677,
+     "debtProceeds": 0,
+     "totalRevenue": 300969,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -704567,
+     "surplus": -704567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -704567,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 55051,
+     "debtInterest": 25788,
+     "totalExpenditures": 84274,
+     "taxIncrement": 240385,
+     "debtProceeds": 0,
+     "totalRevenue": 297894,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -490947,
+     "surplus": -490947,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -495781,
+     "capitalExpenditures": 0,
+     "adminCosts": 4000,
+     "debtPrincipal": 20000,
+     "debtInterest": 18535,
+     "totalExpenditures": 44470,
+     "taxIncrement": 332145,
+     "debtProceeds": 0,
+     "totalRevenue": 332223,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -208028,
+     "surplus": -208028,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -208057,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 375,
+     "totalExpenditures": 27489,
+     "taxIncrement": 266269,
+     "debtProceeds": 0,
+     "totalRevenue": 266439,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 30893,
+     "surplus": 30893,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55136-007",
+   "coMuniCode": "55136",
+   "municipality": "HAMMOND",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2024-08-12",
+   "terminationDate": "2044-08-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 1264100,
+     "baseValue": 1200200,
+     "increment": 63900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 1213000,
+     "baseValue": 1200200,
+     "increment": 12800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -13500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2920,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16420,
+     "surplus": -16420,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55236-005",
+   "coMuniCode": "55236",
+   "municipality": "HUDSON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2017-07-17",
+   "terminationDate": "2044-07-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 61420400,
+     "baseValue": 6322400,
+     "increment": 55098000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 64510300,
+     "baseValue": 6322400,
+     "increment": 58187900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 76957100,
+     "baseValue": 6322400,
+     "increment": 70634700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 88752300,
+     "baseValue": 6322400,
+     "increment": 82429900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 95297200,
+     "baseValue": 6322400,
+     "increment": 88974800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 104302800,
+     "baseValue": 6322400,
+     "increment": 97980400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 105318900,
+     "baseValue": 6322400,
+     "increment": 98996500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -24228,
+     "capitalExpenditures": 526148,
+     "adminCosts": 1436,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 535361,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 501634,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -57955,
+     "surplus": -57955,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -57955,
+     "capitalExpenditures": 4785,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8935,
+     "taxIncrement": 3317,
+     "debtProceeds": 0,
+     "totalRevenue": 4031,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -62859,
+     "surplus": -62859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -62859,
+     "capitalExpenditures": 0,
+     "adminCosts": 2465,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4615,
+     "taxIncrement": 213530,
+     "debtProceeds": 0,
+     "totalRevenue": 213631,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 146157,
+     "surplus": 146157,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 146157,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5328,
+     "taxIncrement": 970559,
+     "debtProceeds": 0,
+     "totalRevenue": 972100,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1112929,
+     "surplus": 1112929,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1112929,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 108273,
+     "totalExpenditures": 4398424,
+     "taxIncrement": 1012578,
+     "debtProceeds": 3860000,
+     "totalRevenue": 4881631,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1596136,
+     "surplus": 1596136,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1596136,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 180000,
+     "debtInterest": 139266,
+     "totalExpenditures": 1230245,
+     "taxIncrement": 1108797,
+     "debtProceeds": 0,
+     "totalRevenue": 1135112,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1501003,
+     "surplus": 1501003,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1501003,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 158119,
+     "totalExpenditures": 969230,
+     "taxIncrement": 1216218,
+     "debtProceeds": 0,
+     "totalRevenue": 1315440,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1847213,
+     "surplus": 1847213,
+     "worksheetIncrement": 1216218,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 223677
+      },
+      {
+       "kind": "municipal",
+       "name": "HUDSON",
+       "amount": 292621
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUDSON",
+       "amount": 679184
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 20736
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1847213,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 151869,
+     "totalExpenditures": 1044753,
+     "taxIncrement": 1347075,
+     "debtProceeds": 0,
+     "totalRevenue": 1347075,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2149535,
+     "surplus": 2149535,
+     "worksheetIncrement": 1313680,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 235204
+      },
+      {
+       "kind": "municipal",
+       "name": "HUDSON",
+       "amount": 340949
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUDSON",
+       "amount": 749052
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 21870
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55236-006",
+   "coMuniCode": "55236",
+   "municipality": "HUDSON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2018-07-09",
+   "terminationDate": "2038-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 128820300,
+     "baseValue": 97875200,
+     "increment": 30945100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 122974700,
+     "baseValue": 97875200,
+     "increment": 25099500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 153488000,
+     "baseValue": 97875200,
+     "increment": 55612800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 165642300,
+     "baseValue": 97875200,
+     "increment": 67767100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 171799900,
+     "baseValue": 93787000,
+     "increment": 78012900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 178774300,
+     "baseValue": 93787000,
+     "increment": 84987300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 194569700,
+     "baseValue": 93787000,
+     "increment": 100782700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -40076,
+     "capitalExpenditures": 136642,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 143816,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -183892,
+     "surplus": -183892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -183892,
+     "capitalExpenditures": 61129,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 63884,
+     "taxIncrement": 231072,
+     "debtProceeds": 0,
+     "totalRevenue": 231072,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16704,
+     "surplus": -16704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -16704,
+     "capitalExpenditures": 156562,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 158712,
+     "taxIncrement": 545103,
+     "debtProceeds": 0,
+     "totalRevenue": 555831,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 380415,
+     "surplus": 380415,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 380415,
+     "capitalExpenditures": 1582266,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1878766,
+     "taxIncrement": 447222,
+     "debtProceeds": 0,
+     "totalRevenue": 447562,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1050789,
+     "surplus": -1050789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1050789,
+     "capitalExpenditures": 214709,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 542878,
+     "taxIncrement": 877288,
+     "debtProceeds": 0,
+     "totalRevenue": 1127288,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -466379,
+     "surplus": -466379,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -466379,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 299520,
+     "taxIncrement": 999877,
+     "debtProceeds": 0,
+     "totalRevenue": 1012927,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 247028,
+     "surplus": 247028,
+     "worksheetIncrement": 999874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 183890
+      },
+      {
+       "kind": "municipal",
+       "name": "HUDSON",
+       "amount": 240569
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUDSON",
+       "amount": 558371
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 17047
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 241191,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1865567,
+     "taxIncrement": 1221999,
+     "debtProceeds": 0,
+     "totalRevenue": 1339369,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -285007,
+     "surplus": -285007,
+     "worksheetIncrement": 1151832,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 213365
+      },
+      {
+       "kind": "municipal",
+       "name": "HUDSON",
+       "amount": 309292
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUDSON",
+       "amount": 679503
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 19839
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55261-005",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1987-09-14",
+   "terminationDate": "2023-04-11",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1987,
+     "currentValue": 22527000,
+     "baseValue": 77900,
+     "increment": 22449100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1987,
+     "currentValue": 20617700,
+     "baseValue": 77900,
+     "increment": 20539800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 388,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 438993,
+     "taxIncrement": 429597,
+     "debtProceeds": 0,
+     "totalRevenue": 438993,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 398,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 448473,
+     "taxIncrement": 435411,
+     "debtProceeds": 0,
+     "totalRevenue": 448473,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 452372,
+     "taxIncrement": 439742,
+     "debtProceeds": 0,
+     "totalRevenue": 452372,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1636,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 443383,
+     "taxIncrement": 419821,
+     "debtProceeds": 0,
+     "totalRevenue": 443479,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96,
+     "surplus": 96,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55261-006",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1995-09-11",
+   "terminationDate": "2023-06-13",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 30554400,
+     "baseValue": 228500,
+     "increment": 30325900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 29801000,
+     "baseValue": 228500,
+     "increment": 29572500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 30693800,
+     "baseValue": 228500,
+     "increment": 30465300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 38261700,
+     "baseValue": 228500,
+     "increment": 38033200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -345217,
+     "capitalExpenditures": 26735,
+     "adminCosts": 14772,
+     "debtPrincipal": 440000,
+     "debtInterest": 89839,
+     "totalExpenditures": 578797,
+     "taxIncrement": 483773,
+     "debtProceeds": 0,
+     "totalRevenue": 504923,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -419091,
+     "surplus": -419091,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -419093,
+     "capitalExpenditures": 0,
+     "adminCosts": 1715,
+     "debtPrincipal": 460000,
+     "debtInterest": 55384,
+     "totalExpenditures": 553984,
+     "taxIncrement": 443560,
+     "debtProceeds": 0,
+     "totalRevenue": 526401,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -446676,
+     "surplus": -446676,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -446675,
+     "capitalExpenditures": 0,
+     "adminCosts": 420,
+     "debtPrincipal": 479300,
+     "debtInterest": 8507,
+     "totalExpenditures": 488377,
+     "taxIncrement": 565776,
+     "debtProceeds": 0,
+     "totalRevenue": 599065,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -335987,
+     "surplus": -335987,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -335987,
+     "capitalExpenditures": 0,
+     "adminCosts": 2560,
+     "debtPrincipal": 435000,
+     "debtInterest": 41127,
+     "totalExpenditures": 484517,
+     "taxIncrement": 567126,
+     "debtProceeds": 0,
+     "totalRevenue": 603342,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 440503,
+     "endingBalance": -217162,
+     "surplus": 223341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -217164,
+     "capitalExpenditures": 0,
+     "adminCosts": 7802,
+     "debtPrincipal": 445000,
+     "debtInterest": 28237,
+     "totalExpenditures": 481189,
+     "taxIncrement": 518523,
+     "debtProceeds": 0,
+     "totalRevenue": 953445,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 255092,
+     "surplus": 255092,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 255092,
+     "capitalExpenditures": 0,
+     "adminCosts": 10418,
+     "debtPrincipal": 354250,
+     "debtInterest": 1741,
+     "totalExpenditures": 463748,
+     "taxIncrement": 515427,
+     "debtProceeds": 0,
+     "totalRevenue": 551346,
+     "futureProjectCosts": 628348,
+     "futureProjectRevenue": 644160,
+     "endingBalance": 342690,
+     "surplus": 358502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55261-007",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2003-07-14",
+   "terminationDate": "2030-07-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 7501900,
+     "baseValue": 2557800,
+     "increment": 4944100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 6880000,
+     "baseValue": 2557800,
+     "increment": 4322200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 8750500,
+     "baseValue": 2557800,
+     "increment": 6192700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 14397300,
+     "baseValue": 2557800,
+     "increment": 11839500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 11321600,
+     "baseValue": 2528700,
+     "increment": 8792900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 19109000,
+     "baseValue": 2528700,
+     "increment": 16580300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 13273800,
+     "baseValue": 2528700,
+     "increment": 10745100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 111293,
+     "capitalExpenditures": 0,
+     "adminCosts": 15189,
+     "debtPrincipal": 27960,
+     "debtInterest": 4062,
+     "totalExpenditures": 47361,
+     "taxIncrement": 76343,
+     "debtProceeds": 0,
+     "totalRevenue": 76721,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 140653,
+     "surplus": 140653,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 140653,
+     "capitalExpenditures": 0,
+     "adminCosts": 13071,
+     "debtPrincipal": 28728,
+     "debtInterest": 3293,
+     "totalExpenditures": 45992,
+     "taxIncrement": 86082,
+     "debtProceeds": 0,
+     "totalRevenue": 87080,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 181741,
+     "surplus": 181741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 181741,
+     "capitalExpenditures": 0,
+     "adminCosts": 9459,
+     "debtPrincipal": 29512,
+     "debtInterest": 2510,
+     "totalExpenditures": 41631,
+     "taxIncrement": 91331,
+     "debtProceeds": 0,
+     "totalRevenue": 93472,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 233582,
+     "surplus": 233582,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 233583,
+     "capitalExpenditures": 0,
+     "adminCosts": 3902,
+     "debtPrincipal": 30330,
+     "debtInterest": 1691,
+     "totalExpenditures": 36073,
+     "taxIncrement": 92460,
+     "debtProceeds": 0,
+     "totalRevenue": 95744,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 293254,
+     "surplus": 293254,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 293252,
+     "capitalExpenditures": 0,
+     "adminCosts": 6957,
+     "debtPrincipal": 31170,
+     "debtInterest": 857,
+     "totalExpenditures": 47422,
+     "taxIncrement": 75785,
+     "debtProceeds": 0,
+     "totalRevenue": 77926,
+     "futureProjectCosts": 748578,
+     "futureProjectRevenue": 434332,
+     "endingBalance": 323756,
+     "surplus": 9510,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 323756,
+     "capitalExpenditures": 0,
+     "adminCosts": 7812,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 397738,
+     "taxIncrement": 104771,
+     "debtProceeds": 0,
+     "totalRevenue": 106912,
+     "futureProjectCosts": 325749,
+     "futureProjectRevenue": 325749,
+     "endingBalance": 32930,
+     "surplus": 32930,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 32930,
+     "capitalExpenditures": 0,
+     "adminCosts": 5948,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 156098,
+     "taxIncrement": 190976,
+     "debtProceeds": 0,
+     "totalRevenue": 193117,
+     "futureProjectCosts": 208578,
+     "futureProjectRevenue": 217166,
+     "endingBalance": 69949,
+     "surplus": 78537,
+     "worksheetIncrement": 190976,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 32127
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 60463
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 95408
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2978
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 69949,
+     "capitalExpenditures": 0,
+     "adminCosts": 1921,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 212071,
+     "taxIncrement": 141805,
+     "debtProceeds": 0,
+     "totalRevenue": 147006,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 441018,
+     "endingBalance": 4884,
+     "surplus": 445902,
+     "worksheetIncrement": 141805,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 22671
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 43059
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 73967
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2108
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55261-008",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2005-06-13",
+   "terminationDate": "2023-04-15",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 37744300,
+     "baseValue": 15731300,
+     "increment": 22013000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 33092100,
+     "baseValue": 15731300,
+     "increment": 17360800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 42451300,
+     "baseValue": 15731300,
+     "increment": 26720000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 646482,
+     "capitalExpenditures": 0,
+     "adminCosts": 4087,
+     "debtPrincipal": 270000,
+     "debtInterest": 48519,
+     "totalExpenditures": 322906,
+     "taxIncrement": 149225,
+     "debtProceeds": 0,
+     "totalRevenue": 601827,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 925403,
+     "surplus": 925403,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 925404,
+     "capitalExpenditures": 0,
+     "adminCosts": 8617,
+     "debtPrincipal": 280000,
+     "debtInterest": 43119,
+     "totalExpenditures": 332036,
+     "taxIncrement": 186658,
+     "debtProceeds": 0,
+     "totalRevenue": 642510,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1235878,
+     "surplus": 1235878,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1235879,
+     "capitalExpenditures": 0,
+     "adminCosts": 6492,
+     "debtPrincipal": 285000,
+     "debtInterest": 37518,
+     "totalExpenditures": 329310,
+     "taxIncrement": 270820,
+     "debtProceeds": 0,
+     "totalRevenue": 774318,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1680887,
+     "surplus": 1680887,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1680887,
+     "capitalExpenditures": 0,
+     "adminCosts": 5512,
+     "debtPrincipal": 295000,
+     "debtInterest": 31819,
+     "totalExpenditures": 332631,
+     "taxIncrement": 411666,
+     "debtProceeds": 0,
+     "totalRevenue": 948725,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2296981,
+     "surplus": 2296981,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2296981,
+     "capitalExpenditures": 0,
+     "adminCosts": 3716,
+     "debtPrincipal": 305000,
+     "debtInterest": 25918,
+     "totalExpenditures": 336643,
+     "taxIncrement": 304404,
+     "debtProceeds": 0,
+     "totalRevenue": 355954,
+     "futureProjectCosts": 1435505,
+     "futureProjectRevenue": 503607,
+     "endingBalance": 2316292,
+     "surplus": 1384394,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55261-009",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2008-06-25",
+   "terminationDate": "2035-06-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 9798000,
+     "baseValue": 6476100,
+     "increment": 3321900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 8140200,
+     "baseValue": 6476100,
+     "increment": 1664100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 11432100,
+     "baseValue": 7749100,
+     "increment": 3683000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 15754300,
+     "baseValue": 7749100,
+     "increment": 8005200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 14715800,
+     "baseValue": 7524700,
+     "increment": 7191100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 16504000,
+     "baseValue": 7524700,
+     "increment": 8979300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 17053700,
+     "baseValue": 7524700,
+     "increment": 9529000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 29418,
+     "capitalExpenditures": 0,
+     "adminCosts": 54,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 204,
+     "taxIncrement": 42551,
+     "debtProceeds": 0,
+     "totalRevenue": 45810,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 75024,
+     "surplus": 75024,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 75024,
+     "capitalExpenditures": 0,
+     "adminCosts": 17699,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20601,
+     "taxIncrement": 50081,
+     "debtProceeds": 0,
+     "totalRevenue": 53759,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 108182,
+     "surplus": 108182,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 108182,
+     "capitalExpenditures": 0,
+     "adminCosts": 21056,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21206,
+     "taxIncrement": 54733,
+     "debtProceeds": 0,
+     "totalRevenue": 63520,
+     "futureProjectCosts": 2207000,
+     "futureProjectRevenue": 2578466,
+     "endingBalance": 150496,
+     "surplus": 521962,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 150496,
+     "capitalExpenditures": 0,
+     "adminCosts": 7129,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49691,
+     "taxIncrement": 62123,
+     "debtProceeds": 0,
+     "totalRevenue": 76020,
+     "futureProjectCosts": 2375468,
+     "futureProjectRevenue": 2461610,
+     "endingBalance": 176825,
+     "surplus": 262967,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 176824,
+     "capitalExpenditures": 229647,
+     "adminCosts": 11625,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 241422,
+     "taxIncrement": 29178,
+     "debtProceeds": 0,
+     "totalRevenue": 37966,
+     "futureProjectCosts": 2145821,
+     "futureProjectRevenue": 2399487,
+     "endingBalance": -26632,
+     "surplus": 227034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -26632,
+     "capitalExpenditures": 0,
+     "adminCosts": 10470,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10620,
+     "taxIncrement": 62311,
+     "debtProceeds": 0,
+     "totalRevenue": 71098,
+     "futureProjectCosts": 2262445,
+     "futureProjectRevenue": 2271910,
+     "endingBalance": 33846,
+     "surplus": 43311,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 33846,
+     "capitalExpenditures": 498353,
+     "adminCosts": 1481,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 554742,
+     "taxIncrement": 129127,
+     "debtProceeds": 498353,
+     "totalRevenue": 636268,
+     "futureProjectCosts": 2083926,
+     "futureProjectRevenue": 2179080,
+     "endingBalance": 115372,
+     "surplus": 210526,
+     "worksheetIncrement": 129127,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 21723
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 40881
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 64509
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2014
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 115371,
+     "capitalExpenditures": 0,
+     "adminCosts": 15749,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 98930,
+     "taxIncrement": 115973,
+     "debtProceeds": 0,
+     "totalRevenue": 126639,
+     "futureProjectCosts": 2000895,
+     "futureProjectRevenue": 2052442,
+     "endingBalance": 143080,
+     "surplus": 194627,
+     "worksheetIncrement": 115972,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 18541
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 35216
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 60492
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1724
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55261-010",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2014-06-30",
+   "terminationDate": "2034-06-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 11783200,
+     "baseValue": 3853800,
+     "increment": 7929400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 9790800,
+     "baseValue": 3853800,
+     "increment": 5937000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 11207800,
+     "baseValue": 3853800,
+     "increment": 7354000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 12646000,
+     "baseValue": 3853800,
+     "increment": 8792200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 12704200,
+     "baseValue": 3491300,
+     "increment": 9212900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 14627100,
+     "baseValue": 3491300,
+     "increment": 11135800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 15389700,
+     "baseValue": 3491300,
+     "increment": 11898400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -279984,
+     "capitalExpenditures": 0,
+     "adminCosts": 34599,
+     "debtPrincipal": 46005,
+     "debtInterest": 25709,
+     "totalExpenditures": 106463,
+     "taxIncrement": 54917,
+     "debtProceeds": 0,
+     "totalRevenue": 56526,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -329921,
+     "surplus": -329921,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -329922,
+     "capitalExpenditures": 0,
+     "adminCosts": 5825,
+     "debtPrincipal": 47500,
+     "debtInterest": 24115,
+     "totalExpenditures": 83141,
+     "taxIncrement": 79555,
+     "debtProceeds": 0,
+     "totalRevenue": 81643,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -331420,
+     "surplus": -331420,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -331422,
+     "capitalExpenditures": 7929,
+     "adminCosts": 0,
+     "debtPrincipal": 49016,
+     "debtInterest": 20629,
+     "totalExpenditures": 77724,
+     "taxIncrement": 130756,
+     "debtProceeds": 0,
+     "totalRevenue": 142959,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -266187,
+     "surplus": -266187,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -266189,
+     "capitalExpenditures": 0,
+     "adminCosts": 3500,
+     "debtPrincipal": 59418,
+     "debtInterest": 11952,
+     "totalExpenditures": 75020,
+     "taxIncrement": 148288,
+     "debtProceeds": 0,
+     "totalRevenue": 181983,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -159226,
+     "surplus": -159226,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -159226,
+     "capitalExpenditures": 0,
+     "adminCosts": 2301,
+     "debtPrincipal": 59418,
+     "debtInterest": 8508,
+     "totalExpenditures": 70377,
+     "taxIncrement": 104099,
+     "debtProceeds": 0,
+     "totalRevenue": 108005,
+     "futureProjectCosts": 348727,
+     "futureProjectRevenue": 728695,
+     "endingBalance": -121598,
+     "surplus": 258370,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -121597,
+     "capitalExpenditures": 0,
+     "adminCosts": 2062,
+     "debtPrincipal": 59418,
+     "debtInterest": 6000,
+     "totalExpenditures": 67630,
+     "taxIncrement": 124419,
+     "debtProceeds": 0,
+     "totalRevenue": 126067,
+     "futureProjectCosts": 152836,
+     "futureProjectRevenue": 504265,
+     "endingBalance": -63160,
+     "surplus": 288269,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -63161,
+     "capitalExpenditures": 0,
+     "adminCosts": 1828,
+     "debtPrincipal": 59418,
+     "debtInterest": 6000,
+     "totalExpenditures": 67396,
+     "taxIncrement": 141822,
+     "debtProceeds": 0,
+     "totalRevenue": 143470,
+     "futureProjectCosts": 84918,
+     "futureProjectRevenue": 425465,
+     "endingBalance": 12913,
+     "surplus": 353460,
+     "worksheetIncrement": 141822,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 23858
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 44900
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 70852
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2212
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 12912,
+     "capitalExpenditures": 0,
+     "adminCosts": 2577,
+     "debtPrincipal": 59418,
+     "debtInterest": 3991,
+     "totalExpenditures": 66136,
+     "taxIncrement": 148579,
+     "debtProceeds": 0,
+     "totalRevenue": 161877,
+     "futureProjectCosts": 12000,
+     "futureProjectRevenue": 485628,
+     "endingBalance": 108653,
+     "surplus": 582281,
+     "worksheetIncrement": 148578,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 23754
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 45117
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 77500
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2208
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55261-011",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2022-01-10",
+   "terminationDate": "2050-01-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 1583500,
+     "baseValue": 0,
+     "increment": 1583500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 4463600,
+     "baseValue": 0,
+     "increment": 4463600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 4297700,
+     "baseValue": 0,
+     "increment": 4297700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 4264800,
+     "baseValue": 0,
+     "increment": 4264800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -14433,
+     "capitalExpenditures": 0,
+     "adminCosts": 3075,
+     "debtPrincipal": 0,
+     "debtInterest": 577,
+     "totalExpenditures": 353982,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 200000,
+     "futureProjectCosts": 1832456,
+     "futureProjectRevenue": 2070806,
+     "endingBalance": -168415,
+     "surplus": 69935,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -168415,
+     "capitalExpenditures": 0,
+     "adminCosts": 9333,
+     "debtPrincipal": 0,
+     "debtInterest": 3657,
+     "totalExpenditures": 163140,
+     "taxIncrement": 25543,
+     "debtProceeds": 0,
+     "totalRevenue": 175543,
+     "futureProjectCosts": 2032456,
+     "futureProjectRevenue": 2220806,
+     "endingBalance": -156012,
+     "surplus": 32338,
+     "worksheetIncrement": 25543,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 4297
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 8087
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 12761
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 398
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -156013,
+     "capitalExpenditures": 0,
+     "adminCosts": 4359,
+     "debtPrincipal": 0,
+     "debtInterest": 6489,
+     "totalExpenditures": 59754,
+     "taxIncrement": 71986,
+     "debtProceeds": 0,
+     "totalRevenue": 221986,
+     "futureProjectCosts": 1983700,
+     "futureProjectRevenue": 1998820,
+     "endingBalance": 6219,
+     "surplus": 21339,
+     "worksheetIncrement": 71985,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 11509
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW RICHMOND",
+       "amount": 21859
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW RICHMOND",
+       "amount": 37548
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1070
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55261-012",
+   "coMuniCode": "55261",
+   "municipality": "NEW RICHMOND",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2024-05-13",
+   "terminationDate": "2052-05-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 446400,
+     "baseValue": 0,
+     "increment": 446400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 19110900,
+     "baseValue": 0,
+     "increment": 19110900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -25934,
+     "capitalExpenditures": 0,
+     "adminCosts": 27994,
+     "debtPrincipal": 0,
+     "debtInterest": 1037,
+     "totalExpenditures": 29181,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 60000,
+     "futureProjectCosts": 4936034,
+     "futureProjectRevenue": 5195077,
+     "endingBalance": 4885,
+     "surplus": 263928,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-005",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1994-07-26",
+   "terminationDate": "2025-06-25",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 27534800,
+     "baseValue": 467400,
+     "increment": 27067400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 27114100,
+     "baseValue": 467400,
+     "increment": 26646700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 30819400,
+     "baseValue": 467400,
+     "increment": 30352000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 31732400,
+     "baseValue": 467400,
+     "increment": 31265000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 31645100,
+     "baseValue": 467400,
+     "increment": 31177700
+    },
+    {
+     "year": 2025,
+     "baseYear": 1994,
+     "currentValue": 28713800,
+     "baseValue": 467400,
+     "increment": 28246400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1884565,
+     "capitalExpenditures": 0,
+     "adminCosts": 75165,
+     "debtPrincipal": 329973,
+     "debtInterest": 238955,
+     "totalExpenditures": 644093,
+     "taxIncrement": 514496,
+     "debtProceeds": 0,
+     "totalRevenue": 591147,
+     "futureProjectCosts": 2654515,
+     "futureProjectRevenue": 2510668,
+     "endingBalance": -1937511,
+     "surplus": -2081358,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -164210,
+     "capitalExpenditures": 0,
+     "adminCosts": 168870,
+     "debtPrincipal": 170000,
+     "debtInterest": 233285,
+     "totalExpenditures": 572155,
+     "taxIncrement": 510837,
+     "debtProceeds": 0,
+     "totalRevenue": 568364,
+     "futureProjectCosts": 1104215,
+     "futureProjectRevenue": 2938588,
+     "endingBalance": -168001,
+     "surplus": 1666372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -168001,
+     "capitalExpenditures": 0,
+     "adminCosts": 60554,
+     "debtPrincipal": 180000,
+     "debtInterest": 226675,
+     "totalExpenditures": 467229,
+     "taxIncrement": 511633,
+     "debtProceeds": 0,
+     "totalRevenue": 569535,
+     "futureProjectCosts": 693315,
+     "futureProjectRevenue": 2427180,
+     "endingBalance": -65695,
+     "surplus": 1668170,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -65694,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 185000,
+     "debtInterest": 68923,
+     "totalExpenditures": 495020,
+     "taxIncrement": 497477,
+     "debtProceeds": 0,
+     "totalRevenue": 550176,
+     "futureProjectCosts": 450636,
+     "futureProjectRevenue": 1524431,
+     "endingBalance": -10538,
+     "surplus": 1063257,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -10538,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 195000,
+     "debtInterest": 61798,
+     "totalExpenditures": 491592,
+     "taxIncrement": 467421,
+     "debtProceeds": 0,
+     "totalRevenue": 509484,
+     "futureProjectCosts": 1520190,
+     "futureProjectRevenue": 1513079,
+     "endingBalance": 7354,
+     "surplus": 243,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 7354,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 31051,
+     "totalExpenditures": 536638,
+     "taxIncrement": 487360,
+     "debtProceeds": 0,
+     "totalRevenue": 536995,
+     "futureProjectCosts": 1457658,
+     "futureProjectRevenue": 1450651,
+     "endingBalance": 7711,
+     "surplus": 704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 7711,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15275,
+     "totalExpenditures": 516970,
+     "taxIncrement": 459813,
+     "debtProceeds": 0,
+     "totalRevenue": 506750,
+     "futureProjectCosts": 1008376,
+     "futureProjectRevenue": 1053238,
+     "endingBalance": -2509,
+     "surplus": 42353,
+     "worksheetIncrement": 459813,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 84839
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 147758
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 206490
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 20726
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2509,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 510831,
+     "taxIncrement": 467945,
+     "debtProceeds": 0,
+     "totalRevenue": 557919,
+     "futureProjectCosts": 453144,
+     "futureProjectRevenue": 451198,
+     "endingBalance": 44579,
+     "surplus": 42633,
+     "worksheetIncrement": 467945,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 80383
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 148516
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 218382
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 20664
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55276-010",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2014-06-24",
+   "terminationDate": "2034-06-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 24533000,
+     "baseValue": 133300,
+     "increment": 24399700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 38998600,
+     "baseValue": 133300,
+     "increment": 38865300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 32458700,
+     "baseValue": 133300,
+     "increment": 32325400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 45556700,
+     "baseValue": 133300,
+     "increment": 45423400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 46005200,
+     "baseValue": 133300,
+     "increment": 45871900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 51077700,
+     "baseValue": 133300,
+     "increment": 50944400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 67464400,
+     "baseValue": 133300,
+     "increment": 67331100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -3225260,
+     "capitalExpenditures": 15509,
+     "adminCosts": 2372,
+     "debtPrincipal": 190993,
+     "debtInterest": 146309,
+     "totalExpenditures": 355183,
+     "taxIncrement": 116658,
+     "debtProceeds": 0,
+     "totalRevenue": 168615,
+     "futureProjectCosts": 5898002,
+     "futureProjectRevenue": 7095247,
+     "endingBalance": -3411828,
+     "surplus": -2214583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3411828,
+     "capitalExpenditures": 405908,
+     "adminCosts": 31741,
+     "debtPrincipal": 204809,
+     "debtInterest": 132228,
+     "totalExpenditures": 838768,
+     "taxIncrement": 415641,
+     "debtProceeds": 350000,
+     "totalRevenue": 871180,
+     "futureProjectCosts": 5551712,
+     "futureProjectRevenue": 6958361,
+     "endingBalance": -3379416,
+     "surplus": -1972767,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3379416,
+     "capitalExpenditures": 3694,
+     "adminCosts": 35085,
+     "debtPrincipal": 1154198,
+     "debtInterest": 143453,
+     "totalExpenditures": 1419346,
+     "taxIncrement": 426534,
+     "debtProceeds": 941486,
+     "totalRevenue": 1444622,
+     "futureProjectCosts": 5103709,
+     "futureProjectRevenue": 6775847,
+     "endingBalance": -3354140,
+     "surplus": -1682002,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3354139,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 240000,
+     "debtInterest": 124227,
+     "totalExpenditures": 464899,
+     "taxIncrement": 448464,
+     "debtProceeds": 0,
+     "totalRevenue": 534672,
+     "futureProjectCosts": 4115738,
+     "futureProjectRevenue": 6169036,
+     "endingBalance": -3284366,
+     "surplus": -1231068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -3284958,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 245000,
+     "debtInterest": 110464,
+     "totalExpenditures": 609443,
+     "taxIncrement": 681756,
+     "debtProceeds": 0,
+     "totalRevenue": 765041,
+     "futureProjectCosts": 7657841,
+     "futureProjectRevenue": 7016094,
+     "endingBalance": -3129360,
+     "surplus": -3771107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -3129360,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 255000,
+     "debtInterest": 101063,
+     "totalExpenditures": 549724,
+     "taxIncrement": 519047,
+     "debtProceeds": 0,
+     "totalRevenue": 582621,
+     "futureProjectCosts": 7897936,
+     "futureProjectRevenue": 7892936,
+     "endingBalance": -3096463,
+     "surplus": -3101463,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -3096463,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 260000,
+     "debtInterest": 131218,
+     "totalExpenditures": 508380,
+     "taxIncrement": 668040,
+     "debtProceeds": 0,
+     "totalRevenue": 748517,
+     "futureProjectCosts": 7056620,
+     "futureProjectRevenue": 6832198,
+     "endingBalance": -2856326,
+     "surplus": -3080748,
+     "worksheetIncrement": 668040,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 123259
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 214671
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 299999
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 30111
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2856326,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 270000,
+     "debtInterest": 122487,
+     "totalExpenditures": 508210,
+     "taxIncrement": 688490,
+     "debtProceeds": 0,
+     "totalRevenue": 771672,
+     "futureProjectCosts": 7782687,
+     "futureProjectRevenue": 6857726,
+     "endingBalance": -2592864,
+     "surplus": -3517825,
+     "worksheetIncrement": 688489,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 118268
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 218512
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 321307
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 30403
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-011",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2015-10-27",
+   "terminationDate": "2036-10-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 8890300,
+     "baseValue": 7860500,
+     "increment": 1029800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 8238400,
+     "baseValue": 7860500,
+     "increment": 377900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 8601100,
+     "baseValue": 7860500,
+     "increment": 740600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 10120000,
+     "baseValue": 7860500,
+     "increment": 2259500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 11183800,
+     "baseValue": 7647000,
+     "increment": 3536800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 11661900,
+     "baseValue": 7647000,
+     "increment": 4014900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 12008000,
+     "baseValue": 7647000,
+     "increment": 4361000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -27159,
+     "capitalExpenditures": 0,
+     "adminCosts": 1877,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1877,
+     "taxIncrement": 7353,
+     "debtProceeds": 0,
+     "totalRevenue": 7353,
+     "futureProjectCosts": 2890605,
+     "futureProjectRevenue": 3564177,
+     "endingBalance": -21683,
+     "surplus": 651889,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -21683,
+     "capitalExpenditures": 150913,
+     "adminCosts": 5836,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 156749,
+     "taxIncrement": 9706,
+     "debtProceeds": 0,
+     "totalRevenue": 9749,
+     "futureProjectCosts": 2749027,
+     "futureProjectRevenue": 3480560,
+     "endingBalance": -168683,
+     "surplus": 562850,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -168683,
+     "capitalExpenditures": 105882,
+     "adminCosts": 13499,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119381,
+     "taxIncrement": 1038,
+     "debtProceeds": 0,
+     "totalRevenue": 1505,
+     "futureProjectCosts": 2607431,
+     "futureProjectRevenue": 3344682,
+     "endingBalance": -286559,
+     "surplus": 450692,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -286559,
+     "capitalExpenditures": 20035,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32203,
+     "taxIncrement": 18380,
+     "debtProceeds": 0,
+     "totalRevenue": 19271,
+     "futureProjectCosts": 195000,
+     "futureProjectRevenue": 562086,
+     "endingBalance": -299491,
+     "surplus": 67595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -299491,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6981,
+     "taxIncrement": 6690,
+     "debtProceeds": 0,
+     "totalRevenue": 7157,
+     "futureProjectCosts": 1576506,
+     "futureProjectRevenue": 409684,
+     "endingBalance": -299315,
+     "surplus": -1466137,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -299315,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 107337,
+     "taxIncrement": 11892,
+     "debtProceeds": 0,
+     "totalRevenue": 12627,
+     "futureProjectCosts": 1470063,
+     "futureProjectRevenue": 681283,
+     "endingBalance": -394025,
+     "surplus": -1182805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 394025,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5598,
+     "taxIncrement": 33230,
+     "debtProceeds": 0,
+     "totalRevenue": 35230,
+     "futureProjectCosts": 644118,
+     "futureProjectRevenue": 701439,
+     "endingBalance": 423657,
+     "surplus": 480978,
+     "worksheetIncrement": 33230,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 6131
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 10678
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 14923
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1498
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -364393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30446,
+     "taxIncrement": 53084,
+     "debtProceeds": 0,
+     "totalRevenue": 87468,
+     "futureProjectCosts": 686395,
+     "futureProjectRevenue": 774437,
+     "endingBalance": -307371,
+     "surplus": -219329,
+     "worksheetIncrement": 53084,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 9119
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 16848
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 24773
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2344
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-012",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2016-07-26",
+   "terminationDate": "2036-07-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 2370900,
+     "baseValue": 0,
+     "increment": 2370900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 2189100,
+     "baseValue": 0,
+     "increment": 2189100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 1596100,
+     "baseValue": 0,
+     "increment": 1596100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 2332800,
+     "baseValue": 0,
+     "increment": 2332800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 2358400,
+     "baseValue": 0,
+     "increment": 2358400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 2501900,
+     "baseValue": 0,
+     "increment": 2501900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 2300600,
+     "baseValue": 0,
+     "increment": 2300600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -669726,
+     "capitalExpenditures": 0,
+     "adminCosts": 16775,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 16775,
+     "taxIncrement": 22897,
+     "debtProceeds": 0,
+     "totalRevenue": 22897,
+     "futureProjectCosts": 690947,
+     "futureProjectRevenue": 690600,
+     "endingBalance": -663604,
+     "surplus": -663951,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -663604,
+     "capitalExpenditures": 0,
+     "adminCosts": 5563,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5563,
+     "taxIncrement": 40354,
+     "debtProceeds": 0,
+     "totalRevenue": 40487,
+     "futureProjectCosts": 654947,
+     "futureProjectRevenue": 654253,
+     "endingBalance": -628680,
+     "surplus": -629374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -628680,
+     "capitalExpenditures": 0,
+     "adminCosts": 2542,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2542,
+     "taxIncrement": 41512,
+     "debtProceeds": 0,
+     "totalRevenue": 41564,
+     "futureProjectCosts": 618947,
+     "futureProjectRevenue": 617899,
+     "endingBalance": -589658,
+     "surplus": -590706,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -589658,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1005,
+     "taxIncrement": 44111,
+     "debtProceeds": 0,
+     "totalRevenue": 44148,
+     "futureProjectCosts": 15000,
+     "futureProjectRevenue": 661665,
+     "endingBalance": -546515,
+     "surplus": 100150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -546648,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28450,
+     "taxIncrement": 38373,
+     "debtProceeds": 0,
+     "totalRevenue": 46237,
+     "futureProjectCosts": 396775,
+     "futureProjectRevenue": 358798,
+     "endingBalance": -528861,
+     "surplus": -566838,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -528861,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26401,
+     "taxIncrement": 25628,
+     "debtProceeds": 0,
+     "totalRevenue": 33784,
+     "futureProjectCosts": 445801,
+     "futureProjectRevenue": 445797,
+     "endingBalance": -521478,
+     "surplus": -521482,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -521478,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19448,
+     "taxIncrement": 34308,
+     "debtProceeds": 0,
+     "totalRevenue": 40853,
+     "futureProjectCosts": 461279,
+     "futureProjectRevenue": 461256,
+     "endingBalance": -500073,
+     "surplus": -500096,
+     "worksheetIncrement": 34308,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 6330
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 11025
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 15407
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1546
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -500073,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8669,
+     "totalExpenditures": 17759,
+     "taxIncrement": 35397,
+     "debtProceeds": 0,
+     "totalRevenue": 39342,
+     "futureProjectCosts": 446069,
+     "futureProjectRevenue": 433146,
+     "endingBalance": -478490,
+     "surplus": -491413,
+     "worksheetIncrement": 35397,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 6081
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 11234
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 16519
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1563
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-013",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2018-06-26",
+   "terminationDate": "2038-06-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 18504800,
+     "baseValue": 6703500,
+     "increment": 11801300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 10585400,
+     "baseValue": 6703500,
+     "increment": 3881900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 13442000,
+     "baseValue": 6703500,
+     "increment": 6738500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 15127300,
+     "baseValue": 6703500,
+     "increment": 8423800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 19013700,
+     "baseValue": 6186700,
+     "increment": 12827000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 20924700,
+     "baseValue": 6186700,
+     "increment": 14738000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 20797700,
+     "baseValue": 6186700,
+     "increment": 14611000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -8500,
+     "capitalExpenditures": 0,
+     "adminCosts": 5852,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5852,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 5420667,
+     "futureProjectRevenue": 5742942,
+     "endingBalance": -14352,
+     "surplus": 307923,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -14352,
+     "capitalExpenditures": 0,
+     "adminCosts": 1401,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1401,
+     "taxIncrement": 57079,
+     "debtProceeds": 0,
+     "totalRevenue": 57137,
+     "futureProjectCosts": 5410667,
+     "futureProjectRevenue": 5742939,
+     "endingBalance": 41384,
+     "surplus": 373656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 41384,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 853,
+     "taxIncrement": 216880,
+     "debtProceeds": 0,
+     "totalRevenue": 216991,
+     "futureProjectCosts": 5400667,
+     "futureProjectRevenue": 5827914,
+     "endingBalance": 257522,
+     "surplus": 684769,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 257523,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 235912,
+     "taxIncrement": 68037,
+     "debtProceeds": 934158,
+     "totalRevenue": 1361437,
+     "futureProjectCosts": 3695529,
+     "futureProjectRevenue": 5025571,
+     "endingBalance": 1383048,
+     "surplus": 2713090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1383048,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 37647,
+     "totalExpenditures": 1082643,
+     "taxIncrement": 108200,
+     "debtProceeds": 0,
+     "totalRevenue": 167817,
+     "futureProjectCosts": 1885703,
+     "futureProjectRevenue": 4279403,
+     "endingBalance": 468222,
+     "surplus": 2861922,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 468222,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 36750,
+     "totalExpenditures": 78473,
+     "taxIncrement": 123889,
+     "debtProceeds": 0,
+     "totalRevenue": 153685,
+     "futureProjectCosts": 2606700,
+     "futureProjectRevenue": 2481452,
+     "endingBalance": 543434,
+     "surplus": 418186,
+     "worksheetIncrement": 123889,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 22859
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 39811
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 55635
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5584
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 543434,
+     "capitalExpenditures": 56160,
+     "adminCosts": 7639,
+     "debtPrincipal": 40000,
+     "debtInterest": 34750,
+     "totalExpenditures": 188987,
+     "taxIncrement": 192520,
+     "debtProceeds": 0,
+     "totalRevenue": 236739,
+     "futureProjectCosts": 2679750,
+     "futureProjectRevenue": 3666799,
+     "endingBalance": 591186,
+     "surplus": 1578235,
+     "worksheetIncrement": 192520,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 33071
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 61102
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 89846
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8501
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-016",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2020-08-25",
+   "terminationDate": "2040-08-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 2800,
+     "baseValue": 3600,
+     "increment": -800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 10888000,
+     "baseValue": 3600,
+     "increment": 10884400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 13377500,
+     "baseValue": 3600,
+     "increment": 13373900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 12989300,
+     "baseValue": 3600,
+     "increment": 12985700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 13744300,
+     "baseValue": 3600,
+     "increment": 13740700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 17148400,
+     "baseValue": 3600,
+     "increment": 17144800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -12695,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1554,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1283,
+     "futureProjectCosts": 4777027,
+     "futureProjectRevenue": 4840208,
+     "endingBalance": -12966,
+     "surplus": 50215,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12966,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 837091,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 4669,
+     "futureProjectCosts": 3738414,
+     "futureProjectRevenue": 7715016,
+     "endingBalance": -845388,
+     "surplus": 3131214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -845388,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 258925,
+     "taxIncrement": 174770,
+     "debtProceeds": 0,
+     "totalRevenue": 176038,
+     "futureProjectCosts": 3488233,
+     "futureProjectRevenue": 3659322,
+     "endingBalance": -928275,
+     "surplus": -757186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -928275,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 175850,
+     "taxIncrement": 196689,
+     "debtProceeds": 0,
+     "totalRevenue": 198378,
+     "futureProjectCosts": 4262366,
+     "futureProjectRevenue": 4269037,
+     "endingBalance": -905747,
+     "surplus": -899076,
+     "worksheetIncrement": 196689,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 36290
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 63205
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 88328
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8866
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -905747,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 227457,
+     "taxIncrement": 194902,
+     "debtProceeds": 0,
+     "totalRevenue": 245894,
+     "futureProjectCosts": 2645709,
+     "futureProjectRevenue": 3452801,
+     "endingBalance": -887310,
+     "surplus": -80218,
+     "worksheetIncrement": 194902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 33480
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 61858
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 90957
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8607
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-017",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2021-03-23",
+   "terminationDate": "2049-03-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 8144600,
+     "baseValue": 2499000,
+     "increment": 5645600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 3409300,
+     "baseValue": 2499000,
+     "increment": 910300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 9087900,
+     "baseValue": 2498400,
+     "increment": 6589500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 15527000,
+     "baseValue": 2498400,
+     "increment": 13028600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 20138400,
+     "baseValue": 2498400,
+     "increment": 17640000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -13029,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 754236,
+     "taxIncrement": 0,
+     "debtProceeds": 750000,
+     "totalRevenue": 750000,
+     "futureProjectCosts": 6093152,
+     "futureProjectRevenue": 14642507,
+     "endingBalance": -17265,
+     "surplus": 8532090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -17265,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 62000,
+     "debtInterest": 33514,
+     "totalExpenditures": 131645,
+     "taxIncrement": 90651,
+     "debtProceeds": 0,
+     "totalRevenue": 92916,
+     "futureProjectCosts": 5961005,
+     "futureProjectRevenue": 10423630,
+     "endingBalance": -55994,
+     "surplus": 4406631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -55994,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 63000,
+     "debtInterest": 32275,
+     "totalExpenditures": 243509,
+     "taxIncrement": 13388,
+     "debtProceeds": 0,
+     "totalRevenue": 57546,
+     "futureProjectCosts": 5241143,
+     "futureProjectRevenue": 7656527,
+     "endingBalance": -241957,
+     "surplus": 2173427,
+     "worksheetIncrement": 13388,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 2470
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 4302
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 6012
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 604
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -241957,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 66000,
+     "debtInterest": 29313,
+     "totalExpenditures": 292604,
+     "taxIncrement": 98902,
+     "debtProceeds": 0,
+     "totalRevenue": 136221,
+     "futureProjectCosts": 6392261,
+     "futureProjectRevenue": 9862624,
+     "endingBalance": -398340,
+     "surplus": 3072023,
+     "worksheetIncrement": 98902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 16989
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 31389
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 46156
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4368
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55276-019",
+   "coMuniCode": "55276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2023-05-23",
+   "terminationDate": "2043-05-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 12700,
+     "increment": -12700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 12700,
+     "increment": -12700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 12700,
+     "increment": -12700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 9022169,
+     "capitalExpenditures": 6500104,
+     "adminCosts": 0,
+     "debtPrincipal": 335000,
+     "debtInterest": 632106,
+     "totalExpenditures": 7922603,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 436067,
+     "futureProjectCosts": 52044923,
+     "futureProjectRevenue": 87404358,
+     "endingBalance": 1535633,
+     "surplus": 36895068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1535633,
+     "capitalExpenditures": 210222,
+     "adminCosts": 0,
+     "debtPrincipal": 310000,
+     "debtInterest": 666338,
+     "totalExpenditures": 1556873,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 668806,
+     "futureProjectCosts": 31582659,
+     "futureProjectRevenue": 30225129,
+     "endingBalance": 647566,
+     "surplus": -709964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55176-001",
+   "coMuniCode": "55176",
+   "municipality": "ROBERTS",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1997-09-08",
+   "terminationDate": "2019-11-25",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 111223,
+     "capitalExpenditures": 66676,
+     "adminCosts": 0,
+     "debtPrincipal": 215000,
+     "debtInterest": 7765,
+     "totalExpenditures": 291291,
+     "taxIncrement": 361978,
+     "debtProceeds": 0,
+     "totalRevenue": 362685,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 182617,
+     "surplus": 182617,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 182617,
+     "capitalExpenditures": 448,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 4760,
+     "totalExpenditures": 227158,
+     "taxIncrement": 451926,
+     "debtProceeds": 0,
+     "totalRevenue": 466470,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 421929,
+     "surplus": 421929,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55176-002",
+   "coMuniCode": "55176",
+   "municipality": "ROBERTS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2020-06-08",
+   "terminationDate": "2040-06-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 2472400,
+     "baseValue": 41200,
+     "increment": 2431200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 2864600,
+     "baseValue": 41200,
+     "increment": 2823400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 3156900,
+     "baseValue": 41200,
+     "increment": 3115700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 3155100,
+     "baseValue": 41200,
+     "increment": 3113900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 23343500,
+     "baseValue": 41200,
+     "increment": 23302300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 20021900,
+     "baseValue": 41200,
+     "increment": 19980700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8900,
+     "surplus": -8900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -8900,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 48573,
+     "debtProceeds": 0,
+     "totalRevenue": 48573,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39523,
+     "surplus": 39523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 39523,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1043,
+     "taxIncrement": 51682,
+     "debtProceeds": 0,
+     "totalRevenue": 51682,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 90162,
+     "surplus": 90162,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 90162,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3704,
+     "taxIncrement": 53659,
+     "debtProceeds": 0,
+     "totalRevenue": 53659,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 140117,
+     "surplus": 140117,
+     "worksheetIncrement": 53659,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 8454
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 15754
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 28667
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 784
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 140117,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 51168,
+     "debtProceeds": 0,
+     "totalRevenue": 51168,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 190085,
+     "surplus": 190085,
+     "worksheetIncrement": 51168,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 8028
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 13746
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 28648
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 746
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55176-003",
+   "coMuniCode": "55176",
+   "municipality": "ROBERTS",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2020-09-28",
+   "terminationDate": "2040-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 1787000,
+     "baseValue": 49800,
+     "increment": 1737200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 19286900,
+     "baseValue": 49800,
+     "increment": 19237100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 21079400,
+     "baseValue": 49800,
+     "increment": 21029600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 21281600,
+     "baseValue": 49800,
+     "increment": 21231800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 27538600,
+     "baseValue": 49800,
+     "increment": 27488800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 27479000,
+     "baseValue": 49800,
+     "increment": 27429200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8900,
+     "surplus": -8900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -8900,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 34708,
+     "debtProceeds": 0,
+     "totalRevenue": 34708,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25658,
+     "surplus": 25658,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 25658,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1043,
+     "taxIncrement": 352134,
+     "debtProceeds": 0,
+     "totalRevenue": 352134,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 376749,
+     "surplus": 376749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 376749,
+     "capitalExpenditures": 950000,
+     "adminCosts": 1373,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 951523,
+     "taxIncrement": 362172,
+     "debtProceeds": 0,
+     "totalRevenue": 362172,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -212602,
+     "surplus": -212602,
+     "worksheetIncrement": 362172,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 57065
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 106330
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 193487
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5290
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -212602,
+     "capitalExpenditures": 0,
+     "adminCosts": 1050,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 348881,
+     "debtProceeds": 0,
+     "totalRevenue": 358967,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 145165,
+     "surplus": 145165,
+     "worksheetIncrement": 348880,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 54735
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 93724
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 195333
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5089
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55176-004",
+   "coMuniCode": "55176",
+   "municipality": "ROBERTS",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2022-06-23",
+   "terminationDate": "2042-06-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 5265700,
+     "baseValue": 3610200,
+     "increment": 1655500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 13199600,
+     "baseValue": 3610200,
+     "increment": 9589400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 55626900,
+     "baseValue": 3610200,
+     "increment": 52016700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 51919400,
+     "baseValue": 3610200,
+     "increment": 48309200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -24540,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1043,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -25583,
+     "surplus": -25583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -25583,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1523,
+     "taxIncrement": 28511,
+     "debtProceeds": 0,
+     "totalRevenue": 28511,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1405,
+     "surplus": 1405,
+     "worksheetIncrement": 28511,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 4492
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 8371
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 15232
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 416
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1405,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 157573,
+     "debtProceeds": 0,
+     "totalRevenue": 160294,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 160499,
+     "surplus": 160499,
+     "worksheetIncrement": 157573,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 24721
+      },
+      {
+       "kind": "municipal",
+       "name": "ROBERTS",
+       "amount": 42331
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAINT CROIX CENTRAL (HAMMOND)",
+       "amount": 88222
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2299
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55181-002",
+   "coMuniCode": "55181",
+   "municipality": "SOMERSET",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1996-09-16",
+   "terminationDate": "2029-09-16",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 34754400,
+     "baseValue": 1890600,
+     "increment": 32863800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 36345900,
+     "baseValue": 1858400,
+     "increment": 34487500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 27411,
+     "adminCosts": 0,
+     "debtPrincipal": 519000,
+     "debtInterest": 16428,
+     "totalExpenditures": 703892,
+     "taxIncrement": 651529,
+     "debtProceeds": 0,
+     "totalRevenue": 703892,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 27400,
+     "adminCosts": 0,
+     "debtPrincipal": 544000,
+     "debtInterest": 6708,
+     "totalExpenditures": 738313,
+     "taxIncrement": 731116,
+     "debtProceeds": 0,
+     "totalRevenue": 738313,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 27389,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 358091,
+     "taxIncrement": 693579,
+     "debtProceeds": 0,
+     "totalRevenue": 708763,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 350672,
+     "surplus": 350672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 350672,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 156238,
+     "taxIncrement": 613221,
+     "debtProceeds": 0,
+     "totalRevenue": 636391,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 830825,
+     "surplus": 830825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55181-003",
+   "coMuniCode": "55181",
+   "municipality": "SOMERSET",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2005-05-24",
+   "terminationDate": "2032-05-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 921600,
+     "baseValue": 1135500,
+     "increment": -213900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 1517700,
+     "baseValue": 1135500,
+     "increment": 382200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 1394700,
+     "baseValue": 1135500,
+     "increment": 259200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 1623600,
+     "baseValue": 1135500,
+     "increment": 488100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 1816000,
+     "baseValue": 1646100,
+     "increment": 169900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 1767500,
+     "baseValue": 1609100,
+     "increment": 158400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 1916700,
+     "baseValue": 1609100,
+     "increment": 307600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 78283,
+     "capitalExpenditures": 24750,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 1000,
+     "totalExpenditures": 46700,
+     "taxIncrement": 569,
+     "debtProceeds": 0,
+     "totalRevenue": 631,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32214,
+     "surplus": 32214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 32214,
+     "capitalExpenditures": 130101,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 700,
+     "totalExpenditures": 151751,
+     "taxIncrement": 2376,
+     "debtProceeds": 0,
+     "totalRevenue": 119537,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 400,
+     "totalExpenditures": 21350,
+     "taxIncrement": 23639,
+     "debtProceeds": 0,
+     "totalRevenue": 24013,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2663,
+     "surplus": 2663,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2663,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 950,
+     "taxIncrement": 16261,
+     "debtProceeds": 0,
+     "totalRevenue": 16943,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 18656,
+     "surplus": 18656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 18656,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1000,
+     "taxIncrement": 7016,
+     "debtProceeds": 0,
+     "totalRevenue": 330591,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 348247,
+     "surplus": 348247,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 348247,
+     "capitalExpenditures": 1281366,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1317554,
+     "taxIncrement": 4377,
+     "debtProceeds": 1080000,
+     "totalRevenue": 1105417,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 136110,
+     "surplus": 136110,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 136110,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 30000,
+     "debtInterest": 57232,
+     "totalExpenditures": 107437,
+     "taxIncrement": 7300,
+     "debtProceeds": 0,
+     "totalRevenue": 7674,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36347,
+     "surplus": 36347,
+     "worksheetIncrement": 7300,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 1324
+      },
+      {
+       "kind": "municipal",
+       "name": "SOMERSET",
+       "amount": 2335
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOMERSET",
+       "amount": 3518
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 123
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 36347,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 25000,
+     "debtInterest": 44800,
+     "totalExpenditures": 72550,
+     "taxIncrement": 2368,
+     "debtProceeds": 0,
+     "totalRevenue": 2758,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -33445,
+     "surplus": -33445,
+     "worksheetIncrement": 2368,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 438
+      },
+      {
+       "kind": "municipal",
+       "name": "SOMERSET",
+       "amount": 750
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOMERSET",
+       "amount": 1139
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 41
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55181-004",
+   "coMuniCode": "55181",
+   "municipality": "SOMERSET",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2007-11-27",
+   "terminationDate": "2037-11-27",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 409600,
+     "baseValue": 1085700,
+     "increment": -676100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 5892000,
+     "baseValue": 1085700,
+     "increment": 4806300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 5127700,
+     "baseValue": 1085700,
+     "increment": 4042000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 8829400,
+     "baseValue": 1085700,
+     "increment": 7743700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -140182,
+     "capitalExpenditures": 3501,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 62044,
+     "totalExpenditures": 151495,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 138753,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -152924,
+     "surplus": -152924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -152970,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 59600,
+     "totalExpenditures": 145550,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 115813,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -182707,
+     "surplus": -182707,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -182707,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 56885,
+     "totalExpenditures": 147835,
+     "taxIncrement": 3140,
+     "debtProceeds": 0,
+     "totalRevenue": 330542,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 11385,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 53830,
+     "totalExpenditures": 161165,
+     "taxIncrement": 7227,
+     "debtProceeds": 0,
+     "totalRevenue": 161165,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 20995,
+     "adminCosts": 0,
+     "debtPrincipal": 1185000,
+     "debtInterest": 58518,
+     "totalExpenditures": 1271006,
+     "taxIncrement": 88234,
+     "debtProceeds": 0,
+     "totalRevenue": 1244678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -26328,
+     "surplus": -26328,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -26328,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5528,
+     "taxIncrement": 68260,
+     "debtProceeds": 0,
+     "totalRevenue": 68260,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36404,
+     "surplus": 36404,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55181-005",
+   "coMuniCode": "55181",
+   "municipality": "SOMERSET",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2020-09-29",
+   "terminationDate": "2040-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 329300,
+     "baseValue": 801700,
+     "increment": -472400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 616500,
+     "baseValue": 801700,
+     "increment": -185200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 720500,
+     "baseValue": 801700,
+     "increment": -81200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 1603700,
+     "baseValue": 801700,
+     "increment": 802000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 3221100,
+     "baseValue": 801700,
+     "increment": 2419400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 6410300,
+     "baseValue": 801700,
+     "increment": 5608600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 64171,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134223,
+     "taxIncrement": 0,
+     "debtProceeds": 1016000,
+     "totalRevenue": 1016000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 881777,
+     "surplus": 881777,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 881777,
+     "capitalExpenditures": 107419,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 14733,
+     "totalExpenditures": 151536,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 730241,
+     "surplus": 730241,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28463,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28463,
+     "surplus": -28463,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 697315,
+     "capitalExpenditures": 83935,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 19407,
+     "totalExpenditures": 151668,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 545647,
+     "surplus": 545647,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 545647,
+     "capitalExpenditures": 1137203,
+     "adminCosts": 1500,
+     "debtPrincipal": 37694,
+     "debtInterest": 79790,
+     "totalExpenditures": 1257437,
+     "taxIncrement": 11176,
+     "debtProceeds": 0,
+     "totalRevenue": 11176,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -700614,
+     "surplus": -700614,
+     "worksheetIncrement": 11176,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 2068
+      },
+      {
+       "kind": "municipal",
+       "name": "SOMERSET",
+       "amount": 3539
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOMERSET",
+       "amount": 5377
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 192
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55181-006",
+   "coMuniCode": "55181",
+   "municipality": "SOMERSET",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2023-08-15",
+   "terminationDate": "2043-08-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 9615200,
+     "baseValue": 8951200,
+     "increment": 664000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 16125000,
+     "baseValue": 8816500,
+     "increment": 7308500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 37820500,
+     "baseValue": 8816500,
+     "increment": 29004000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -28463,
+     "capitalExpenditures": 19468,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20618,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 742150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 693069,
+     "surplus": 693069,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 693069,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2594321,
+     "taxIncrement": 9253,
+     "debtProceeds": 1600000,
+     "totalRevenue": 1650480,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -250772,
+     "surplus": -250772,
+     "worksheetIncrement": 9253,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 1712
+      },
+      {
+       "kind": "municipal",
+       "name": "SOMERSET",
+       "amount": 2930
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOMERSET",
+       "amount": 4452
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 159
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55192-003",
+   "coMuniCode": "55192",
+   "municipality": "WOODVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "1995-06-13",
+   "terminationDate": "2023-05-10",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 29692800,
+     "baseValue": 1001000,
+     "increment": 28691800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 24607700,
+     "baseValue": 1001000,
+     "increment": 23606700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 37685300,
+     "baseValue": 1001000,
+     "increment": 36684300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 41652300,
+     "baseValue": 1001000,
+     "increment": 40651300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -252231,
+     "capitalExpenditures": 0,
+     "adminCosts": 7613,
+     "debtPrincipal": 124743,
+     "debtInterest": 18944,
+     "totalExpenditures": 151300,
+     "taxIncrement": 396854,
+     "debtProceeds": 0,
+     "totalRevenue": 399877,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3654,
+     "surplus": -3654,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3653,
+     "capitalExpenditures": 674,
+     "adminCosts": 0,
+     "debtPrincipal": 125632,
+     "debtInterest": 15938,
+     "totalExpenditures": 428703,
+     "taxIncrement": 429260,
+     "debtProceeds": 0,
+     "totalRevenue": 432356,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 859,
+     "debtPrincipal": 131540,
+     "debtInterest": 12473,
+     "totalExpenditures": 451208,
+     "taxIncrement": 520037,
+     "debtProceeds": 0,
+     "totalRevenue": 523133,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 71925,
+     "surplus": 71925,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 886,
+     "adminCosts": 0,
+     "debtPrincipal": 112498,
+     "debtInterest": 9132,
+     "totalExpenditures": 340036,
+     "taxIncrement": 619895,
+     "debtProceeds": 0,
+     "totalRevenue": 622991,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 282955,
+     "surplus": 282955,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 354881,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 103472,
+     "debtInterest": 5026,
+     "totalExpenditures": 331017,
+     "taxIncrement": 432294,
+     "debtProceeds": 0,
+     "totalRevenue": 432294,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 456158,
+     "surplus": 456158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 453721,
+     "capitalExpenditures": 0,
+     "adminCosts": 2944,
+     "debtPrincipal": 89477,
+     "debtInterest": 2288,
+     "totalExpenditures": 249007,
+     "taxIncrement": 623414,
+     "debtProceeds": 0,
+     "totalRevenue": 626510,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 831224,
+     "surplus": 831224,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "55192-004",
+   "coMuniCode": "55192",
+   "municipality": "WOODVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2005-07-27",
+   "terminationDate": "2032-07-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 810500,
+     "baseValue": 193600,
+     "increment": 616900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 886200,
+     "baseValue": 193600,
+     "increment": 692600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 910400,
+     "baseValue": 193600,
+     "increment": 716800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 959200,
+     "baseValue": 193600,
+     "increment": 765600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 538800,
+     "baseValue": 186000,
+     "increment": 352800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 589300,
+     "baseValue": 186000,
+     "increment": 403300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 625600,
+     "baseValue": 186000,
+     "increment": 439600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 639584,
+     "adminCosts": 850,
+     "debtPrincipal": 65000,
+     "debtInterest": 16096,
+     "totalExpenditures": 721530,
+     "taxIncrement": 12792,
+     "debtProceeds": 490000,
+     "totalRevenue": 841335,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 119805,
+     "surplus": 119805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 69557,
+     "capitalExpenditures": 285995,
+     "adminCosts": 0,
+     "debtPrincipal": 111000,
+     "debtInterest": 29117,
+     "totalExpenditures": 426606,
+     "taxIncrement": 1374,
+     "debtProceeds": 0,
+     "totalRevenue": 287683,
+     "futureProjectCosts": 85000,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -69366,
+     "surplus": 45634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -69365,
+     "capitalExpenditures": 0,
+     "adminCosts": 1606,
+     "debtPrincipal": 112000,
+     "debtInterest": 26933,
+     "totalExpenditures": 140882,
+     "taxIncrement": 13911,
+     "debtProceeds": 60000,
+     "totalRevenue": 210247,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 884,
+     "adminCosts": 0,
+     "debtPrincipal": 537000,
+     "debtInterest": 17812,
+     "totalExpenditures": 555848,
+     "taxIncrement": 13328,
+     "debtProceeds": 410000,
+     "totalRevenue": 555848,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1199,
+     "debtPrincipal": 125000,
+     "debtInterest": 22639,
+     "totalExpenditures": 149001,
+     "taxIncrement": 12683,
+     "debtProceeds": 0,
+     "totalRevenue": 149001,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2004,
+     "debtPrincipal": 70000,
+     "debtInterest": 9312,
+     "totalExpenditures": 81479,
+     "taxIncrement": 12181,
+     "debtProceeds": 0,
+     "totalRevenue": 81479,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1988,
+     "debtPrincipal": 75000,
+     "debtInterest": 7550,
+     "totalExpenditures": 84842,
+     "taxIncrement": 12579,
+     "debtProceeds": 0,
+     "totalRevenue": 12579,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -72263,
+     "surplus": -72263,
+     "worksheetIncrement": 12579,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 2077
+      },
+      {
+       "kind": "municipal",
+       "name": "WOODVILLE",
+       "amount": 5067
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 5242
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 193
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -72263,
+     "capitalExpenditures": 0,
+     "adminCosts": 3014,
+     "debtPrincipal": 75000,
+     "debtInterest": 14563,
+     "totalExpenditures": 92577,
+     "taxIncrement": 5240,
+     "debtProceeds": 0,
+     "totalRevenue": 164840,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 5240,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 909
+      },
+      {
+       "kind": "municipal",
+       "name": "WOODVILLE",
+       "amount": 1953
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 2293
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 85
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "55192-005",
+   "coMuniCode": "55192",
+   "municipality": "WOODVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ST CROIX",
+   "createdDate": "2023-09-25",
+   "terminationDate": "2043-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 15575500,
+     "baseValue": 12463600,
+     "increment": 3111900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 16600800,
+     "baseValue": 12463600,
+     "increment": 4137200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 20985300,
+     "baseValue": 12463600,
+     "increment": 8521700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 244632,
+     "capitalExpenditures": 0,
+     "adminCosts": 55908,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55908,
+     "taxIncrement": 0,
+     "debtProceeds": 15880,
+     "totalRevenue": 15880,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 204604,
+     "surplus": 204604,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 204604,
+     "capitalExpenditures": 353748,
+     "adminCosts": 9088,
+     "debtPrincipal": 5259,
+     "debtInterest": 21884,
+     "totalExpenditures": 549579,
+     "taxIncrement": 46217,
+     "debtProceeds": 261960,
+     "totalRevenue": 484437,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 139462,
+     "surplus": 139462,
+     "worksheetIncrement": 46217,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ST CROIX",
+       "amount": 8022
+      },
+      {
+       "kind": "municipal",
+       "name": "WOODVILLE",
+       "amount": 17223
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BALDWIN-WOODVILLE AREA",
+       "amount": 20226
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 746
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

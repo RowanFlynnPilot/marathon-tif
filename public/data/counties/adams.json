@@ -1,0 +1,1269 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "ADAMS",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "01201-002",
+   "coMuniCode": "01201",
+   "municipality": "ADAMS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "1996-08-15",
+   "terminationDate": "2022-08-15",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 18247500,
+     "baseValue": 9585200,
+     "increment": 8662300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 19521100,
+     "baseValue": 9585200,
+     "increment": 9935900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 21406400,
+     "baseValue": 9585200,
+     "increment": 11821200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -127414,
+     "capitalExpenditures": 0,
+     "adminCosts": 23037,
+     "debtPrincipal": 75214,
+     "debtInterest": 15616,
+     "totalExpenditures": 118416,
+     "taxIncrement": 208322,
+     "debtProceeds": 0,
+     "totalRevenue": 212445,
+     "futureProjectCosts": 934330,
+     "futureProjectRevenue": 967715,
+     "endingBalance": -33385,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -33385,
+     "capitalExpenditures": 0,
+     "adminCosts": 23934,
+     "debtPrincipal": 78308,
+     "debtInterest": 12521,
+     "totalExpenditures": 119583,
+     "taxIncrement": 187173,
+     "debtProceeds": 0,
+     "totalRevenue": 194151,
+     "futureProjectCosts": 879459,
+     "futureProjectRevenue": 838276,
+     "endingBalance": 41183,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 41183,
+     "capitalExpenditures": 0,
+     "adminCosts": 22984,
+     "debtPrincipal": 68801,
+     "debtInterest": 9560,
+     "totalExpenditures": 102452,
+     "taxIncrement": 185209,
+     "debtProceeds": 0,
+     "totalRevenue": 209659,
+     "futureProjectCosts": 822340,
+     "futureProjectRevenue": 673950,
+     "endingBalance": 148390,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 148390,
+     "capitalExpenditures": 0,
+     "adminCosts": 23411,
+     "debtPrincipal": 74744,
+     "debtInterest": 38245,
+     "totalExpenditures": 137475,
+     "taxIncrement": 182287,
+     "debtProceeds": 0,
+     "totalRevenue": 224732,
+     "futureProjectCosts": 664395,
+     "futureProjectRevenue": 428748,
+     "endingBalance": 235647,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 235647,
+     "capitalExpenditures": 0,
+     "adminCosts": 24933,
+     "debtPrincipal": 77066,
+     "debtInterest": 20203,
+     "totalExpenditures": 124865,
+     "taxIncrement": 202154,
+     "debtProceeds": 0,
+     "totalRevenue": 226710,
+     "futureProjectCosts": 549888,
+     "futureProjectRevenue": 212396,
+     "endingBalance": 337492,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "01201-003",
+   "coMuniCode": "01201",
+   "municipality": "ADAMS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "1996-09-03",
+   "terminationDate": "2023-09-03",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 16525000,
+     "baseValue": 5169700,
+     "increment": 11355300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 19171300,
+     "baseValue": 5169700,
+     "increment": 14001600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 23088800,
+     "baseValue": 5169700,
+     "increment": 17919100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 19783200,
+     "baseValue": 5169700,
+     "increment": 14613500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -42248,
+     "capitalExpenditures": 242100,
+     "adminCosts": 23038,
+     "debtPrincipal": 90132,
+     "debtInterest": 4350,
+     "totalExpenditures": 364219,
+     "taxIncrement": 243651,
+     "debtProceeds": 945000,
+     "totalRevenue": 1192269,
+     "futureProjectCosts": 2173734,
+     "futureProjectRevenue": 1387932,
+     "endingBalance": 785802,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 785802,
+     "capitalExpenditures": 375158,
+     "adminCosts": 23934,
+     "debtPrincipal": 270674,
+     "debtInterest": 26757,
+     "totalExpenditures": 702113,
+     "taxIncrement": 224172,
+     "debtProceeds": 0,
+     "totalRevenue": 231588,
+     "futureProjectCosts": 1557147,
+     "futureProjectRevenue": 1241870,
+     "endingBalance": 315277,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 315277,
+     "capitalExpenditures": 231782,
+     "adminCosts": 22984,
+     "debtPrincipal": 269500,
+     "debtInterest": 20068,
+     "totalExpenditures": 545849,
+     "taxIncrement": 241729,
+     "debtProceeds": 0,
+     "totalRevenue": 248442,
+     "futureProjectCosts": 997866,
+     "futureProjectRevenue": 979996,
+     "endingBalance": 17870,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 17870,
+     "capitalExpenditures": 0,
+     "adminCosts": 23411,
+     "debtPrincipal": 188869,
+     "debtInterest": 14080,
+     "totalExpenditures": 227571,
+     "taxIncrement": 238958,
+     "debtProceeds": 0,
+     "totalRevenue": 245011,
+     "futureProjectCosts": 910014,
+     "futureProjectRevenue": 874704,
+     "endingBalance": 35310,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 35310,
+     "capitalExpenditures": 0,
+     "adminCosts": 24934,
+     "debtPrincipal": 195462,
+     "debtInterest": 7487,
+     "totalExpenditures": 234574,
+     "taxIncrement": 284874,
+     "debtProceeds": 0,
+     "totalRevenue": 291568,
+     "futureProjectCosts": 685818,
+     "futureProjectRevenue": 593514,
+     "endingBalance": 92304,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 92304,
+     "capitalExpenditures": 0,
+     "adminCosts": 27647,
+     "debtPrincipal": 148493,
+     "debtInterest": 1879,
+     "totalExpenditures": 181232,
+     "taxIncrement": 290063,
+     "debtProceeds": 0,
+     "totalRevenue": 296757,
+     "futureProjectCosts": 440704,
+     "futureProjectRevenue": 232875,
+     "endingBalance": 207829,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "01126-001",
+   "coMuniCode": "01126",
+   "municipality": "FRIENDSHIP",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "1997-05-05",
+   "terminationDate": "2024-05-05",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 6710700,
+     "baseValue": 2696300,
+     "increment": 4014400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 7820000,
+     "baseValue": 2696300,
+     "increment": 5123700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 9400900,
+     "baseValue": 2696300,
+     "increment": 6704600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 9988300,
+     "baseValue": 2696300,
+     "increment": 7292000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 10522800,
+     "baseValue": 2696300,
+     "increment": 7826500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -604604,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 26886,
+     "totalExpenditures": 32079,
+     "taxIncrement": 56081,
+     "debtProceeds": 0,
+     "totalRevenue": 66891,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -569792,
+     "surplus": -569792,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -569792,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 18936,
+     "totalExpenditures": 20066,
+     "taxIncrement": 66297,
+     "debtProceeds": 0,
+     "totalRevenue": 80658,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -509200,
+     "surplus": -509200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -509200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3686,
+     "totalExpenditures": 8606,
+     "taxIncrement": 86165,
+     "debtProceeds": 0,
+     "totalRevenue": 89625,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -428181,
+     "surplus": -428181,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -428181,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 700,
+     "totalExpenditures": 7639,
+     "taxIncrement": 81237,
+     "debtProceeds": 0,
+     "totalRevenue": 81687,
+     "futureProjectCosts": 1986899,
+     "futureProjectRevenue": 2366032,
+     "endingBalance": -354133,
+     "surplus": 25000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -354133,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 45836,
+     "totalExpenditures": 46684,
+     "taxIncrement": 102365,
+     "debtProceeds": 0,
+     "totalRevenue": 115011,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -285806,
+     "surplus": -285806,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -285806,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 45836,
+     "totalExpenditures": 46684,
+     "taxIncrement": 102365,
+     "debtProceeds": 0,
+     "totalRevenue": 150105,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -182385,
+     "surplus": -182385,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 95,
+     "capitalExpenditures": 1125931,
+     "adminCosts": 5917,
+     "debtPrincipal": 0,
+     "debtInterest": 210336,
+     "totalExpenditures": 1986466,
+     "taxIncrement": 1425933,
+     "debtProceeds": 0,
+     "totalRevenue": 1986466,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 95,
+     "surplus": 95,
+     "worksheetIncrement": 115743,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 418884
+      },
+      {
+       "kind": "special",
+       "name": "FRIENDSHIP LAKE DISTRICT",
+       "amount": 13462
+      },
+      {
+       "kind": "municipal",
+       "name": "FRIENDSHIP",
+       "amount": 377817
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ADAMS FRIENDSHIP AREA",
+       "amount": 551927
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 63843
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "01126-002",
+   "coMuniCode": "01126",
+   "municipality": "FRIENDSHIP",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "2000-09-11",
+   "terminationDate": "2023-09-11",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 219000,
+     "baseValue": 148000,
+     "increment": 71000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 205400,
+     "baseValue": 148000,
+     "increment": 57400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 225200,
+     "baseValue": 148000,
+     "increment": 77200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 247800,
+     "baseValue": 148000,
+     "increment": 99800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -6607,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 954,
+     "debtProceeds": 0,
+     "totalRevenue": 954,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5653,
+     "surplus": -5653,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -5653,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 959,
+     "debtProceeds": 0,
+     "totalRevenue": 959,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4694,
+     "surplus": -4694,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -4694,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 1194,
+     "debtProceeds": 0,
+     "totalRevenue": 1194,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3500,
+     "surplus": -3500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 1437,
+     "debtProceeds": 0,
+     "totalRevenue": 1437,
+     "futureProjectCosts": 1249726,
+     "futureProjectRevenue": 1251789,
+     "endingBalance": -2063,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2063,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 1147,
+     "debtProceeds": 0,
+     "totalRevenue": 1147,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -916,
+     "surplus": -916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -916,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 916,
+     "debtProceeds": 0,
+     "totalRevenue": 916,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "01020-001T",
+   "coMuniCode": "01020",
+   "municipality": "NEW CHESTER",
+   "muniType": "TOWN",
+   "tidNumber": "001T",
+   "tidType": "7A",
+   "tidTypeDesc": "Ag",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "2012-09-17",
+   "terminationDate": "2028-09-17",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 14139700,
+     "baseValue": 4971600,
+     "increment": 9168100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 413252,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 217978,
+     "taxIncrement": 147864,
+     "debtProceeds": 0,
+     "totalRevenue": 147971,
+     "futureProjectCosts": 2789768,
+     "futureProjectRevenue": 0,
+     "endingBalance": 343245,
+     "surplus": -2446523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 343245,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 139033,
+     "debtProceeds": 0,
+     "totalRevenue": 139908,
+     "futureProjectCosts": 417380,
+     "futureProjectRevenue": 360251,
+     "endingBalance": 483153,
+     "surplus": 426024,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 483153,
+     "capitalExpenditures": 429820,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 429820,
+     "taxIncrement": 218761,
+     "debtProceeds": 0,
+     "totalRevenue": 219251,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 52049,
+     "endingBalance": 272584,
+     "surplus": 299633,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "01030-001T",
+   "coMuniCode": "01030",
+   "municipality": "ROME",
+   "muniType": "TOWN",
+   "tidNumber": "001T",
+   "tidType": "7T",
+   "tidTypeDesc": "Tourism",
+   "crossCounty": false,
+   "filesUnderCounty": "ADAMS",
+   "createdDate": "2015-09-17",
+   "terminationDate": "2031-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 56843800,
+     "baseValue": 1249400,
+     "increment": 55594400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 54718600,
+     "baseValue": 1249400,
+     "increment": 53469200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 81896500,
+     "baseValue": 1249400,
+     "increment": 80647100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 82539900,
+     "baseValue": 1249400,
+     "increment": 81290500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 131454600,
+     "baseValue": 1249400,
+     "increment": 130205200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 163622200,
+     "baseValue": 1249400,
+     "increment": 162372800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 222648200,
+     "baseValue": 1249400,
+     "increment": 221398800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 206298,
+     "capitalExpenditures": 0,
+     "adminCosts": 8635,
+     "debtPrincipal": 668970,
+     "debtInterest": 449676,
+     "totalExpenditures": 1127431,
+     "taxIncrement": 427880,
+     "debtProceeds": 0,
+     "totalRevenue": 1128183,
+     "futureProjectCosts": 15817085,
+     "futureProjectRevenue": 15817085,
+     "endingBalance": 207050,
+     "surplus": 207050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 207050,
+     "capitalExpenditures": 0,
+     "adminCosts": 6437,
+     "debtPrincipal": 695220,
+     "debtInterest": 421836,
+     "totalExpenditures": 1200808,
+     "taxIncrement": 732807,
+     "debtProceeds": 0,
+     "totalRevenue": 1129740,
+     "futureProjectCosts": 16117252,
+     "futureProjectRevenue": 16110583,
+     "endingBalance": 135982,
+     "surplus": 129313,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 135983,
+     "capitalExpenditures": 0,
+     "adminCosts": 7730,
+     "debtPrincipal": 10797811,
+     "debtInterest": 553080,
+     "totalExpenditures": 11476694,
+     "taxIncrement": 1079698,
+     "debtProceeds": 10355000,
+     "totalRevenue": 11480817,
+     "futureProjectCosts": 12851182,
+     "futureProjectRevenue": 14752067,
+     "endingBalance": 140106,
+     "surplus": 2040991,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 140106,
+     "capitalExpenditures": 0,
+     "adminCosts": 10484,
+     "debtPrincipal": 875000,
+     "debtInterest": 133967,
+     "totalExpenditures": 1204240,
+     "taxIncrement": 1204581,
+     "debtProceeds": 0,
+     "totalRevenue": 1204581,
+     "futureProjectCosts": 10538730,
+     "futureProjectRevenue": 13630496,
+     "endingBalance": 140447,
+     "surplus": 3232213,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 140447,
+     "capitalExpenditures": 0,
+     "adminCosts": 5703,
+     "debtPrincipal": 885000,
+     "debtInterest": 121419,
+     "totalExpenditures": 1161321,
+     "taxIncrement": 1165813,
+     "debtProceeds": 0,
+     "totalRevenue": 1165813,
+     "futureProjectCosts": 10965152,
+     "futureProjectRevenue": 12524780,
+     "endingBalance": 144939,
+     "surplus": 1704567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 144940,
+     "capitalExpenditures": 0,
+     "adminCosts": 3072,
+     "debtPrincipal": 890000,
+     "debtInterest": 116350,
+     "totalExpenditures": 1594810,
+     "taxIncrement": 1599412,
+     "debtProceeds": 0,
+     "totalRevenue": 1599412,
+     "futureProjectCosts": 9501549,
+     "futureProjectRevenue": 10710493,
+     "endingBalance": 149542,
+     "surplus": 1358486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 149542,
+     "capitalExpenditures": 0,
+     "adminCosts": 2532,
+     "debtPrincipal": 895000,
+     "debtInterest": 110383,
+     "totalExpenditures": 1240448,
+     "taxIncrement": 1248452,
+     "debtProceeds": 0,
+     "totalRevenue": 1248452,
+     "futureProjectCosts": 8181073,
+     "futureProjectRevenue": 8414674,
+     "endingBalance": 157546,
+     "surplus": 391147,
+     "worksheetIncrement": 1248452,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 364894
+      },
+      {
+       "kind": "municipal",
+       "name": "ROME",
+       "amount": 236201
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 589587
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 57770
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 157547,
+     "capitalExpenditures": 0,
+     "adminCosts": 2532,
+     "debtPrincipal": 1370000,
+     "debtInterest": 96645,
+     "totalExpenditures": 1699721,
+     "taxIncrement": 1922956,
+     "debtProceeds": 0,
+     "totalRevenue": 1945626,
+     "futureProjectCosts": 6383756,
+     "futureProjectRevenue": 6075972,
+     "endingBalance": 403452,
+     "surplus": 95668,
+     "worksheetIncrement": 1922955,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 560824
+      },
+      {
+       "kind": "municipal",
+       "name": "ROME",
+       "amount": 362044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 912146
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 87942
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "01291-003",
+   "coMuniCode": "01291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": true,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2005-05-17",
+   "terminationDate": "2045-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 65833600,
+     "baseValue": 2149200,
+     "increment": 63684400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 67742600,
+     "baseValue": 2149200,
+     "increment": 65593400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 68550900,
+     "baseValue": 2149200,
+     "increment": 66401700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 57996100,
+     "baseValue": 2149200,
+     "increment": 55846900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 69036200,
+     "baseValue": 2038600,
+     "increment": 66997600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 72515000,
+     "baseValue": 2038600,
+     "increment": 70476400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 76935100,
+     "baseValue": 2038600,
+     "increment": 74896500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3684630,
+     "capitalExpenditures": 60863,
+     "adminCosts": 4803,
+     "debtPrincipal": 930000,
+     "debtInterest": 690436,
+     "totalExpenditures": 1814385,
+     "taxIncrement": 1763248,
+     "debtProceeds": 0,
+     "totalRevenue": 1990766,
+     "futureProjectCosts": 49761011,
+     "futureProjectRevenue": 45900000,
+     "endingBalance": 3861011,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 3861011,
+     "capitalExpenditures": 228418,
+     "adminCosts": 7067,
+     "debtPrincipal": 1165000,
+     "debtInterest": 459536,
+     "totalExpenditures": 1987429,
+     "taxIncrement": 2074325,
+     "debtProceeds": 0,
+     "totalRevenue": 2330997,
+     "futureProjectCosts": 48404579,
+     "futureProjectRevenue": 44200000,
+     "endingBalance": 4204579,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 4204579,
+     "capitalExpenditures": 346123,
+     "adminCosts": 16560,
+     "debtPrincipal": 1180000,
+     "debtInterest": 452921,
+     "totalExpenditures": 2121962,
+     "taxIncrement": 1758056,
+     "debtProceeds": 0,
+     "totalRevenue": 1989135,
+     "futureProjectCosts": 46571752,
+     "futureProjectRevenue": 42500000,
+     "endingBalance": 4071752,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 4084309,
+     "capitalExpenditures": 270453,
+     "adminCosts": 11235,
+     "debtPrincipal": 1210000,
+     "debtInterest": 418084,
+     "totalExpenditures": 2346103,
+     "taxIncrement": 1726088,
+     "debtProceeds": 0,
+     "totalRevenue": 1775100,
+     "futureProjectCosts": 29013306,
+     "futureProjectRevenue": 25500000,
+     "endingBalance": 3513306,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3511515,
+     "capitalExpenditures": 267162,
+     "adminCosts": 39111,
+     "debtPrincipal": 1240000,
+     "debtInterest": 382236,
+     "totalExpenditures": 2285452,
+     "taxIncrement": 2046652,
+     "debtProceeds": 0,
+     "totalRevenue": 2126737,
+     "futureProjectCosts": 27352800,
+     "futureProjectRevenue": 24000000,
+     "endingBalance": 3352800,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3352800,
+     "capitalExpenditures": 133372,
+     "adminCosts": 23350,
+     "debtPrincipal": 1270000,
+     "debtInterest": 351499,
+     "totalExpenditures": 2082358,
+     "taxIncrement": 2025902,
+     "debtProceeds": 0,
+     "totalRevenue": 2212481,
+     "futureProjectCosts": 25482923,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 3482923,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3482923,
+     "capitalExpenditures": 3541661,
+     "adminCosts": 15938,
+     "debtPrincipal": 1325000,
+     "debtInterest": 389327,
+     "totalExpenditures": 7520405,
+     "taxIncrement": 1715530,
+     "debtProceeds": 9335000,
+     "totalRevenue": 12946777,
+     "futureProjectCosts": 30909295,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 8909295,
+     "surplus": 0,
+     "worksheetIncrement": 1715530,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 250344
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 686132
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 594464
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 61203
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 107104
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16283
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8768515,
+     "capitalExpenditures": 3453553,
+     "adminCosts": 20758,
+     "debtPrincipal": 1685000,
+     "debtInterest": 777970,
+     "totalExpenditures": 6292212,
+     "taxIncrement": 2007982,
+     "debtProceeds": 0,
+     "totalRevenue": 2561245,
+     "futureProjectCosts": 27037548,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 5037548,
+     "surplus": 0,
+     "worksheetIncrement": 2007981,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 282627
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 808686
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 702227
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 71583
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 128203
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 14656
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

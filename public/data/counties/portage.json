@@ -1,0 +1,4271 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "PORTAGE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "49102-001",
+   "coMuniCode": "49102",
+   "municipality": "AMHERST",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "1996-09-17",
+   "terminationDate": "2019-09-17",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -24619,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 263152,
+     "debtInterest": 8248,
+     "totalExpenditures": 275750,
+     "taxIncrement": 141950,
+     "debtProceeds": 0,
+     "totalRevenue": 159653,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -140716,
+     "surplus": -140716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "49102-002",
+   "coMuniCode": "49102",
+   "municipality": "AMHERST",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2003-08-12",
+   "terminationDate": "2026-08-12",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 936400,
+     "baseValue": 17200,
+     "increment": 919200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 1740000,
+     "baseValue": 17200,
+     "increment": 1722800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 1841200,
+     "baseValue": 17200,
+     "increment": 1824000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 1749200,
+     "baseValue": 17200,
+     "increment": 1732000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 5267500,
+     "baseValue": 17200,
+     "increment": 5250300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 6243300,
+     "baseValue": 17200,
+     "increment": 6226100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -189640,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4350,
+     "taxIncrement": 14814,
+     "debtProceeds": 0,
+     "totalRevenue": 14842,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -179148,
+     "surplus": -179148,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -179148,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 500,
+     "taxIncrement": 15068,
+     "debtProceeds": 0,
+     "totalRevenue": 15248,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -164400,
+     "surplus": -164400,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -164400,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 550,
+     "taxIncrement": 14853,
+     "debtProceeds": 0,
+     "totalRevenue": 14947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -150003,
+     "surplus": -150003,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -150003,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 600,
+     "taxIncrement": 17761,
+     "debtProceeds": 0,
+     "totalRevenue": 19375,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 131228,
+     "endingBalance": -131228,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -131230,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4850,
+     "taxIncrement": 29819,
+     "debtProceeds": 0,
+     "totalRevenue": 29998,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -106082,
+     "surplus": -106082,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 81107,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 78100,
+     "taxIncrement": 34856,
+     "debtProceeds": 0,
+     "totalRevenue": 35661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 38668,
+     "surplus": 38668,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -73521,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 696,
+     "taxIncrement": 24879,
+     "debtProceeds": 0,
+     "totalRevenue": 36181,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -38036,
+     "surplus": -38036,
+     "worksheetIncrement": 24876,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 6955
+      },
+      {
+       "kind": "municipal",
+       "name": "AMHERST",
+       "amount": 6565
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMORROW RIVER (AMHERST)",
+       "amount": 10128
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1231
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -38035,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 83117,
+     "debtProceeds": 0,
+     "totalRevenue": 84752,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 45567,
+     "surplus": 45567,
+     "worksheetIncrement": 83117,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 20256
+      },
+      {
+       "kind": "municipal",
+       "name": "AMHERST",
+       "amount": 18826
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMORROW RIVER (AMHERST)",
+       "amount": 40489
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 3546
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "49141-001",
+   "coMuniCode": "49141",
+   "municipality": "JUNCTION CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2008-08-11",
+   "terminationDate": "2028-08-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 2322700,
+     "baseValue": 1267700,
+     "increment": 1055000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 2608300,
+     "baseValue": 1267700,
+     "increment": 1340600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 2855300,
+     "baseValue": 1267700,
+     "increment": 1587600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 3184500,
+     "baseValue": 1267700,
+     "increment": 1916800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 3796200,
+     "baseValue": 1267700,
+     "increment": 2528500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 7836800,
+     "baseValue": 1267700,
+     "increment": 6569100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 8947800,
+     "baseValue": 1267700,
+     "increment": 7680100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -200446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32330,
+     "debtInterest": 6772,
+     "totalExpenditures": 39252,
+     "taxIncrement": 11565,
+     "debtProceeds": 0,
+     "totalRevenue": 23487,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -216211,
+     "surplus": -216211,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -216211,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 33341,
+     "debtInterest": 5761,
+     "totalExpenditures": 45130,
+     "taxIncrement": 20233,
+     "debtProceeds": 0,
+     "totalRevenue": 36163,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -225178,
+     "surplus": -225178,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -225178,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 34395,
+     "debtInterest": 4706,
+     "totalExpenditures": 40251,
+     "taxIncrement": 21333,
+     "debtProceeds": 0,
+     "totalRevenue": 37945,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -227484,
+     "surplus": -227484,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -227484,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35526,
+     "debtInterest": 3576,
+     "totalExpenditures": 40611,
+     "taxIncrement": 26232,
+     "debtProceeds": 0,
+     "totalRevenue": 46437,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -221658,
+     "surplus": -221658,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -221658,
+     "capitalExpenditures": 0,
+     "adminCosts": 2907,
+     "debtPrincipal": 36661,
+     "debtInterest": 2441,
+     "totalExpenditures": 42009,
+     "taxIncrement": 32505,
+     "debtProceeds": 0,
+     "totalRevenue": 59251,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -204416,
+     "surplus": -204416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -204416,
+     "capitalExpenditures": 0,
+     "adminCosts": 7590,
+     "debtPrincipal": 37841,
+     "debtInterest": 1233,
+     "totalExpenditures": 46664,
+     "taxIncrement": 38790,
+     "debtProceeds": 0,
+     "totalRevenue": 38790,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -212290,
+     "surplus": -212290,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -215301,
+     "capitalExpenditures": 0,
+     "adminCosts": 2623,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2623,
+     "taxIncrement": 48612,
+     "debtProceeds": 0,
+     "totalRevenue": 48612,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -169312,
+     "surplus": -169312,
+     "worksheetIncrement": 30254,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 13145
+      },
+      {
+       "kind": "municipal",
+       "name": "JUNCTION CITY",
+       "amount": 12640
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 20638
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2189
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -169312,
+     "capitalExpenditures": 0,
+     "adminCosts": 1200,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 57339,
+     "debtProceeds": 0,
+     "totalRevenue": 57339,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -113173,
+     "surplus": -113173,
+     "worksheetIncrement": 38063,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 15639
+      },
+      {
+       "kind": "municipal",
+       "name": "JUNCTION CITY",
+       "amount": 14765
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 24363
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2572
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49141-002",
+   "coMuniCode": "49141",
+   "municipality": "JUNCTION CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2019-09-09",
+   "terminationDate": "2039-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 2188400,
+     "baseValue": 1883200,
+     "increment": 305200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 2340300,
+     "baseValue": 1883200,
+     "increment": 457100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 2619100,
+     "baseValue": 1883200,
+     "increment": 735900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 3046300,
+     "baseValue": 1883200,
+     "increment": 1163100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 3163700,
+     "baseValue": 1883200,
+     "increment": 1280500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 3454100,
+     "baseValue": 1883200,
+     "increment": 1570900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 4002000,
+     "baseValue": 1883200,
+     "increment": 2118800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -1630,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1381,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3011,
+     "surplus": -3011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3011,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3011,
+     "surplus": -3011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -3011,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3011,
+     "surplus": -3011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -3001,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3001,
+     "surplus": -3001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -3001,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3001,
+     "surplus": -3001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3001,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3001,
+     "surplus": -3001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49173-003",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2003-09-03",
+   "terminationDate": "2043-09-03",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 23374600,
+     "baseValue": 532100,
+     "increment": 22842500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 24349400,
+     "baseValue": 532100,
+     "increment": 23817300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 26477800,
+     "baseValue": 532100,
+     "increment": 25945700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -150924,
+     "capitalExpenditures": 0,
+     "adminCosts": 6008,
+     "debtPrincipal": 100000,
+     "debtInterest": 8163,
+     "totalExpenditures": 205685,
+     "taxIncrement": 317498,
+     "debtProceeds": 0,
+     "totalRevenue": 321603,
+     "futureProjectCosts": 100000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35006,
+     "surplus": -135006,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -35006,
+     "capitalExpenditures": 0,
+     "adminCosts": 9241,
+     "debtPrincipal": 100000,
+     "debtInterest": 3077,
+     "totalExpenditures": 312468,
+     "taxIncrement": 340627,
+     "debtProceeds": 0,
+     "totalRevenue": 347992,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 518,
+     "surplus": 518,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 518,
+     "capitalExpenditures": 0,
+     "adminCosts": 7292,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 467056,
+     "taxIncrement": 463381,
+     "debtProceeds": 0,
+     "totalRevenue": 466528,
+     "futureProjectCosts": 4290927,
+     "futureProjectRevenue": 4290937,
+     "endingBalance": -10,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -10,
+     "capitalExpenditures": 0,
+     "adminCosts": 12969,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 465119,
+     "taxIncrement": 464301,
+     "debtProceeds": 0,
+     "totalRevenue": 465272,
+     "futureProjectCosts": 7596868,
+     "futureProjectRevenue": 7596768,
+     "endingBalance": 143,
+     "surplus": 43,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 142,
+     "capitalExpenditures": 0,
+     "adminCosts": 7574,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 462724,
+     "taxIncrement": 460409,
+     "debtProceeds": 0,
+     "totalRevenue": 463556,
+     "futureProjectCosts": 470000,
+     "futureProjectRevenue": 469655,
+     "endingBalance": 974,
+     "surplus": 629,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "49173-004",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2004-06-16",
+   "terminationDate": "2044-06-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 58997900,
+     "baseValue": 16780000,
+     "increment": 42217900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 69987800,
+     "baseValue": 16780000,
+     "increment": 53207800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 77764700,
+     "baseValue": 16780000,
+     "increment": 60984700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 81938600,
+     "baseValue": 16780000,
+     "increment": 65158600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 86010200,
+     "baseValue": 15168000,
+     "increment": 70842200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 87373400,
+     "baseValue": 15168000,
+     "increment": 72205400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 92492900,
+     "baseValue": 15168000,
+     "increment": 77324900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -126124,
+     "capitalExpenditures": 0,
+     "adminCosts": 6008,
+     "debtPrincipal": 1850000,
+     "debtInterest": 284388,
+     "totalExpenditures": 2304546,
+     "taxIncrement": 825504,
+     "debtProceeds": 1600000,
+     "totalRevenue": 2431467,
+     "futureProjectCosts": 4850000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 797,
+     "surplus": -4849203,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 797,
+     "capitalExpenditures": 0,
+     "adminCosts": 9757,
+     "debtPrincipal": 275000,
+     "debtInterest": 162075,
+     "totalExpenditures": 793776,
+     "taxIncrement": 774875,
+     "debtProceeds": 0,
+     "totalRevenue": 789636,
+     "futureProjectCosts": 4575000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3343,
+     "surplus": -4578343,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3343,
+     "capitalExpenditures": 89770,
+     "adminCosts": 7929,
+     "debtPrincipal": 4575000,
+     "debtInterest": 393487,
+     "totalExpenditures": 5212136,
+     "taxIncrement": 812730,
+     "debtProceeds": 4125000,
+     "totalRevenue": 5158029,
+     "futureProjectCosts": 9019738,
+     "futureProjectRevenue": 9077188,
+     "endingBalance": -57450,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -57451,
+     "capitalExpenditures": 268915,
+     "adminCosts": 8105,
+     "debtPrincipal": 510000,
+     "debtInterest": 54846,
+     "totalExpenditures": 1495024,
+     "taxIncrement": 858128,
+     "debtProceeds": 0,
+     "totalRevenue": 939888,
+     "futureProjectCosts": 8038955,
+     "futureProjectRevenue": 9317883,
+     "endingBalance": -612587,
+     "surplus": 666341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -612587,
+     "capitalExpenditures": 0,
+     "adminCosts": 8289,
+     "debtPrincipal": 510000,
+     "debtInterest": 64780,
+     "totalExpenditures": 643123,
+     "taxIncrement": 1028553,
+     "debtProceeds": 0,
+     "totalRevenue": 1125090,
+     "futureProjectCosts": 6341297,
+     "futureProjectRevenue": 7179831,
+     "endingBalance": -130620,
+     "surplus": 707914,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -130623,
+     "capitalExpenditures": 2007410,
+     "adminCosts": 8354,
+     "debtPrincipal": 540000,
+     "debtInterest": 50709,
+     "totalExpenditures": 2916377,
+     "taxIncrement": 1096277,
+     "debtProceeds": 2007410,
+     "totalRevenue": 3151856,
+     "futureProjectCosts": 7442003,
+     "futureProjectRevenue": 8523054,
+     "endingBalance": 104856,
+     "surplus": 1185907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 104856,
+     "capitalExpenditures": 1205057,
+     "adminCosts": 9896,
+     "debtPrincipal": 775000,
+     "debtInterest": 140947,
+     "totalExpenditures": 2527948,
+     "taxIncrement": 1113496,
+     "debtProceeds": 1560000,
+     "totalRevenue": 2895717,
+     "futureProjectCosts": 6167646,
+     "futureProjectRevenue": 6358716,
+     "endingBalance": 472625,
+     "surplus": 663695,
+     "worksheetIncrement": 1113496,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 278128
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 352440
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 436622
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 46306
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 472626,
+     "capitalExpenditures": 235287,
+     "adminCosts": 11662,
+     "debtPrincipal": 915000,
+     "debtInterest": 171969,
+     "totalExpenditures": 1447068,
+     "taxIncrement": 1144629,
+     "debtProceeds": 0,
+     "totalRevenue": 1272492,
+     "futureProjectCosts": 5459301,
+     "futureProjectRevenue": 6769835,
+     "endingBalance": 298050,
+     "surplus": 1608584,
+     "worksheetIncrement": 1144629,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 290863
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 352800
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 453118
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 47848
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49173-005",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2005-09-21",
+   "terminationDate": "2045-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 32148700,
+     "baseValue": 2951500,
+     "increment": 29197200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 47686300,
+     "baseValue": 2951500,
+     "increment": 44734800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 68143100,
+     "baseValue": 2951500,
+     "increment": 65191600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 88076000,
+     "baseValue": 2951500,
+     "increment": 85124500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 117412300,
+     "baseValue": 2713700,
+     "increment": 114698600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 134506600,
+     "baseValue": 2713700,
+     "increment": 131792900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 166373200,
+     "baseValue": 2713700,
+     "increment": 163659500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -302717,
+     "capitalExpenditures": 133505,
+     "adminCosts": 10835,
+     "debtPrincipal": 600000,
+     "debtInterest": 232104,
+     "totalExpenditures": 1003425,
+     "taxIncrement": 18503,
+     "debtProceeds": 0,
+     "totalRevenue": 891219,
+     "futureProjectCosts": 4775000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -414923,
+     "surplus": -5189923,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -414923,
+     "capitalExpenditures": 240986,
+     "adminCosts": 16689,
+     "debtPrincipal": 425000,
+     "debtInterest": 188187,
+     "totalExpenditures": 966962,
+     "taxIncrement": 140895,
+     "debtProceeds": 0,
+     "totalRevenue": 1156571,
+     "futureProjectCosts": 4350000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -225314,
+     "surplus": -4575314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -225314,
+     "capitalExpenditures": 1101889,
+     "adminCosts": 18103,
+     "debtPrincipal": 2850000,
+     "debtInterest": 225911,
+     "totalExpenditures": 4396705,
+     "taxIncrement": 350332,
+     "debtProceeds": 2340000,
+     "totalRevenue": 4481435,
+     "futureProjectCosts": 9025637,
+     "futureProjectRevenue": 13044964,
+     "endingBalance": -140584,
+     "surplus": 3878743,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -140584,
+     "capitalExpenditures": 177373,
+     "adminCosts": 18078,
+     "debtPrincipal": 430000,
+     "debtInterest": 101103,
+     "totalExpenditures": 1132898,
+     "taxIncrement": 593467,
+     "debtProceeds": 0,
+     "totalRevenue": 1377031,
+     "futureProjectCosts": 10133048,
+     "futureProjectRevenue": 12744693,
+     "endingBalance": 103549,
+     "surplus": 2715194,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 103549,
+     "capitalExpenditures": 0,
+     "adminCosts": 17310,
+     "debtPrincipal": 0,
+     "debtInterest": 105208,
+     "totalExpenditures": 1354819,
+     "taxIncrement": 864762,
+     "debtProceeds": 0,
+     "totalRevenue": 1320124,
+     "futureProjectCosts": 7078453,
+     "futureProjectRevenue": 8065114,
+     "endingBalance": 68854,
+     "surplus": 1055515,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 68854,
+     "capitalExpenditures": 0,
+     "adminCosts": 17384,
+     "debtPrincipal": 480000,
+     "debtInterest": 86508,
+     "totalExpenditures": 1264322,
+     "taxIncrement": 1171901,
+     "debtProceeds": 0,
+     "totalRevenue": 1630131,
+     "futureProjectCosts": 5844903,
+     "futureProjectRevenue": 6095436,
+     "endingBalance": 434663,
+     "surplus": 685196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -3184176,
+     "capitalExpenditures": 0,
+     "adminCosts": 18023,
+     "debtPrincipal": 480000,
+     "debtInterest": 69600,
+     "totalExpenditures": 1281402,
+     "taxIncrement": 1454694,
+     "debtProceeds": 0,
+     "totalRevenue": 1455056,
+     "futureProjectCosts": 2318958,
+     "futureProjectRevenue": 5725284,
+     "endingBalance": -3010522,
+     "surplus": 395804,
+     "worksheetIncrement": 1454693,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 363353
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 460435
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 570411
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 60495
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3010523,
+     "capitalExpenditures": 0,
+     "adminCosts": 13034,
+     "debtPrincipal": 1995000,
+     "debtInterest": 31200,
+     "totalExpenditures": 2750141,
+     "taxIncrement": 1853237,
+     "debtProceeds": 0,
+     "totalRevenue": 1854463,
+     "futureProjectCosts": 1876000,
+     "futureProjectRevenue": 7189026,
+     "endingBalance": -3906201,
+     "surplus": 1406825,
+     "worksheetIncrement": 1853237,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 470929
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 571208
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 733631
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 77469
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49173-006",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2010-04-12",
+   "terminationDate": "2036-04-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 11812000,
+     "baseValue": 3300,
+     "increment": 11808700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 12507900,
+     "baseValue": 3300,
+     "increment": 12504600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 12901100,
+     "baseValue": 3300,
+     "increment": 12897800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 14622800,
+     "baseValue": 340400,
+     "increment": 14282400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 16002700,
+     "baseValue": 340400,
+     "increment": 15662300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 17029300,
+     "baseValue": 340400,
+     "increment": 16688900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 31027300,
+     "baseValue": 340400,
+     "increment": 30686900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 28423,
+     "capitalExpenditures": 0,
+     "adminCosts": 3194,
+     "debtPrincipal": 51423,
+     "debtInterest": 14000,
+     "totalExpenditures": 157514,
+     "taxIncrement": 126643,
+     "debtProceeds": 0,
+     "totalRevenue": 126643,
+     "futureProjectCosts": 348577,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2448,
+     "surplus": -351025,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2448,
+     "capitalExpenditures": 0,
+     "adminCosts": 4930,
+     "debtPrincipal": 53223,
+     "debtInterest": 12200,
+     "totalExpenditures": 177450,
+     "taxIncrement": 175317,
+     "debtProceeds": 0,
+     "totalRevenue": 176645,
+     "futureProjectCosts": 295355,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3253,
+     "surplus": -298608,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3253,
+     "capitalExpenditures": 0,
+     "adminCosts": 3759,
+     "debtPrincipal": 55057,
+     "debtInterest": 10366,
+     "totalExpenditures": 225395,
+     "taxIncrement": 234634,
+     "debtProceeds": 0,
+     "totalRevenue": 234634,
+     "futureProjectCosts": 4793896,
+     "futureProjectRevenue": 2397523,
+     "endingBalance": 5986,
+     "surplus": -2390387,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 5986,
+     "capitalExpenditures": 0,
+     "adminCosts": 3775,
+     "debtPrincipal": 57012,
+     "debtInterest": 8410,
+     "totalExpenditures": 245640,
+     "taxIncrement": 240026,
+     "debtProceeds": 0,
+     "totalRevenue": 240026,
+     "futureProjectCosts": 4539835,
+     "futureProjectRevenue": 2318452,
+     "endingBalance": 372,
+     "surplus": -2221011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 372,
+     "capitalExpenditures": 0,
+     "adminCosts": 5267,
+     "debtPrincipal": 59008,
+     "debtInterest": 6416,
+     "totalExpenditures": 247175,
+     "taxIncrement": 241725,
+     "debtProceeds": 0,
+     "totalRevenue": 241725,
+     "futureProjectCosts": 4165722,
+     "futureProjectRevenue": 2120815,
+     "endingBalance": -5078,
+     "surplus": -2049985,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -5078,
+     "capitalExpenditures": 0,
+     "adminCosts": 5285,
+     "debtPrincipal": 61073,
+     "debtInterest": 4350,
+     "totalExpenditures": 226470,
+     "taxIncrement": 231854,
+     "debtProceeds": 0,
+     "totalRevenue": 231854,
+     "futureProjectCosts": 4889383,
+     "futureProjectRevenue": 5618354,
+     "endingBalance": 306,
+     "surplus": 729277,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 306,
+     "capitalExpenditures": 0,
+     "adminCosts": 6970,
+     "debtPrincipal": 63204,
+     "debtInterest": 2218,
+     "totalExpenditures": 248306,
+     "taxIncrement": 244072,
+     "debtProceeds": 0,
+     "totalRevenue": 244072,
+     "futureProjectCosts": 6118377,
+     "futureProjectRevenue": 5458529,
+     "endingBalance": -3928,
+     "surplus": -663776,
+     "worksheetIncrement": 244072,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 60964
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 77253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 95705
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 10150
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3928,
+     "capitalExpenditures": 0,
+     "adminCosts": 8132,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 250359,
+     "taxIncrement": 253063,
+     "debtProceeds": 0,
+     "totalRevenue": 253063,
+     "futureProjectCosts": 5786898,
+     "futureProjectRevenue": 5323147,
+     "endingBalance": -1224,
+     "surplus": -464975,
+     "worksheetIncrement": 253063,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 64306
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 78000
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 100179
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 10578
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49173-007",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2013-04-17",
+   "terminationDate": "2033-04-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 5019900,
+     "baseValue": 2637300,
+     "increment": 2382600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 5564500,
+     "baseValue": 2637300,
+     "increment": 2927200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 8406600,
+     "baseValue": 2798700,
+     "increment": 5607900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 10659800,
+     "baseValue": 2798700,
+     "increment": 7861100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 11600300,
+     "baseValue": 2774400,
+     "increment": 8825900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 12227200,
+     "baseValue": 2774400,
+     "increment": 9452800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 13050700,
+     "baseValue": 2774400,
+     "increment": 10276300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -817654,
+     "capitalExpenditures": 3691,
+     "adminCosts": 3194,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7035,
+     "taxIncrement": 39181,
+     "debtProceeds": 0,
+     "totalRevenue": 39183,
+     "futureProjectCosts": 527656,
+     "futureProjectRevenue": 0,
+     "endingBalance": -785506,
+     "surplus": -1313162,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -785506,
+     "capitalExpenditures": 185856,
+     "adminCosts": 6319,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 192325,
+     "taxIncrement": 41739,
+     "debtProceeds": 0,
+     "totalRevenue": 42152,
+     "futureProjectCosts": 642267,
+     "futureProjectRevenue": 0,
+     "endingBalance": -935679,
+     "surplus": -1577946,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -935679,
+     "capitalExpenditures": 109997,
+     "adminCosts": 6967,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 117114,
+     "taxIncrement": 48075,
+     "debtProceeds": 0,
+     "totalRevenue": 48077,
+     "futureProjectCosts": 562936,
+     "futureProjectRevenue": 514964,
+     "endingBalance": -1004716,
+     "surplus": -1052688,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1004716,
+     "capitalExpenditures": 716526,
+     "adminCosts": 6997,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 741264,
+     "taxIncrement": 48429,
+     "debtProceeds": 0,
+     "totalRevenue": 48431,
+     "futureProjectCosts": 682822,
+     "futureProjectRevenue": 1089954,
+     "endingBalance": -1697549,
+     "surplus": -1290417,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1697549,
+     "capitalExpenditures": 0,
+     "adminCosts": 9290,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49071,
+     "taxIncrement": 56585,
+     "debtProceeds": 0,
+     "totalRevenue": 190567,
+     "futureProjectCosts": 712936,
+     "futureProjectRevenue": 1568744,
+     "endingBalance": -1556053,
+     "surplus": -700245,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1556053,
+     "capitalExpenditures": 60000,
+     "adminCosts": 9337,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69943,
+     "taxIncrement": 100809,
+     "debtProceeds": 0,
+     "totalRevenue": 160811,
+     "futureProjectCosts": 1146445,
+     "futureProjectRevenue": 1719877,
+     "endingBalance": -1465185,
+     "surplus": -891753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1465185,
+     "capitalExpenditures": 452171,
+     "adminCosts": 9646,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 466750,
+     "taxIncrement": 134338,
+     "debtProceeds": 0,
+     "totalRevenue": 134340,
+     "futureProjectCosts": 649936,
+     "futureProjectRevenue": 1506610,
+     "endingBalance": -1797595,
+     "surplus": -940921,
+     "worksheetIncrement": 134338,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 33555
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 42520
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 52676
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 5587
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1797595,
+     "capitalExpenditures": 0,
+     "adminCosts": 7411,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15961,
+     "taxIncrement": 142604,
+     "debtProceeds": 0,
+     "totalRevenue": 400917,
+     "futureProjectCosts": 632936,
+     "futureProjectRevenue": 1413425,
+     "endingBalance": -1412639,
+     "surplus": -632150,
+     "worksheetIncrement": 142604,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 36237
+      },
+      {
+       "kind": "municipal",
+       "name": "PLOVER",
+       "amount": 43954
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 56452
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 5961
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49173-008",
+   "coMuniCode": "49173",
+   "municipality": "PLOVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 13431600,
+     "baseValue": 8085400,
+     "increment": 5346200
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "49281-005",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2005-05-16",
+   "terminationDate": "2032-05-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 144609300,
+     "baseValue": 37940700,
+     "increment": 106668600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 149843400,
+     "baseValue": 37940700,
+     "increment": 111902700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 166972500,
+     "baseValue": 37940700,
+     "increment": 129031800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 142735900,
+     "baseValue": 37940700,
+     "increment": 104795200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 134126000,
+     "baseValue": 34687500,
+     "increment": 99438500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 145569000,
+     "baseValue": 34687500,
+     "increment": 110881500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 163891600,
+     "baseValue": 34687500,
+     "increment": 129204100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 408623,
+     "capitalExpenditures": 2261831,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3133963,
+     "taxIncrement": 516898,
+     "debtProceeds": 2460879,
+     "totalRevenue": 2988215,
+     "futureProjectCosts": 13073483,
+     "futureProjectRevenue": 12810608,
+     "endingBalance": 262875,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 262875,
+     "capitalExpenditures": 70111,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 63375,
+     "totalExpenditures": 1017246,
+     "taxIncrement": 605333,
+     "debtProceeds": 0,
+     "totalRevenue": 907937,
+     "futureProjectCosts": 12056237,
+     "futureProjectRevenue": 11902671,
+     "endingBalance": 153566,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 153566,
+     "capitalExpenditures": 6738,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 82500,
+     "totalExpenditures": 3647979,
+     "taxIncrement": 1957641,
+     "debtProceeds": 1540469,
+     "totalRevenue": 3528053,
+     "futureProjectCosts": 8408258,
+     "futureProjectRevenue": 8374618,
+     "endingBalance": 33640,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 33640,
+     "capitalExpenditures": 67869,
+     "adminCosts": 0,
+     "debtPrincipal": 865000,
+     "debtInterest": 90166,
+     "totalExpenditures": 2417479,
+     "taxIncrement": 2480799,
+     "debtProceeds": 0,
+     "totalRevenue": 2526107,
+     "futureProjectCosts": 5990779,
+     "futureProjectRevenue": 5848511,
+     "endingBalance": 142268,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 142268,
+     "capitalExpenditures": 17204,
+     "adminCosts": 0,
+     "debtPrincipal": 610000,
+     "debtInterest": 84700,
+     "totalExpenditures": 1814421,
+     "taxIncrement": 2522282,
+     "debtProceeds": 0,
+     "totalRevenue": 2552247,
+     "futureProjectCosts": 4176358,
+     "futureProjectRevenue": 3296264,
+     "endingBalance": 880094,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 880094,
+     "capitalExpenditures": 33953,
+     "adminCosts": 0,
+     "debtPrincipal": 345000,
+     "debtInterest": 72950,
+     "totalExpenditures": 2529900,
+     "taxIncrement": 2702305,
+     "debtProceeds": 0,
+     "totalRevenue": 2732244,
+     "futureProjectCosts": 1646458,
+     "futureProjectRevenue": 564020,
+     "endingBalance": 1082438,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1082438,
+     "capitalExpenditures": 326393,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 66500,
+     "totalExpenditures": 1101711,
+     "taxIncrement": 2054656,
+     "debtProceeds": 0,
+     "totalRevenue": 2084595,
+     "futureProjectCosts": 34783498,
+     "futureProjectRevenue": 32718176,
+     "endingBalance": 2065322,
+     "surplus": 0,
+     "worksheetIncrement": 2054656,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 447312
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 830647
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 702222
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 74475
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2065322,
+     "capitalExpenditures": 698553,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 80213,
+     "totalExpenditures": 880717,
+     "taxIncrement": 1943107,
+     "debtProceeds": 1599561,
+     "totalRevenue": 3785544,
+     "futureProjectCosts": 33902781,
+     "futureProjectRevenue": 28932632,
+     "endingBalance": 4970149,
+     "surplus": 0,
+     "worksheetIncrement": 1943106,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 408274
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 831646
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 636025
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 67162
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-006",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2006-05-15",
+   "terminationDate": "2033-05-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 59955700,
+     "baseValue": 46305600,
+     "increment": 13650100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 59815700,
+     "baseValue": 46305600,
+     "increment": 13510100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 66103600,
+     "baseValue": 46305600,
+     "increment": 19798000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 61365200,
+     "baseValue": 46305600,
+     "increment": 15059600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 64568100,
+     "baseValue": 42590300,
+     "increment": 21977800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 66946500,
+     "baseValue": 42590300,
+     "increment": 24356200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 70203800,
+     "baseValue": 42590300,
+     "increment": 27613500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2255634,
+     "capitalExpenditures": 369012,
+     "adminCosts": 0,
+     "debtPrincipal": 4574078,
+     "debtInterest": 190648,
+     "totalExpenditures": 5157821,
+     "taxIncrement": 99615,
+     "debtProceeds": 0,
+     "totalRevenue": 1115422,
+     "futureProjectCosts": 9815358,
+     "futureProjectRevenue": 16113391,
+     "endingBalance": -6298033,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -6298033,
+     "capitalExpenditures": 210581,
+     "adminCosts": 0,
+     "debtPrincipal": 470685,
+     "debtInterest": 134307,
+     "totalExpenditures": 848006,
+     "taxIncrement": 227505,
+     "debtProceeds": 0,
+     "totalRevenue": 1511745,
+     "futureProjectCosts": 8967352,
+     "futureProjectRevenue": 14601646,
+     "endingBalance": -5634294,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -5634294,
+     "capitalExpenditures": 125116,
+     "adminCosts": 0,
+     "debtPrincipal": 491954,
+     "debtInterest": 117807,
+     "totalExpenditures": 746641,
+     "taxIncrement": 282603,
+     "debtProceeds": 0,
+     "totalRevenue": 2497653,
+     "futureProjectCosts": 8220711,
+     "futureProjectRevenue": 12103993,
+     "endingBalance": -3883282,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3883282,
+     "capitalExpenditures": 41796,
+     "adminCosts": 0,
+     "debtPrincipal": 150935,
+     "debtInterest": 111501,
+     "totalExpenditures": 315982,
+     "taxIncrement": 317461,
+     "debtProceeds": 0,
+     "totalRevenue": 1916039,
+     "futureProjectCosts": 7904729,
+     "futureProjectRevenue": 10187954,
+     "endingBalance": -2283225,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2283225,
+     "capitalExpenditures": 35423,
+     "adminCosts": 0,
+     "debtPrincipal": 152703,
+     "debtInterest": 107736,
+     "totalExpenditures": 307952,
+     "taxIncrement": 304517,
+     "debtProceeds": 0,
+     "totalRevenue": 1810722,
+     "futureProjectCosts": 7596777,
+     "futureProjectRevenue": 8377232,
+     "endingBalance": -780455,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -780455,
+     "capitalExpenditures": 43912,
+     "adminCosts": 0,
+     "debtPrincipal": 164548,
+     "debtInterest": 103888,
+     "totalExpenditures": 314261,
+     "taxIncrement": 414628,
+     "debtProceeds": 0,
+     "totalRevenue": 1374351,
+     "futureProjectCosts": 7282516,
+     "futureProjectRevenue": 7002881,
+     "endingBalance": 279635,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 279635,
+     "capitalExpenditures": 114474,
+     "adminCosts": 0,
+     "debtPrincipal": 391457,
+     "debtInterest": 97729,
+     "totalExpenditures": 605503,
+     "taxIncrement": 295264,
+     "debtProceeds": 0,
+     "totalRevenue": 597003,
+     "futureProjectCosts": 6677013,
+     "futureProjectRevenue": 6405878,
+     "endingBalance": 271135,
+     "surplus": 0,
+     "worksheetIncrement": 295264,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 64281
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 119368
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 100913
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 10702
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 271135,
+     "capitalExpenditures": 8688,
+     "adminCosts": 0,
+     "debtPrincipal": 463433,
+     "debtInterest": 88453,
+     "totalExpenditures": 572523,
+     "taxIncrement": 429464,
+     "debtProceeds": 0,
+     "totalRevenue": 745046,
+     "futureProjectCosts": 6104490,
+     "futureProjectRevenue": 5660832,
+     "endingBalance": 443658,
+     "surplus": 0,
+     "worksheetIncrement": 429463,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 90236
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 183810
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 140574
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 14844
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-007",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2008-05-01",
+   "terminationDate": "2028-05-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 41871000,
+     "baseValue": 10913900,
+     "increment": 30957100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 34600600,
+     "baseValue": 10913900,
+     "increment": 23686700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 39101000,
+     "baseValue": 10913900,
+     "increment": 28187100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 37641300,
+     "baseValue": 10913900,
+     "increment": 26727400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 33899800,
+     "baseValue": 10913900,
+     "increment": 22985900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 38769700,
+     "baseValue": 9343900,
+     "increment": 29425800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 41282300,
+     "baseValue": 9343900,
+     "increment": 31938400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 161799,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 275000,
+     "debtInterest": 54475,
+     "totalExpenditures": 617897,
+     "taxIncrement": 479150,
+     "debtProceeds": 0,
+     "totalRevenue": 488829,
+     "futureProjectCosts": 8703437,
+     "futureProjectRevenue": 8670706,
+     "endingBalance": 32731,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 32731,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 265000,
+     "debtInterest": 49075,
+     "totalExpenditures": 718700,
+     "taxIncrement": 711409,
+     "debtProceeds": 0,
+     "totalRevenue": 725910,
+     "futureProjectCosts": 7984737,
+     "futureProjectRevenue": 7944796,
+     "endingBalance": 39941,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 39941,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 265000,
+     "debtInterest": 43775,
+     "totalExpenditures": 505979,
+     "taxIncrement": 694768,
+     "debtProceeds": 0,
+     "totalRevenue": 704814,
+     "futureProjectCosts": 7478758,
+     "futureProjectRevenue": 7239982,
+     "endingBalance": 238776,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 238776,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 265000,
+     "debtInterest": 38475,
+     "totalExpenditures": 625225,
+     "taxIncrement": 719972,
+     "debtProceeds": 0,
+     "totalRevenue": 725562,
+     "futureProjectCosts": 6853533,
+     "futureProjectRevenue": 6514420,
+     "endingBalance": 339113,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 339113,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 265000,
+     "debtInterest": 33175,
+     "totalExpenditures": 545642,
+     "taxIncrement": 533897,
+     "debtProceeds": 0,
+     "totalRevenue": 543943,
+     "futureProjectCosts": 6307891,
+     "futureProjectRevenue": 5970477,
+     "endingBalance": 337414,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 337414,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 270000,
+     "debtInterest": 27825,
+     "totalExpenditures": 571915,
+     "taxIncrement": 590320,
+     "debtProceeds": 0,
+     "totalRevenue": 600366,
+     "futureProjectCosts": 5735976,
+     "futureProjectRevenue": 5370111,
+     "endingBalance": 365865,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 365865,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 270000,
+     "debtInterest": 22425,
+     "totalExpenditures": 534864,
+     "taxIncrement": 524028,
+     "debtProceeds": 0,
+     "totalRevenue": 534074,
+     "futureProjectCosts": 5201112,
+     "futureProjectRevenue": 4836037,
+     "endingBalance": 365075,
+     "surplus": 0,
+     "worksheetIncrement": 524028,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 114084
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 211852
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 179098
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 18994
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 365075,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 275000,
+     "debtInterest": 17663,
+     "totalExpenditures": 495229,
+     "taxIncrement": 449163,
+     "debtProceeds": 0,
+     "totalRevenue": 501878,
+     "futureProjectCosts": 4705883,
+     "futureProjectRevenue": 4334159,
+     "endingBalance": 371724,
+     "surplus": 0,
+     "worksheetIncrement": 449163,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 94375
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 192241
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 147022
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 15525
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-008",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2010-05-17",
+   "terminationDate": "2030-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 29813700,
+     "baseValue": 19785300,
+     "increment": 10028400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 29573200,
+     "baseValue": 19785300,
+     "increment": 9787900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 38669800,
+     "baseValue": 19785300,
+     "increment": 18884500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 44411600,
+     "baseValue": 19785300,
+     "increment": 24626300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 43225800,
+     "baseValue": 18347100,
+     "increment": 24878700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 47085600,
+     "baseValue": 18347100,
+     "increment": 28738500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 48850100,
+     "baseValue": 18347100,
+     "increment": 30503000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -767049,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13090,
+     "totalExpenditures": 21091,
+     "taxIncrement": 76821,
+     "debtProceeds": 0,
+     "totalRevenue": 91016,
+     "futureProjectCosts": 28367584,
+     "futureProjectRevenue": 29064708,
+     "endingBalance": -697124,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -697124,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9900,
+     "totalExpenditures": 20920,
+     "taxIncrement": 79499,
+     "debtProceeds": 0,
+     "totalRevenue": 94783,
+     "futureProjectCosts": 28346664,
+     "futureProjectRevenue": 28969925,
+     "endingBalance": -623261,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -623261,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9900,
+     "totalExpenditures": 79453,
+     "taxIncrement": 206752,
+     "debtProceeds": 0,
+     "totalRevenue": 225640,
+     "futureProjectCosts": 28267211,
+     "futureProjectRevenue": 28744285,
+     "endingBalance": -477074,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -477074,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9900,
+     "totalExpenditures": 106739,
+     "taxIncrement": 233231,
+     "debtProceeds": 0,
+     "totalRevenue": 255723,
+     "futureProjectCosts": 28160472,
+     "futureProjectRevenue": 28488562,
+     "endingBalance": -328090,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -328090,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9900,
+     "totalExpenditures": 119127,
+     "taxIncrement": 220619,
+     "debtProceeds": 0,
+     "totalRevenue": 239507,
+     "futureProjectCosts": 28041345,
+     "futureProjectRevenue": 28249055,
+     "endingBalance": -207710,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -207710,
+     "capitalExpenditures": 83760,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9900,
+     "totalExpenditures": 169901,
+     "taxIncrement": 395497,
+     "debtProceeds": 0,
+     "totalRevenue": 414385,
+     "futureProjectCosts": 27871444,
+     "futureProjectRevenue": 27834670,
+     "endingBalance": 36774,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 36774,
+     "capitalExpenditures": 104372,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 8775,
+     "totalExpenditures": 359034,
+     "taxIncrement": 482833,
+     "debtProceeds": 0,
+     "totalRevenue": 502117,
+     "futureProjectCosts": 27512410,
+     "futureProjectRevenue": 27332553,
+     "endingBalance": 179857,
+     "surplus": 0,
+     "worksheetIncrement": 482833,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 105116
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 195198
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 165018
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 17501
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 179857,
+     "capitalExpenditures": 754306,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 8236,
+     "totalExpenditures": 1014505,
+     "taxIncrement": 486149,
+     "debtProceeds": 414622,
+     "totalRevenue": 975825,
+     "futureProjectCosts": 26497905,
+     "futureProjectRevenue": 26356728,
+     "endingBalance": 141177,
+     "surplus": 0,
+     "worksheetIncrement": 486149,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 102147
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 208071
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 159128
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 16803
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-009",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2013-05-20",
+   "terminationDate": "2033-05-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 166802700,
+     "baseValue": 58229400,
+     "increment": 108573300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 197387100,
+     "baseValue": 58229400,
+     "increment": 139157700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 254500100,
+     "baseValue": 58229400,
+     "increment": 196270700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 258572300,
+     "baseValue": 58229400,
+     "increment": 200342900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 203986300,
+     "baseValue": 53133500,
+     "increment": 150852800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 245127500,
+     "baseValue": 53133500,
+     "increment": 191994000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 262635800,
+     "baseValue": 53133500,
+     "increment": 209502300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2315271,
+     "capitalExpenditures": 2833937,
+     "adminCosts": 0,
+     "debtPrincipal": 245000,
+     "debtInterest": 48320,
+     "totalExpenditures": 4157377,
+     "taxIncrement": 1213474,
+     "debtProceeds": 1200000,
+     "totalRevenue": 2457907,
+     "futureProjectCosts": 118471264,
+     "futureProjectRevenue": 117855463,
+     "endingBalance": 615801,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 615801,
+     "capitalExpenditures": 1131811,
+     "adminCosts": 150,
+     "debtPrincipal": 265000,
+     "debtInterest": 86778,
+     "totalExpenditures": 2590825,
+     "taxIncrement": 1806041,
+     "debtProceeds": 0,
+     "totalRevenue": 2342565,
+     "futureProjectCosts": 115880439,
+     "futureProjectRevenue": 115512898,
+     "endingBalance": 367541,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 367541,
+     "capitalExpenditures": 612329,
+     "adminCosts": 0,
+     "debtPrincipal": 1225000,
+     "debtInterest": 74420,
+     "totalExpenditures": 3391033,
+     "taxIncrement": 2407069,
+     "debtProceeds": 1015000,
+     "totalRevenue": 3545881,
+     "futureProjectCosts": 112489406,
+     "futureProjectRevenue": 111967017,
+     "endingBalance": 522389,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 522389,
+     "capitalExpenditures": 1020902,
+     "adminCosts": 0,
+     "debtPrincipal": 1200000,
+     "debtInterest": 53911,
+     "totalExpenditures": 3724469,
+     "taxIncrement": 2525097,
+     "debtProceeds": 1074720,
+     "totalRevenue": 3830727,
+     "futureProjectCosts": 108764937,
+     "futureProjectRevenue": 108136290,
+     "endingBalance": 628647,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 628647,
+     "capitalExpenditures": 687525,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 19470,
+     "totalExpenditures": 2563099,
+     "taxIncrement": 3136609,
+     "debtProceeds": 0,
+     "totalRevenue": 3724376,
+     "futureProjectCosts": 106201838,
+     "futureProjectRevenue": 104411914,
+     "endingBalance": 1789924,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1789924,
+     "capitalExpenditures": 128790,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 24045,
+     "totalExpenditures": 3090547,
+     "taxIncrement": 4110485,
+     "debtProceeds": 0,
+     "totalRevenue": 4234266,
+     "futureProjectCosts": 103111291,
+     "futureProjectRevenue": 100177648,
+     "endingBalance": 2933643,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2933643,
+     "capitalExpenditures": 7229926,
+     "adminCosts": 0,
+     "debtPrincipal": 410000,
+     "debtInterest": 18795,
+     "totalExpenditures": 10735842,
+     "taxIncrement": 3928002,
+     "debtProceeds": 4593149,
+     "totalRevenue": 8645234,
+     "futureProjectCosts": 92375449,
+     "futureProjectRevenue": 91532414,
+     "endingBalance": 843035,
+     "surplus": 0,
+     "worksheetIncrement": 3928002,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 855152
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 1587995
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 1342478
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 142377
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 843035,
+     "capitalExpenditures": 240653,
+     "adminCosts": 0,
+     "debtPrincipal": 405000,
+     "debtInterest": 125985,
+     "totalExpenditures": 2916326,
+     "taxIncrement": 2947783,
+     "debtProceeds": 0,
+     "totalRevenue": 3476474,
+     "futureProjectCosts": 89459123,
+     "futureProjectRevenue": 88055940,
+     "endingBalance": 1403183,
+     "surplus": 0,
+     "worksheetIncrement": 2947782,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 619371
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 1261645
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 964879
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 101888
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-010",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2019-04-15",
+   "terminationDate": "2047-04-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 50772800,
+     "baseValue": 49132300,
+     "increment": 1640500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 56216400,
+     "baseValue": 49132300,
+     "increment": 7084100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 76824100,
+     "baseValue": 49132300,
+     "increment": 27691800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 67351600,
+     "baseValue": 49132300,
+     "increment": 18219300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 102540200,
+     "baseValue": 44409400,
+     "increment": 58130800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 92570300,
+     "baseValue": 44409400,
+     "increment": 48160900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 98133500,
+     "baseValue": 44409400,
+     "increment": 53724100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -21612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 35104,
+     "totalExpenditures": 436464,
+     "taxIncrement": 0,
+     "debtProceeds": 2073771,
+     "totalRevenue": 2073836,
+     "futureProjectCosts": 104843323,
+     "futureProjectRevenue": 103227563,
+     "endingBalance": 1615760,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1615760,
+     "capitalExpenditures": 258182,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 24276,
+     "totalExpenditures": 2388617,
+     "taxIncrement": 38153,
+     "debtProceeds": 3500229,
+     "totalRevenue": 3715995,
+     "futureProjectCosts": 102454706,
+     "futureProjectRevenue": 99511568,
+     "endingBalance": 2943138,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2939138,
+     "capitalExpenditures": 198654,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 90433,
+     "totalExpenditures": 2939138,
+     "taxIncrement": 159675,
+     "debtProceeds": 0,
+     "totalRevenue": 316543,
+     "futureProjectCosts": 99515568,
+     "futureProjectRevenue": 99199025,
+     "endingBalance": 316543,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 320543,
+     "capitalExpenditures": 145139,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 115270,
+     "totalExpenditures": 2470395,
+     "taxIncrement": 579948,
+     "debtProceeds": 0,
+     "totalRevenue": 2022495,
+     "futureProjectCosts": 97045173,
+     "futureProjectRevenue": 97172530,
+     "endingBalance": -127357,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -127357,
+     "capitalExpenditures": 486958,
+     "adminCosts": 0,
+     "debtPrincipal": 260000,
+     "debtInterest": 112170,
+     "totalExpenditures": 916922,
+     "taxIncrement": 357215,
+     "debtProceeds": 0,
+     "totalRevenue": 760216,
+     "futureProjectCosts": 96128251,
+     "futureProjectRevenue": 96412314,
+     "endingBalance": -284063,
+     "surplus": 0,
+     "worksheetIncrement": 357215,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 77768
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 144413
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 122086
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 12948
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -284063,
+     "capitalExpenditures": 52058,
+     "adminCosts": 0,
+     "debtPrincipal": 260000,
+     "debtInterest": 105170,
+     "totalExpenditures": 647827,
+     "taxIncrement": 1135922,
+     "debtProceeds": 0,
+     "totalRevenue": 1247224,
+     "futureProjectCosts": 95480424,
+     "futureProjectRevenue": 95165090,
+     "endingBalance": 315334,
+     "surplus": 0,
+     "worksheetIncrement": 1135921,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 238673
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 486172
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 371814
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 39263
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-011",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2020-07-20",
+   "terminationDate": "2047-07-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 24999500,
+     "baseValue": 24116400,
+     "increment": 883100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 27527800,
+     "baseValue": 24116400,
+     "increment": 3411400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 26332500,
+     "baseValue": 24116400,
+     "increment": 2216100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 53613400,
+     "baseValue": 22935900,
+     "increment": 30677500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 48740900,
+     "baseValue": 22935900,
+     "increment": 25805000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 52020300,
+     "baseValue": 22935900,
+     "increment": 29084400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -16000,
+     "capitalExpenditures": 326230,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 326401,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 340000,
+     "futureProjectCosts": 45187054,
+     "futureProjectRevenue": 50680432,
+     "endingBalance": -2401,
+     "surplus": 5490977,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2401,
+     "capitalExpenditures": 427815,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5309,
+     "totalExpenditures": 1325278,
+     "taxIncrement": 19905,
+     "debtProceeds": 3912087,
+     "totalRevenue": 4825479,
+     "futureProjectCosts": 49352753,
+     "futureProjectRevenue": 45854953,
+     "endingBalance": 3497800,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3497800,
+     "capitalExpenditures": 470948,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 18867,
+     "totalExpenditures": 1837306,
+     "taxIncrement": 71445,
+     "debtProceeds": 0,
+     "totalRevenue": 472186,
+     "futureProjectCosts": 47515447,
+     "futureProjectRevenue": 45382767,
+     "endingBalance": 2132680,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2132680,
+     "capitalExpenditures": 22885,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 224047,
+     "totalExpenditures": 2539901,
+     "taxIncrement": 43450,
+     "debtProceeds": 0,
+     "totalRevenue": 412340,
+     "futureProjectCosts": 44975546,
+     "futureProjectRevenue": 44970427,
+     "endingBalance": 5119,
+     "surplus": 0,
+     "worksheetIncrement": 43450,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 9459
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 17566
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 14850
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1575
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 5119,
+     "capitalExpenditures": 42118,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 184375,
+     "totalExpenditures": 299317,
+     "taxIncrement": 599463,
+     "debtProceeds": 1594983,
+     "totalRevenue": 2222221,
+     "futureProjectCosts": 44676229,
+     "futureProjectRevenue": 42748206,
+     "endingBalance": 1928023,
+     "surplus": 0,
+     "worksheetIncrement": 599462,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 125956
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 256569
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 196218
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 20720
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-012",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2020-08-10",
+   "terminationDate": "2047-08-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 21187000,
+     "baseValue": 20492300,
+     "increment": 694700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 23521300,
+     "baseValue": 20492300,
+     "increment": 3029000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 21080000,
+     "baseValue": 20492300,
+     "increment": 587700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 23271200,
+     "baseValue": 18991600,
+     "increment": 4279600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 23474700,
+     "baseValue": 18991600,
+     "increment": 4483100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 24291900,
+     "baseValue": 18991600,
+     "increment": 5300300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -12000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 16785749,
+     "futureProjectRevenue": 13210553,
+     "endingBalance": -12150,
+     "surplus": -3587346,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12150,
+     "capitalExpenditures": 6965,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9057,
+     "taxIncrement": 15658,
+     "debtProceeds": 0,
+     "totalRevenue": 15658,
+     "futureProjectCosts": 16776692,
+     "futureProjectRevenue": 16782241,
+     "endingBalance": -5549,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -5549,
+     "capitalExpenditures": 17765,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24095,
+     "taxIncrement": 63436,
+     "debtProceeds": 0,
+     "totalRevenue": 63436,
+     "futureProjectCosts": 16752597,
+     "futureProjectRevenue": 16718805,
+     "endingBalance": 33792,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 33792,
+     "capitalExpenditures": 195272,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 226665,
+     "taxIncrement": 11522,
+     "debtProceeds": 0,
+     "totalRevenue": 511522,
+     "futureProjectCosts": 16525932,
+     "futureProjectRevenue": 16207283,
+     "endingBalance": 318649,
+     "surplus": 0,
+     "worksheetIncrement": 11523,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 2508
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 4658
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 3938
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 418
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 318649,
+     "capitalExpenditures": 612684,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 614634,
+     "taxIncrement": 83627,
+     "debtProceeds": 0,
+     "totalRevenue": 620728,
+     "futureProjectCosts": 15911298,
+     "futureProjectRevenue": 15586555,
+     "endingBalance": 324743,
+     "surplus": 0,
+     "worksheetIncrement": 83627,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 17571
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 35792
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 27373
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2891
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-013",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2020-07-20",
+   "terminationDate": "2047-07-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 6750100,
+     "baseValue": 6526900,
+     "increment": 223200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 7472800,
+     "baseValue": 6526900,
+     "increment": 945900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 6600400,
+     "baseValue": 6526900,
+     "increment": 73500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 12721600,
+     "baseValue": 6417700,
+     "increment": 6303900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 16692200,
+     "baseValue": 6417700,
+     "increment": 10274500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 19880800,
+     "baseValue": 6417700,
+     "increment": 13463100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -9850,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 23070288,
+     "futureProjectRevenue": 24093948,
+     "endingBalance": -10000,
+     "surplus": 1013660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -10000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2092,
+     "taxIncrement": 5031,
+     "debtProceeds": 0,
+     "totalRevenue": 5031,
+     "futureProjectCosts": 23068196,
+     "futureProjectRevenue": 23075257,
+     "endingBalance": -7061,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -7061,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6331,
+     "taxIncrement": 19810,
+     "debtProceeds": 0,
+     "totalRevenue": 19810,
+     "futureProjectCosts": 23061865,
+     "futureProjectRevenue": 23055447,
+     "endingBalance": 6418,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6418,
+     "capitalExpenditures": 4550,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6393,
+     "taxIncrement": 1441,
+     "debtProceeds": 0,
+     "totalRevenue": 1441,
+     "futureProjectCosts": 23055472,
+     "futureProjectRevenue": 23054006,
+     "endingBalance": 1466,
+     "surplus": 0,
+     "worksheetIncrement": 1441,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 314
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 583
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 492
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 52
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1466,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1950,
+     "taxIncrement": 123183,
+     "debtProceeds": 0,
+     "totalRevenue": 125102,
+     "futureProjectCosts": 23053522,
+     "futureProjectRevenue": 22928904,
+     "endingBalance": 124618,
+     "surplus": 0,
+     "worksheetIncrement": 123183,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 25882
+      },
+      {
+       "kind": "municipal",
+       "name": "STEVENS POINT",
+       "amount": 52722
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 40321
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 4258
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49281-014",
+   "coMuniCode": "49281",
+   "municipality": "STEVENS POINT",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "2024-09-19",
+   "terminationDate": "2044-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 27415400,
+     "baseValue": 24124600,
+     "increment": 3290800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 34941900,
+     "baseValue": 24124600,
+     "increment": 10817300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -18000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1950,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 80234055,
+     "futureProjectRevenue": 80254005,
+     "endingBalance": -19950,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "49191-001",
+   "coMuniCode": "49191",
+   "municipality": "WHITING",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "PORTAGE",
+   "createdDate": "1994-09-30",
+   "terminationDate": "2031-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 4787200,
+     "baseValue": 1704800,
+     "increment": 3082400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 5302000,
+     "baseValue": 1704800,
+     "increment": 3597200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 5627200,
+     "baseValue": 1704800,
+     "increment": 3922400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 8018900,
+     "baseValue": 1704800,
+     "increment": 6314100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 12435500,
+     "baseValue": 1704800,
+     "increment": 10730700
+    },
+    {
+     "year": 2025,
+     "baseYear": 1994,
+     "currentValue": 11850200,
+     "baseValue": 1704800,
+     "increment": 10145400
+    },
+    {
+     "year": 2026,
+     "baseYear": 1994,
+     "currentValue": 14593000,
+     "baseValue": 1704800,
+     "increment": 12888200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 170589,
+     "debtInterest": 21441,
+     "totalExpenditures": 193686,
+     "taxIncrement": 15757,
+     "debtProceeds": 0,
+     "totalRevenue": 193686,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 181478,
+     "debtInterest": 17921,
+     "totalExpenditures": 200041,
+     "taxIncrement": 16335,
+     "debtProceeds": 0,
+     "totalRevenue": 200041,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 181478,
+     "debtInterest": 14178,
+     "totalExpenditures": 196106,
+     "taxIncrement": 28143,
+     "debtProceeds": 0,
+     "totalRevenue": 196106,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 181478,
+     "debtInterest": 10208,
+     "totalExpenditures": 191836,
+     "taxIncrement": 58547,
+     "debtProceeds": 0,
+     "totalRevenue": 191836,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 181478,
+     "debtInterest": 5898,
+     "totalExpenditures": 187526,
+     "taxIncrement": 64445,
+     "debtProceeds": 0,
+     "totalRevenue": 187526,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 145179,
+     "debtInterest": 1815,
+     "totalExpenditures": 147144,
+     "taxIncrement": 68354,
+     "debtProceeds": 0,
+     "totalRevenue": 147144,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 95982,
+     "taxIncrement": 95982,
+     "debtProceeds": 0,
+     "totalRevenue": 95982,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 95982,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 26949
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITING",
+       "amount": 22236
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 42310
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 4487
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 158212,
+     "taxIncrement": 158212,
+     "debtProceeds": 0,
+     "totalRevenue": 158212,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 158212,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PORTAGE",
+       "amount": 44058
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITING",
+       "amount": 38271
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STEVENS POINT AREA",
+       "amount": 68635
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 7248
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,5758 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "WOOD",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "71101-001",
+   "coMuniCode": "71101",
+   "municipality": "AUBURNDALE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2006-06-05",
+   "terminationDate": "2032-06-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3942500,
+     "baseValue": 2073000,
+     "increment": 1869500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 4062700,
+     "baseValue": 2073000,
+     "increment": 1989700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 4310100,
+     "baseValue": 2073000,
+     "increment": 2237100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 4695200,
+     "baseValue": 2073000,
+     "increment": 2622200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 4856100,
+     "baseValue": 2073000,
+     "increment": 2783100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 5724800,
+     "baseValue": 2073000,
+     "increment": 3651800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 5786900,
+     "baseValue": 2073000,
+     "increment": 3713900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1435,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 42913,
+     "debtProceeds": 0,
+     "totalRevenue": 43607,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 315294,
+     "endingBalance": 45042,
+     "surplus": 360336,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 45610,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 39443,
+     "debtProceeds": 0,
+     "totalRevenue": 41053,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 236655,
+     "endingBalance": 86663,
+     "surplus": 323318,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 62090,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 31109,
+     "debtProceeds": 0,
+     "totalRevenue": 31319,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 93259,
+     "surplus": 93259,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 93259,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 24309,
+     "debtProceeds": 0,
+     "totalRevenue": 24398,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117657,
+     "surplus": 117657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 117657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 35784,
+     "debtProceeds": 0,
+     "totalRevenue": 36191,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 153848,
+     "surplus": 153848,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 184554,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30706,
+     "taxIncrement": 36567,
+     "debtProceeds": 0,
+     "totalRevenue": 37125,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 190973,
+     "surplus": 190973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 190921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 30474,
+     "debtProceeds": 0,
+     "totalRevenue": 31123,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 222044,
+     "surplus": 222044,
+     "worksheetIncrement": 39000,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 9943
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 6601
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 12474
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1456
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 222044,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 38839,
+     "debtProceeds": 0,
+     "totalRevenue": 39607,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 140000,
+     "endingBalance": 261651,
+     "surplus": 1651,
+     "worksheetIncrement": 41419,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 12123
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 8296
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 16658
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1762
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71101-002",
+   "coMuniCode": "71101",
+   "municipality": "AUBURNDALE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2015-09-14",
+   "terminationDate": "2035-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 2709800,
+     "baseValue": 1800400,
+     "increment": 909400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 3502700,
+     "baseValue": 1800400,
+     "increment": 1702300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 3169700,
+     "baseValue": 1800400,
+     "increment": 1369300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 3489600,
+     "baseValue": 1800400,
+     "increment": 1689200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 4004200,
+     "baseValue": 1800400,
+     "increment": 2203800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 4318200,
+     "baseValue": 1800400,
+     "increment": 2517800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 4601200,
+     "baseValue": 1800400,
+     "increment": 2800800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 24573,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12822,
+     "debtProceeds": 0,
+     "totalRevenue": 12909,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 37332,
+     "surplus": 37332,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 37332,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 11825,
+     "debtProceeds": 0,
+     "totalRevenue": 11868,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 49200,
+     "surplus": 49200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 49200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 30615,
+     "debtProceeds": 0,
+     "totalRevenue": 30707,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 79907,
+     "surplus": 79907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 49400,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 22412,
+     "debtProceeds": 0,
+     "totalRevenue": 53134,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 102534,
+     "surplus": 102534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 102537,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 25354,
+     "debtProceeds": 0,
+     "totalRevenue": 25378,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 127915,
+     "surplus": 127915,
+     "worksheetIncrement": 25123,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 8273
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 5492
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 10378
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1211
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 127914,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 35132,
+     "debtProceeds": 0,
+     "totalRevenue": 35163,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 350000,
+     "endingBalance": 163077,
+     "surplus": 13077,
+     "worksheetIncrement": 32797,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 10966
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 7504
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 15068
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1594
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71101-003",
+   "coMuniCode": "71101",
+   "municipality": "AUBURNDALE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2022-07-11",
+   "terminationDate": "2042-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 2744200,
+     "baseValue": 1502900,
+     "increment": 1241300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 4260300,
+     "baseValue": 1502900,
+     "increment": 2757400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 3589100,
+     "baseValue": 1502900,
+     "increment": 2086200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 4417800,
+     "baseValue": 1502900,
+     "increment": 2914900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60000,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -60000,
+     "surplus": -60000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -59999,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12736,
+     "taxIncrement": 26758,
+     "debtProceeds": 0,
+     "totalRevenue": 26762,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45973,
+     "surplus": -45973,
+     "worksheetIncrement": 18462,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 8731
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 5796
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 10953
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1278
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -45975,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18218,
+     "taxIncrement": 41281,
+     "debtProceeds": 0,
+     "totalRevenue": 41290,
+     "futureProjectCosts": 575000,
+     "futureProjectRevenue": 600000,
+     "endingBalance": -22903,
+     "surplus": 2097,
+     "worksheetIncrement": 41036,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 12885
+      },
+      {
+       "kind": "municipal",
+       "name": "AUBURNDALE",
+       "amount": 8817
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUBURNDALE",
+       "amount": 17705
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1874
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71106-001",
+   "coMuniCode": "71106",
+   "municipality": "BIRON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2006-01-19",
+   "terminationDate": "2029-01-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 4829300,
+     "baseValue": 3500700,
+     "increment": 1328600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 4915600,
+     "baseValue": 3500700,
+     "increment": 1414900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 5094500,
+     "baseValue": 3500700,
+     "increment": 1593800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 5132900,
+     "baseValue": 3500700,
+     "increment": 1632200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 5650600,
+     "baseValue": 3452100,
+     "increment": 2198500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 5488300,
+     "baseValue": 3452100,
+     "increment": 2036200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 5536200,
+     "baseValue": 3452100,
+     "increment": 2084100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 72291,
+     "capitalExpenditures": 0,
+     "adminCosts": 167,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2317,
+     "taxIncrement": 32700,
+     "debtProceeds": 0,
+     "totalRevenue": 32700,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 102674,
+     "surplus": 102674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 102674,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 31919,
+     "debtProceeds": 0,
+     "totalRevenue": 33200,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 134524,
+     "surplus": 134524,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 134524,
+     "capitalExpenditures": 80220,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 81670,
+     "taxIncrement": 32708,
+     "debtProceeds": 0,
+     "totalRevenue": 34158,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 87012,
+     "surplus": 87012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 87012,
+     "capitalExpenditures": 1000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 92142,
+     "taxIncrement": 35562,
+     "debtProceeds": 0,
+     "totalRevenue": 37182,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32052,
+     "surplus": 32052,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 32052,
+     "capitalExpenditures": 12500,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49592,
+     "taxIncrement": 35081,
+     "debtProceeds": 0,
+     "totalRevenue": 40052,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22512,
+     "surplus": 22512,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 22512,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35803,
+     "taxIncrement": 38089,
+     "debtProceeds": 0,
+     "totalRevenue": 39539,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 26248,
+     "surplus": 26248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 26248,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 91195,
+     "debtProceeds": 0,
+     "totalRevenue": 92645,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 118243,
+     "surplus": 118243,
+     "worksheetIncrement": 35550,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 20320
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 37773
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 30126
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2976
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 118243,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 99371,
+     "debtProceeds": 0,
+     "totalRevenue": 103030,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 220623,
+     "surplus": 220623,
+     "worksheetIncrement": 46120,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 22004
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 42190
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 31978
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 3199
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71106-002",
+   "coMuniCode": "71106",
+   "municipality": "BIRON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2006-01-19",
+   "terminationDate": "2029-01-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 35158100,
+     "baseValue": 5111000,
+     "increment": 30047100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 38256400,
+     "baseValue": 5111000,
+     "increment": 33145400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 42705800,
+     "baseValue": 5111000,
+     "increment": 37594800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 42947500,
+     "baseValue": 5111000,
+     "increment": 37836500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 43512100,
+     "baseValue": 4698300,
+     "increment": 38813800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 47143900,
+     "baseValue": 4698300,
+     "increment": 42445600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 48550100,
+     "baseValue": 4698300,
+     "increment": 43851800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 663954,
+     "capitalExpenditures": 0,
+     "adminCosts": 220,
+     "debtPrincipal": 130000,
+     "debtInterest": 45137,
+     "totalExpenditures": 293444,
+     "taxIncrement": 573693,
+     "debtProceeds": 0,
+     "totalRevenue": 573765,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 944275,
+     "surplus": 944275,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 944274,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 42797,
+     "totalExpenditures": 355791,
+     "taxIncrement": 504678,
+     "debtProceeds": 0,
+     "totalRevenue": 531847,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1120330,
+     "surplus": 1120330,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1120329,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 230000,
+     "debtInterest": 38572,
+     "totalExpenditures": 511283,
+     "taxIncrement": 788724,
+     "debtProceeds": 0,
+     "totalRevenue": 829776,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1438822,
+     "surplus": 1438822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1438821,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1030000,
+     "debtInterest": 30194,
+     "totalExpenditures": 1220957,
+     "taxIncrement": 804261,
+     "debtProceeds": 788727,
+     "totalRevenue": 1647922,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1865786,
+     "surplus": 1865786,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1865786,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 254012,
+     "debtInterest": 11580,
+     "totalExpenditures": 483266,
+     "taxIncrement": 821800,
+     "debtProceeds": 0,
+     "totalRevenue": 862778,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2245298,
+     "surplus": 2245298,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2245298,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 264915,
+     "debtInterest": 7039,
+     "totalExpenditures": 509925,
+     "taxIncrement": 898442,
+     "debtProceeds": 0,
+     "totalRevenue": 939493,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2674866,
+     "surplus": 2674866,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2674866,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 269800,
+     "debtInterest": 2361,
+     "totalExpenditures": 282655,
+     "taxIncrement": 763040,
+     "debtProceeds": 0,
+     "totalRevenue": 804091,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3196302,
+     "surplus": 3196302,
+     "worksheetIncrement": 824091,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 170016
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 316055
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 252072
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 24897
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3196302,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1975217,
+     "taxIncrement": 765197,
+     "debtProceeds": 0,
+     "totalRevenue": 811116,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2032201,
+     "surplus": 2032201,
+     "worksheetIncrement": 814239,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 169437
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 324884
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 246240
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 24636
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71106-003",
+   "coMuniCode": "71106",
+   "municipality": "BIRON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2009-08-13",
+   "terminationDate": "2029-08-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 9591500,
+     "baseValue": 3897200,
+     "increment": 5694300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 12479300,
+     "baseValue": 3897200,
+     "increment": 8582100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 17120500,
+     "baseValue": 3897200,
+     "increment": 13223300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 19802700,
+     "baseValue": 3897200,
+     "increment": 15905500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 25341300,
+     "baseValue": 3897200,
+     "increment": 21444100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 28713800,
+     "baseValue": 3897200,
+     "increment": 24816600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 30439600,
+     "baseValue": 3897200,
+     "increment": 26542400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1088477,
+     "capitalExpenditures": 43744,
+     "adminCosts": 216,
+     "debtPrincipal": 166855,
+     "debtInterest": 35860,
+     "totalExpenditures": 258459,
+     "taxIncrement": 42289,
+     "debtProceeds": 0,
+     "totalRevenue": 42289,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1304647,
+     "surplus": -1304647,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1304647,
+     "capitalExpenditures": 1029321,
+     "adminCosts": 129,
+     "debtPrincipal": 166607,
+     "debtInterest": 36107,
+     "totalExpenditures": 1242346,
+     "taxIncrement": 46707,
+     "debtProceeds": 1007500,
+     "totalRevenue": 1094318,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1452675,
+     "surplus": -1452675,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1452675,
+     "capitalExpenditures": 609141,
+     "adminCosts": 0,
+     "debtPrincipal": 175531,
+     "debtInterest": 70383,
+     "totalExpenditures": 999011,
+     "taxIncrement": 53497,
+     "debtProceeds": 0,
+     "totalRevenue": 699564,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1752122,
+     "surplus": -1752122,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1752122,
+     "capitalExpenditures": 334284,
+     "adminCosts": 0,
+     "debtPrincipal": 1834971,
+     "debtInterest": 46919,
+     "totalExpenditures": 2384077,
+     "taxIncrement": 152417,
+     "debtProceeds": 1601137,
+     "totalRevenue": 1937744,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2198455,
+     "surplus": -2198455,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2198455,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 238062,
+     "debtInterest": 25937,
+     "totalExpenditures": 551635,
+     "taxIncrement": 212783,
+     "debtProceeds": 0,
+     "totalRevenue": 279441,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2470649,
+     "surplus": -2470649,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2470649,
+     "capitalExpenditures": 54763,
+     "adminCosts": 0,
+     "debtPrincipal": 290342,
+     "debtInterest": 21312,
+     "totalExpenditures": 641063,
+     "taxIncrement": 316011,
+     "debtProceeds": 0,
+     "totalRevenue": 366744,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2744968,
+     "surplus": -2744968,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2744968,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 430234,
+     "debtInterest": 15009,
+     "totalExpenditures": 988835,
+     "taxIncrement": 351831,
+     "debtProceeds": 0,
+     "totalRevenue": 351980,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3381823,
+     "surplus": -3381823,
+     "worksheetIncrement": 346427,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 78393
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 145730
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 116228
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 11480
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3381823,
+     "capitalExpenditures": 96567,
+     "adminCosts": 0,
+     "debtPrincipal": 149605,
+     "debtInterest": 9935,
+     "totalExpenditures": 1327769,
+     "taxIncrement": 445648,
+     "debtProceeds": 0,
+     "totalRevenue": 2420598,
+     "futureProjectCosts": 566172,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2288994,
+     "surplus": -2855166,
+     "worksheetIncrement": 449856,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 98679
+      },
+      {
+       "kind": "municipal",
+       "name": "BIRON",
+       "amount": 189211
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 143410
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 14348
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-002",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "1993-03-09",
+   "terminationDate": "2030-03-09",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 5047200,
+     "baseValue": 0,
+     "increment": 5047200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 28184,
+     "capitalExpenditures": 0,
+     "adminCosts": 988,
+     "debtPrincipal": 0,
+     "debtInterest": 10583,
+     "totalExpenditures": 460434,
+     "taxIncrement": 109693,
+     "debtProceeds": 0,
+     "totalRevenue": 420678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -11572,
+     "surplus": -11572,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -11572,
+     "capitalExpenditures": 0,
+     "adminCosts": 1644,
+     "debtPrincipal": 0,
+     "debtInterest": 347,
+     "totalExpenditures": 98894,
+     "taxIncrement": 108541,
+     "debtProceeds": 0,
+     "totalRevenue": 110466,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1743,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 112875,
+     "taxIncrement": 111059,
+     "debtProceeds": 0,
+     "totalRevenue": 111450,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1425,
+     "surplus": -1425,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "71251-004",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "1996-09-24",
+   "terminationDate": "2033-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 75115400,
+     "baseValue": 37757800,
+     "increment": 37357600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 75670500,
+     "baseValue": 37757800,
+     "increment": 37912700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 87877400,
+     "baseValue": 37757800,
+     "increment": 50119600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 69627800,
+     "baseValue": 37757800,
+     "increment": 31870000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1996,
+     "currentValue": 100598900,
+     "baseValue": 32843000,
+     "increment": 67755900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1996,
+     "currentValue": 88574800,
+     "baseValue": 32843000,
+     "increment": 55731800
+    },
+    {
+     "year": 2026,
+     "baseYear": 1996,
+     "currentValue": 97434400,
+     "baseValue": 32843000,
+     "increment": 64591400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1811674,
+     "capitalExpenditures": 196139,
+     "adminCosts": 13348,
+     "debtPrincipal": 743794,
+     "debtInterest": 652672,
+     "totalExpenditures": 1606845,
+     "taxIncrement": 699071,
+     "debtProceeds": 0,
+     "totalRevenue": 4986957,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1568438,
+     "surplus": 1568438,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1568438,
+     "capitalExpenditures": 0,
+     "adminCosts": 8019,
+     "debtPrincipal": 1403514,
+     "debtInterest": 187854,
+     "totalExpenditures": 2281539,
+     "taxIncrement": 714078,
+     "debtProceeds": 0,
+     "totalRevenue": 806816,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 93715,
+     "surplus": 93715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 93715,
+     "capitalExpenditures": 0,
+     "adminCosts": 1678,
+     "debtPrincipal": 485358,
+     "debtInterest": 135783,
+     "totalExpenditures": 738454,
+     "taxIncrement": 766856,
+     "debtProceeds": 0,
+     "totalRevenue": 854301,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 209562,
+     "surplus": 209562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 209562,
+     "capitalExpenditures": 0,
+     "adminCosts": 482,
+     "debtPrincipal": 453000,
+     "debtInterest": 126144,
+     "totalExpenditures": 582036,
+     "taxIncrement": 857357,
+     "debtProceeds": 0,
+     "totalRevenue": 943819,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 571345,
+     "surplus": 571345,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 571345,
+     "capitalExpenditures": 0,
+     "adminCosts": 196,
+     "debtPrincipal": 563000,
+     "debtInterest": 116138,
+     "totalExpenditures": 680450,
+     "taxIncrement": 853975,
+     "debtProceeds": 0,
+     "totalRevenue": 980541,
+     "futureProjectCosts": 5446000,
+     "futureProjectRevenue": 4574564,
+     "endingBalance": 871436,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 871436,
+     "capitalExpenditures": 0,
+     "adminCosts": 1079,
+     "debtPrincipal": 618000,
+     "debtInterest": 103765,
+     "totalExpenditures": 726112,
+     "taxIncrement": 1057826,
+     "debtProceeds": 0,
+     "totalRevenue": 1133270,
+     "futureProjectCosts": 4715295,
+     "futureProjectRevenue": 3436701,
+     "endingBalance": 1278594,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1278594,
+     "capitalExpenditures": 0,
+     "adminCosts": 42,
+     "debtPrincipal": 634500,
+     "debtInterest": 91230,
+     "totalExpenditures": 727726,
+     "taxIncrement": 582643,
+     "debtProceeds": 0,
+     "totalRevenue": 652549,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1203417,
+     "surplus": 1203417,
+     "worksheetIncrement": 582643,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 144367
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 252706
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 162921
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 22649
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1203417,
+     "capitalExpenditures": 0,
+     "adminCosts": 83,
+     "debtPrincipal": 639500,
+     "debtInterest": 78461,
+     "totalExpenditures": 720179,
+     "taxIncrement": 1296928,
+     "debtProceeds": 0,
+     "totalRevenue": 1481797,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1965035,
+     "surplus": 1965035,
+     "worksheetIncrement": 1296928,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 294908
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 513558
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 442699
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 45763
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-005",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "1997-03-25",
+   "terminationDate": "2024-03-19",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 26441100,
+     "baseValue": 299500,
+     "increment": 26141600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 25896900,
+     "baseValue": 299500,
+     "increment": 25597400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 30139800,
+     "baseValue": 299500,
+     "increment": 29840300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 23861700,
+     "baseValue": 299500,
+     "increment": 23562200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1311069,
+     "capitalExpenditures": 0,
+     "adminCosts": 10123,
+     "debtPrincipal": 230365,
+     "debtInterest": 1694820,
+     "totalExpenditures": 2578344,
+     "taxIncrement": 527201,
+     "debtProceeds": 0,
+     "totalRevenue": 822500,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3066913,
+     "surplus": -3066913,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3066913,
+     "capitalExpenditures": 0,
+     "adminCosts": 8844,
+     "debtPrincipal": 416318,
+     "debtInterest": 112954,
+     "totalExpenditures": 548237,
+     "taxIncrement": 536474,
+     "debtProceeds": 175000,
+     "totalRevenue": 1023198,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2591952,
+     "surplus": -2591952,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2591952,
+     "capitalExpenditures": 0,
+     "adminCosts": 13621,
+     "debtPrincipal": 210000,
+     "debtInterest": 88486,
+     "totalExpenditures": 315966,
+     "taxIncrement": 556839,
+     "debtProceeds": 0,
+     "totalRevenue": 925125,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1982793,
+     "surplus": -1982793,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1982793,
+     "capitalExpenditures": 0,
+     "adminCosts": 726,
+     "debtPrincipal": 35000,
+     "debtInterest": 66129,
+     "totalExpenditures": 109070,
+     "taxIncrement": 599949,
+     "debtProceeds": 0,
+     "totalRevenue": 974798,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1117065,
+     "surplus": -1117065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1117065,
+     "capitalExpenditures": 0,
+     "adminCosts": 2649,
+     "debtPrincipal": 40000,
+     "debtInterest": 39597,
+     "totalExpenditures": 83361,
+     "taxIncrement": 576575,
+     "debtProceeds": 0,
+     "totalRevenue": 919861,
+     "futureProjectCosts": 295545,
+     "futureProjectRevenue": 576110,
+     "endingBalance": -280565,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -280565,
+     "capitalExpenditures": 0,
+     "adminCosts": 3922,
+     "debtPrincipal": 40000,
+     "debtInterest": 13662,
+     "totalExpenditures": 70100,
+     "taxIncrement": 629810,
+     "debtProceeds": 0,
+     "totalRevenue": 973096,
+     "futureProjectCosts": 240000,
+     "futureProjectRevenue": 139120,
+     "endingBalance": 622431,
+     "surplus": 521551,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "71251-007",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2001-05-22",
+   "terminationDate": "2034-05-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 36284300,
+     "baseValue": 2411300,
+     "increment": 33873000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 39077000,
+     "baseValue": 2411300,
+     "increment": 36665700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 40269000,
+     "baseValue": 2210500,
+     "increment": 38058500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 41793200,
+     "baseValue": 2210500,
+     "increment": 39582700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 42641700,
+     "baseValue": 2052300,
+     "increment": 40589400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 43420300,
+     "baseValue": 2052300,
+     "increment": 41368000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 46068900,
+     "baseValue": 2052300,
+     "increment": 44016600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3055471,
+     "capitalExpenditures": 1372202,
+     "adminCosts": 14462,
+     "debtPrincipal": 504030,
+     "debtInterest": 191470,
+     "totalExpenditures": 5260273,
+     "taxIncrement": 295935,
+     "debtProceeds": 0,
+     "totalRevenue": 744325,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1460477,
+     "surplus": -1460477,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1460477,
+     "capitalExpenditures": 245474,
+     "adminCosts": 21741,
+     "debtPrincipal": 980989,
+     "debtInterest": 175302,
+     "totalExpenditures": 1923606,
+     "taxIncrement": 358788,
+     "debtProceeds": 1315000,
+     "totalRevenue": 2454546,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -929537,
+     "surplus": -929537,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -929537,
+     "capitalExpenditures": 38487,
+     "adminCosts": 15246,
+     "debtPrincipal": 175820,
+     "debtInterest": 149730,
+     "totalExpenditures": 394852,
+     "taxIncrement": 819932,
+     "debtProceeds": 0,
+     "totalRevenue": 1217896,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -106493,
+     "surplus": -106493,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -106493,
+     "capitalExpenditures": 0,
+     "adminCosts": 3645,
+     "debtPrincipal": 285639,
+     "debtInterest": 152711,
+     "totalExpenditures": 445655,
+     "taxIncrement": 777385,
+     "debtProceeds": 0,
+     "totalRevenue": 902757,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 350609,
+     "surplus": 350609,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 350609,
+     "capitalExpenditures": 0,
+     "adminCosts": 2449,
+     "debtPrincipal": 406547,
+     "debtInterest": 132991,
+     "totalExpenditures": 543907,
+     "taxIncrement": 825886,
+     "debtProceeds": 0,
+     "totalRevenue": 882989,
+     "futureProjectCosts": 5481000,
+     "futureProjectRevenue": 4791309,
+     "endingBalance": 689691,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 689591,
+     "capitalExpenditures": 0,
+     "adminCosts": 1171,
+     "debtPrincipal": 416062,
+     "debtInterest": 121403,
+     "totalExpenditures": 540605,
+     "taxIncrement": 803264,
+     "debtProceeds": 0,
+     "totalRevenue": 825257,
+     "futureProjectCosts": 4405000,
+     "futureProjectRevenue": 3430757,
+     "endingBalance": 974243,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 974243,
+     "capitalExpenditures": 0,
+     "adminCosts": 289,
+     "debtPrincipal": 425670,
+     "debtInterest": 110240,
+     "totalExpenditures": 537887,
+     "taxIncrement": 723646,
+     "debtProceeds": 0,
+     "totalRevenue": 727669,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1164025,
+     "surplus": 1164025,
+     "worksheetIncrement": 723646,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 179305
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 313863
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 202348
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 28130
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1164025,
+     "capitalExpenditures": 0,
+     "adminCosts": 90,
+     "debtPrincipal": 553087,
+     "debtInterest": 0,
+     "totalExpenditures": 654515,
+     "taxIncrement": 776929,
+     "debtProceeds": 0,
+     "totalRevenue": 963094,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1472604,
+     "surplus": 1472604,
+     "worksheetIncrement": 776929,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 176666
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 307648
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 265200
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 27415
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-009",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2013-08-13",
+   "terminationDate": "2040-08-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 18889800,
+     "baseValue": 1484800,
+     "increment": 17405000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 19049900,
+     "baseValue": 1484800,
+     "increment": 17565100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 22913200,
+     "baseValue": 1484800,
+     "increment": 21428400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 17853100,
+     "baseValue": 1484800,
+     "increment": 16368300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 19068700,
+     "baseValue": 1398400,
+     "increment": 17670300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 18794900,
+     "baseValue": 1398400,
+     "increment": 17396500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 20433000,
+     "baseValue": 1398400,
+     "increment": 19034600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1857618,
+     "capitalExpenditures": 1955,
+     "adminCosts": 4741,
+     "debtPrincipal": 47501,
+     "debtInterest": 0,
+     "totalExpenditures": 1797402,
+     "taxIncrement": 57097,
+     "debtProceeds": 0,
+     "totalRevenue": 57481,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117697,
+     "surplus": 117697,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 117697,
+     "capitalExpenditures": 84192,
+     "adminCosts": 3604,
+     "debtPrincipal": 139600,
+     "debtInterest": 83721,
+     "totalExpenditures": 313591,
+     "taxIncrement": 408017,
+     "debtProceeds": 100000,
+     "totalRevenue": 509405,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 313511,
+     "surplus": 313511,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 313511,
+     "capitalExpenditures": 280,
+     "adminCosts": 2419,
+     "debtPrincipal": 194600,
+     "debtInterest": 90010,
+     "totalExpenditures": 292344,
+     "taxIncrement": 391916,
+     "debtProceeds": 0,
+     "totalRevenue": 397140,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 418307,
+     "surplus": 418307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 418307,
+     "capitalExpenditures": 3364,
+     "adminCosts": 1277,
+     "debtPrincipal": 199600,
+     "debtInterest": 89763,
+     "totalExpenditures": 296624,
+     "taxIncrement": 399445,
+     "debtProceeds": 0,
+     "totalRevenue": 408505,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 530188,
+     "surplus": 530188,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 110382,
+     "capitalExpenditures": 0,
+     "adminCosts": 196,
+     "debtPrincipal": 204600,
+     "debtInterest": 84589,
+     "totalExpenditures": 290500,
+     "taxIncrement": 395650,
+     "debtProceeds": 0,
+     "totalRevenue": 400883,
+     "futureProjectCosts": 2590000,
+     "futureProjectRevenue": 2369235,
+     "endingBalance": 220765,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 640570,
+     "capitalExpenditures": 0,
+     "adminCosts": 314,
+     "debtPrincipal": 209600,
+     "debtInterest": 77390,
+     "totalExpenditures": 289656,
+     "taxIncrement": 452269,
+     "debtProceeds": 0,
+     "totalRevenue": 461152,
+     "futureProjectCosts": 2508000,
+     "futureProjectRevenue": 1695934,
+     "endingBalance": 812066,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 812066,
+     "capitalExpenditures": 0,
+     "adminCosts": 42,
+     "debtPrincipal": 217900,
+     "debtInterest": 71443,
+     "totalExpenditures": 291655,
+     "taxIncrement": 299243,
+     "debtProceeds": 0,
+     "totalRevenue": 317301,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 837712,
+     "surplus": 837712,
+     "worksheetIncrement": 299243,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 74147
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 129789
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 83675
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 11632
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 837709,
+     "capitalExpenditures": 0,
+     "adminCosts": 83,
+     "debtPrincipal": 222900,
+     "debtInterest": 64834,
+     "totalExpenditures": 290271,
+     "taxIncrement": 338230,
+     "debtProceeds": 0,
+     "totalRevenue": 387574,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 935012,
+     "surplus": 935012,
+     "worksheetIncrement": 338230,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 76910
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 133932
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 115453
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 11935
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-010",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2015-09-30",
+   "terminationDate": "2042-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 20714200,
+     "baseValue": 16534500,
+     "increment": 4179700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 20698700,
+     "baseValue": 16534500,
+     "increment": 4164200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 23579200,
+     "baseValue": 16534500,
+     "increment": 7044700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 18749900,
+     "baseValue": 16534500,
+     "increment": 2215400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 29763400,
+     "baseValue": 14047900,
+     "increment": 15715500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 30953600,
+     "baseValue": 14047900,
+     "increment": 16905700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 33818300,
+     "baseValue": 14047900,
+     "increment": 19770400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 26392,
+     "capitalExpenditures": 0,
+     "adminCosts": 1713,
+     "debtPrincipal": 61556,
+     "debtInterest": 0,
+     "totalExpenditures": 75528,
+     "taxIncrement": 69155,
+     "debtProceeds": 0,
+     "totalRevenue": 93776,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 44640,
+     "surplus": 44640,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 44640,
+     "capitalExpenditures": 0,
+     "adminCosts": 7666,
+     "debtPrincipal": 50000,
+     "debtInterest": 11007,
+     "totalExpenditures": 74247,
+     "taxIncrement": 74581,
+     "debtProceeds": 0,
+     "totalRevenue": 153318,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 123711,
+     "surplus": 123711,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 123711,
+     "capitalExpenditures": 0,
+     "adminCosts": 3435,
+     "debtPrincipal": 50000,
+     "debtInterest": 10357,
+     "totalExpenditures": 68211,
+     "taxIncrement": 82353,
+     "debtProceeds": 0,
+     "totalRevenue": 132594,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 188094,
+     "surplus": 188094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 188094,
+     "capitalExpenditures": 0,
+     "adminCosts": 721,
+     "debtPrincipal": 50000,
+     "debtInterest": 9687,
+     "totalExpenditures": 62818,
+     "taxIncrement": 95924,
+     "debtProceeds": 0,
+     "totalRevenue": 152947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 278223,
+     "surplus": 278223,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 278223,
+     "capitalExpenditures": 0,
+     "adminCosts": 5227,
+     "debtPrincipal": 55600,
+     "debtInterest": 12461,
+     "totalExpenditures": 84977,
+     "taxIncrement": 93797,
+     "debtProceeds": 0,
+     "totalRevenue": 177776,
+     "futureProjectCosts": 523000,
+     "futureProjectRevenue": 151978,
+     "endingBalance": 371022,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 371022,
+     "capitalExpenditures": 0,
+     "adminCosts": 723,
+     "debtPrincipal": 55600,
+     "debtInterest": 7650,
+     "totalExpenditures": 65207,
+     "taxIncrement": 148686,
+     "debtProceeds": 0,
+     "totalRevenue": 177297,
+     "futureProjectCosts": 2027000,
+     "futureProjectRevenue": 1543888,
+     "endingBalance": 483112,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 483111,
+     "capitalExpenditures": 0,
+     "adminCosts": 49,
+     "debtPrincipal": 60600,
+     "debtInterest": 6458,
+     "totalExpenditures": 68259,
+     "taxIncrement": 40502,
+     "debtProceeds": 0,
+     "totalRevenue": 80588,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 495440,
+     "surplus": 495440,
+     "worksheetIncrement": 40502,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 10036
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 17567
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 11325
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1574
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 495440,
+     "capitalExpenditures": 0,
+     "adminCosts": 306,
+     "debtPrincipal": 60600,
+     "debtInterest": 5155,
+     "totalExpenditures": 247864,
+     "taxIncrement": 300813,
+     "debtProceeds": 0,
+     "totalRevenue": 374838,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 622414,
+     "surplus": 622414,
+     "worksheetIncrement": 300813,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 68402
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 119116
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 102681
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 10614
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-011",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2016-04-12",
+   "terminationDate": "2037-04-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 4356100,
+     "baseValue": 543500,
+     "increment": 3812600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 4354400,
+     "baseValue": 543500,
+     "increment": 3810900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 6232300,
+     "baseValue": 543500,
+     "increment": 5688800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 4860200,
+     "baseValue": 543500,
+     "increment": 4316700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 4552000,
+     "baseValue": 523700,
+     "increment": 4028300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 4910200,
+     "baseValue": 523700,
+     "increment": 4386500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 10701500,
+     "baseValue": 827800,
+     "increment": 9873700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 73861,
+     "capitalExpenditures": 0,
+     "adminCosts": 1347,
+     "debtPrincipal": 58600,
+     "debtInterest": 0,
+     "totalExpenditures": 68214,
+     "taxIncrement": 81663,
+     "debtProceeds": 0,
+     "totalRevenue": 81663,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 87310,
+     "surplus": 87310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 87310,
+     "capitalExpenditures": 0,
+     "adminCosts": 3213,
+     "debtPrincipal": 55000,
+     "debtInterest": 8075,
+     "totalExpenditures": 67862,
+     "taxIncrement": 82232,
+     "debtProceeds": 0,
+     "totalRevenue": 83654,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 103102,
+     "surplus": 103102,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 103102,
+     "capitalExpenditures": 0,
+     "adminCosts": 3110,
+     "debtPrincipal": 55000,
+     "debtInterest": 7250,
+     "totalExpenditures": 69403,
+     "taxIncrement": 83388,
+     "debtProceeds": 0,
+     "totalRevenue": 83532,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117231,
+     "surplus": 117231,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 117231,
+     "capitalExpenditures": 0,
+     "adminCosts": 556,
+     "debtPrincipal": 55000,
+     "debtInterest": 6150,
+     "totalExpenditures": 65251,
+     "taxIncrement": 87499,
+     "debtProceeds": 0,
+     "totalRevenue": 87499,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 139479,
+     "surplus": 139479,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 139479,
+     "capitalExpenditures": 0,
+     "adminCosts": 195,
+     "debtPrincipal": 55000,
+     "debtInterest": 5250,
+     "totalExpenditures": 61560,
+     "taxIncrement": 85840,
+     "debtProceeds": 0,
+     "totalRevenue": 85984,
+     "futureProjectCosts": 240150,
+     "futureProjectRevenue": 76247,
+     "endingBalance": 163903,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 163903,
+     "capitalExpenditures": 0,
+     "adminCosts": 1324,
+     "debtPrincipal": 50000,
+     "debtInterest": 4000,
+     "totalExpenditures": 56678,
+     "taxIncrement": 120068,
+     "debtProceeds": 0,
+     "totalRevenue": 120212,
+     "futureProjectCosts": 227437,
+     "futureProjectRevenue": 0,
+     "endingBalance": 227437,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 227437,
+     "capitalExpenditures": 0,
+     "adminCosts": 1095,
+     "debtPrincipal": 60000,
+     "debtInterest": 2900,
+     "totalExpenditures": 66087,
+     "taxIncrement": 78917,
+     "debtProceeds": 0,
+     "totalRevenue": 79061,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 240411,
+     "surplus": 240411,
+     "worksheetIncrement": 78917,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 19554
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 34228
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 22067
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 3068
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 240410,
+     "capitalExpenditures": 0,
+     "adminCosts": 902,
+     "debtPrincipal": 60000,
+     "debtInterest": 1700,
+     "totalExpenditures": 77202,
+     "taxIncrement": 77106,
+     "debtProceeds": 0,
+     "totalRevenue": 81014,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 244222,
+     "surplus": 244222,
+     "worksheetIncrement": 77106,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 17533
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 30532
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 26320
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2721
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-012",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2021-04-27",
+   "terminationDate": "2042-04-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 2141900,
+     "baseValue": 0,
+     "increment": 2141900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -42998,
+     "capitalExpenditures": 438221,
+     "adminCosts": 5399,
+     "debtPrincipal": 0,
+     "debtInterest": 1290,
+     "totalExpenditures": 454949,
+     "taxIncrement": 0,
+     "debtProceeds": 457194,
+     "totalRevenue": 457194,
+     "futureProjectCosts": 643595,
+     "futureProjectRevenue": 684348,
+     "endingBalance": -40753,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -40753,
+     "capitalExpenditures": 0,
+     "adminCosts": 3865,
+     "debtPrincipal": 0,
+     "debtInterest": 16187,
+     "totalExpenditures": 84812,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 7500,
+     "futureProjectCosts": 410000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -118065,
+     "surplus": -528065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -118065,
+     "capitalExpenditures": 734,
+     "adminCosts": 5229,
+     "debtPrincipal": 0,
+     "debtInterest": 14922,
+     "totalExpenditures": 31059,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2500,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -146624,
+     "surplus": -146624,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -146624,
+     "capitalExpenditures": 148480,
+     "adminCosts": 390,
+     "debtPrincipal": 25000,
+     "debtInterest": 18947,
+     "totalExpenditures": 208096,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 92500,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -262220,
+     "surplus": -262220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-013",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2021-09-14",
+   "terminationDate": "2041-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 22894400,
+     "baseValue": 21020000,
+     "increment": 1874400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 23348500,
+     "baseValue": 21020000,
+     "increment": 2328500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 30016900,
+     "baseValue": 19536900,
+     "increment": 10480000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 34857900,
+     "baseValue": 19536900,
+     "increment": 15321000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 42388100,
+     "baseValue": 19536900,
+     "increment": 22851200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -41835,
+     "capitalExpenditures": 0,
+     "adminCosts": 77017,
+     "debtPrincipal": 0,
+     "debtInterest": 1255,
+     "totalExpenditures": 120283,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 166514,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4396,
+     "surplus": 4396,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4346,
+     "capitalExpenditures": 0,
+     "adminCosts": 7273,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 36067,
+     "taxIncrement": 39561,
+     "debtProceeds": 0,
+     "totalRevenue": 39561,
+     "futureProjectCosts": 4037840,
+     "futureProjectRevenue": 4030000,
+     "endingBalance": 7840,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 7891,
+     "capitalExpenditures": 3074581,
+     "adminCosts": 26284,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3401704,
+     "taxIncrement": 42569,
+     "debtProceeds": 3857576,
+     "totalRevenue": 3924254,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 530441,
+     "surplus": 530441,
+     "worksheetIncrement": 42569,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 10548
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 18463
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 11903
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1655
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 530441,
+     "capitalExpenditures": 319031,
+     "adminCosts": 464,
+     "debtPrincipal": 0,
+     "debtInterest": 178310,
+     "totalExpenditures": 567890,
+     "taxIncrement": 200600,
+     "debtProceeds": 0,
+     "totalRevenue": 497028,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 459579,
+     "surplus": 459579,
+     "worksheetIncrement": 200600,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 45614
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 79434
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 68474
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 7078
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-014",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2023-09-26",
+   "terminationDate": "2043-09-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 4059100,
+     "baseValue": 3745800,
+     "increment": 313300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 4132200,
+     "baseValue": 3745800,
+     "increment": 386400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 4475300,
+     "baseValue": 3745800,
+     "increment": 729500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -19548,
+     "capitalExpenditures": 0,
+     "adminCosts": 6229,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15713,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35261,
+     "surplus": -35261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -35261,
+     "capitalExpenditures": 0,
+     "adminCosts": 83,
+     "debtPrincipal": 0,
+     "debtInterest": 1058,
+     "totalExpenditures": 2941,
+     "taxIncrement": 70736,
+     "debtProceeds": 0,
+     "totalRevenue": 70736,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32534,
+     "surplus": 32534,
+     "worksheetIncrement": 70736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 12104
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 29681
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 25002
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2585
+      },
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 1364
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71251-015",
+   "coMuniCode": "71251",
+   "municipality": "MARSHFIELD",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2024-03-26",
+   "terminationDate": "2052-03-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 21997600,
+     "baseValue": 21448900,
+     "increment": 548700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 33218000,
+     "baseValue": 21448900,
+     "increment": 11769100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 98943,
+     "capitalExpenditures": 0,
+     "adminCosts": 173,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47293,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 51650,
+     "surplus": 51650,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71261-001",
+   "coMuniCode": "71261",
+   "municipality": "NEKOOSA",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "1997-08-12",
+   "terminationDate": "2025-04-08",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 17401200,
+     "baseValue": 10523600,
+     "increment": 6877600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 17463000,
+     "baseValue": 10523600,
+     "increment": 6939400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 17646200,
+     "baseValue": 10523600,
+     "increment": 7122600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 18147600,
+     "baseValue": 10523600,
+     "increment": 7624000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 18094600,
+     "baseValue": 9763500,
+     "increment": 8331100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1313919,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3065,
+     "taxIncrement": 217424,
+     "debtProceeds": 0,
+     "totalRevenue": 217950,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1528804,
+     "surplus": 1528804,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1528804,
+     "capitalExpenditures": 0,
+     "adminCosts": 2857,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3057,
+     "taxIncrement": 217190,
+     "debtProceeds": 0,
+     "totalRevenue": 218469,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1744216,
+     "surplus": 1744216,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1744217,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2083,
+     "taxIncrement": 208163,
+     "debtProceeds": 0,
+     "totalRevenue": 208701,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1950835,
+     "surplus": 1950835,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1950835,
+     "capitalExpenditures": 0,
+     "adminCosts": 1114,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2514,
+     "taxIncrement": 210395,
+     "debtProceeds": 0,
+     "totalRevenue": 210933,
+     "futureProjectCosts": 1875681,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2159254,
+     "surplus": 283573,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2159254,
+     "capitalExpenditures": 0,
+     "adminCosts": 361,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2586,
+     "taxIncrement": 209510,
+     "debtProceeds": 0,
+     "totalRevenue": 210048,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2366716,
+     "surplus": 2366716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2366716,
+     "capitalExpenditures": 0,
+     "adminCosts": 5711,
+     "debtPrincipal": 62307,
+     "debtInterest": 17226,
+     "totalExpenditures": 85244,
+     "taxIncrement": 199057,
+     "debtProceeds": 0,
+     "totalRevenue": 199595,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2481067,
+     "surplus": 2481067,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2481067,
+     "capitalExpenditures": 0,
+     "adminCosts": 7766,
+     "debtPrincipal": 3885149,
+     "debtInterest": 1149360,
+     "totalExpenditures": 5477297,
+     "taxIncrement": 174359,
+     "debtProceeds": 0,
+     "totalRevenue": 3524103,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 527873,
+     "surplus": 527873,
+     "worksheetIncrement": 174359,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 34535
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 79110
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 55296
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 5418
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "71261-002",
+   "coMuniCode": "71261",
+   "municipality": "NEKOOSA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2002-07-13",
+   "terminationDate": "2025-04-08",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 5517200,
+     "baseValue": 609300,
+     "increment": 4907900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 5848400,
+     "baseValue": 609300,
+     "increment": 5239100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 6776400,
+     "baseValue": 609300,
+     "increment": 6167100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 8132700,
+     "baseValue": 609300,
+     "increment": 7523400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 8735200,
+     "baseValue": 609300,
+     "increment": 8125900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1285224,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2750,
+     "taxIncrement": 129699,
+     "debtProceeds": 0,
+     "totalRevenue": 129699,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1412173,
+     "surplus": 1412173,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1412173,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2700,
+     "taxIncrement": 139337,
+     "debtProceeds": 0,
+     "totalRevenue": 150279,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1559752,
+     "surplus": 1559752,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1559752,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1730,
+     "taxIncrement": 150592,
+     "debtProceeds": 0,
+     "totalRevenue": 150592,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1708614,
+     "surplus": 1708614,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1708614,
+     "capitalExpenditures": 0,
+     "adminCosts": 441,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1841,
+     "taxIncrement": 150139,
+     "debtProceeds": 0,
+     "totalRevenue": 150139,
+     "futureProjectCosts": 1940335,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1856912,
+     "surplus": -83423,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1856912,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2125,
+     "taxIncrement": 158174,
+     "debtProceeds": 0,
+     "totalRevenue": 158174,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2012961,
+     "surplus": 2012961,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2012962,
+     "capitalExpenditures": 0,
+     "adminCosts": 5350,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5350,
+     "taxIncrement": 172353,
+     "debtProceeds": 0,
+     "totalRevenue": 173833,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2181445,
+     "surplus": 2181445,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2181445,
+     "capitalExpenditures": 0,
+     "adminCosts": 7400,
+     "debtPrincipal": 0,
+     "debtInterest": 562758,
+     "totalExpenditures": 3349606,
+     "taxIncrement": 172058,
+     "debtProceeds": 0,
+     "totalRevenue": 1988800,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 820639,
+     "surplus": 820639,
+     "worksheetIncrement": 172058,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 34079
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 78066
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 54566
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 5347
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "71261-003",
+   "coMuniCode": "71261",
+   "municipality": "NEKOOSA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2012-03-29",
+   "terminationDate": "2032-03-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 20927300,
+     "baseValue": 17816300,
+     "increment": 3111000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 22514600,
+     "baseValue": 17816300,
+     "increment": 4698300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 27272400,
+     "baseValue": 17816300,
+     "increment": 9456100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 22763000,
+     "baseValue": 17816300,
+     "increment": 4946700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 30115000,
+     "baseValue": 16204500,
+     "increment": 13910500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 31265700,
+     "baseValue": 16204500,
+     "increment": 15061200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 28714600,
+     "baseValue": 16204500,
+     "increment": 12510100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 188201,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2751,
+     "taxIncrement": 56212,
+     "debtProceeds": 0,
+     "totalRevenue": 68294,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 253744,
+     "surplus": 253744,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 253744,
+     "capitalExpenditures": 41166,
+     "adminCosts": 2500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43866,
+     "taxIncrement": 112811,
+     "debtProceeds": 0,
+     "totalRevenue": 127613,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 337491,
+     "surplus": 337491,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 337491,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1959,
+     "taxIncrement": 112610,
+     "debtProceeds": 0,
+     "totalRevenue": 139029,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 474561,
+     "surplus": 474561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 474561,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1100,
+     "taxIncrement": 95170,
+     "debtProceeds": 0,
+     "totalRevenue": 123710,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 597171,
+     "surplus": 597171,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 597171,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2025,
+     "taxIncrement": 141847,
+     "debtProceeds": 0,
+     "totalRevenue": 159960,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 755106,
+     "surplus": 755106,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 755105,
+     "capitalExpenditures": 11219,
+     "adminCosts": 10550,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21769,
+     "taxIncrement": 264271,
+     "debtProceeds": 0,
+     "totalRevenue": 282385,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1015721,
+     "surplus": 1015721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1015721,
+     "capitalExpenditures": 44990,
+     "adminCosts": 4400,
+     "debtPrincipal": 0,
+     "debtInterest": 284,
+     "totalExpenditures": 49674,
+     "taxIncrement": 113130,
+     "debtProceeds": 0,
+     "totalRevenue": 131244,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1097291,
+     "surplus": 1097291,
+     "worksheetIncrement": 113130,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 22407
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 51329
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 35878
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 3516
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1097291,
+     "capitalExpenditures": 856340,
+     "adminCosts": 7150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 863490,
+     "taxIncrement": 283185,
+     "debtProceeds": 0,
+     "totalRevenue": 324213,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 558014,
+     "surplus": 558014,
+     "worksheetIncrement": 283185,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 60546
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 115795
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 97449
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 9395
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71261-004",
+   "coMuniCode": "71261",
+   "municipality": "NEKOOSA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2018-07-24",
+   "terminationDate": "2038-07-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 3704500,
+     "baseValue": 3086000,
+     "increment": 618500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 4005800,
+     "baseValue": 3086000,
+     "increment": 919800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 5071700,
+     "baseValue": 3086000,
+     "increment": 1985700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 6121400,
+     "baseValue": 3086000,
+     "increment": 3035400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 7661200,
+     "baseValue": 3086000,
+     "increment": 4575200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 8023100,
+     "baseValue": 3086000,
+     "increment": 4937100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 7813400,
+     "baseValue": 3086000,
+     "increment": 4727400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -14601,
+     "capitalExpenditures": 9970,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10970,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 6000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19571,
+     "surplus": -19571,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -19571,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13316,
+     "taxIncrement": 12375,
+     "debtProceeds": 0,
+     "totalRevenue": 15375,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17512,
+     "surplus": -17512,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -17512,
+     "capitalExpenditures": 13185,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13485,
+     "taxIncrement": 18921,
+     "debtProceeds": 0,
+     "totalRevenue": 18921,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12076,
+     "surplus": -12076,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12076,
+     "capitalExpenditures": 10000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69179,
+     "taxIncrement": 27770,
+     "debtProceeds": 0,
+     "totalRevenue": 27770,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -53485,
+     "surplus": -53485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -53486,
+     "capitalExpenditures": 149019,
+     "adminCosts": 3550,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 152569,
+     "taxIncrement": 55495,
+     "debtProceeds": 0,
+     "totalRevenue": 55495,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -150560,
+     "surplus": -150560,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -150560,
+     "capitalExpenditures": 66045,
+     "adminCosts": 4400,
+     "debtPrincipal": 0,
+     "debtInterest": 10345,
+     "totalExpenditures": 80790,
+     "taxIncrement": 69419,
+     "debtProceeds": 0,
+     "totalRevenue": 69419,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -161931,
+     "surplus": -161931,
+     "worksheetIncrement": 69419,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 13750
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 31497
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 22015
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2157
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -161931,
+     "capitalExpenditures": 5176,
+     "adminCosts": 5400,
+     "debtPrincipal": 0,
+     "debtInterest": 2540,
+     "totalExpenditures": 13116,
+     "taxIncrement": 93140,
+     "debtProceeds": 0,
+     "totalRevenue": 93140,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -81907,
+     "surplus": -81907,
+     "worksheetIncrement": 93140,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 19914
+      },
+      {
+       "kind": "municipal",
+       "name": "NEKOOSA",
+       "amount": 38085
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEKOOSA",
+       "amount": 32051
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 3090
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71271-003",
+   "coMuniCode": "71271",
+   "municipality": "PITTSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "1995-07-06",
+   "terminationDate": "2023-04-15",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 36150000,
+     "baseValue": 2542000,
+     "increment": 33608000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 40359000,
+     "baseValue": 2542000,
+     "increment": 37817000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 41162600,
+     "baseValue": 2542000,
+     "increment": 38620600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 225895,
+     "capitalExpenditures": 5048,
+     "adminCosts": 0,
+     "debtPrincipal": 586276,
+     "debtInterest": 84808,
+     "totalExpenditures": 954479,
+     "taxIncrement": 875910,
+     "debtProceeds": 0,
+     "totalRevenue": 1095623,
+     "futureProjectCosts": 1673823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 367039,
+     "surplus": -1306784,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 367039,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 601391,
+     "debtInterest": 69170,
+     "totalExpenditures": 955619,
+     "taxIncrement": 802911,
+     "debtProceeds": 0,
+     "totalRevenue": 1177039,
+     "futureProjectCosts": 1365720,
+     "futureProjectRevenue": 777261,
+     "endingBalance": 588459,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 588459,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 831584,
+     "debtInterest": 58439,
+     "totalExpenditures": 1199784,
+     "taxIncrement": 909394,
+     "debtProceeds": 0,
+     "totalRevenue": 1315059,
+     "futureProjectCosts": 1058820,
+     "futureProjectRevenue": 355086,
+     "endingBalance": 703734,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 703734,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 512009,
+     "debtInterest": 39460,
+     "totalExpenditures": 789583,
+     "taxIncrement": 810263,
+     "debtProceeds": 0,
+     "totalRevenue": 1270873,
+     "futureProjectCosts": 753860,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1185024,
+     "surplus": 431164,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1185024,
+     "capitalExpenditures": 1028123,
+     "adminCosts": 0,
+     "debtPrincipal": 1227437,
+     "debtInterest": 20698,
+     "totalExpenditures": 2687357,
+     "taxIncrement": 939658,
+     "debtProceeds": 0,
+     "totalRevenue": 1327996,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 840959,
+     "endingBalance": -174337,
+     "surplus": 666622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "71271-004",
+   "coMuniCode": "71271",
+   "municipality": "PITTSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 6710300,
+     "baseValue": 4457600,
+     "increment": 2252700
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "71171-002",
+   "coMuniCode": "71171",
+   "municipality": "PORT EDWARDS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2009-09-29",
+   "terminationDate": "2029-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 18434900,
+     "baseValue": 9384200,
+     "increment": 9050700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 18757900,
+     "baseValue": 9384200,
+     "increment": 9373700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 19967000,
+     "baseValue": 9384200,
+     "increment": 10582800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 19970800,
+     "baseValue": 9384200,
+     "increment": 10586600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 11724200,
+     "baseValue": 5240500,
+     "increment": 6483700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 15436800,
+     "baseValue": 5240500,
+     "increment": 10196300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 19128800,
+     "baseValue": 5240500,
+     "increment": 13888300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 601634,
+     "capitalExpenditures": 87697,
+     "adminCosts": 3874,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100903,
+     "taxIncrement": 268778,
+     "debtProceeds": 0,
+     "totalRevenue": 298085,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 798816,
+     "surplus": 798816,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 798816,
+     "capitalExpenditures": 160218,
+     "adminCosts": 5349,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 238834,
+     "taxIncrement": 327507,
+     "debtProceeds": 0,
+     "totalRevenue": 334328,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 894310,
+     "surplus": 894310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 894310,
+     "capitalExpenditures": 4504,
+     "adminCosts": 29714,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 96677,
+     "taxIncrement": 255218,
+     "debtProceeds": 0,
+     "totalRevenue": 269778,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1067411,
+     "surplus": 1067411,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1067411,
+     "capitalExpenditures": 396476,
+     "adminCosts": 5762,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 449587,
+     "taxIncrement": 249392,
+     "debtProceeds": 0,
+     "totalRevenue": 273095,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 890919,
+     "surplus": 890919,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 890919,
+     "capitalExpenditures": 309840,
+     "adminCosts": 7999,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 332842,
+     "taxIncrement": 262700,
+     "debtProceeds": 0,
+     "totalRevenue": 277260,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 835337,
+     "surplus": 835337,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 835337,
+     "capitalExpenditures": 367648,
+     "adminCosts": 26056,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 468474,
+     "taxIncrement": 262412,
+     "debtProceeds": 0,
+     "totalRevenue": 323420,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 690283,
+     "surplus": 690283,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 690283,
+     "capitalExpenditures": 663433,
+     "adminCosts": 32720,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 788122,
+     "taxIncrement": 244929,
+     "debtProceeds": 0,
+     "totalRevenue": 312719,
+     "futureProjectCosts": 930000,
+     "futureProjectRevenue": 816685,
+     "endingBalance": 214880,
+     "surplus": 101565,
+     "worksheetIncrement": 244929,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 51376
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT EDWARDS",
+       "amount": 97616
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT EDWARDS",
+       "amount": 88413
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 7524
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 214880,
+     "capitalExpenditures": 422227,
+     "adminCosts": 20296,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 443194,
+     "taxIncrement": 146860,
+     "debtProceeds": 0,
+     "totalRevenue": 256370,
+     "futureProjectCosts": 520000,
+     "futureProjectRevenue": 590000,
+     "endingBalance": 28056,
+     "surplus": 98056,
+     "worksheetIncrement": 146860,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 30118
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT EDWARDS",
+       "amount": 50747
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT EDWARDS",
+       "amount": 61616
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 4379
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71186-001",
+   "coMuniCode": "71186",
+   "municipality": "VESPER",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2006-02-08",
+   "terminationDate": "2029-02-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3576100,
+     "baseValue": 2637300,
+     "increment": 938800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 4126400,
+     "baseValue": 2637300,
+     "increment": 1489100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 4242200,
+     "baseValue": 2637300,
+     "increment": 1604900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 5195100,
+     "baseValue": 2637300,
+     "increment": 2557800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 6231800,
+     "baseValue": 2509000,
+     "increment": 3722800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 6838000,
+     "baseValue": 2509000,
+     "increment": 4329000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 6557700,
+     "baseValue": 2509000,
+     "increment": 4048700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 57662,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13960,
+     "debtProceeds": 0,
+     "totalRevenue": 14452,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 71964,
+     "surplus": 71964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 71964,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 15506,
+     "debtProceeds": 0,
+     "totalRevenue": 16066,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 87880,
+     "surplus": 87880,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 83921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 15506,
+     "debtProceeds": 0,
+     "totalRevenue": 16075,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 99846,
+     "surplus": 99846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 99846,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 28377,
+     "debtProceeds": 0,
+     "totalRevenue": 28821,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 128517,
+     "surplus": 128517,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 128517,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 27856,
+     "debtProceeds": 0,
+     "totalRevenue": 28340,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 156707,
+     "surplus": 156707,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 156707,
+     "capitalExpenditures": 1000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 27856,
+     "debtProceeds": 0,
+     "totalRevenue": 28856,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 184413,
+     "surplus": 184413,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 184413,
+     "capitalExpenditures": 34814,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34964,
+     "taxIncrement": 40404,
+     "debtProceeds": 0,
+     "totalRevenue": 45302,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 194751,
+     "surplus": 194751,
+     "worksheetIncrement": 40404,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 11586
+      },
+      {
+       "kind": "municipal",
+       "name": "VESPER",
+       "amount": 8596
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 18404
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 1818
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 194751,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 54406,
+     "debtProceeds": 0,
+     "totalRevenue": 56696,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 251297,
+     "surplus": 251297,
+     "worksheetIncrement": 55366,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 15923
+      },
+      {
+       "kind": "municipal",
+       "name": "VESPER",
+       "amount": 11316
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 24696
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2471
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71186-002",
+   "coMuniCode": "71186",
+   "municipality": "VESPER",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2023-09-12",
+   "terminationDate": "2050-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 3460200,
+     "baseValue": 2837000,
+     "increment": 623200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 3856200,
+     "baseValue": 2837000,
+     "increment": 1019200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 3815700,
+     "baseValue": 2837000,
+     "increment": 978700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -150,
+     "surplus": -150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 9106,
+     "debtProceeds": 0,
+     "totalRevenue": 9119,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 8819,
+     "surplus": 8819,
+     "worksheetIncrement": 9268,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 2665
+      },
+      {
+       "kind": "municipal",
+       "name": "VESPER",
+       "amount": 1894
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 4133
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 414
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71291-006",
+   "coMuniCode": "71291",
+   "municipality": "WISCONSIN RAPIDS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2004-07-06",
+   "terminationDate": "2027-03-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 15481500,
+     "baseValue": 3915100,
+     "increment": 11566400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 15823400,
+     "baseValue": 3915100,
+     "increment": 11908300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 18361700,
+     "baseValue": 3915100,
+     "increment": 14446600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 20646100,
+     "baseValue": 3915100,
+     "increment": 16731000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 19608400,
+     "baseValue": 3812800,
+     "increment": 15795600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 19236000,
+     "baseValue": 3812800,
+     "increment": 15423200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 21296300,
+     "baseValue": 3812800,
+     "increment": 17483500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 73540,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 280000,
+     "debtInterest": 72474,
+     "totalExpenditures": 356164,
+     "taxIncrement": 343115,
+     "debtProceeds": 0,
+     "totalRevenue": 401394,
+     "futureProjectCosts": 2964432,
+     "futureProjectRevenue": 2997415,
+     "endingBalance": 118770,
+     "surplus": 151753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 118770,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 300000,
+     "debtInterest": 66511,
+     "totalExpenditures": 368583,
+     "taxIncrement": 334833,
+     "debtProceeds": 0,
+     "totalRevenue": 396368,
+     "futureProjectCosts": 2597770,
+     "futureProjectRevenue": 2444475,
+     "endingBalance": 146555,
+     "surplus": -6740,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 146555,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 315000,
+     "debtInterest": 59722,
+     "totalExpenditures": 375647,
+     "taxIncrement": 304740,
+     "debtProceeds": 0,
+     "totalRevenue": 348752,
+     "futureProjectCosts": 2227024,
+     "futureProjectRevenue": 2180937,
+     "endingBalance": 119660,
+     "surplus": 73573,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 119660,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 340000,
+     "debtInterest": 52310,
+     "totalExpenditures": 393235,
+     "taxIncrement": 316060,
+     "debtProceeds": 0,
+     "totalRevenue": 364595,
+     "futureProjectCosts": 1833789,
+     "futureProjectRevenue": 1829605,
+     "endingBalance": 91020,
+     "surplus": 86836,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 91020,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 355000,
+     "debtInterest": 44288,
+     "totalExpenditures": 403191,
+     "taxIncrement": 318109,
+     "debtProceeds": 0,
+     "totalRevenue": 356622,
+     "futureProjectCosts": 1437014,
+     "futureProjectRevenue": 1484699,
+     "endingBalance": 44451,
+     "surplus": 92136,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 44451,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 380000,
+     "debtInterest": 34837,
+     "totalExpenditures": 418749,
+     "taxIncrement": 348355,
+     "debtProceeds": 0,
+     "totalRevenue": 374776,
+     "futureProjectCosts": 1025314,
+     "futureProjectRevenue": 1151193,
+     "endingBalance": 478,
+     "surplus": 126357,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 478,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 395000,
+     "debtInterest": 24057,
+     "totalExpenditures": 420082,
+     "taxIncrement": 371152,
+     "debtProceeds": 0,
+     "totalRevenue": 387445,
+     "futureProjectCosts": 605432,
+     "futureProjectRevenue": 724465,
+     "endingBalance": -32159,
+     "surplus": 86874,
+     "worksheetIncrement": 371152,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 75788
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 163092
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 120382
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 11890
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -32159,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 405000,
+     "debtInterest": 12898,
+     "totalExpenditures": 418523,
+     "taxIncrement": 325549,
+     "debtProceeds": 0,
+     "totalRevenue": 386948,
+     "futureProjectCosts": 489437,
+     "futureProjectRevenue": 705183,
+     "endingBalance": -63734,
+     "surplus": 152012,
+     "worksheetIncrement": 325549,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 68751
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 139498
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 106632
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 10668
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71291-007",
+   "coMuniCode": "71291",
+   "municipality": "WISCONSIN RAPIDS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2005-09-20",
+   "terminationDate": "2032-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 38838400,
+     "baseValue": 34949700,
+     "increment": 3888700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 44051100,
+     "baseValue": 34949700,
+     "increment": 9101400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 47285600,
+     "baseValue": 34949700,
+     "increment": 12335900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 58303600,
+     "baseValue": 34949700,
+     "increment": 23353900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 54075700,
+     "baseValue": 31842200,
+     "increment": 22233500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 58649500,
+     "baseValue": 31842200,
+     "increment": 26807300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 63339000,
+     "baseValue": 31842200,
+     "increment": 31496800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 13953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 86095,
+     "debtInterest": 7486,
+     "totalExpenditures": 93731,
+     "taxIncrement": 84706,
+     "debtProceeds": 0,
+     "totalRevenue": 107666,
+     "futureProjectCosts": 418450,
+     "futureProjectRevenue": 182512,
+     "endingBalance": 27888,
+     "surplus": -208050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 27888,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75936,
+     "debtInterest": 4936,
+     "totalExpenditures": 81022,
+     "taxIncrement": 68339,
+     "debtProceeds": 0,
+     "totalRevenue": 94819,
+     "futureProjectCosts": 258550,
+     "futureProjectRevenue": 373656,
+     "endingBalance": 41685,
+     "surplus": 156791,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 41685,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60019,
+     "debtInterest": 5250,
+     "totalExpenditures": 65894,
+     "taxIncrement": 12558,
+     "debtProceeds": 0,
+     "totalRevenue": 42936,
+     "futureProjectCosts": 103625,
+     "futureProjectRevenue": 1391820,
+     "endingBalance": 18727,
+     "surplus": 1306922,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 18727,
+     "capitalExpenditures": 428,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 1500,
+     "totalExpenditures": 102553,
+     "taxIncrement": 106261,
+     "debtProceeds": 0,
+     "totalRevenue": 127854,
+     "futureProjectCosts": 1500,
+     "futureProjectRevenue": 2619970,
+     "endingBalance": 44028,
+     "surplus": 2662498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 44028,
+     "capitalExpenditures": 28890,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29743,
+     "taxIncrement": 243128,
+     "debtProceeds": 0,
+     "totalRevenue": 261439,
+     "futureProjectCosts": 12995,
+     "futureProjectRevenue": 2811985,
+     "endingBalance": 275724,
+     "surplus": 3074714,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 275725,
+     "capitalExpenditures": 11645,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11795,
+     "taxIncrement": 297458,
+     "debtProceeds": 0,
+     "totalRevenue": 330340,
+     "futureProjectCosts": 2426854,
+     "futureProjectRevenue": 5155834,
+     "endingBalance": 594270,
+     "surplus": 3323250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 594270,
+     "capitalExpenditures": 595218,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 673536,
+     "taxIncrement": 518072,
+     "debtProceeds": 0,
+     "totalRevenue": 592545,
+     "futureProjectCosts": 1070239,
+     "futureProjectRevenue": 4617673,
+     "endingBalance": 513279,
+     "surplus": 4060713,
+     "worksheetIncrement": 518072,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 105788
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 227651
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 168036
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 16597
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 513279,
+     "capitalExpenditures": 84697,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 132306,
+     "taxIncrement": 458235,
+     "debtProceeds": 0,
+     "totalRevenue": 566176,
+     "futureProjectCosts": 7121856,
+     "futureProjectRevenue": 7607360,
+     "endingBalance": 947149,
+     "surplus": 1432653,
+     "worksheetIncrement": 458235,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 96772
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 196353
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 150093
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 15017
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "71291-008",
+   "coMuniCode": "71291",
+   "municipality": "WISCONSIN RAPIDS",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WOOD",
+   "createdDate": "2019-03-19",
+   "terminationDate": "2027-03-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 4690000,
+     "baseValue": 0,
+     "increment": 4690000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 26320000,
+     "baseValue": 0,
+     "increment": 26320000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 24104400,
+     "baseValue": 0,
+     "increment": 24104400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 26178000,
+     "baseValue": 0,
+     "increment": 26178000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 25007800,
+     "baseValue": 0,
+     "increment": 25007800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 25294800,
+     "baseValue": 0,
+     "increment": 25294800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 27868900,
+     "baseValue": 0,
+     "increment": 27868900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -143357,
+     "capitalExpenditures": 51481,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 401631,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1226192,
+     "futureProjectRevenue": 12481854,
+     "endingBalance": -544988,
+     "surplus": 10710674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -544988,
+     "capitalExpenditures": 783720,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 783870,
+     "taxIncrement": 128157,
+     "debtProceeds": 0,
+     "totalRevenue": 481065,
+     "futureProjectCosts": 838078,
+     "futureProjectRevenue": 12159036,
+     "endingBalance": -847793,
+     "surplus": 10473165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -847793,
+     "capitalExpenditures": 227232,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 383032,
+     "taxIncrement": 703092,
+     "debtProceeds": 0,
+     "totalRevenue": 750184,
+     "futureProjectCosts": 450450,
+     "futureProjectRevenue": 9512095,
+     "endingBalance": -480641,
+     "surplus": 8581004,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -480641,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150150,
+     "taxIncrement": 581235,
+     "debtProceeds": 0,
+     "totalRevenue": 965928,
+     "futureProjectCosts": 1550450,
+     "futureProjectRevenue": 9120605,
+     "endingBalance": 335137,
+     "surplus": 7905292,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 335137,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150150,
+     "taxIncrement": 580721,
+     "debtProceeds": 0,
+     "totalRevenue": 602149,
+     "futureProjectCosts": 1400300,
+     "futureProjectRevenue": 8329581,
+     "endingBalance": 787136,
+     "surplus": 7716417,
+     "worksheetIncrement": 580720,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 118581
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 255180
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 188356
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 18604
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 787136,
+     "capitalExpenditures": 19929,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 170079,
+     "taxIncrement": 515413,
+     "debtProceeds": 0,
+     "totalRevenue": 591220,
+     "futureProjectCosts": 825276,
+     "futureProjectRevenue": 1100422,
+     "endingBalance": 1208277,
+     "surplus": 1483423,
+     "worksheetIncrement": 515413,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 108847
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN RAPIDS",
+       "amount": 220854
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN RAPIDS",
+       "amount": 168821
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 16891
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,4580 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "OZAUKEE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "45106-004",
+   "coMuniCode": "45106",
+   "municipality": "BELGIUM",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "1995-09-25",
+   "terminationDate": "2022-09-25",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 47602700,
+     "baseValue": 424900,
+     "increment": 47177800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 50404800,
+     "baseValue": 424900,
+     "increment": 49979900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 58425200,
+     "baseValue": 424900,
+     "increment": 58000300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 402405,
+     "capitalExpenditures": 0,
+     "adminCosts": 217816,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 867856,
+     "taxIncrement": 707340,
+     "debtProceeds": 0,
+     "totalRevenue": 725590,
+     "futureProjectCosts": 3426150,
+     "futureProjectRevenue": 3358515,
+     "endingBalance": 260139,
+     "surplus": 192504,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 260139,
+     "capitalExpenditures": 0,
+     "adminCosts": 495,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 678716,
+     "taxIncrement": 769669,
+     "debtProceeds": 252750,
+     "totalRevenue": 1037367,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 618790,
+     "surplus": 618790,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 618790,
+     "capitalExpenditures": 0,
+     "adminCosts": 568,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 981948,
+     "taxIncrement": 802840,
+     "debtProceeds": 0,
+     "totalRevenue": 818897,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 455739,
+     "surplus": 455739,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 455739,
+     "capitalExpenditures": 0,
+     "adminCosts": 1229,
+     "debtPrincipal": 0,
+     "debtInterest": 53575,
+     "totalExpenditures": 532228,
+     "taxIncrement": 812976,
+     "debtProceeds": 0,
+     "totalRevenue": 847861,
+     "futureProjectCosts": 1793770,
+     "futureProjectRevenue": 1633492,
+     "endingBalance": 771372,
+     "surplus": 611094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 771372,
+     "capitalExpenditures": 0,
+     "adminCosts": 1507,
+     "debtPrincipal": 0,
+     "debtInterest": 758333,
+     "totalExpenditures": 1422083,
+     "taxIncrement": 803492,
+     "debtProceeds": 0,
+     "totalRevenue": 813847,
+     "futureProjectCosts": 392748,
+     "futureProjectRevenue": 808617,
+     "endingBalance": 163136,
+     "surplus": 579005,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "45211-003",
+   "coMuniCode": "45211",
+   "municipality": "CEDARBURG",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2014-10-27",
+   "terminationDate": "2041-10-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 323600,
+     "baseValue": 282500,
+     "increment": 41100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 779200,
+     "baseValue": 282500,
+     "increment": 496700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 992300,
+     "baseValue": 282500,
+     "increment": 709800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 3180800,
+     "baseValue": 282500,
+     "increment": 2898300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 4030300,
+     "baseValue": 282500,
+     "increment": 3747800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 4344200,
+     "baseValue": 282500,
+     "increment": 4061700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 4714000,
+     "baseValue": 282500,
+     "increment": 4431500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -24516,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5261,
+     "taxIncrement": 289,
+     "debtProceeds": 0,
+     "totalRevenue": 289,
+     "futureProjectCosts": 294500,
+     "futureProjectRevenue": 347000,
+     "endingBalance": -29488,
+     "surplus": 23012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -29488,
+     "capitalExpenditures": 0,
+     "adminCosts": 1196,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1196,
+     "taxIncrement": 390,
+     "debtProceeds": 0,
+     "totalRevenue": 4942,
+     "futureProjectCosts": 375000,
+     "futureProjectRevenue": 585000,
+     "endingBalance": -25742,
+     "surplus": 184258,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -25742,
+     "capitalExpenditures": 0,
+     "adminCosts": 4326,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5116,
+     "taxIncrement": 527,
+     "debtProceeds": 0,
+     "totalRevenue": 25527,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 355331,
+     "endingBalance": -5331,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -5331,
+     "capitalExpenditures": 0,
+     "adminCosts": 73,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1603,
+     "taxIncrement": 758,
+     "debtProceeds": 0,
+     "totalRevenue": 758,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 356176,
+     "endingBalance": -6176,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -6176,
+     "capitalExpenditures": 0,
+     "adminCosts": 100,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2340,
+     "taxIncrement": 8228,
+     "debtProceeds": 0,
+     "totalRevenue": 8228,
+     "futureProjectCosts": 1166916,
+     "futureProjectRevenue": 1245966,
+     "endingBalance": -288,
+     "surplus": 78762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -288,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2152,
+     "taxIncrement": 10329,
+     "debtProceeds": 0,
+     "totalRevenue": 10329,
+     "futureProjectCosts": 1156317,
+     "futureProjectRevenue": 1234267,
+     "endingBalance": 7889,
+     "surplus": 85839,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 7889,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 40062,
+     "taxIncrement": 40662,
+     "debtProceeds": 0,
+     "totalRevenue": 40662,
+     "futureProjectCosts": 972627,
+     "futureProjectRevenue": 1148104,
+     "endingBalance": 8489,
+     "surplus": 183966,
+     "worksheetIncrement": 40662,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 3763
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 15635
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 18839
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 2425
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8489,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51679,
+     "taxIncrement": 54029,
+     "debtProceeds": 0,
+     "totalRevenue": 54029,
+     "futureProjectCosts": 920818,
+     "futureProjectRevenue": 1188062,
+     "endingBalance": 10839,
+     "surplus": 278083,
+     "worksheetIncrement": 54029,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 4689
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 21971
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 24368
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 3001
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45211-004",
+   "coMuniCode": "45211",
+   "municipality": "CEDARBURG",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2017-10-30",
+   "terminationDate": "2045-10-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 700,
+     "baseValue": 600,
+     "increment": 100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 334200,
+     "baseValue": 600,
+     "increment": 333600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 275300,
+     "baseValue": 600,
+     "increment": 274700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 319900,
+     "baseValue": 600,
+     "increment": 319300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 322000,
+     "baseValue": 600,
+     "increment": 321400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 347000,
+     "baseValue": 600,
+     "increment": 346400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 361200,
+     "baseValue": 600,
+     "increment": 360600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 2796227,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 145000,
+     "debtInterest": 101641,
+     "totalExpenditures": 1045406,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 42695,
+     "futureProjectCosts": 2881353,
+     "futureProjectRevenue": 1071197,
+     "endingBalance": 1793516,
+     "surplus": -16640,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1793516,
+     "capitalExpenditures": 913600,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 125777,
+     "totalExpenditures": 1164377,
+     "taxIncrement": 2,
+     "debtProceeds": 0,
+     "totalRevenue": 11568,
+     "futureProjectCosts": 640707,
+     "futureProjectRevenue": 0,
+     "endingBalance": 640707,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 640707,
+     "capitalExpenditures": 602992,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 187089,
+     "totalExpenditures": 915081,
+     "taxIncrement": 2,
+     "debtProceeds": 0,
+     "totalRevenue": 652,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 273722,
+     "endingBalance": -273722,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -273722,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 130000,
+     "debtInterest": 114160,
+     "totalExpenditures": 663770,
+     "taxIncrement": 5526,
+     "debtProceeds": 0,
+     "totalRevenue": 8663,
+     "futureProjectCosts": 5309068,
+     "futureProjectRevenue": 5365829,
+     "endingBalance": -928829,
+     "surplus": -872068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -928829,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 135000,
+     "debtInterest": 109919,
+     "totalExpenditures": 295396,
+     "taxIncrement": 3998,
+     "debtProceeds": 0,
+     "totalRevenue": 248925,
+     "futureProjectCosts": 5118910,
+     "futureProjectRevenue": 5062149,
+     "endingBalance": -975300,
+     "surplus": -1032061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -975300,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 140000,
+     "debtInterest": 105380,
+     "totalExpenditures": 325632,
+     "taxIncrement": 4480,
+     "debtProceeds": 0,
+     "totalRevenue": 249860,
+     "futureProjectCosts": 4710822,
+     "futureProjectRevenue": 4710822,
+     "endingBalance": -1051072,
+     "surplus": -1051072,
+     "worksheetIncrement": 4480,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 415
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 1722
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 2076
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 267
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1051073,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 145000,
+     "debtInterest": 100534,
+     "totalExpenditures": 285084,
+     "taxIncrement": 4633,
+     "debtProceeds": 0,
+     "totalRevenue": 250167,
+     "futureProjectCosts": 4463288,
+     "futureProjectRevenue": 4463288,
+     "endingBalance": -1085990,
+     "surplus": -1085990,
+     "worksheetIncrement": 4633,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 402
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 1884
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 2090
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 257
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45211-005",
+   "coMuniCode": "45211",
+   "municipality": "CEDARBURG",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2018-02-12",
+   "terminationDate": "2046-02-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 13622000,
+     "baseValue": 934200,
+     "increment": 12687800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 14880800,
+     "baseValue": 934200,
+     "increment": 13946600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 12972200,
+     "baseValue": 934200,
+     "increment": 12038000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 15062600,
+     "baseValue": 934200,
+     "increment": 14128400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 15121100,
+     "baseValue": 934200,
+     "increment": 14186900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 16298400,
+     "baseValue": 934200,
+     "increment": 15364200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 16967400,
+     "baseValue": 934200,
+     "increment": 16033200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -9868,
+     "capitalExpenditures": 0,
+     "adminCosts": 498,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 498,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1981000,
+     "futureProjectRevenue": 2000000,
+     "endingBalance": -10366,
+     "surplus": 8634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -10366,
+     "capitalExpenditures": 0,
+     "adminCosts": 347,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 101417,
+     "taxIncrement": 90710,
+     "debtProceeds": 0,
+     "totalRevenue": 99953,
+     "futureProjectCosts": 1835000,
+     "futureProjectRevenue": 1846830,
+     "endingBalance": -11830,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -11830,
+     "capitalExpenditures": 0,
+     "adminCosts": 117,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 235221,
+     "taxIncrement": 233954,
+     "debtProceeds": 0,
+     "totalRevenue": 235916,
+     "futureProjectCosts": 1599779,
+     "futureProjectRevenue": 1610914,
+     "endingBalance": -11135,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -11135,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 233288,
+     "taxIncrement": 231027,
+     "debtProceeds": 0,
+     "totalRevenue": 231027,
+     "futureProjectCosts": 1396694,
+     "futureProjectRevenue": 1409696,
+     "endingBalance": -13396,
+     "surplus": -394,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -13396,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150605,
+     "taxIncrement": 175180,
+     "debtProceeds": 0,
+     "totalRevenue": 175180,
+     "futureProjectCosts": 1198279,
+     "futureProjectRevenue": 1211282,
+     "endingBalance": 11179,
+     "surplus": 24182,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 11179,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 157503,
+     "taxIncrement": 198214,
+     "debtProceeds": 0,
+     "totalRevenue": 199727,
+     "futureProjectCosts": 1018203,
+     "futureProjectRevenue": 4765869,
+     "endingBalance": 53403,
+     "surplus": 3801069,
+     "worksheetIncrement": 198214,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 18345
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 76213
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 91835
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 11821
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 53403,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 256173,
+     "taxIncrement": 204520,
+     "debtProceeds": 0,
+     "totalRevenue": 205037,
+     "futureProjectCosts": 835277,
+     "futureProjectRevenue": 4819814,
+     "endingBalance": 2267,
+     "surplus": 3986804,
+     "worksheetIncrement": 204520,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 17751
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 83167
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 92244
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 11358
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45211-006",
+   "coMuniCode": "45211",
+   "municipality": "CEDARBURG",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2020-05-11",
+   "terminationDate": "2041-05-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 1315100,
+     "baseValue": 0,
+     "increment": 1315100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 17745500,
+     "baseValue": 0,
+     "increment": 17745500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 25598600,
+     "baseValue": 0,
+     "increment": 25598600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 21698500,
+     "baseValue": 0,
+     "increment": 21698500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 22308400,
+     "baseValue": 0,
+     "increment": 22308400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 28583100,
+     "baseValue": 0,
+     "increment": 28583100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 5724004,
+     "adminCosts": 2126,
+     "debtPrincipal": 0,
+     "debtInterest": 48175,
+     "totalExpenditures": 6928506,
+     "taxIncrement": 0,
+     "debtProceeds": 6473280,
+     "totalRevenue": 7119205,
+     "futureProjectCosts": 22230374,
+     "futureProjectRevenue": 22039675,
+     "endingBalance": 190699,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 190699,
+     "capitalExpenditures": 705830,
+     "adminCosts": 2000,
+     "debtPrincipal": 0,
+     "debtInterest": 128000,
+     "totalExpenditures": 917418,
+     "taxIncrement": 21785,
+     "debtProceeds": 615000,
+     "totalRevenue": 1029345,
+     "futureProjectCosts": 8527252,
+     "futureProjectRevenue": 4869250,
+     "endingBalance": 302626,
+     "surplus": -3355376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 302626,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 0,
+     "debtInterest": 128000,
+     "totalExpenditures": 138894,
+     "taxIncrement": 258236,
+     "debtProceeds": 0,
+     "totalRevenue": 297559,
+     "futureProjectCosts": 8392042,
+     "futureProjectRevenue": 4576763,
+     "endingBalance": 461291,
+     "surplus": -3353988,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 461291,
+     "capitalExpenditures": 283466,
+     "adminCosts": 500,
+     "debtPrincipal": 46734,
+     "debtInterest": 167427,
+     "totalExpenditures": 511713,
+     "taxIncrement": 359135,
+     "debtProceeds": 0,
+     "totalRevenue": 385619,
+     "futureProjectCosts": 8147151,
+     "futureProjectRevenue": 9086050,
+     "endingBalance": 335197,
+     "surplus": 1274096,
+     "worksheetIncrement": 359135,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 33239
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 138087
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 166391
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 21418
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 335197,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 768265,
+     "debtInterest": 166350,
+     "totalExpenditures": 948406,
+     "taxIncrement": 312808,
+     "debtProceeds": 0,
+     "totalRevenue": 1091090,
+     "futureProjectCosts": 6965400,
+     "futureProjectRevenue": 8841878,
+     "endingBalance": 477881,
+     "surplus": 2354359,
+     "worksheetIncrement": 312808,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 27150
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 127202
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 141084
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 17372
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45211-007",
+   "coMuniCode": "45211",
+   "municipality": "CEDARBURG",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2022-04-19",
+   "terminationDate": "2050-04-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 2021300,
+     "baseValue": 1833000,
+     "increment": 188300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 23682700,
+     "baseValue": 1799600,
+     "increment": 21883100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 71118800,
+     "baseValue": 1799600,
+     "increment": 69319200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 76139200,
+     "baseValue": 1799600,
+     "increment": 74339600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -16119,
+     "capitalExpenditures": 1770206,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 36771,
+     "totalExpenditures": 1915385,
+     "taxIncrement": 0,
+     "debtProceeds": 2467329,
+     "totalRevenue": 2671616,
+     "futureProjectCosts": 17107742,
+     "futureProjectRevenue": 26073819,
+     "endingBalance": 740112,
+     "surplus": 9706189,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 740112,
+     "capitalExpenditures": 154666,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 105900,
+     "totalExpenditures": 292928,
+     "taxIncrement": 2642,
+     "debtProceeds": 0,
+     "totalRevenue": 301499,
+     "futureProjectCosts": 17036492,
+     "futureProjectRevenue": 26028792,
+     "endingBalance": 748683,
+     "surplus": 9740983,
+     "worksheetIncrement": 2642,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 244
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 1016
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 1224
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 158
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 748683,
+     "capitalExpenditures": 39312,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 105900,
+     "totalExpenditures": 370112,
+     "taxIncrement": 315469,
+     "debtProceeds": 0,
+     "totalRevenue": 342094,
+     "futureProjectCosts": 16971709,
+     "futureProjectRevenue": 26090696,
+     "endingBalance": 720665,
+     "surplus": 9839652,
+     "worksheetIncrement": 315469,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 27380
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDARBURG",
+       "amount": 128284
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDARBURG",
+       "amount": 142285
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 17520
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45126-003",
+   "coMuniCode": "45126",
+   "municipality": "FREDONIA",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2021-07-15",
+   "terminationDate": "2041-07-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 3673400,
+     "baseValue": 2892000,
+     "increment": 781400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 20376000,
+     "baseValue": 2892000,
+     "increment": 17484000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 10789100,
+     "baseValue": 2886700,
+     "increment": 7902400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 11312900,
+     "baseValue": 2886700,
+     "increment": 8426200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 11927400,
+     "baseValue": 2886700,
+     "increment": 9040700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 233487,
+     "capitalExpenditures": 112650,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 28688,
+     "totalExpenditures": 145039,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 115934,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 204382,
+     "surplus": 204382,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 204382,
+     "capitalExpenditures": 71957,
+     "adminCosts": 30,
+     "debtPrincipal": 49352,
+     "debtInterest": 71196,
+     "totalExpenditures": 320574,
+     "taxIncrement": 13012,
+     "debtProceeds": 0,
+     "totalRevenue": 128429,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 12237,
+     "surplus": 12237,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 12237,
+     "capitalExpenditures": 2264770,
+     "adminCosts": 7423,
+     "debtPrincipal": 59355,
+     "debtInterest": 61193,
+     "totalExpenditures": 2754782,
+     "taxIncrement": 263978,
+     "debtProceeds": 3530000,
+     "totalRevenue": 4161154,
+     "futureProjectCosts": 8122847,
+     "futureProjectRevenue": 6795669,
+     "endingBalance": 1418609,
+     "surplus": 91431,
+     "worksheetIncrement": 263978,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 26532
+      },
+      {
+       "kind": "municipal",
+       "name": "FREDONIA",
+       "amount": 76904
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHERN OZAUKEE",
+       "amount": 145913
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 14629
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1418609,
+     "capitalExpenditures": 924975,
+     "adminCosts": 4124,
+     "debtPrincipal": 61896,
+     "debtInterest": 297009,
+     "totalExpenditures": 1331583,
+     "taxIncrement": 121174,
+     "debtProceeds": 0,
+     "totalRevenue": 202280,
+     "futureProjectCosts": 8253691,
+     "futureProjectRevenue": 7316074,
+     "endingBalance": 289306,
+     "surplus": -648311,
+     "worksheetIncrement": 121174,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 11627
+      },
+      {
+       "kind": "municipal",
+       "name": "FREDONIA",
+       "amount": 40300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHERN OZAUKEE",
+       "amount": 62920
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 6327
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45131-002",
+   "coMuniCode": "45131",
+   "municipality": "GRAFTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "1996-06-03",
+   "terminationDate": "2019-06-03",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1775,
+     "debtPrincipal": 40000,
+     "debtInterest": 2825,
+     "totalExpenditures": 799004,
+     "taxIncrement": 475381,
+     "debtProceeds": 0,
+     "totalRevenue": 799004,
+     "futureProjectCosts": 991039,
+     "futureProjectRevenue": 991039,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2900,
+     "debtPrincipal": 40000,
+     "debtInterest": 2206,
+     "totalExpenditures": 494072,
+     "taxIncrement": 464100,
+     "debtProceeds": 0,
+     "totalRevenue": 494072,
+     "futureProjectCosts": 520009,
+     "futureProjectRevenue": 520009,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "45131-003",
+   "coMuniCode": "45131",
+   "municipality": "GRAFTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "1999-03-03",
+   "terminationDate": "2030-03-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 70300300,
+     "baseValue": 21039900,
+     "increment": 49260400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 82514200,
+     "baseValue": 21039900,
+     "increment": 61474300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 85473000,
+     "baseValue": 21039900,
+     "increment": 64433100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 93348000,
+     "baseValue": 21039900,
+     "increment": 72308100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 98580300,
+     "baseValue": 21039900,
+     "increment": 77540400
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 104306500,
+     "baseValue": 21039900,
+     "increment": 83266600
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 101722300,
+     "baseValue": 21039900,
+     "increment": 80682400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1440164,
+     "capitalExpenditures": 142907,
+     "adminCosts": 40453,
+     "debtPrincipal": 1272526,
+     "debtInterest": 355067,
+     "totalExpenditures": 2278185,
+     "taxIncrement": 700257,
+     "debtProceeds": 1160000,
+     "totalRevenue": 3275762,
+     "futureProjectCosts": 16819151,
+     "futureProjectRevenue": 16967128,
+     "endingBalance": -442587,
+     "surplus": -294610,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -442587,
+     "capitalExpenditures": 0,
+     "adminCosts": 24205,
+     "debtPrincipal": 1516719,
+     "debtInterest": 515139,
+     "totalExpenditures": 2375280,
+     "taxIncrement": 896025,
+     "debtProceeds": 0,
+     "totalRevenue": 2164842,
+     "futureProjectCosts": 14223000,
+     "futureProjectRevenue": 14826420,
+     "endingBalance": -653025,
+     "surplus": -49605,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -653025,
+     "capitalExpenditures": 150301,
+     "adminCosts": 29306,
+     "debtPrincipal": 1887125,
+     "debtInterest": 293019,
+     "totalExpenditures": 2532678,
+     "taxIncrement": 1023267,
+     "debtProceeds": 0,
+     "totalRevenue": 2750203,
+     "futureProjectCosts": 12109824,
+     "futureProjectRevenue": 11431650,
+     "endingBalance": -435500,
+     "surplus": -1113674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -435500,
+     "capitalExpenditures": 0,
+     "adminCosts": 4650,
+     "debtPrincipal": 1697832,
+     "debtInterest": 254322,
+     "totalExpenditures": 1996689,
+     "taxIncrement": 891499,
+     "debtProceeds": 0,
+     "totalRevenue": 1846778,
+     "futureProjectCosts": 10106330,
+     "futureProjectRevenue": 9524558,
+     "endingBalance": -585411,
+     "surplus": -1167183,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -585411,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 1733381,
+     "debtInterest": 217648,
+     "totalExpenditures": 1981780,
+     "taxIncrement": 1085875,
+     "debtProceeds": 0,
+     "totalRevenue": 2109892,
+     "futureProjectCosts": 8154060,
+     "futureProjectRevenue": 7816284,
+     "endingBalance": -457299,
+     "surplus": -795075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -457299,
+     "capitalExpenditures": 0,
+     "adminCosts": 3833,
+     "debtPrincipal": 1869065,
+     "debtInterest": 174565,
+     "totalExpenditures": 2048020,
+     "taxIncrement": 996177,
+     "debtProceeds": 0,
+     "totalRevenue": 1983971,
+     "futureProjectCosts": 6113821,
+     "futureProjectRevenue": 7081457,
+     "endingBalance": -521348,
+     "surplus": 446288,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -521348,
+     "capitalExpenditures": 0,
+     "adminCosts": 3250,
+     "debtPrincipal": 1916943,
+     "debtInterest": 127951,
+     "totalExpenditures": 2048294,
+     "taxIncrement": 1047012,
+     "debtProceeds": 0,
+     "totalRevenue": 2052164,
+     "futureProjectCosts": 4067027,
+     "futureProjectRevenue": 4584505,
+     "endingBalance": -517478,
+     "surplus": 0,
+     "worksheetIncrement": 1047012,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 93888
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 356237
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 536387
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 60500
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -517479,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2110000,
+     "debtInterest": 77061,
+     "totalExpenditures": 2188878,
+     "taxIncrement": 1122913,
+     "debtProceeds": 0,
+     "totalRevenue": 2197594,
+     "futureProjectCosts": 1931866,
+     "futureProjectRevenue": 3296186,
+     "endingBalance": -508763,
+     "surplus": 855557,
+     "worksheetIncrement": 1122913,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 97020
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 417756
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 546056
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 62081
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45131-004",
+   "coMuniCode": "45131",
+   "municipality": "GRAFTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2004-09-07",
+   "terminationDate": "2031-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 86644500,
+     "baseValue": 47847400,
+     "increment": 38797100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 102230100,
+     "baseValue": 47847400,
+     "increment": 54382700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 103009800,
+     "baseValue": 47847400,
+     "increment": 55162400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 117624900,
+     "baseValue": 47847400,
+     "increment": 69777500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 122192300,
+     "baseValue": 47847400,
+     "increment": 74344900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 122132100,
+     "baseValue": 47847400,
+     "increment": 74284700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 62745200,
+     "baseValue": 47847400,
+     "increment": 14897800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 45080,
+     "adminCosts": 14729,
+     "debtPrincipal": 478058,
+     "debtInterest": 278589,
+     "totalExpenditures": 1236069,
+     "taxIncrement": 759016,
+     "debtProceeds": 50000,
+     "totalRevenue": 1131442,
+     "futureProjectCosts": 11128353,
+     "futureProjectRevenue": 11570070,
+     "endingBalance": -104627,
+     "surplus": 337090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -104627,
+     "capitalExpenditures": 0,
+     "adminCosts": 16999,
+     "debtPrincipal": 580938,
+     "debtInterest": 202481,
+     "totalExpenditures": 933418,
+     "taxIncrement": 809713,
+     "debtProceeds": 0,
+     "totalRevenue": 1018239,
+     "futureProjectCosts": 9222863,
+     "futureProjectRevenue": 9242669,
+     "endingBalance": -19806,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -19806,
+     "capitalExpenditures": 0,
+     "adminCosts": 16065,
+     "debtPrincipal": 564568,
+     "debtInterest": 163795,
+     "totalExpenditures": 900120,
+     "taxIncrement": 897418,
+     "debtProceeds": 0,
+     "totalRevenue": 919926,
+     "futureProjectCosts": 9657696,
+     "futureProjectRevenue": 9657696,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 174933,
+     "adminCosts": 16066,
+     "debtPrincipal": 317793,
+     "debtInterest": 152041,
+     "totalExpenditures": 764075,
+     "taxIncrement": 702138,
+     "debtProceeds": 0,
+     "totalRevenue": 721984,
+     "futureProjectCosts": 8556419,
+     "futureProjectRevenue": 8807005,
+     "endingBalance": -42091,
+     "surplus": 208495,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -42091,
+     "capitalExpenditures": 0,
+     "adminCosts": 16122,
+     "debtPrincipal": 420822,
+     "debtInterest": 144320,
+     "totalExpenditures": 678377,
+     "taxIncrement": 960610,
+     "debtProceeds": 0,
+     "totalRevenue": 983927,
+     "futureProjectCosts": 7428694,
+     "futureProjectRevenue": 7165235,
+     "endingBalance": 263459,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 263459,
+     "capitalExpenditures": 0,
+     "adminCosts": 15657,
+     "debtPrincipal": 674071,
+     "debtInterest": 133710,
+     "totalExpenditures": 836118,
+     "taxIncrement": 852846,
+     "debtProceeds": 0,
+     "totalRevenue": 901906,
+     "futureProjectCosts": 6555165,
+     "futureProjectRevenue": 6225918,
+     "endingBalance": 329247,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 329247,
+     "capitalExpenditures": 0,
+     "adminCosts": 14900,
+     "debtPrincipal": 789770,
+     "debtInterest": 119589,
+     "totalExpenditures": 924409,
+     "taxIncrement": 1010369,
+     "debtProceeds": 0,
+     "totalRevenue": 1063729,
+     "futureProjectCosts": 5632554,
+     "futureProjectRevenue": 5163987,
+     "endingBalance": 468567,
+     "surplus": 0,
+     "worksheetIncrement": 1010369,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 90603
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 343769
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 517615
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 58382
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 468567,
+     "capitalExpenditures": 0,
+     "adminCosts": 8432,
+     "debtPrincipal": 535000,
+     "debtInterest": 106463,
+     "totalExpenditures": 651712,
+     "taxIncrement": 1076637,
+     "debtProceeds": 0,
+     "totalRevenue": 1220946,
+     "futureProjectCosts": 4556086,
+     "futureProjectRevenue": 3634312,
+     "endingBalance": 1037801,
+     "surplus": 116027,
+     "worksheetIncrement": 1076637,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 93022
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 400540
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 523552
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 59523
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45131-005",
+   "coMuniCode": "45131",
+   "municipality": "GRAFTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2006-04-18",
+   "terminationDate": "2033-04-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 49871300,
+     "baseValue": 493500,
+     "increment": 49377800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 54826000,
+     "baseValue": 493500,
+     "increment": 54332500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 57897200,
+     "baseValue": 493500,
+     "increment": 57403700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 62654900,
+     "baseValue": 493500,
+     "increment": 62161400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 63059700,
+     "baseValue": 493500,
+     "increment": 62566200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 63000000,
+     "baseValue": 493500,
+     "increment": 62506500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 46957400,
+     "baseValue": 493500,
+     "increment": 46463900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 4113,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 954401,
+     "taxIncrement": 927852,
+     "debtProceeds": 0,
+     "totalRevenue": 954401,
+     "futureProjectCosts": 8550523,
+     "futureProjectRevenue": 9071319,
+     "endingBalance": 0,
+     "surplus": 520796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 6000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 846410,
+     "taxIncrement": 815011,
+     "debtProceeds": 0,
+     "totalRevenue": 846410,
+     "futureProjectCosts": 6189330,
+     "futureProjectRevenue": 6189330,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 5750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 954447,
+     "taxIncrement": 912646,
+     "debtProceeds": 0,
+     "totalRevenue": 954447,
+     "futureProjectCosts": 7868764,
+     "futureProjectRevenue": 7868764,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 6500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 950717,
+     "taxIncrement": 893624,
+     "debtProceeds": 0,
+     "totalRevenue": 950717,
+     "futureProjectCosts": 6895063,
+     "futureProjectRevenue": 6895063,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 6125,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1003179,
+     "taxIncrement": 959723,
+     "debtProceeds": 0,
+     "totalRevenue": 1003179,
+     "futureProjectCosts": 7318320,
+     "futureProjectRevenue": 7318320,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2833,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 956007,
+     "taxIncrement": 887498,
+     "debtProceeds": 0,
+     "totalRevenue": 956007,
+     "futureProjectCosts": 4714925,
+     "futureProjectRevenue": 4714925,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 963399,
+     "taxIncrement": 900089,
+     "debtProceeds": 0,
+     "totalRevenue": 963399,
+     "futureProjectCosts": 2957703,
+     "futureProjectRevenue": 3739940,
+     "endingBalance": 0,
+     "surplus": 782237,
+     "worksheetIncrement": 900089,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 80713
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 306248
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 461118
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 52010
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 150,
+     "totalExpenditures": 1026250,
+     "taxIncrement": 906062,
+     "debtProceeds": 0,
+     "totalRevenue": 1026250,
+     "futureProjectCosts": 1989180,
+     "futureProjectRevenue": 1989180,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 906062,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 78284
+      },
+      {
+       "kind": "municipal",
+       "name": "GRAFTON",
+       "amount": 337082
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRAFTON",
+       "amount": 440604
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 50092
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45131-006",
+   "coMuniCode": "45131",
+   "municipality": "GRAFTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2024-07-15",
+   "terminationDate": "2051-07-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 18718600,
+     "baseValue": 18228100,
+     "increment": 490500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 32183300,
+     "baseValue": 18228100,
+     "increment": 13955200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -26246,
+     "capitalExpenditures": 0,
+     "adminCosts": 718,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19750,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 10190948,
+     "futureProjectRevenue": 10236944,
+     "endingBalance": -45996,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45255-002",
+   "coMuniCode": "45255",
+   "municipality": "MEQUON",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2002-09-17",
+   "terminationDate": "2025-09-17",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 24737800,
+     "baseValue": 5911600,
+     "increment": 18826200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 26828100,
+     "baseValue": 5911600,
+     "increment": 20916500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 31019600,
+     "baseValue": 5911600,
+     "increment": 25108000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 40021600,
+     "baseValue": 5911600,
+     "increment": 34110000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -21192,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 225000,
+     "debtInterest": 44888,
+     "totalExpenditures": 271538,
+     "taxIncrement": 225861,
+     "debtProceeds": 0,
+     "totalRevenue": 229306,
+     "futureProjectCosts": 1513513,
+     "futureProjectRevenue": 1922921,
+     "endingBalance": -63424,
+     "surplus": 345984,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -63424,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 250000,
+     "debtInterest": 38700,
+     "totalExpenditures": 288850,
+     "taxIncrement": 230875,
+     "debtProceeds": 0,
+     "totalRevenue": 234403,
+     "futureProjectCosts": 1225412,
+     "futureProjectRevenue": 1829446,
+     "endingBalance": -117871,
+     "surplus": 486163,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -117261,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1150000,
+     "debtInterest": 24761,
+     "totalExpenditures": 1193344,
+     "taxIncrement": 254403,
+     "debtProceeds": 870000,
+     "totalRevenue": 1171313,
+     "futureProjectCosts": 922650,
+     "futureProjectRevenue": 1747083,
+     "endingBalance": -139292,
+     "surplus": 685141,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -139292,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 290000,
+     "debtInterest": 22880,
+     "totalExpenditures": 314880,
+     "taxIncrement": 291759,
+     "debtProceeds": 0,
+     "totalRevenue": 295287,
+     "futureProjectCosts": 606400,
+     "futureProjectRevenue": 1789363,
+     "endingBalance": -158885,
+     "surplus": 1024078,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -158885,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 290000,
+     "debtInterest": 14950,
+     "totalExpenditures": 306950,
+     "taxIncrement": 311881,
+     "debtProceeds": 0,
+     "totalRevenue": 315434,
+     "futureProjectCosts": 317450,
+     "futureProjectRevenue": 1501101,
+     "endingBalance": -150401,
+     "surplus": 1033250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -150401,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 290000,
+     "debtInterest": 7240,
+     "totalExpenditures": 299240,
+     "taxIncrement": 341186,
+     "debtProceeds": 0,
+     "totalRevenue": 346337,
+     "futureProjectCosts": 16750,
+     "futureProjectRevenue": 466696,
+     "endingBalance": -103304,
+     "surplus": 346642,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "45255-003",
+   "coMuniCode": "45255",
+   "municipality": "MEQUON",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2008-04-15",
+   "terminationDate": "2028-04-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 181452700,
+     "baseValue": 41330300,
+     "increment": 140122400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 164183700,
+     "baseValue": 41330300,
+     "increment": 122853400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 199022500,
+     "baseValue": 41330300,
+     "increment": 157692200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 227678800,
+     "baseValue": 41330300,
+     "increment": 186348500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 245709600,
+     "baseValue": 38521400,
+     "increment": 207188200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 231506000,
+     "baseValue": 38521400,
+     "increment": 192984600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 250739500,
+     "baseValue": 38521400,
+     "increment": 212218100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1700598,
+     "capitalExpenditures": 40925,
+     "adminCosts": 0,
+     "debtPrincipal": 300000,
+     "debtInterest": 347750,
+     "totalExpenditures": 1012287,
+     "taxIncrement": 660969,
+     "debtProceeds": 0,
+     "totalRevenue": 1004333,
+     "futureProjectCosts": 13635280,
+     "futureProjectRevenue": 22357401,
+     "endingBalance": -1708552,
+     "surplus": 7013569,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1708552,
+     "capitalExpenditures": 992846,
+     "adminCosts": 0,
+     "debtPrincipal": 350000,
+     "debtInterest": 332750,
+     "totalExpenditures": 2025730,
+     "taxIncrement": 795712,
+     "debtProceeds": 0,
+     "totalRevenue": 1316313,
+     "futureProjectCosts": 12917602,
+     "futureProjectRevenue": 22542858,
+     "endingBalance": -2417969,
+     "surplus": 7207287,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2414617,
+     "capitalExpenditures": 879004,
+     "adminCosts": 0,
+     "debtPrincipal": 5650000,
+     "debtInterest": 238562,
+     "totalExpenditures": 7308721,
+     "taxIncrement": 1519088,
+     "debtProceeds": 5030000,
+     "totalRevenue": 7073105,
+     "futureProjectCosts": 15670011,
+     "futureProjectRevenue": 21103198,
+     "endingBalance": -2650233,
+     "surplus": 2782954,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -2650233,
+     "capitalExpenditures": 131665,
+     "adminCosts": 0,
+     "debtPrincipal": 440000,
+     "debtInterest": 132270,
+     "totalExpenditures": 816917,
+     "taxIncrement": 2173982,
+     "debtProceeds": 0,
+     "totalRevenue": 2202088,
+     "futureProjectCosts": 13781919,
+     "futureProjectRevenue": 15055111,
+     "endingBalance": -1265062,
+     "surplus": 8130,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1265062,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 540000,
+     "debtInterest": 118300,
+     "totalExpenditures": 1867191,
+     "taxIncrement": 1836267,
+     "debtProceeds": 2720000,
+     "totalRevenue": 4792363,
+     "futureProjectCosts": 16748881,
+     "futureProjectRevenue": 15268240,
+     "endingBalance": 1660110,
+     "surplus": 179469,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1660110,
+     "capitalExpenditures": 3010085,
+     "adminCosts": 0,
+     "debtPrincipal": 885000,
+     "debtInterest": 191968,
+     "totalExpenditures": 4781610,
+     "taxIncrement": 2146100,
+     "debtProceeds": 0,
+     "totalRevenue": 2430131,
+     "futureProjectCosts": 12213736,
+     "futureProjectRevenue": 13416918,
+     "endingBalance": -691369,
+     "surplus": 511813,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -691369,
+     "capitalExpenditures": 888678,
+     "adminCosts": 0,
+     "debtPrincipal": 1030000,
+     "debtInterest": 133500,
+     "totalExpenditures": 2625818,
+     "taxIncrement": 2514728,
+     "debtProceeds": 0,
+     "totalRevenue": 2898864,
+     "futureProjectCosts": 8329410,
+     "futureProjectRevenue": 11249099,
+     "endingBalance": -418323,
+     "surplus": 2501366,
+     "worksheetIncrement": 2370386,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 256698
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 746315
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 1346304
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 165411
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -418325,
+     "capitalExpenditures": 805127,
+     "adminCosts": 0,
+     "debtPrincipal": 1150000,
+     "debtInterest": 101100,
+     "totalExpenditures": 2711877,
+     "taxIncrement": 2750219,
+     "debtProceeds": 0,
+     "totalRevenue": 3251858,
+     "futureProjectCosts": 6021583,
+     "futureProjectRevenue": 7755028,
+     "endingBalance": 121656,
+     "surplus": 1855101,
+     "worksheetIncrement": 2609678,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 273198
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 779687
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 1522519
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 174815
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45255-004",
+   "coMuniCode": "45255",
+   "municipality": "MEQUON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2012-02-21",
+   "terminationDate": "2039-02-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 51931400,
+     "baseValue": 41872200,
+     "increment": 10059200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 52007400,
+     "baseValue": 41872200,
+     "increment": 10135200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 56575700,
+     "baseValue": 41872200,
+     "increment": 14703500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 63006400,
+     "baseValue": 41872200,
+     "increment": 21134200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 65126300,
+     "baseValue": 37434600,
+     "increment": 27691700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 60218100,
+     "baseValue": 37434600,
+     "increment": 22783500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 56362000,
+     "baseValue": 37434600,
+     "increment": 18927400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 107200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 79482,
+     "debtProceeds": 0,
+     "totalRevenue": 85428,
+     "futureProjectCosts": 2276000,
+     "futureProjectRevenue": 2356057,
+     "endingBalance": 190978,
+     "surplus": 271035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 190978,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 100255,
+     "debtProceeds": 0,
+     "totalRevenue": 106346,
+     "futureProjectCosts": 2279000,
+     "futureProjectRevenue": 2412631,
+     "endingBalance": 297174,
+     "surplus": 430805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 297174,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3650,
+     "taxIncrement": 112699,
+     "debtProceeds": 0,
+     "totalRevenue": 118790,
+     "futureProjectCosts": 2281850,
+     "futureProjectRevenue": 4384290,
+     "endingBalance": 412314,
+     "surplus": 2514754,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 412314,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1900,
+     "taxIncrement": 155696,
+     "debtProceeds": 0,
+     "totalRevenue": 161787,
+     "futureProjectCosts": 515000,
+     "futureProjectRevenue": 3431259,
+     "endingBalance": 572201,
+     "surplus": 3488460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 572201,
+     "capitalExpenditures": 4618,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6518,
+     "taxIncrement": 151116,
+     "debtProceeds": 0,
+     "totalRevenue": 157206,
+     "futureProjectCosts": 518000,
+     "futureProjectRevenue": 3831492,
+     "endingBalance": 722889,
+     "surplus": 4036381,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 722889,
+     "capitalExpenditures": 5324,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7224,
+     "taxIncrement": 199504,
+     "debtProceeds": 0,
+     "totalRevenue": 205595,
+     "futureProjectCosts": 541900,
+     "futureProjectRevenue": 4649684,
+     "endingBalance": 921260,
+     "surplus": 5029044,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 921260,
+     "capitalExpenditures": 736,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58812,
+     "taxIncrement": 233876,
+     "debtProceeds": 0,
+     "totalRevenue": 239967,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 6119735,
+     "endingBalance": 1102415,
+     "surplus": 6722150,
+     "worksheetIncrement": 268831,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 23873
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 69409
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 125210
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 15384
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1102414,
+     "capitalExpenditures": 477,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 37273,
+     "taxIncrement": 387370,
+     "debtProceeds": 0,
+     "totalRevenue": 393461,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 5251372,
+     "endingBalance": 1458602,
+     "surplus": 6209974,
+     "worksheetIncrement": 348796,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 38480
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 109819
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 214448
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 24623
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45255-005",
+   "coMuniCode": "45255",
+   "municipality": "MEQUON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2012-02-21",
+   "terminationDate": "2039-02-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 64629200,
+     "baseValue": 51186900,
+     "increment": 13442300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 65694200,
+     "baseValue": 51186900,
+     "increment": 14507300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 65076200,
+     "baseValue": 51186900,
+     "increment": 13889300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 72364400,
+     "baseValue": 51186900,
+     "increment": 21177500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 73952100,
+     "baseValue": 47641900,
+     "increment": 26310200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 76218200,
+     "baseValue": 47641900,
+     "increment": 28576300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 83093900,
+     "baseValue": 47641900,
+     "increment": 35452000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 227296,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59855,
+     "taxIncrement": 110547,
+     "debtProceeds": 0,
+     "totalRevenue": 153873,
+     "futureProjectCosts": 2188125,
+     "futureProjectRevenue": 3426433,
+     "endingBalance": 321314,
+     "surplus": 1559622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 321314,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58079,
+     "taxIncrement": 124832,
+     "debtProceeds": 0,
+     "totalRevenue": 169207,
+     "futureProjectCosts": 2437183,
+     "futureProjectRevenue": 3862589,
+     "endingBalance": 432442,
+     "surplus": 1857848,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 432442,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 62373,
+     "taxIncrement": 167386,
+     "debtProceeds": 0,
+     "totalRevenue": 211761,
+     "futureProjectCosts": 2628163,
+     "futureProjectRevenue": 3572336,
+     "endingBalance": 581830,
+     "surplus": 1526003,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 581830,
+     "capitalExpenditures": 10324,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 73309,
+     "taxIncrement": 222876,
+     "debtProceeds": 0,
+     "totalRevenue": 267251,
+     "futureProjectCosts": 1108313,
+     "futureProjectRevenue": 4662349,
+     "endingBalance": 775772,
+     "surplus": 4329808,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 775772,
+     "capitalExpenditures": 78914,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 139730,
+     "taxIncrement": 223586,
+     "debtProceeds": 0,
+     "totalRevenue": 267961,
+     "futureProjectCosts": 1068902,
+     "futureProjectRevenue": 4024964,
+     "endingBalance": 904003,
+     "surplus": 3860065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 904003,
+     "capitalExpenditures": 5324,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 65563,
+     "taxIncrement": 196413,
+     "debtProceeds": 0,
+     "totalRevenue": 240788,
+     "futureProjectCosts": 1061262,
+     "futureProjectRevenue": 5240082,
+     "endingBalance": 1079228,
+     "surplus": 5258048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1079228,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 164786,
+     "taxIncrement": 228881,
+     "debtProceeds": 0,
+     "totalRevenue": 273256,
+     "futureProjectCosts": 924400,
+     "futureProjectRevenue": 6673010,
+     "endingBalance": 1187698,
+     "surplus": 6936308,
+     "worksheetIncrement": 269382,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 23364
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 67927
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 122535
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 15055
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1187697,
+     "capitalExpenditures": 477,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 148220,
+     "taxIncrement": 395397,
+     "debtProceeds": 0,
+     "totalRevenue": 518229,
+     "futureProjectCosts": 1094062,
+     "futureProjectRevenue": 7409331,
+     "endingBalance": 1557706,
+     "surplus": 7872975,
+     "worksheetIncrement": 331395,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 39277
+      },
+      {
+       "kind": "municipal",
+       "name": "MEQUON",
+       "amount": 112095
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 218892
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 25133
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45271-002",
+   "coMuniCode": "45271",
+   "municipality": "PORT WASHINGTON",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2010-08-03",
+   "terminationDate": "2037-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 32665200,
+     "baseValue": 14787800,
+     "increment": 17877400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 38270200,
+     "baseValue": 14787800,
+     "increment": 23482400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 56782100,
+     "baseValue": 14787800,
+     "increment": 41994300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 67810800,
+     "baseValue": 14787800,
+     "increment": 53023000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 74966100,
+     "baseValue": 14787800,
+     "increment": 60178300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 83401200,
+     "baseValue": 14787800,
+     "increment": 68613400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 85439300,
+     "baseValue": 14787800,
+     "increment": 70651500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 221913,
+     "capitalExpenditures": 113954,
+     "adminCosts": 13706,
+     "debtPrincipal": 93064,
+     "debtInterest": 81700,
+     "totalExpenditures": 302424,
+     "taxIncrement": 215016,
+     "debtProceeds": 0,
+     "totalRevenue": 484099,
+     "futureProjectCosts": 230000,
+     "futureProjectRevenue": 230000,
+     "endingBalance": 403588,
+     "surplus": 403588,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 403588,
+     "capitalExpenditures": 0,
+     "adminCosts": 2683,
+     "debtPrincipal": 100256,
+     "debtInterest": 79065,
+     "totalExpenditures": 616539,
+     "taxIncrement": 231728,
+     "debtProceeds": 434515,
+     "totalRevenue": 680112,
+     "futureProjectCosts": 430126,
+     "futureProjectRevenue": 440208,
+     "endingBalance": 467161,
+     "surplus": 477243,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 467161,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 98402,
+     "debtInterest": 77780,
+     "totalExpenditures": 239872,
+     "taxIncrement": 274537,
+     "debtProceeds": 47426,
+     "totalRevenue": 337225,
+     "futureProjectCosts": 22689,
+     "futureProjectRevenue": 304678,
+     "endingBalance": 564514,
+     "surplus": 846503,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 466915,
+     "capitalExpenditures": 0,
+     "adminCosts": 10996,
+     "debtPrincipal": 244506,
+     "debtInterest": 36078,
+     "totalExpenditures": 327788,
+     "taxIncrement": 304680,
+     "debtProceeds": 0,
+     "totalRevenue": 320735,
+     "futureProjectCosts": 318089,
+     "futureProjectRevenue": 374479,
+     "endingBalance": 459862,
+     "surplus": 516252,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 460000,
+     "capitalExpenditures": 0,
+     "adminCosts": 29790,
+     "debtPrincipal": 255000,
+     "debtInterest": 37240,
+     "totalExpenditures": 640730,
+     "taxIncrement": 384129,
+     "debtProceeds": 922960,
+     "totalRevenue": 1334959,
+     "futureProjectCosts": 5200000,
+     "futureProjectRevenue": 4500000,
+     "endingBalance": 1154229,
+     "surplus": 454229,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1218655,
+     "capitalExpenditures": 0,
+     "adminCosts": 21875,
+     "debtPrincipal": 305273,
+     "debtInterest": 82728,
+     "totalExpenditures": 1725138,
+     "taxIncrement": 648931,
+     "debtProceeds": 0,
+     "totalRevenue": 745206,
+     "futureProjectCosts": 7250000,
+     "futureProjectRevenue": 7300000,
+     "endingBalance": 238723,
+     "surplus": 288723,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 240000,
+     "capitalExpenditures": 0,
+     "adminCosts": 8988,
+     "debtPrincipal": 318991,
+     "debtInterest": 65929,
+     "totalExpenditures": 1023177,
+     "taxIncrement": 748416,
+     "debtProceeds": 0,
+     "totalRevenue": 1090409,
+     "futureProjectCosts": 5900000,
+     "futureProjectRevenue": 6000000,
+     "endingBalance": 307232,
+     "surplus": 407232,
+     "worksheetIncrement": 748417,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 68848
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 253167
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 382037
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 44364
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 305955,
+     "capitalExpenditures": 0,
+     "adminCosts": 27232,
+     "debtPrincipal": 319355,
+     "debtInterest": 58576,
+     "totalExpenditures": 833711,
+     "taxIncrement": 873428,
+     "debtProceeds": 0,
+     "totalRevenue": 973030,
+     "futureProjectCosts": 7400000,
+     "futureProjectRevenue": 8000000,
+     "endingBalance": 445274,
+     "surplus": 1045274,
+     "worksheetIncrement": 873426,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 75296
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 327235
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 422716
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 48181
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45271-003",
+   "coMuniCode": "45271",
+   "municipality": "PORT WASHINGTON",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2015-08-04",
+   "terminationDate": "2035-08-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 11320000,
+     "baseValue": 8872700,
+     "increment": 2447300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 11473000,
+     "baseValue": 8872700,
+     "increment": 2600300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 12247200,
+     "baseValue": 8863600,
+     "increment": 3383600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 13955100,
+     "baseValue": 8863600,
+     "increment": 5091500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 14672000,
+     "baseValue": 8863600,
+     "increment": 5808400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 19898400,
+     "baseValue": 8863600,
+     "increment": 11034800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 15584400,
+     "baseValue": 8863600,
+     "increment": 6720800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -136119,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 300,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 4747,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -131672,
+     "surplus": -131672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -131672,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16685,
+     "debtProceeds": 0,
+     "totalRevenue": 21546,
+     "futureProjectCosts": 60925,
+     "futureProjectRevenue": 22042,
+     "endingBalance": -110276,
+     "surplus": -149159,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -110275,
+     "capitalExpenditures": 0,
+     "adminCosts": 645,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 645,
+     "taxIncrement": 33033,
+     "debtProceeds": 0,
+     "totalRevenue": 37895,
+     "futureProjectCosts": 6945,
+     "futureProjectRevenue": 47146,
+     "endingBalance": -73025,
+     "surplus": -32824,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -73025,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 9501,
+     "totalExpenditures": 66478,
+     "taxIncrement": 41709,
+     "debtProceeds": 0,
+     "totalRevenue": 46570,
+     "futureProjectCosts": 79066,
+     "futureProjectRevenue": 41467,
+     "endingBalance": -92933,
+     "surplus": -130532,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 92930,
+     "capitalExpenditures": 0,
+     "adminCosts": 31015,
+     "debtPrincipal": 50000,
+     "debtInterest": 8375,
+     "totalExpenditures": 89640,
+     "taxIncrement": 42535,
+     "debtProceeds": 0,
+     "totalRevenue": 59875,
+     "futureProjectCosts": 570000,
+     "futureProjectRevenue": 600000,
+     "endingBalance": 63165,
+     "surplus": 93165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -134993,
+     "capitalExpenditures": 0,
+     "adminCosts": 8750,
+     "debtPrincipal": 50000,
+     "debtInterest": 7250,
+     "totalExpenditures": 66150,
+     "taxIncrement": 52286,
+     "debtProceeds": 0,
+     "totalRevenue": 57147,
+     "futureProjectCosts": 325000,
+     "futureProjectRevenue": 480000,
+     "endingBalance": -143996,
+     "surplus": 11004,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -135000,
+     "capitalExpenditures": 0,
+     "adminCosts": 9124,
+     "debtPrincipal": 50000,
+     "debtInterest": 6125,
+     "totalExpenditures": 65399,
+     "taxIncrement": 71866,
+     "debtProceeds": 0,
+     "totalRevenue": 76727,
+     "futureProjectCosts": 375000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": -123672,
+     "surplus": 1328,
+     "worksheetIncrement": 71866,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 6611
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 24310
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 36685
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 4260
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -132597,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 84303,
+     "debtProceeds": 0,
+     "totalRevenue": 476650,
+     "futureProjectCosts": 50000,
+     "futureProjectRevenue": 300000,
+     "endingBalance": 343903,
+     "surplus": 593903,
+     "worksheetIncrement": 84303,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 7268
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 31585
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 40800
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 4650
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45271-004",
+   "coMuniCode": "45271",
+   "municipality": "PORT WASHINGTON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2019-11-05",
+   "terminationDate": "2047-11-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 2751200,
+     "baseValue": 0,
+     "increment": 2751200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 2708300,
+     "baseValue": 0,
+     "increment": 2708300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 3470800,
+     "baseValue": 0,
+     "increment": 3470800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 3705500,
+     "baseValue": 0,
+     "increment": 3705500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 3656900,
+     "baseValue": 0,
+     "increment": 3656900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 4115000,
+     "baseValue": 0,
+     "increment": 4115000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -1275,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 43874,
+     "endingBalance": -1275,
+     "surplus": 42599,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1275,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 42905,
+     "taxIncrement": 45005,
+     "debtProceeds": 0,
+     "totalRevenue": 45005,
+     "futureProjectCosts": 900000,
+     "futureProjectRevenue": 950000,
+     "endingBalance": 3375,
+     "surplus": 53375,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 825,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39908,
+     "taxIncrement": 41851,
+     "debtProceeds": 0,
+     "totalRevenue": 41851,
+     "futureProjectCosts": 700000,
+     "futureProjectRevenue": 750000,
+     "endingBalance": 2768,
+     "surplus": 52768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 46691,
+     "taxIncrement": 48990,
+     "debtProceeds": 0,
+     "totalRevenue": 48990,
+     "futureProjectCosts": 625000,
+     "futureProjectRevenue": 650000,
+     "endingBalance": 5099,
+     "surplus": 30099,
+     "worksheetIncrement": 48990,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 4507
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 16572
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 25007
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 2904
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 5068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51243,
+     "taxIncrement": 53782,
+     "debtProceeds": 0,
+     "totalRevenue": 53782,
+     "futureProjectCosts": 550000,
+     "futureProjectRevenue": 600000,
+     "endingBalance": 7607,
+     "surplus": 57607,
+     "worksheetIncrement": 53782,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 4636
+      },
+      {
+       "kind": "municipal",
+       "name": "PORT WASHINGTON",
+       "amount": 20150
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 26029
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 2967
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45181-002",
+   "coMuniCode": "45181",
+   "municipality": "SAUKVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2001-06-19",
+   "terminationDate": "2024-06-19",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -179019,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 115000,
+     "debtInterest": 5920,
+     "totalExpenditures": 127386,
+     "taxIncrement": 169792,
+     "debtProceeds": 0,
+     "totalRevenue": 169898,
+     "futureProjectCosts": 50840,
+     "futureProjectRevenue": 187347,
+     "endingBalance": -136507,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -136507,
+     "capitalExpenditures": 0,
+     "adminCosts": 6317,
+     "debtPrincipal": 120000,
+     "debtInterest": 2039,
+     "totalExpenditures": 128506,
+     "taxIncrement": 166832,
+     "debtProceeds": 0,
+     "totalRevenue": 168026,
+     "futureProjectCosts": 15000,
+     "futureProjectRevenue": 272403,
+     "endingBalance": -96987,
+     "surplus": 160416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "45181-004",
+   "coMuniCode": "45181",
+   "municipality": "SAUKVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2006-09-05",
+   "terminationDate": "2026-09-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 9121600,
+     "baseValue": 1600100,
+     "increment": 7521500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 9440300,
+     "baseValue": 1600100,
+     "increment": 7840200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 7445300,
+     "baseValue": 1600100,
+     "increment": 5845200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 8000400,
+     "baseValue": 1600100,
+     "increment": 6400300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 14814100,
+     "baseValue": 1600100,
+     "increment": 13214000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 12614500,
+     "baseValue": 1600100,
+     "increment": 11014400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 12460600,
+     "baseValue": 1600100,
+     "increment": 10860500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 209451,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 61182,
+     "taxIncrement": 131439,
+     "debtProceeds": 0,
+     "totalRevenue": 131707,
+     "futureProjectCosts": 64574,
+     "futureProjectRevenue": 0,
+     "endingBalance": 279976,
+     "surplus": 215402,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 279976,
+     "capitalExpenditures": 0,
+     "adminCosts": 8487,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 61735,
+     "taxIncrement": 125856,
+     "debtProceeds": 0,
+     "totalRevenue": 126949,
+     "futureProjectCosts": 1398734,
+     "futureProjectRevenue": 1053544,
+     "endingBalance": 345190,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 345190,
+     "capitalExpenditures": 0,
+     "adminCosts": 8014,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 411452,
+     "taxIncrement": 130693,
+     "debtProceeds": 0,
+     "totalRevenue": 134213,
+     "futureProjectCosts": 852075,
+     "futureProjectRevenue": 784124,
+     "endingBalance": 67951,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 67951,
+     "capitalExpenditures": 0,
+     "adminCosts": 2188,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 196095,
+     "taxIncrement": 135280,
+     "debtProceeds": 0,
+     "totalRevenue": 141597,
+     "futureProjectCosts": 731768,
+     "futureProjectRevenue": 718315,
+     "endingBalance": 13453,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 13453,
+     "capitalExpenditures": 81345,
+     "adminCosts": 38,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 222387,
+     "taxIncrement": 137363,
+     "debtProceeds": 0,
+     "totalRevenue": 222227,
+     "futureProjectCosts": 492475,
+     "futureProjectRevenue": 479182,
+     "endingBalance": 13293,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 13293,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 128967,
+     "taxIncrement": 94895,
+     "debtProceeds": 0,
+     "totalRevenue": 98414,
+     "futureProjectCosts": 379868,
+     "futureProjectRevenue": 397128,
+     "endingBalance": -17260,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -17261,
+     "capitalExpenditures": 0,
+     "adminCosts": 11950,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 73845,
+     "taxIncrement": 95762,
+     "debtProceeds": 0,
+     "totalRevenue": 99281,
+     "futureProjectCosts": 408175,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 8175,
+     "surplus": 0,
+     "worksheetIncrement": 95761,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 8311
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUKVILLE",
+       "amount": 35981
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 46115
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 5355
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8175,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 207918,
+     "taxIncrement": 200665,
+     "debtProceeds": 0,
+     "totalRevenue": 207131,
+     "futureProjectCosts": 174888,
+     "futureProjectRevenue": 167500,
+     "endingBalance": 7388,
+     "surplus": 0,
+     "worksheetIncrement": 200633,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 16536
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUKVILLE",
+       "amount": 80713
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 92835
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 10581
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45181-005",
+   "coMuniCode": "45181",
+   "municipality": "SAUKVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2022-03-01",
+   "terminationDate": "2043-03-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 481500,
+     "baseValue": 31400,
+     "increment": 450100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 11337900,
+     "baseValue": 31400,
+     "increment": 11306500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 25539700,
+     "baseValue": 31400,
+     "increment": 25508300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 41820300,
+     "baseValue": 31400,
+     "increment": 41788900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 203517,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 204667,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 203517,
+     "futureProjectCosts": 10005543,
+     "futureProjectRevenue": 10006693,
+     "endingBalance": -1150,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1150,
+     "capitalExpenditures": 21330,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28418,
+     "taxIncrement": 6734,
+     "debtProceeds": 0,
+     "totalRevenue": 28064,
+     "futureProjectCosts": 9977125,
+     "futureProjectRevenue": 9978629,
+     "endingBalance": -1504,
+     "surplus": 0,
+     "worksheetIncrement": 6734,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 584
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUKVILLE",
+       "amount": 2530
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 3243
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 377
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1504,
+     "capitalExpenditures": 20340,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 180369,
+     "taxIncrement": 171662,
+     "debtProceeds": 0,
+     "totalRevenue": 192002,
+     "futureProjectCosts": 3710129,
+     "futureProjectRevenue": 3700000,
+     "endingBalance": 10129,
+     "surplus": 0,
+     "worksheetIncrement": 171670,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 14146
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUKVILLE",
+       "amount": 69047
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 79417
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 9052
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45181-006",
+   "coMuniCode": "45181",
+   "municipality": "SAUKVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2022-12-06",
+   "terminationDate": "2043-12-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 22301600,
+     "baseValue": 2398100,
+     "increment": 19903500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 47424000,
+     "baseValue": 2398100,
+     "increment": 45025900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 60468600,
+     "baseValue": 2398100,
+     "increment": 58070500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 57890,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58290,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 57890,
+     "futureProjectCosts": 20784961,
+     "futureProjectRevenue": 20786361,
+     "endingBalance": -1400,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1400,
+     "capitalExpenditures": 156782,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 481347,
+     "taxIncrement": 302178,
+     "debtProceeds": 0,
+     "totalRevenue": 458960,
+     "futureProjectCosts": 4508913,
+     "futureProjectRevenue": 4532700,
+     "endingBalance": -23787,
+     "surplus": 0,
+     "worksheetIncrement": 302202,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 24902
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUKVILLE",
+       "amount": 121543
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORT WASHINGTON-SAUKVILLE",
+       "amount": 139799
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 15934
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "45186-002",
+   "coMuniCode": "45186",
+   "municipality": "THIENSVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "OZAUKEE",
+   "createdDate": "2020-09-21",
+   "terminationDate": "2047-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 12866600,
+     "baseValue": 13053400,
+     "increment": -186800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 13555900,
+     "baseValue": 13053400,
+     "increment": 502500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 13060800,
+     "baseValue": 13053400,
+     "increment": 7400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 11249400,
+     "baseValue": 12683400,
+     "increment": -1434000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 12518400,
+     "baseValue": 12683400,
+     "increment": -165000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 12867400,
+     "baseValue": 12683400,
+     "increment": 184000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -2717,
+     "capitalExpenditures": 0,
+     "adminCosts": 106,
+     "debtPrincipal": 0,
+     "debtInterest": 9714,
+     "totalExpenditures": 825960,
+     "taxIncrement": 0,
+     "debtProceeds": 1255000,
+     "totalRevenue": 1255000,
+     "futureProjectCosts": 19070471,
+     "futureProjectRevenue": 22023167,
+     "endingBalance": 426323,
+     "surplus": 3379019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 426323,
+     "capitalExpenditures": 101340,
+     "adminCosts": 0,
+     "debtPrincipal": 1630000,
+     "debtInterest": 114991,
+     "totalExpenditures": 2919185,
+     "taxIncrement": 0,
+     "debtProceeds": 4390000,
+     "totalRevenue": 4463767,
+     "futureProjectCosts": 16151286,
+     "futureProjectRevenue": 17559400,
+     "endingBalance": 1970905,
+     "surplus": 3379019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1970905,
+     "capitalExpenditures": 1350162,
+     "adminCosts": 68665,
+     "debtPrincipal": 0,
+     "debtInterest": 203170,
+     "totalExpenditures": 1697123,
+     "taxIncrement": 7414,
+     "debtProceeds": 0,
+     "totalRevenue": 40769,
+     "futureProjectCosts": 14454163,
+     "futureProjectRevenue": 17518613,
+     "endingBalance": 314551,
+     "surplus": 3379001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 314551,
+     "capitalExpenditures": 0,
+     "adminCosts": 67758,
+     "debtPrincipal": 0,
+     "debtInterest": 135330,
+     "totalExpenditures": 841983,
+     "taxIncrement": 104,
+     "debtProceeds": 0,
+     "totalRevenue": 33469,
+     "futureProjectCosts": 13612180,
+     "futureProjectRevenue": 17485144,
+     "endingBalance": -493963,
+     "surplus": 3379001,
+     "worksheetIncrement": 104,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "OZAUKEE",
+       "amount": 10
+      },
+      {
+       "kind": "municipal",
+       "name": "THIENSVILLE",
+       "amount": 37
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEQUON-THIENSVILLE",
+       "amount": 51
+      },
+      {
+       "kind": "technical",
+       "name": "MILWAUKEE AREA TECHNICAL COLLEGE MILW",
+       "amount": 6
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -493963,
+     "capitalExpenditures": 132997,
+     "adminCosts": 48237,
+     "debtPrincipal": 195000,
+     "debtInterest": 135330,
+     "totalExpenditures": 585507,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 331808,
+     "futureProjectCosts": 13026673,
+     "futureProjectRevenue": 17153336,
+     "endingBalance": -747662,
+     "surplus": 3379001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

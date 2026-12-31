@@ -1,7 +1,8 @@
 """
-Marathon County TIF Scorecard - data fetcher.
+TIF Scorecard - statewide data fetcher.
 
-Pulls two Wisconsin DOR sources and merges them into data/districts.json:
+Pulls three Wisconsin DOR sources and merges them into one file per county,
+public/data/counties/<county>.json, plus public/data/index.json:
 
   A) TID value certifications (Excel, statewide, one file per year)
      https://www.revenue.wi.gov/SLFReportstif/{year}tifcomun.xlsx
@@ -12,6 +13,9 @@ Pulls two Wisconsin DOR sources and merges them into data/districts.json:
      Index:  GET {VAULT}/rest/tidar/comun/comuninformationget/{year}
      Report: GET {VAULT}/rest/core/submission
                  ?subId=TIDAR-{year}-{auth}-{tidnum}-{tidacct}&system=tidar
+     Each filing is requested once and kept - see filings.py
+
+  C) Tax Increment Worksheets (PC-202) - see jurisdictions.py
 
 One correct path. Any unexpected shape raises and kills the run.
 """
@@ -28,21 +32,21 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-COUNTY = "MARATHON"
+from filings import VAULT, financials, num, submission_id, sync
+from jurisdictions import RENUMBERED, attach_jurisdictions
+
 FIRST_VALUE_YEAR = 2019   # xlsx certifications available 2019+
 FIRST_REPORT_YEAR = 2018  # PE-300 API available 2018+
 
 VALUES_URL = "https://www.revenue.wi.gov/SLFReportstif/{year}tifcomun.xlsx"
-VAULT = "https://ww2.revenue.wi.gov/VaultPublic"
 INDEX_URL = VAULT + "/rest/tidar/comun/comuninformationget/{year}"
-SUBMISSION_URL = VAULT + "/rest/core/submission"
 
-OUT_PATH = Path(__file__).parent / "public" / "data" / "districts.json"
+DATA = Path(__file__).parent / "public" / "data"
 # Certification years DOR has taken down, read from a saved copy instead. 2019's workbook has answered 404 since
 # October 2026; values_2019.json holds its Marathon County rows as last fetched Aug. 5, 2026. A saved year has no
 # other counties' rows, so it can't show that a district spans counties; the years still online do that.
 SAVED_VALUES = {2019: Path(__file__).parent / "values_2019.json"}
-REQUEST_PAUSE = 0.2  # seconds between Vault API calls
+REQUEST_INTERVAL = 1.0  # seconds from one request to the next
 
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = (
@@ -57,27 +61,21 @@ SESSION.mount("https://", HTTPAdapter(max_retries=Retry(
 )))
 
 
+_last_request = 0.0
+
+
+def throttle() -> None:
+    """Hold every request to DOR, of any kind, to one per second."""
+    global _last_request
+    time.sleep(max(0.0, _last_request + REQUEST_INTERVAL - time.monotonic()))
+    _last_request = time.monotonic()
+
+
 def get(url: str, **kwargs) -> requests.Response:
+    throttle()
     resp = SESSION.get(url, timeout=60, **kwargs)
     resp.raise_for_status()
     return resp
-
-
-def num(value) -> int:
-    """PE-300 amounts arrive as ints; accept numeric strings, reject anything else."""
-    if isinstance(value, bool):
-        raise TypeError(f"boolean where number expected: {value!r}")
-    if isinstance(value, int):
-        return value
-    if isinstance(value, float):
-        return round(value)
-    if isinstance(value, str):
-        stripped = value.strip().replace(",", "")
-        if stripped == "":
-            return 0  # untouched amount box on a filed form means no activity
-        if stripped.lstrip("-").isdigit():
-            return int(stripped)
-    raise TypeError(f"unparseable amount: {value!r}")
 
 
 def clean_code(cell: str) -> str:
@@ -85,15 +83,9 @@ def clean_code(cell: str) -> str:
     return cell.strip().strip('="')
 
 
-def mdy_to_iso(value: str | None) -> str | None:
-    """Vault dates arrive as MM/DD/YYYY or MM-DD-YYYY; "N/A" is DOR's null."""
-    if not value or value == "N/A":
-        return None
-    return datetime.strptime(value.replace("-", "/"), "%m/%d/%Y").date().isoformat()
-
-
 def certification_published(year: int) -> bool:
     """Certifications post once a year, late summer to fall. 404 = not yet."""
+    throttle()
     resp = SESSION.head(VALUES_URL.format(year=year), timeout=60)
     if resp.status_code == 404:
         return False
@@ -168,6 +160,9 @@ def fetch_index(year: int) -> list[dict] | None:
     entries = []
     for muni in roster:
         for tid in muni["tidData"]:
+            filed = tid["submissionStatus"] == "Filed"
+            if filed and not tid["finalFiledDate"]:
+                raise RuntimeError(f"index {year}: {muni['muniName']} {tid['tidnum']} has no filed date")
             entries.append({
                 "year": year,
                 "county": muni["countyName"],
@@ -179,7 +174,8 @@ def fetch_index(year: int) -> list[dict] | None:
                 "tidAcct": tid["tidacct"],
                 "tidType": tid["tidTypeValue"],
                 "tidTypeDesc": tid["tidTypeDesc"],
-                "filed": tid["submissionStatus"] == "Filed",
+                "filed": filed,
+                "filedDate": tid["finalFiledDate"] if filed else None,
             })
     return entries
 
@@ -203,155 +199,183 @@ def fetch_indexes(today) -> dict[int, list[dict]]:
     return indexes
 
 
-def fetch_report(entry: dict) -> dict:
-    """Fetch one PE-300 submission and extract the scorecard fields."""
-    sub_id = (f"TIDAR-{entry['year']}-{entry['auth']}"
-              f"-{entry['tidNumber']}-{entry['tidAcct']}")
-    body = get(SUBMISSION_URL, params={"subId": sub_id, "system": "tidar"}).json()
-    if body["result"] != "Ok":
-        raise RuntimeError(f"submission {sub_id} returned {body['result']}")
+CURRENT_KEY = {f"{old}-{old_tid}": f"{code}-{tid}"
+               for (code, tid), (old, old_tid, _) in RENUMBERED.items()}
 
-    fd = body["subject"]["data"]["formData"]
 
-    def amt(key: str) -> int:
-        # Vault serializes only touched form boxes; absent key means no activity
-        return num(fd.get(key, 0))
+def district_key(row: dict) -> str:
+    """A district's id, under its current code if DOR renumbered it."""
+    key = f"{row['coMuniCode']}-{row['tidNumber']}"
+    return CURRENT_KEY.get(key, key)
 
+
+def county_slug(county: str) -> str:
+    return county.lower().replace(" ", "-")
+
+
+def district_record(key: str, county: str, code: str, entries: list[dict],
+                    records: dict[str, dict], spanning: set[tuple]) -> dict:
+    """One district as one county sees it, from its filing-roster entries."""
+    head = entries[-1]  # latest year carries current type/termination info
+    district = {
+        "id": key,
+        "coMuniCode": code,
+        "municipality": head["municipality"],
+        "muniType": head["muniType"],
+        "tidNumber": head["tidNumber"],
+        "tidType": head["tidType"],
+        "tidTypeDesc": head["tidTypeDesc"],
+        "crossCounty": (head["county"] != county
+                        or (head["municipality"], head["muniType"],
+                            head["tidNumber"]) in spanning),
+        "filesUnderCounty": head["county"],
+        "createdDate": None,
+        "terminationDate": None,
+        "lastReportYear": max(e["year"] for e in entries),
+        "values": [],
+        "financials": [],
+    }
+    for entry in entries:
+        if entry["filed"]:
+            record = records[submission_id(entry)]
+            district["createdDate"] = record["created"]
+            district["terminationDate"] = record["terminates"]
+            district["financials"].append(financials(record, entry["year"]))
+    return district
+
+
+def toplines(districts: list[dict], value_year: int) -> dict:
+    """Totals over districts, matching toplines() in src/scorecard.js.
+
+    Each district counts once however many counties it crosses: its value
+    portions add up, its filing does not. A new district has no filing until
+    the year after it is created, so "reported" is the base for shares.
+    """
+    active: dict[tuple, dict] = {}
+    increment = 0
+    for d in districts:
+        if d["status"] != "active":
+            continue
+        increment += sum(v["increment"] for v in d["values"] if v["year"] == value_year)
+        active[d["municipality"], d["muniType"], d["tidNumber"], d["filesUnderCounty"]] = d
+    latest = [d["financials"][-1] for d in active.values() if d["financials"]]
     return {
-        "year": entry["year"],
-        "beginningBalance": amt("sec1BeginingBalance"),
-        "capitalExpenditures": amt("sec2CapitalExp"),
-        "adminCosts": amt("sec2Admin"),
-        "debtPrincipal": amt("sec2PrincipalCosts"),
-        "debtInterest": amt("sec2InterestCharges"),
-        "totalExpenditures": amt("sec2TotalExp"),
-        "taxIncrement": amt("sec3TaxIncrement"),
-        "debtProceeds": amt("sec3DebtProceed"),
-        "totalRevenue": amt("sec3TotalRevenue"),
-        "futureProjectCosts": amt("sec4ProjectCosts"),
-        "futureProjectRevenue": amt("sec4ProjectRevenue"),
-        "endingBalance": amt("sec4EndingBalance"),
-        "surplus": amt("sec4Surplus"),
-        "createdDate": mdy_to_iso(fd["tid"]["createdDate"]),
-        "terminationDate": mdy_to_iso(fd["tid"]["terminatedDate"]),
+        "activeCount": len(active),
+        "reportedCount": len(latest),
+        "shortCount": sum(f["surplus"] < 0 for f in latest),
+        "increment": increment,
+        "taxCollected": sum(f["taxIncrement"] for f in latest),
+        "taxYear": max((f["year"] for f in latest), default=None),
     }
 
 
-def build() -> dict:
+def build() -> tuple[dict[str, dict], dict]:
+    """Every county's file by slug, and the index over them."""
     today = datetime.now(timezone.utc).date()
     value_years = discover_value_years(today)
     values = [row for year in value_years for row in fetch_values(year)]
     indexes = fetch_indexes(today)
     report_years = sorted(indexes)
     index = [row for year in report_years for row in indexes[year]]
-
-    districts: dict[str, dict] = {}
-    all_values, values = values, [r for r in values if r["county"] == COUNTY]
-    if not values:
-        raise RuntimeError(f"no {COUNTY} rows in certification files")
+    records = sync(index, get)
 
     # A TID spanning counties is certified once per county portion under the
     # same (municipality, type, TID, base year). DOR's auth codes differ per
     # county portion, so certification repetition is the reliable signal.
     counties_by_tid: dict[tuple, set[str]] = {}
-    for r in all_values:
+    for r in values:
         counties_by_tid.setdefault(
             (r["municipality"], r["muniType"], r["tidNumber"], r["baseYear"]),
             set()).add(r["county"])
     spanning = {k[:3] for k, c in counties_by_tid.items() if len(c) > 1}
 
-    def ingest(key: str, entries: list[dict], marathon_code: str) -> None:
-        """Create one district from its filing-roster entries and pull reports."""
-        head = entries[-1]  # latest year carries current type/termination info
-        district = districts[key] = {
-            "id": key,
-            "coMuniCode": marathon_code,
-            "municipality": head["municipality"],
-            "muniType": head["muniType"],
-            "tidNumber": head["tidNumber"],
-            "tidType": head["tidType"],
-            "tidTypeDesc": head["tidTypeDesc"],
-            "crossCounty": (head["county"] != COUNTY
-                            or (head["municipality"], head["muniType"],
-                                head["tidNumber"]) in spanning),
-            "filesUnderCounty": head["county"],
-            "createdDate": None,
-            "terminationDate": None,
-            "lastReportYear": max(e["year"] for e in entries),
-            "values": [],
-            "financials": [],
-        }
-        for entry in entries:
-            if not entry["filed"]:
-                continue
-            print(f"[report] {entry['year']} {key}", flush=True)
-            financials = fetch_report(entry)
-            district["createdDate"] = financials.pop("createdDate")
-            district["terminationDate"] = financials.pop("terminationDate")
-            district["financials"].append(financials)
-            time.sleep(REQUEST_PAUSE)
-
     by_filing_key: dict[str, list[dict]] = {}
-    for entry in index:
-        by_filing_key.setdefault(
-            f"{entry['coMuniCode']}-{entry['tidNumber']}", []).append(entry)
+    by_name: dict[tuple, list[dict]] = {}
+    for entry in index:  # already in year order
+        by_filing_key.setdefault(district_key(entry), []).append(entry)
+        by_name.setdefault((entry["municipality"], entry["muniType"],
+                            entry["tidNumber"]), []).append(entry)
 
+    districts: dict[str, dict] = {}
+    county_of: dict[str, str] = {}
     for key, entries in by_filing_key.items():
-        if entries[0]["county"] == COUNTY:
-            ingest(key, sorted(entries, key=lambda e: e["year"]), entries[0]["coMuniCode"])
+        county_of[key] = entries[0]["county"]
+        districts[key] = district_record(key, entries[0]["county"], entries[-1]["coMuniCode"],
+                                         entries, records, spanning)
 
     for row in values:
-        key = f"{row['coMuniCode']}-{row['tidNumber']}"
+        key = district_key(row)
         if key not in districts:
-            # Marathon-portion value row for a TID that files in a neighboring
-            # county. Resolve by municipality name + TID number statewide.
-            matches = [e for e in index
-                       if e["municipality"] == row["municipality"]
-                       and e["muniType"] == row["muniType"]
-                       and e["tidNumber"] == row["tidNumber"]]
+            # A county's portion of a TID that files in a neighboring county.
+            # Resolve by municipality name + TID number statewide.
+            matches = by_name.get((row["municipality"], row["muniType"], row["tidNumber"]), [])
             if len({e["auth"] for e in matches}) != 1:
                 raise RuntimeError(f"cannot uniquely resolve filing entity for {key} "
                                    f"({row['municipality']} TID {row['tidNumber']})")
-            ingest(key, sorted(matches, key=lambda e: e["year"]), row["coMuniCode"])
-
+            county_of[key] = row["county"]
+            districts[key] = district_record(key, row["county"], row["coMuniCode"],
+                                             matches, records, spanning)
+        if county_of[key] != row["county"]:
+            raise RuntimeError(f"{key} is certified in {row['county']} but files in {county_of[key]}")
         districts[key]["values"].append({
             k: row[k] for k in
             ("year", "baseYear", "currentValue", "baseValue", "increment")
         })
 
     latest_report_year = max(report_years)
-    for district in districts.values():
+    for key, district in districts.items():
+        for series in ("values", "financials"):
+            years = [r["year"] for r in district[series]]
+            if len(set(years)) != len(years):
+                raise RuntimeError(f"{key} has two {series} records for one year")
         district["status"] = ("active" if district["lastReportYear"] == latest_report_year
                               else "terminated")
         district["values"].sort(key=lambda r: r["year"])
-        district["financials"].sort(key=lambda r: r["year"])
+    unsplit = attach_jurisdictions(list(districts.values()), values, get)
 
-    return {
-        "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "county": COUNTY,
-        "valueYears": [min(value_years), max(value_years)],
-        "reportYears": [min(report_years), max(report_years)],
-        "districts": sorted(districts.values(),
-                            key=lambda d: (d["municipality"], d["tidNumber"])),
+    generated = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    files, listing = {}, []
+    for county in sorted(set(county_of.values())):
+        slug = county_slug(county)
+        members = sorted((d for key, d in districts.items() if county_of[key] == county),
+                         key=lambda d: (d["municipality"], d["tidNumber"]))
+        files[slug] = {
+            "generated": generated,
+            "county": county,
+            "valueYears": [min(v["year"] for d in members for v in d["values"]), max(value_years)],
+            "reportYears": [min(report_years), latest_report_year],
+            "unsplit": [u for u in unsplit if county_of[u["id"]] == county],
+            "districts": members,
+        }
+        listing.append({"county": county, "slug": slug, **toplines(members, max(value_years))})
+    return files, {
+        "generated": generated,
+        "valueYear": max(value_years),
+        "reportYears": [min(report_years), latest_report_year],
+        "statewide": toplines(list(districts.values()), max(value_years)),
+        "counties": listing,
     }
 
 
+def write(path: Path, data: dict) -> None:
+    """`generated` means "data as of": a refresh that found nothing new keeps
+    the old stamp, so a run only commits when DOR data changed."""
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if {**data, "generated": previous["generated"]} == previous:
+            return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=1), encoding="utf-8", newline="\n")
+    print(f"wrote {path.relative_to(DATA)}", flush=True)
+
+
 def main() -> None:
-    data = build()
-    if OUT_PATH.exists():
-        previous = json.loads(OUT_PATH.read_text())
-        # `generated` means "data as of": a refresh that found nothing new keeps
-        # the old stamp, so the monthly run only commits when DOR data changed.
-        if all(previous.get(k) == data[k]
-               for k in ("county", "valueYears", "reportYears", "districts")):
-            data["generated"] = previous["generated"]
-            print(f"no changes since {previous['generated']}", flush=True)
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(json.dumps(data, indent=1))
-    active = sum(1 for d in data["districts"] if d["status"] == "active")
-    print(f"wrote {OUT_PATH}: {len(data['districts'])} districts "
-          f"({active} active), {sum(len(d['financials']) for d in data['districts'])} "
-          f"annual reports", flush=True)
+    files, index = build()
+    for slug, data in files.items():
+        write(DATA / "counties" / f"{slug}.json", data)
+    write(DATA / "index.json", index)
+    total = index["statewide"]
+    print(f"{len(files)} counties, {total['activeCount']} active districts", flush=True)
 
 
 if __name__ == "__main__":

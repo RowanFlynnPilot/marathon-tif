@@ -1,0 +1,3624 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "TREMPEALEAU",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "61201-003",
+   "coMuniCode": "61201",
+   "municipality": "ARCADIA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "1994-07-28",
+   "terminationDate": "2031-07-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 19142200,
+     "baseValue": 180100,
+     "increment": 18962100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 21292800,
+     "baseValue": 180100,
+     "increment": 21112700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 23139200,
+     "baseValue": 180100,
+     "increment": 22959100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 20950200,
+     "baseValue": 180100,
+     "increment": 20770100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 11432200,
+     "baseValue": 180100,
+     "increment": 11252100
+    },
+    {
+     "year": 2025,
+     "baseYear": 1994,
+     "currentValue": 11548700,
+     "baseValue": 180100,
+     "increment": 11368600
+    },
+    {
+     "year": 2026,
+     "baseYear": 1994,
+     "currentValue": 12121800,
+     "baseValue": 180100,
+     "increment": 11941700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1180570,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 225000,
+     "debtInterest": 121630,
+     "totalExpenditures": 352363,
+     "taxIncrement": 333891,
+     "debtProceeds": 0,
+     "totalRevenue": 528318,
+     "futureProjectCosts": 3281377,
+     "futureProjectRevenue": 6085256,
+     "endingBalance": -1004615,
+     "surplus": 1799264,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1004615,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 225000,
+     "debtInterest": 109562,
+     "totalExpenditures": 340290,
+     "taxIncrement": 382145,
+     "debtProceeds": 0,
+     "totalRevenue": 469607,
+     "futureProjectCosts": 2900733,
+     "futureProjectRevenue": 6501119,
+     "endingBalance": -875298,
+     "surplus": 2725088,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -875298,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 240000,
+     "debtInterest": 98986,
+     "totalExpenditures": 342846,
+     "taxIncrement": 447586,
+     "debtProceeds": 0,
+     "totalRevenue": 535582,
+     "futureProjectCosts": 2549308,
+     "futureProjectRevenue": 6003684,
+     "endingBalance": -682562,
+     "surplus": 2771814,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -682562,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 245000,
+     "debtInterest": 85097,
+     "totalExpenditures": 333995,
+     "taxIncrement": 447457,
+     "debtProceeds": 0,
+     "totalRevenue": 536172,
+     "futureProjectCosts": 2207021,
+     "futureProjectRevenue": 6204791,
+     "endingBalance": -480385,
+     "surplus": 3517385,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -480385,
+     "capitalExpenditures": 0,
+     "adminCosts": 2690,
+     "debtPrincipal": 160000,
+     "debtInterest": 70477,
+     "totalExpenditures": 234654,
+     "taxIncrement": 496136,
+     "debtProceeds": 0,
+     "totalRevenue": 584287,
+     "futureProjectCosts": 1969188,
+     "futureProjectRevenue": 6112094,
+     "endingBalance": -130752,
+     "surplus": 4012154,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -130752,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 160000,
+     "debtInterest": 48675,
+     "totalExpenditures": 212787,
+     "taxIncrement": 523947,
+     "debtProceeds": 0,
+     "totalRevenue": 619599,
+     "futureProjectCosts": 1757940,
+     "futureProjectRevenue": 4028498,
+     "endingBalance": 276060,
+     "surplus": 2546618,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 276060,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 97000,
+     "debtInterest": 42555,
+     "totalExpenditures": 144825,
+     "taxIncrement": 351979,
+     "debtProceeds": 0,
+     "totalRevenue": 455847,
+     "futureProjectCosts": 1641500,
+     "futureProjectRevenue": 3639051,
+     "endingBalance": 587082,
+     "surplus": 2584633,
+     "worksheetIncrement": 351979,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 111605
+      },
+      {
+       "kind": "municipal",
+       "name": "ARCADIA",
+       "amount": 104555
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ARCADIA",
+       "amount": 114603
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 21216
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 587082,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 875000,
+     "debtInterest": 30435,
+     "totalExpenditures": 912217,
+     "taxIncrement": 183893,
+     "debtProceeds": 0,
+     "totalRevenue": 442183,
+     "futureProjectCosts": 976552,
+     "futureProjectRevenue": 859504,
+     "endingBalance": 117048,
+     "surplus": 0,
+     "worksheetIncrement": 183893,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 55164
+      },
+      {
+       "kind": "municipal",
+       "name": "ARCADIA",
+       "amount": 51749
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ARCADIA",
+       "amount": 66145
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10835
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61201-004",
+   "coMuniCode": "61201",
+   "municipality": "ARCADIA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "1994-07-14",
+   "terminationDate": "2025-04-15",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 25391000,
+     "baseValue": 587100,
+     "increment": 24803900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 25509400,
+     "baseValue": 587100,
+     "increment": 24922300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 29026800,
+     "baseValue": 587100,
+     "increment": 28439700
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 40490400,
+     "baseValue": 587100,
+     "increment": 39903300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 43696900,
+     "baseValue": 587100,
+     "increment": 43109800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1876533,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 265000,
+     "debtInterest": 89594,
+     "totalExpenditures": 360273,
+     "taxIncrement": 608134,
+     "debtProceeds": 0,
+     "totalRevenue": 610913,
+     "futureProjectCosts": 1647158,
+     "futureProjectRevenue": 7856750,
+     "endingBalance": -1625893,
+     "surplus": 4583699,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1625893,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 265000,
+     "debtInterest": 83159,
+     "totalExpenditures": 353888,
+     "taxIncrement": 554392,
+     "debtProceeds": 0,
+     "totalRevenue": 562106,
+     "futureProjectCosts": 1270461,
+     "futureProjectRevenue": 7806682,
+     "endingBalance": -1417675,
+     "surplus": 5118546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1417675,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 270000,
+     "debtInterest": 74425,
+     "totalExpenditures": 348285,
+     "taxIncrement": 593714,
+     "debtProceeds": 0,
+     "totalRevenue": 599663,
+     "futureProjectCosts": 922073,
+     "futureProjectRevenue": 7108703,
+     "endingBalance": -1166297,
+     "surplus": 5020333,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1166297,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 280000,
+     "debtInterest": 63199,
+     "totalExpenditures": 347097,
+     "taxIncrement": 585309,
+     "debtProceeds": 0,
+     "totalRevenue": 589747,
+     "futureProjectCosts": 573449,
+     "futureProjectRevenue": 6489547,
+     "endingBalance": -923647,
+     "surplus": 4992451,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -923647,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 285000,
+     "debtInterest": 52108,
+     "totalExpenditures": 341094,
+     "taxIncrement": 585659,
+     "debtProceeds": 0,
+     "totalRevenue": 591726,
+     "futureProjectCosts": 225934,
+     "futureProjectRevenue": 6550858,
+     "endingBalance": -673015,
+     "surplus": 5651909,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -673015,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 15000,
+     "debtInterest": 38613,
+     "totalExpenditures": 57725,
+     "taxIncrement": 649019,
+     "debtProceeds": 0,
+     "totalRevenue": 662066,
+     "futureProjectCosts": 168894,
+     "futureProjectRevenue": 6202654,
+     "endingBalance": -68674,
+     "surplus": 5965086,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -68674,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 83000,
+     "debtInterest": 15300,
+     "totalExpenditures": 103570,
+     "taxIncrement": 676217,
+     "debtProceeds": 0,
+     "totalRevenue": 690241,
+     "futureProjectCosts": 1248225,
+     "futureProjectRevenue": 730228,
+     "endingBalance": 517997,
+     "surplus": 0,
+     "worksheetIncrement": 676217,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 214414
+      },
+      {
+       "kind": "municipal",
+       "name": "ARCADIA",
+       "amount": 200870
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ARCADIA",
+       "amount": 220173
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 40760
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "61206-004",
+   "coMuniCode": "61206",
+   "municipality": "BLAIR",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2007-05-21",
+   "terminationDate": "2027-05-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 4333100,
+     "baseValue": 17900,
+     "increment": 4315200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 4753700,
+     "baseValue": 17900,
+     "increment": 4735800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 5582100,
+     "baseValue": 17900,
+     "increment": 5564200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 6146500,
+     "baseValue": 17900,
+     "increment": 6128600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 6426300,
+     "baseValue": 17900,
+     "increment": 6408400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 2550100,
+     "baseValue": 17900,
+     "increment": 2532200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 5130400,
+     "baseValue": 17900,
+     "increment": 5112500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -370957,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 27000,
+     "debtInterest": 7215,
+     "totalExpenditures": 37598,
+     "taxIncrement": 90015,
+     "debtProceeds": 0,
+     "totalRevenue": 91154,
+     "futureProjectCosts": 1168071,
+     "futureProjectRevenue": 1485472,
+     "endingBalance": -317401,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -317401,
+     "capitalExpenditures": 0,
+     "adminCosts": 1772,
+     "debtPrincipal": 27000,
+     "debtInterest": 6097,
+     "totalExpenditures": 36769,
+     "taxIncrement": 87442,
+     "debtProceeds": 0,
+     "totalRevenue": 88380,
+     "futureProjectCosts": 1131302,
+     "futureProjectRevenue": 1397092,
+     "endingBalance": -265790,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -265790,
+     "capitalExpenditures": 0,
+     "adminCosts": 1835,
+     "debtPrincipal": 28008,
+     "debtInterest": 2395,
+     "totalExpenditures": 34138,
+     "taxIncrement": 101220,
+     "debtProceeds": 0,
+     "totalRevenue": 101613,
+     "futureProjectCosts": 1097164,
+     "futureProjectRevenue": 1295479,
+     "endingBalance": -198315,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -198315,
+     "capitalExpenditures": 0,
+     "adminCosts": 2052,
+     "debtPrincipal": 0,
+     "debtInterest": 842,
+     "totalExpenditures": 4544,
+     "taxIncrement": 96394,
+     "debtProceeds": 0,
+     "totalRevenue": 96394,
+     "futureProjectCosts": 1092620,
+     "futureProjectRevenue": 1199085,
+     "endingBalance": -106465,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -106465,
+     "capitalExpenditures": 0,
+     "adminCosts": 1945,
+     "debtPrincipal": 0,
+     "debtInterest": 393,
+     "totalExpenditures": 4238,
+     "taxIncrement": 100680,
+     "debtProceeds": 0,
+     "totalRevenue": 100680,
+     "futureProjectCosts": 1088382,
+     "futureProjectRevenue": 1098405,
+     "endingBalance": -10023,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10023,
+     "capitalExpenditures": 0,
+     "adminCosts": 4936,
+     "debtPrincipal": 0,
+     "debtInterest": 77,
+     "totalExpenditures": 6913,
+     "taxIncrement": 115656,
+     "debtProceeds": 0,
+     "totalRevenue": 115656,
+     "futureProjectCosts": 1081469,
+     "futureProjectRevenue": 982749,
+     "endingBalance": 98720,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 98720,
+     "capitalExpenditures": 0,
+     "adminCosts": 6506,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8407,
+     "taxIncrement": 124117,
+     "debtProceeds": 0,
+     "totalRevenue": 124117,
+     "futureProjectCosts": 1073062,
+     "futureProjectRevenue": 858632,
+     "endingBalance": 214430,
+     "surplus": 0,
+     "worksheetIncrement": 124117,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 32931
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 30595
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 54331
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 6260
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 214430,
+     "capitalExpenditures": 0,
+     "adminCosts": 2189,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4088,
+     "taxIncrement": 126939,
+     "debtProceeds": 0,
+     "totalRevenue": 128746,
+     "futureProjectCosts": 1068974,
+     "futureProjectRevenue": 729886,
+     "endingBalance": 339088,
+     "surplus": 0,
+     "worksheetIncrement": 126939,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 31417
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 29406
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 59945
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 6171
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61206-005",
+   "coMuniCode": "61206",
+   "municipality": "BLAIR",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2008-06-26",
+   "terminationDate": "2028-06-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 2675100,
+     "baseValue": 54100,
+     "increment": 2621000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 2932800,
+     "baseValue": 54100,
+     "increment": 2878700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 3438000,
+     "baseValue": 54100,
+     "increment": 3383900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 3783500,
+     "baseValue": 54100,
+     "increment": 3729400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 3979300,
+     "baseValue": 54100,
+     "increment": 3925200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 2052000,
+     "baseValue": 54100,
+     "increment": 1997900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 3447200,
+     "baseValue": 54100,
+     "increment": 3393100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 74865,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 164079,
+     "debtInterest": 20055,
+     "totalExpenditures": 190017,
+     "taxIncrement": 54731,
+     "debtProceeds": 131469,
+     "totalRevenue": 186474,
+     "futureProjectCosts": 5126555,
+     "futureProjectRevenue": 5055233,
+     "endingBalance": 71322,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 71322,
+     "capitalExpenditures": 0,
+     "adminCosts": 1772,
+     "debtPrincipal": 0,
+     "debtInterest": 16014,
+     "totalExpenditures": 56177,
+     "taxIncrement": 52763,
+     "debtProceeds": 0,
+     "totalRevenue": 53147,
+     "futureProjectCosts": 5070378,
+     "futureProjectRevenue": 5002086,
+     "endingBalance": 68292,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 68292,
+     "capitalExpenditures": 0,
+     "adminCosts": 1835,
+     "debtPrincipal": 36869,
+     "debtInterest": 15636,
+     "totalExpenditures": 56240,
+     "taxIncrement": 61160,
+     "debtProceeds": 0,
+     "totalRevenue": 61866,
+     "futureProjectCosts": 5014138,
+     "futureProjectRevenue": 4940220,
+     "endingBalance": 73918,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 73918,
+     "capitalExpenditures": 0,
+     "adminCosts": 1882,
+     "debtPrincipal": 38322,
+     "debtInterest": 14183,
+     "totalExpenditures": 56037,
+     "taxIncrement": 58549,
+     "debtProceeds": 0,
+     "totalRevenue": 59577,
+     "futureProjectCosts": 4958101,
+     "futureProjectRevenue": 4880643,
+     "endingBalance": 77458,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 77458,
+     "capitalExpenditures": 0,
+     "adminCosts": 1945,
+     "debtPrincipal": 39787,
+     "debtInterest": 12718,
+     "totalExpenditures": 56350,
+     "taxIncrement": 61199,
+     "debtProceeds": 0,
+     "totalRevenue": 61905,
+     "futureProjectCosts": 4901751,
+     "futureProjectRevenue": 4818738,
+     "endingBalance": 83013,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 83013,
+     "capitalExpenditures": 0,
+     "adminCosts": 4446,
+     "debtPrincipal": 41309,
+     "debtInterest": 11197,
+     "totalExpenditures": 58852,
+     "taxIncrement": 70337,
+     "debtProceeds": 0,
+     "totalRevenue": 71043,
+     "futureProjectCosts": 4842899,
+     "futureProjectRevenue": 4747695,
+     "endingBalance": 95204,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 95204,
+     "capitalExpenditures": 0,
+     "adminCosts": 7906,
+     "debtPrincipal": 42863,
+     "debtInterest": 9642,
+     "totalExpenditures": 62311,
+     "taxIncrement": 75528,
+     "debtProceeds": 0,
+     "totalRevenue": 76234,
+     "futureProjectCosts": 4780588,
+     "futureProjectRevenue": 4671461,
+     "endingBalance": 109127,
+     "surplus": 0,
+     "worksheetIncrement": 75528,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 20039
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 18618
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 33061
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3810
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 109127,
+     "capitalExpenditures": 0,
+     "adminCosts": 2189,
+     "debtPrincipal": 44528,
+     "debtInterest": 7977,
+     "totalExpenditures": 56594,
+     "taxIncrement": 77751,
+     "debtProceeds": 0,
+     "totalRevenue": 78691,
+     "futureProjectCosts": 4723994,
+     "futureProjectRevenue": 4592770,
+     "endingBalance": 131224,
+     "surplus": 0,
+     "worksheetIncrement": 77751,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 19243
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 18012
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 36716
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3780
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61206-006",
+   "coMuniCode": "61206",
+   "municipality": "BLAIR",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2015-05-18",
+   "terminationDate": "2042-05-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 3598500,
+     "baseValue": 3300800,
+     "increment": 297700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 3812400,
+     "baseValue": 3300800,
+     "increment": 511600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 7252500,
+     "baseValue": 5512200,
+     "increment": 1740300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 8696000,
+     "baseValue": 5512200,
+     "increment": 3183800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 9129100,
+     "baseValue": 5467000,
+     "increment": 3662100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 8759400,
+     "baseValue": 5467000,
+     "increment": 3292400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 10264500,
+     "baseValue": 5467000,
+     "increment": 4797500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -16479,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 308,
+     "totalExpenditures": 3691,
+     "taxIncrement": 4716,
+     "debtProceeds": 0,
+     "totalRevenue": 4716,
+     "futureProjectCosts": 1212516,
+     "futureProjectRevenue": 1227970,
+     "endingBalance": -15454,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -15454,
+     "capitalExpenditures": 0,
+     "adminCosts": 1772,
+     "debtPrincipal": 0,
+     "debtInterest": 465,
+     "totalExpenditures": 24637,
+     "taxIncrement": 4014,
+     "debtProceeds": 0,
+     "totalRevenue": 4023,
+     "futureProjectCosts": 1187879,
+     "futureProjectRevenue": 1223947,
+     "endingBalance": -36068,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -36068,
+     "capitalExpenditures": 0,
+     "adminCosts": 1835,
+     "debtPrincipal": 0,
+     "debtInterest": 154,
+     "totalExpenditures": 3889,
+     "taxIncrement": 10992,
+     "debtProceeds": 0,
+     "totalRevenue": 12004,
+     "futureProjectCosts": 1183990,
+     "futureProjectRevenue": 1211943,
+     "endingBalance": -27953,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -27953,
+     "capitalExpenditures": 0,
+     "adminCosts": 1881,
+     "debtPrincipal": 0,
+     "debtInterest": 154,
+     "totalExpenditures": 13685,
+     "taxIncrement": 6650,
+     "debtProceeds": 0,
+     "totalRevenue": 7664,
+     "futureProjectCosts": 1170305,
+     "futureProjectRevenue": 1204279,
+     "endingBalance": -33974,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -33974,
+     "capitalExpenditures": 0,
+     "adminCosts": 1945,
+     "debtPrincipal": 0,
+     "debtInterest": 224,
+     "totalExpenditures": 34069,
+     "taxIncrement": 10876,
+     "debtProceeds": 0,
+     "totalRevenue": 11887,
+     "futureProjectCosts": 1136236,
+     "futureProjectRevenue": 1192392,
+     "endingBalance": -56156,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -56156,
+     "capitalExpenditures": 0,
+     "adminCosts": 2026,
+     "debtPrincipal": 0,
+     "debtInterest": 197,
+     "totalExpenditures": 4123,
+     "taxIncrement": 36173,
+     "debtProceeds": 0,
+     "totalRevenue": 37185,
+     "futureProjectCosts": 1132113,
+     "futureProjectRevenue": 1155207,
+     "endingBalance": -23094,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -23094,
+     "capitalExpenditures": 31204,
+     "adminCosts": 2076,
+     "debtPrincipal": 0,
+     "debtInterest": 323,
+     "totalExpenditures": 35504,
+     "taxIncrement": 64478,
+     "debtProceeds": 0,
+     "totalRevenue": 65496,
+     "futureProjectCosts": 1096609,
+     "futureProjectRevenue": 1089711,
+     "endingBalance": 6898,
+     "surplus": 0,
+     "worksheetIncrement": 64478,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 17108
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 15894
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 28224
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3252
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 6898,
+     "capitalExpenditures": 0,
+     "adminCosts": 2189,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3822,
+     "taxIncrement": 72540,
+     "debtProceeds": 0,
+     "totalRevenue": 75195,
+     "futureProjectCosts": 1092787,
+     "futureProjectRevenue": 1014516,
+     "endingBalance": 78271,
+     "surplus": 0,
+     "worksheetIncrement": 72540,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 17954
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 16804
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 34256
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3526
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61206-007",
+   "coMuniCode": "61206",
+   "municipality": "BLAIR",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2015-09-14",
+   "terminationDate": "2035-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 2672600,
+     "baseValue": 1725000,
+     "increment": 947600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 2895700,
+     "baseValue": 1725000,
+     "increment": 1170700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 3344100,
+     "baseValue": 1725000,
+     "increment": 1619100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 4312800,
+     "baseValue": 1725000,
+     "increment": 2587800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 4691600,
+     "baseValue": 1664700,
+     "increment": 3026900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 6755300,
+     "baseValue": 1664700,
+     "increment": 5090600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 7270900,
+     "baseValue": 1664700,
+     "increment": 5606200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -56001,
+     "capitalExpenditures": 0,
+     "adminCosts": 1840,
+     "debtPrincipal": 4536,
+     "debtInterest": 13546,
+     "totalExpenditures": 21580,
+     "taxIncrement": 8576,
+     "debtProceeds": 0,
+     "totalRevenue": 23035,
+     "futureProjectCosts": 228320,
+     "futureProjectRevenue": 282866,
+     "endingBalance": -54546,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -54546,
+     "capitalExpenditures": 0,
+     "adminCosts": 1772,
+     "debtPrincipal": 623505,
+     "debtInterest": 34418,
+     "totalExpenditures": 661595,
+     "taxIncrement": 12968,
+     "debtProceeds": 630000,
+     "totalRevenue": 662683,
+     "futureProjectCosts": 196725,
+     "futureProjectRevenue": 250183,
+     "endingBalance": -53458,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -53458,
+     "capitalExpenditures": 0,
+     "adminCosts": 2210,
+     "debtPrincipal": 0,
+     "debtInterest": 16656,
+     "totalExpenditures": 20766,
+     "taxIncrement": 20430,
+     "debtProceeds": 0,
+     "totalRevenue": 20779,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -53445,
+     "surplus": -53445,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -53445,
+     "capitalExpenditures": 0,
+     "adminCosts": 1881,
+     "debtPrincipal": 0,
+     "debtInterest": 16111,
+     "totalExpenditures": 19642,
+     "taxIncrement": 21168,
+     "debtProceeds": 0,
+     "totalRevenue": 21838,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51249,
+     "surplus": -51249,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -51249,
+     "capitalExpenditures": 0,
+     "adminCosts": 1945,
+     "debtPrincipal": 0,
+     "debtInterest": 16140,
+     "totalExpenditures": 19985,
+     "taxIncrement": 24888,
+     "debtProceeds": 0,
+     "totalRevenue": 25237,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45997,
+     "surplus": -45997,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -45997,
+     "capitalExpenditures": 0,
+     "adminCosts": 2026,
+     "debtPrincipal": 35000,
+     "debtInterest": 16131,
+     "totalExpenditures": 55057,
+     "taxIncrement": 33654,
+     "debtProceeds": 0,
+     "totalRevenue": 34003,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -67051,
+     "surplus": -67051,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -67051,
+     "capitalExpenditures": 0,
+     "adminCosts": 2076,
+     "debtPrincipal": 35000,
+     "debtInterest": 14858,
+     "totalExpenditures": 53834,
+     "taxIncrement": 52408,
+     "debtProceeds": 0,
+     "totalRevenue": 52757,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -68128,
+     "surplus": -68128,
+     "worksheetIncrement": 52408,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 13905
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 12919
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 22941
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2643
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 68128,
+     "capitalExpenditures": 0,
+     "adminCosts": 2189,
+     "debtPrincipal": 40000,
+     "debtInterest": 14326,
+     "totalExpenditures": 58415,
+     "taxIncrement": 59958,
+     "debtProceeds": 0,
+     "totalRevenue": 60307,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 70020,
+     "surplus": 70020,
+     "worksheetIncrement": 59958,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 14839
+      },
+      {
+       "kind": "municipal",
+       "name": "BLAIR",
+       "amount": 13890
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 28314
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2915
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61231-002",
+   "coMuniCode": "61231",
+   "municipality": "GALESVILLE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2001-06-28",
+   "terminationDate": "2025-04-11",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 10656600,
+     "baseValue": 1038600,
+     "increment": 9618000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 13110400,
+     "baseValue": 1038600,
+     "increment": 12071800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 9639100,
+     "baseValue": 1038600,
+     "increment": 8600500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 13060100,
+     "baseValue": 1038600,
+     "increment": 12021500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 12801200,
+     "baseValue": 1038600,
+     "increment": 11762600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -68927,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 28001,
+     "totalExpenditures": 31916,
+     "taxIncrement": 168143,
+     "debtProceeds": 0,
+     "totalRevenue": 181115,
+     "futureProjectCosts": 167248,
+     "futureProjectRevenue": 2080628,
+     "endingBalance": 80272,
+     "surplus": 1993652,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 80272,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 26030,
+     "totalExpenditures": 27430,
+     "taxIncrement": 173151,
+     "debtProceeds": 0,
+     "totalRevenue": 186719,
+     "futureProjectCosts": 141069,
+     "futureProjectRevenue": 2444654,
+     "endingBalance": 239561,
+     "surplus": 2543146,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 239561,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 23960,
+     "totalExpenditures": 25360,
+     "taxIncrement": 227981,
+     "debtProceeds": 0,
+     "totalRevenue": 240955,
+     "futureProjectCosts": 142319,
+     "futureProjectRevenue": 2547848,
+     "endingBalance": 455156,
+     "surplus": 2860685,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 455156,
+     "capitalExpenditures": 0,
+     "adminCosts": 2750,
+     "debtPrincipal": 0,
+     "debtInterest": 17192,
+     "totalExpenditures": 20092,
+     "taxIncrement": 240179,
+     "debtProceeds": 0,
+     "totalRevenue": 257585,
+     "futureProjectCosts": 13200,
+     "futureProjectRevenue": 2054319,
+     "endingBalance": 692649,
+     "surplus": 2733768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 692649,
+     "capitalExpenditures": 6366,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17521,
+     "taxIncrement": 292290,
+     "debtProceeds": 0,
+     "totalRevenue": 304683,
+     "futureProjectCosts": 833470,
+     "futureProjectRevenue": 1457290,
+     "endingBalance": 979811,
+     "surplus": 1603631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 979811,
+     "capitalExpenditures": 602775,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 604608,
+     "taxIncrement": 194117,
+     "debtProceeds": 0,
+     "totalRevenue": 206511,
+     "futureProjectCosts": 9300,
+     "futureProjectRevenue": 497162,
+     "endingBalance": 581714,
+     "surplus": 1069576,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 581714,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7100,
+     "taxIncrement": 236519,
+     "debtProceeds": 0,
+     "totalRevenue": 251909,
+     "futureProjectCosts": 225459,
+     "futureProjectRevenue": 300133,
+     "endingBalance": 826523,
+     "surplus": 901197,
+     "worksheetIncrement": 236519,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 64596
+      },
+      {
+       "kind": "special",
+       "name": "LAKE MARINUKA PUBLIC PRO & REHAB DISTRICT",
+       "amount": 942
+      },
+      {
+       "kind": "municipal",
+       "name": "GALESVILLE",
+       "amount": 69823
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GALESVILLE-ETTRICK",
+       "amount": 88878
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12280
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "61241-002",
+   "coMuniCode": "61241",
+   "municipality": "INDEPENDENCE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2006-05-22",
+   "terminationDate": "2032-05-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 8744300,
+     "baseValue": 2007200,
+     "increment": 6737100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 13038800,
+     "baseValue": 2007200,
+     "increment": 11031600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 6254800,
+     "baseValue": 2007200,
+     "increment": 4247600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 10664300,
+     "baseValue": 2007200,
+     "increment": 8657100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 11213400,
+     "baseValue": 2007200,
+     "increment": 9206200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 8794200,
+     "baseValue": 2007200,
+     "increment": 6787000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 10404100,
+     "baseValue": 2007200,
+     "increment": 8396900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 187633,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 117975,
+     "debtInterest": 55286,
+     "totalExpenditures": 191076,
+     "taxIncrement": 259711,
+     "debtProceeds": 0,
+     "totalRevenue": 262749,
+     "futureProjectCosts": 1252498,
+     "futureProjectRevenue": 1471207,
+     "endingBalance": 259306,
+     "surplus": 478015,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 259305,
+     "capitalExpenditures": 443999,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 50515,
+     "totalExpenditures": 596654,
+     "taxIncrement": 160195,
+     "debtProceeds": 375000,
+     "totalRevenue": 544504,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 207155,
+     "surplus": 207155,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 207155,
+     "capitalExpenditures": 35907,
+     "adminCosts": 0,
+     "debtPrincipal": 890000,
+     "debtInterest": 29167,
+     "totalExpenditures": 1001397,
+     "taxIncrement": 179175,
+     "debtProceeds": 702000,
+     "totalRevenue": 931351,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 137109,
+     "surplus": 137109,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 137109,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 141000,
+     "debtInterest": 21777,
+     "totalExpenditures": 179917,
+     "taxIncrement": 167321,
+     "debtProceeds": 0,
+     "totalRevenue": 299194,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 256386,
+     "surplus": 256386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 256386,
+     "capitalExpenditures": 0,
+     "adminCosts": 420,
+     "debtPrincipal": 102000,
+     "debtInterest": 20582,
+     "totalExpenditures": 140292,
+     "taxIncrement": 237571,
+     "debtProceeds": 0,
+     "totalRevenue": 286845,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 402939,
+     "surplus": 402939,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 402939,
+     "capitalExpenditures": 0,
+     "adminCosts": 230,
+     "debtPrincipal": 110000,
+     "debtInterest": 17369,
+     "totalExpenditures": 144739,
+     "taxIncrement": 102547,
+     "debtProceeds": 0,
+     "totalRevenue": 152228,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 410428,
+     "surplus": 410428,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 410428,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 113000,
+     "debtInterest": 13629,
+     "totalExpenditures": 144119,
+     "taxIncrement": 195225,
+     "debtProceeds": 0,
+     "totalRevenue": 244413,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 510722,
+     "surplus": 510722,
+     "worksheetIncrement": 195226,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 46518
+      },
+      {
+       "kind": "special",
+       "name": "INDEPENDENCE PUB INLAND LAKE PRO & REHAB DIST",
+       "amount": 1759
+      },
+      {
+       "kind": "municipal",
+       "name": "INDEPENDENCE",
+       "amount": 69300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF INDEPENDENCE",
+       "amount": 68805
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 8843
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 510722,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 116000,
+     "debtInterest": 9504,
+     "totalExpenditures": 142896,
+     "taxIncrement": 188322,
+     "debtProceeds": 0,
+     "totalRevenue": 240966,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 608792,
+     "surplus": 608792,
+     "worksheetIncrement": 188322,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 45134
+      },
+      {
+       "kind": "special",
+       "name": "INDEPENDENCE PUB INLAND LAKE PRO & REHAB DIST",
+       "amount": 1830
+      },
+      {
+       "kind": "municipal",
+       "name": "INDEPENDENCE",
+       "amount": 71582
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF INDEPENDENCE",
+       "amount": 60911
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 8865
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61241-003",
+   "coMuniCode": "61241",
+   "municipality": "INDEPENDENCE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2020-02-03",
+   "terminationDate": "2041-02-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 6574100,
+     "baseValue": 3783300,
+     "increment": 2790800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6185500,
+     "baseValue": 3783300,
+     "increment": 2402200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 8669600,
+     "baseValue": 3783300,
+     "increment": 4886300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 9363400,
+     "baseValue": 3783300,
+     "increment": 5580100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 12653700,
+     "baseValue": 3783300,
+     "increment": 8870400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 11771900,
+     "baseValue": 3783300,
+     "increment": 7988600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -69923,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1526000,
+     "debtInterest": 36604,
+     "totalExpenditures": 1602854,
+     "taxIncrement": 0,
+     "debtProceeds": 1648745,
+     "totalRevenue": 1733198,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60421,
+     "surplus": 60421,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 60421,
+     "capitalExpenditures": 4333,
+     "adminCosts": 1063,
+     "debtPrincipal": 67395,
+     "debtInterest": 32405,
+     "totalExpenditures": 105496,
+     "taxIncrement": 60101,
+     "debtProceeds": 0,
+     "totalRevenue": 80609,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 35534,
+     "surplus": 35534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 35534,
+     "capitalExpenditures": 0,
+     "adminCosts": 1263,
+     "debtPrincipal": 68203,
+     "debtInterest": 31597,
+     "totalExpenditures": 103636,
+     "taxIncrement": 57995,
+     "debtProceeds": 0,
+     "totalRevenue": 95394,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27292,
+     "surplus": 27292,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 27292,
+     "capitalExpenditures": 0,
+     "adminCosts": 2962,
+     "debtPrincipal": 68907,
+     "debtInterest": 30893,
+     "totalExpenditures": 103062,
+     "taxIncrement": 110191,
+     "debtProceeds": 0,
+     "totalRevenue": 110191,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 34421,
+     "surplus": 34421,
+     "worksheetIncrement": 110191,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 26256
+      },
+      {
+       "kind": "special",
+       "name": "INDEPENDENCE PUB INLAND LAKE PRO & REHAB DIST",
+       "amount": 993
+      },
+      {
+       "kind": "municipal",
+       "name": "INDEPENDENCE",
+       "amount": 39115
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF INDEPENDENCE",
+       "amount": 38836
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4991
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 34421,
+     "capitalExpenditures": 0,
+     "adminCosts": 1604,
+     "debtPrincipal": 71100,
+     "debtInterest": 28850,
+     "totalExpenditures": 102325,
+     "taxIncrement": 114146,
+     "debtProceeds": 0,
+     "totalRevenue": 131721,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 63817,
+     "surplus": 63817,
+     "worksheetIncrement": 114146,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 27357
+      },
+      {
+       "kind": "special",
+       "name": "INDEPENDENCE PUB INLAND LAKE PRO & REHAB DIST",
+       "amount": 1109
+      },
+      {
+       "kind": "municipal",
+       "name": "INDEPENDENCE",
+       "amount": 43387
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF INDEPENDENCE",
+       "amount": 36920
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 5373
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61265-002",
+   "coMuniCode": "61265",
+   "municipality": "OSSEO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "1994-08-18",
+   "terminationDate": "2022-07-27",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 26508900,
+     "baseValue": 358000,
+     "increment": 26150900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 38483800,
+     "baseValue": 358000,
+     "increment": 38125800
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 37379100,
+     "baseValue": 358000,
+     "increment": 37021100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1884,
+     "capitalExpenditures": 14733,
+     "adminCosts": 1070,
+     "debtPrincipal": 250653,
+     "debtInterest": 42281,
+     "totalExpenditures": 372685,
+     "taxIncrement": 521991,
+     "debtProceeds": 0,
+     "totalRevenue": 539759,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 168958,
+     "surplus": 168958,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 168958,
+     "capitalExpenditures": 10462,
+     "adminCosts": 1105,
+     "debtPrincipal": 259227,
+     "debtInterest": 34411,
+     "totalExpenditures": 368206,
+     "taxIncrement": 710132,
+     "debtProceeds": 0,
+     "totalRevenue": 723352,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 524104,
+     "surplus": 524104,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 524104,
+     "capitalExpenditures": 0,
+     "adminCosts": 1374,
+     "debtPrincipal": 268959,
+     "debtInterest": 28345,
+     "totalExpenditures": 358678,
+     "taxIncrement": 718439,
+     "debtProceeds": 0,
+     "totalRevenue": 752474,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 917900,
+     "surplus": 917900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 917900,
+     "capitalExpenditures": 0,
+     "adminCosts": 3532,
+     "debtPrincipal": 450243,
+     "debtInterest": 16445,
+     "totalExpenditures": 535220,
+     "taxIncrement": 666841,
+     "debtProceeds": 0,
+     "totalRevenue": 721692,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1104372,
+     "surplus": 1104372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1104372,
+     "capitalExpenditures": 0,
+     "adminCosts": 3433,
+     "debtPrincipal": 116000,
+     "debtInterest": 2610,
+     "totalExpenditures": 372043,
+     "taxIncrement": 906178,
+     "debtProceeds": 0,
+     "totalRevenue": 940213,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1672542,
+     "surplus": 1672542,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "61265-003",
+   "coMuniCode": "61265",
+   "municipality": "OSSEO",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2009-05-18",
+   "terminationDate": "2036-05-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 3059300,
+     "baseValue": 2470500,
+     "increment": 588800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 2837200,
+     "baseValue": 2470500,
+     "increment": 366700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 3310500,
+     "baseValue": 2470500,
+     "increment": 840000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 3552900,
+     "baseValue": 2470500,
+     "increment": 1082400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 3451800,
+     "baseValue": 2182500,
+     "increment": 1269300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 3789100,
+     "baseValue": 2182500,
+     "increment": 1606600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 10113000,
+     "baseValue": 9620900,
+     "increment": 492100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 102983,
+     "capitalExpenditures": 0,
+     "adminCosts": 7763,
+     "debtPrincipal": 42065,
+     "debtInterest": 11238,
+     "totalExpenditures": 61066,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 61607,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 103524,
+     "surplus": 103524,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 103524,
+     "capitalExpenditures": 142636,
+     "adminCosts": 1699,
+     "debtPrincipal": 42065,
+     "debtInterest": 10729,
+     "totalExpenditures": 197129,
+     "taxIncrement": 5006,
+     "debtProceeds": 0,
+     "totalRevenue": 66652,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -26953,
+     "surplus": -26953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -26953,
+     "capitalExpenditures": 47807,
+     "adminCosts": 1606,
+     "debtPrincipal": 43623,
+     "debtInterest": 10355,
+     "totalExpenditures": 103391,
+     "taxIncrement": 2026,
+     "debtProceeds": 0,
+     "totalRevenue": 63672,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -66672,
+     "surplus": -66672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -66672,
+     "capitalExpenditures": 0,
+     "adminCosts": 1337,
+     "debtPrincipal": 433110,
+     "debtInterest": 7167,
+     "totalExpenditures": 441614,
+     "taxIncrement": 15014,
+     "debtProceeds": 0,
+     "totalRevenue": 81660,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -426626,
+     "surplus": -426626,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -426626,
+     "capitalExpenditures": 0,
+     "adminCosts": 1666,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1666,
+     "taxIncrement": 8716,
+     "debtProceeds": 0,
+     "totalRevenue": 260362,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -167930,
+     "surplus": -167930,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -167930,
+     "capitalExpenditures": 0,
+     "adminCosts": 1945,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1945,
+     "taxIncrement": 18340,
+     "debtProceeds": 0,
+     "totalRevenue": 1718879,
+     "futureProjectCosts": 1549000,
+     "futureProjectRevenue": 452000,
+     "endingBalance": 1549004,
+     "surplus": 452004,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1549004,
+     "capitalExpenditures": 0,
+     "adminCosts": 3553,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3553,
+     "taxIncrement": 20365,
+     "debtProceeds": 0,
+     "totalRevenue": 23669,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 424000,
+     "endingBalance": 1569120,
+     "surplus": 493120,
+     "worksheetIncrement": 20365,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 5816
+      },
+      {
+       "kind": "municipal",
+       "name": "OSSEO",
+       "amount": 6077
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OSSEO-FAIRCHILD",
+       "amount": 7755
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 717
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1569120,
+     "capitalExpenditures": 707535,
+     "adminCosts": 36876,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 744411,
+     "taxIncrement": 22338,
+     "debtProceeds": 0,
+     "totalRevenue": 28073,
+     "futureProjectCosts": 1432826,
+     "futureProjectRevenue": 1553630,
+     "endingBalance": 852782,
+     "surplus": 973586,
+     "worksheetIncrement": 22338,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 6223
+      },
+      {
+       "kind": "municipal",
+       "name": "OSSEO",
+       "amount": 6475
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OSSEO-FAIRCHILD",
+       "amount": 8799
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 841
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61265-004",
+   "coMuniCode": "61265",
+   "municipality": "OSSEO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 26384200,
+     "baseValue": 24384800,
+     "increment": 1999400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 27493000,
+     "baseValue": 24384800,
+     "increment": 3108200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -9505,
+     "capitalExpenditures": 0,
+     "adminCosts": 12140,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12140,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 13261580,
+     "futureProjectRevenue": 13788490,
+     "endingBalance": -21645,
+     "surplus": 505265,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61181-001",
+   "coMuniCode": "61181",
+   "municipality": "STRUM",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2008-12-15",
+   "terminationDate": "2028-12-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 8800,
+     "baseValue": 5600,
+     "increment": 3200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 9400,
+     "baseValue": 5600,
+     "increment": 3800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 9400,
+     "baseValue": 5600,
+     "increment": 3800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 7500,
+     "baseValue": 5600,
+     "increment": 1900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 100,
+     "baseValue": 5600,
+     "increment": -5500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 100,
+     "baseValue": 5600,
+     "increment": -5500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 100,
+     "baseValue": 5600,
+     "increment": -5500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -4964,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 150,
+     "debtProceeds": 0,
+     "totalRevenue": 150,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4814,
+     "surplus": -4964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5404,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 398,
+     "taxIncrement": 55,
+     "debtProceeds": 0,
+     "totalRevenue": 55,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5061,
+     "surplus": 5061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -5483,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 179,
+     "debtProceeds": 0,
+     "totalRevenue": 179,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5304,
+     "surplus": -5304,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -5483,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 77,
+     "debtProceeds": 0,
+     "totalRevenue": 77,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5556,
+     "surplus": -5556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 5619,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 87,
+     "debtProceeds": 0,
+     "totalRevenue": 87,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5556,
+     "surplus": 5556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -5620,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 79,
+     "debtProceeds": 0,
+     "totalRevenue": 79,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5691,
+     "surplus": -5691,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -5591,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 36,
+     "debtProceeds": 0,
+     "totalRevenue": 36,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5705,
+     "surplus": -5705,
+     "worksheetIncrement": 35,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 10
+      },
+      {
+       "kind": "special",
+       "name": "CRYSTAL LAKE DISTRICT",
+       "amount": 2
+      },
+      {
+       "kind": "municipal",
+       "name": "STRUM",
+       "amount": 8
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELEVA-STRUM",
+       "amount": 15
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -5705,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5855,
+     "surplus": -5855,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61186-001",
+   "coMuniCode": "61186",
+   "municipality": "TREMPEALEAU",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "1997-09-29",
+   "terminationDate": "2024-09-29",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 5150300,
+     "baseValue": 2003400,
+     "increment": 3146900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 5338300,
+     "baseValue": 2003400,
+     "increment": 3334900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 6174700,
+     "baseValue": 2003400,
+     "increment": 4171300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 6945800,
+     "baseValue": 2003400,
+     "increment": 4942400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -148374,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12443,
+     "totalExpenditures": 12824,
+     "taxIncrement": 65126,
+     "debtProceeds": 0,
+     "totalRevenue": 65126,
+     "futureProjectCosts": 225000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -96072,
+     "surplus": -321072,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -96072,
+     "capitalExpenditures": 225000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7833,
+     "totalExpenditures": 234455,
+     "taxIncrement": 69890,
+     "debtProceeds": 225000,
+     "totalRevenue": 295504,
+     "futureProjectCosts": 225000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35023,
+     "surplus": -260023,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -35023,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40727,
+     "debtInterest": 11494,
+     "totalExpenditures": 54805,
+     "taxIncrement": 70236,
+     "debtProceeds": 0,
+     "totalRevenue": 70521,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19307,
+     "surplus": -19307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -19307,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 42329,
+     "debtInterest": 8515,
+     "totalExpenditures": 52404,
+     "taxIncrement": 71352,
+     "debtProceeds": 0,
+     "totalRevenue": 73091,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1380,
+     "surplus": 1380,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1380,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 44056,
+     "debtInterest": 5523,
+     "totalExpenditures": 53968,
+     "taxIncrement": 71737,
+     "debtProceeds": 0,
+     "totalRevenue": 72684,
+     "futureProjectCosts": 50230,
+     "futureProjectRevenue": 71737,
+     "endingBalance": 20096,
+     "surplus": 41603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 20096,
+     "capitalExpenditures": 0,
+     "adminCosts": 57857,
+     "debtPrincipal": 45728,
+     "debtInterest": 3850,
+     "totalExpenditures": 107585,
+     "taxIncrement": 88221,
+     "debtProceeds": 0,
+     "totalRevenue": 89287,
+     "futureProjectCosts": 59911,
+     "futureProjectRevenue": 97797,
+     "endingBalance": 1798,
+     "surplus": 39684,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "61186-002",
+   "coMuniCode": "61186",
+   "municipality": "TREMPEALEAU",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2022-03-03",
+   "terminationDate": "2043-03-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 10884200,
+     "baseValue": 9968500,
+     "increment": 915700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 12313300,
+     "baseValue": 9150600,
+     "increment": 3162700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 13082800,
+     "baseValue": 9150600,
+     "increment": 3932200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 13827500,
+     "baseValue": 9150600,
+     "increment": 4676900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 744725,
+     "capitalExpenditures": 933897,
+     "adminCosts": 7078,
+     "debtPrincipal": 0,
+     "debtInterest": 70011,
+     "totalExpenditures": 1021752,
+     "taxIncrement": 0,
+     "debtProceeds": 730000,
+     "totalRevenue": 741629,
+     "futureProjectCosts": 10488728,
+     "futureProjectRevenue": 10610742,
+     "endingBalance": 464602,
+     "surplus": 586616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 464602,
+     "capitalExpenditures": 1531288,
+     "adminCosts": 411,
+     "debtPrincipal": 730000,
+     "debtInterest": 84621,
+     "totalExpenditures": 2469371,
+     "taxIncrement": 17884,
+     "debtProceeds": 3604712,
+     "totalRevenue": 3707760,
+     "futureProjectCosts": 11187082,
+     "futureProjectRevenue": 9095311,
+     "endingBalance": 1702991,
+     "surplus": -388780,
+     "worksheetIncrement": 17472,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 5037
+      },
+      {
+       "kind": "municipal",
+       "name": "TREMPEALEAU",
+       "amount": 4960
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GALESVILLE-ETTRICK",
+       "amount": 6930
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 957
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1702991,
+     "capitalExpenditures": 1225055,
+     "adminCosts": 1050,
+     "debtPrincipal": 70000,
+     "debtInterest": 268235,
+     "totalExpenditures": 1564680,
+     "taxIncrement": 57308,
+     "debtProceeds": 0,
+     "totalRevenue": 345160,
+     "futureProjectCosts": 10848848,
+     "futureProjectRevenue": 8561689,
+     "endingBalance": 483471,
+     "surplus": -1803688,
+     "worksheetIncrement": 57308,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 15505
+      },
+      {
+       "kind": "municipal",
+       "name": "TREMPEALEAU",
+       "amount": 16480
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GALESVILLE-ETTRICK",
+       "amount": 22278
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3045
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "61291-002",
+   "coMuniCode": "61291",
+   "municipality": "WHITEHALL",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2006-04-06",
+   "terminationDate": "2026-04-06",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 6266600,
+     "baseValue": 989100,
+     "increment": 5277500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 6411900,
+     "baseValue": 989100,
+     "increment": 5422800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 6343900,
+     "baseValue": 989100,
+     "increment": 5354800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 6287000,
+     "baseValue": 989100,
+     "increment": 5297900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 6101500,
+     "baseValue": 989100,
+     "increment": 5112400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 6126200,
+     "baseValue": 989100,
+     "increment": 5137100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -656807,
+     "capitalExpenditures": 3207,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 21571,
+     "totalExpenditures": 49928,
+     "taxIncrement": 121488,
+     "debtProceeds": 0,
+     "totalRevenue": 121589,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -585146,
+     "surplus": -585146,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -585146,
+     "capitalExpenditures": 3128,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 19592,
+     "totalExpenditures": 47870,
+     "taxIncrement": 120135,
+     "debtProceeds": 0,
+     "totalRevenue": 121639,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -511377,
+     "surplus": -511377,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -511377,
+     "capitalExpenditures": 0,
+     "adminCosts": 28,
+     "debtPrincipal": 25000,
+     "debtInterest": 17546,
+     "totalExpenditures": 47432,
+     "taxIncrement": 128315,
+     "debtProceeds": 0,
+     "totalRevenue": 128868,
+     "futureProjectCosts": 217345,
+     "futureProjectRevenue": 816384,
+     "endingBalance": -429941,
+     "surplus": 169098,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -429941,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 25000,
+     "debtInterest": 18240,
+     "totalExpenditures": 46395,
+     "taxIncrement": 138830,
+     "debtProceeds": 0,
+     "totalRevenue": 138934,
+     "futureProjectCosts": 194689,
+     "futureProjectRevenue": 713410,
+     "endingBalance": -337402,
+     "surplus": 181319,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -337402,
+     "capitalExpenditures": 0,
+     "adminCosts": 11,
+     "debtPrincipal": 30000,
+     "debtInterest": 18900,
+     "totalExpenditures": 52100,
+     "taxIncrement": 136395,
+     "debtProceeds": 0,
+     "totalRevenue": 136948,
+     "futureProjectCosts": 153126,
+     "futureProjectRevenue": 538740,
+     "endingBalance": -252554,
+     "surplus": 133060,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -252554,
+     "capitalExpenditures": 0,
+     "adminCosts": 6,
+     "debtPrincipal": 30000,
+     "debtInterest": 16076,
+     "totalExpenditures": 49428,
+     "taxIncrement": 116906,
+     "debtProceeds": 0,
+     "totalRevenue": 117459,
+     "futureProjectCosts": 112876,
+     "futureProjectRevenue": 346992,
+     "endingBalance": -184523,
+     "surplus": 49593,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -184523,
+     "capitalExpenditures": 0,
+     "adminCosts": 12,
+     "debtPrincipal": 30000,
+     "debtInterest": 13229,
+     "totalExpenditures": 46709,
+     "taxIncrement": 117892,
+     "debtProceeds": 0,
+     "totalRevenue": 118445,
+     "futureProjectCosts": 73938,
+     "futureProjectRevenue": 208486,
+     "endingBalance": -112787,
+     "surplus": 21761,
+     "worksheetIncrement": 117892,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 28467
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEHALL",
+       "amount": 44027
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEHALL",
+       "amount": 39986
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 5412
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -112787,
+     "capitalExpenditures": 0,
+     "adminCosts": 11,
+     "debtPrincipal": 30000,
+     "debtInterest": 10356,
+     "totalExpenditures": 44068,
+     "taxIncrement": 104243,
+     "debtProceeds": 0,
+     "totalRevenue": 112715,
+     "futureProjectCosts": 36313,
+     "futureProjectRevenue": 104747,
+     "endingBalance": -44140,
+     "surplus": 24294,
+     "worksheetIncrement": 104243,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 25064
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEHALL",
+       "amount": 37656
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEHALL",
+       "amount": 36600
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4923
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "61291-003",
+   "coMuniCode": "61291",
+   "municipality": "WHITEHALL",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TREMPEALEAU",
+   "createdDate": "2006-09-12",
+   "terminationDate": "2029-09-12",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 21296000,
+     "baseValue": 7706000,
+     "increment": 13590000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 20738000,
+     "baseValue": 7706000,
+     "increment": 13032000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 16227200,
+     "baseValue": 7706000,
+     "increment": 8521200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 17089100,
+     "baseValue": 7706000,
+     "increment": 9383100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 18453000,
+     "baseValue": 7706000,
+     "increment": 10747000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 17692900,
+     "baseValue": 7706000,
+     "increment": 9986900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -508406,
+     "capitalExpenditures": 3399,
+     "adminCosts": 0,
+     "debtPrincipal": 13734,
+     "debtInterest": 8657,
+     "totalExpenditures": 25940,
+     "taxIncrement": 339024,
+     "debtProceeds": 0,
+     "totalRevenue": 340815,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -193531,
+     "surplus": -193531,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -193531,
+     "capitalExpenditures": 3128,
+     "adminCosts": 0,
+     "debtPrincipal": 14098,
+     "debtInterest": 7574,
+     "totalExpenditures": 24950,
+     "taxIncrement": 326489,
+     "debtProceeds": 0,
+     "totalRevenue": 336071,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117590,
+     "surplus": 117590,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 117590,
+     "capitalExpenditures": 50007,
+     "adminCosts": 29,
+     "debtPrincipal": 0,
+     "debtInterest": 6493,
+     "totalExpenditures": 111017,
+     "taxIncrement": 396267,
+     "debtProceeds": 0,
+     "totalRevenue": 413396,
+     "futureProjectCosts": 3800000,
+     "futureProjectRevenue": 3539580,
+     "endingBalance": 419969,
+     "surplus": 159549,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 419969,
+     "capitalExpenditures": 835417,
+     "adminCosts": 30,
+     "debtPrincipal": 0,
+     "debtInterest": 3744,
+     "totalExpenditures": 842316,
+     "taxIncrement": 357499,
+     "debtProceeds": 1383000,
+     "totalRevenue": 2154816,
+     "futureProjectCosts": 3859002,
+     "futureProjectRevenue": 3086019,
+     "endingBalance": 1732469,
+     "surplus": 959486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1732469,
+     "capitalExpenditures": 1695109,
+     "adminCosts": 11,
+     "debtPrincipal": 0,
+     "debtInterest": 10344,
+     "totalExpenditures": 1708908,
+     "taxIncrement": 292290,
+     "debtProceeds": 0,
+     "totalRevenue": 1055980,
+     "futureProjectCosts": 1433500,
+     "futureProjectRevenue": 1714608,
+     "endingBalance": 1079541,
+     "surplus": 1360649,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1079541,
+     "capitalExpenditures": 0,
+     "adminCosts": 6,
+     "debtPrincipal": 1383000,
+     "debtInterest": 10632,
+     "totalExpenditures": 1406425,
+     "taxIncrement": 186035,
+     "debtProceeds": 0,
+     "totalRevenue": 203164,
+     "futureProjectCosts": 35000,
+     "futureProjectRevenue": 1433964,
+     "endingBalance": -123720,
+     "surplus": 1275244,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -123720,
+     "capitalExpenditures": 0,
+     "adminCosts": 12,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3482,
+     "taxIncrement": 208799,
+     "debtProceeds": 0,
+     "totalRevenue": 225928,
+     "futureProjectCosts": 30000,
+     "futureProjectRevenue": 1314804,
+     "endingBalance": 98726,
+     "surplus": 1383530,
+     "worksheetIncrement": 208799,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 50419
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEHALL",
+       "amount": 77976
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEHALL",
+       "amount": 70819
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 9585
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 98726,
+     "capitalExpenditures": 0,
+     "adminCosts": 11,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3608,
+     "taxIncrement": 219134,
+     "debtProceeds": 0,
+     "totalRevenue": 246880,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 203636,
+     "endingBalance": 341998,
+     "surplus": 540634,
+     "worksheetIncrement": 219134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TREMPEALEAU",
+       "amount": 52687
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEHALL",
+       "amount": 79159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEHALL",
+       "amount": 76940
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10348
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  }
+ ]
+}

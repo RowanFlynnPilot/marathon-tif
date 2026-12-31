@@ -1,0 +1,269 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "FLORENCE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "19010-001R",
+   "coMuniCode": "19010",
+   "municipality": "FLORENCE",
+   "muniType": "TOWN",
+   "tidNumber": "001R",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "FLORENCE",
+   "createdDate": "2013-05-21",
+   "terminationDate": "2033-05-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 15930300,
+     "baseValue": 11400400,
+     "increment": 4529900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 17136500,
+     "baseValue": 11400400,
+     "increment": 5736100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 19030300,
+     "baseValue": 11400400,
+     "increment": 7629900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 21724900,
+     "baseValue": 11400400,
+     "increment": 10324500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 21850400,
+     "baseValue": 11400400,
+     "increment": 10450000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 32410500,
+     "baseValue": 11400400,
+     "increment": 21010100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 33411200,
+     "baseValue": 11400400,
+     "increment": 22010800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -203447,
+     "capitalExpenditures": 0,
+     "adminCosts": 9000,
+     "debtPrincipal": 0,
+     "debtInterest": 5747,
+     "totalExpenditures": 44054,
+     "taxIncrement": 65886,
+     "debtProceeds": 0,
+     "totalRevenue": 67924,
+     "futureProjectCosts": 522989,
+     "futureProjectRevenue": 1216829,
+     "endingBalance": -179577,
+     "surplus": 514263,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -179579,
+     "capitalExpenditures": 25462,
+     "adminCosts": 9500,
+     "debtPrincipal": 0,
+     "debtInterest": 7173,
+     "totalExpenditures": 74078,
+     "taxIncrement": 60355,
+     "debtProceeds": 0,
+     "totalRevenue": 62607,
+     "futureProjectCosts": 263563,
+     "futureProjectRevenue": 977435,
+     "endingBalance": -191050,
+     "surplus": 522822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -191050,
+     "capitalExpenditures": 109538,
+     "adminCosts": 9500,
+     "debtPrincipal": 0,
+     "debtInterest": 3726,
+     "totalExpenditures": 159025,
+     "taxIncrement": 58983,
+     "debtProceeds": 0,
+     "totalRevenue": 68918,
+     "futureProjectCosts": 151869,
+     "futureProjectRevenue": 1121963,
+     "endingBalance": -281157,
+     "surplus": 688937,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -281157,
+     "capitalExpenditures": 64028,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 6602,
+     "totalExpenditures": 107162,
+     "taxIncrement": 89453,
+     "debtProceeds": 0,
+     "totalRevenue": 107071,
+     "futureProjectCosts": 310840,
+     "futureProjectRevenue": 1569455,
+     "endingBalance": -281248,
+     "surplus": 977367,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -281248,
+     "capitalExpenditures": 0,
+     "adminCosts": 8000,
+     "debtPrincipal": 0,
+     "debtInterest": 4446,
+     "totalExpenditures": 26495,
+     "taxIncrement": 104401,
+     "debtProceeds": 0,
+     "totalRevenue": 114335,
+     "futureProjectCosts": 568644,
+     "futureProjectRevenue": 2487617,
+     "endingBalance": -193408,
+     "surplus": 1725565,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -193408,
+     "capitalExpenditures": 0,
+     "adminCosts": 7500,
+     "debtPrincipal": 0,
+     "debtInterest": 13399,
+     "totalExpenditures": 22028,
+     "taxIncrement": 172784,
+     "debtProceeds": 0,
+     "totalRevenue": 185989,
+     "futureProjectCosts": 518485,
+     "futureProjectRevenue": 2444918,
+     "endingBalance": -29447,
+     "surplus": 1896986,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -29447,
+     "capitalExpenditures": 0,
+     "adminCosts": 7000,
+     "debtPrincipal": 0,
+     "debtInterest": 12575,
+     "totalExpenditures": 169725,
+     "taxIncrement": 165987,
+     "debtProceeds": 0,
+     "totalRevenue": 180286,
+     "futureProjectCosts": 358977,
+     "futureProjectRevenue": 2262199,
+     "endingBalance": -18886,
+     "surplus": 1884336,
+     "worksheetIncrement": 172784,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "FLORENCE",
+       "amount": 64533
+      },
+      {
+       "kind": "municipal",
+       "name": "FLORENCE",
+       "amount": 17554
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FLORENCE COUNTY",
+       "amount": 77943
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5957
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -18886,
+     "capitalExpenditures": 0,
+     "adminCosts": 7000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43438,
+     "taxIncrement": 129638,
+     "debtProceeds": 0,
+     "totalRevenue": 189630,
+     "futureProjectCosts": 331980,
+     "futureProjectRevenue": 2166080,
+     "endingBalance": 127306,
+     "surplus": 1961406,
+     "worksheetIncrement": 165987,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "FLORENCE",
+       "amount": 51194
+      },
+      {
+       "kind": "municipal",
+       "name": "FLORENCE",
+       "amount": 13226
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FLORENCE COUNTY",
+       "amount": 60622
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4596
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,1745 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "ONEIDA",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "43016-001A",
+   "coMuniCode": "43016",
+   "municipality": "MINOCQUA",
+   "muniType": "TOWN",
+   "tidNumber": "001A",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2024-09-05",
+   "terminationDate": "2044-09-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 56414600,
+     "baseValue": 50890700,
+     "increment": 5523900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 64710000,
+     "baseValue": 50890700,
+     "increment": 13819300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-001E",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2005-03-07",
+   "terminationDate": "2028-03-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 5588400,
+     "baseValue": 1147700,
+     "increment": 4440700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 5634400,
+     "baseValue": 1147700,
+     "increment": 4486700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 6346500,
+     "baseValue": 1147700,
+     "increment": 5198800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 7518300,
+     "baseValue": 1147700,
+     "increment": 6370600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 7929700,
+     "baseValue": 1135800,
+     "increment": 6793900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 9593800,
+     "baseValue": 1135800,
+     "increment": 8458000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 8351300,
+     "baseValue": 1135800,
+     "increment": 7215500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -218451,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 39863,
+     "totalExpenditures": 131063,
+     "taxIncrement": 133536,
+     "debtProceeds": 0,
+     "totalRevenue": 182504,
+     "futureProjectCosts": 1097802,
+     "futureProjectRevenue": 1257919,
+     "endingBalance": -167010,
+     "surplus": -6893,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -167010,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 35863,
+     "totalExpenditures": 132911,
+     "taxIncrement": 89860,
+     "debtProceeds": 0,
+     "totalRevenue": 130463,
+     "futureProjectCosts": 989069,
+     "futureProjectRevenue": 1117359,
+     "endingBalance": -169458,
+     "surplus": -41168,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -169458,
+     "capitalExpenditures": 0,
+     "adminCosts": 2462,
+     "debtPrincipal": 100000,
+     "debtInterest": 31475,
+     "totalExpenditures": 135510,
+     "taxIncrement": 111185,
+     "debtProceeds": 0,
+     "totalRevenue": 131075,
+     "futureProjectCosts": 856718,
+     "futureProjectRevenue": 967566,
+     "endingBalance": -173893,
+     "surplus": -63045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -173893,
+     "capitalExpenditures": 0,
+     "adminCosts": 2339,
+     "debtPrincipal": 580000,
+     "debtInterest": 25930,
+     "totalExpenditures": 619473,
+     "taxIncrement": 103606,
+     "debtProceeds": 480000,
+     "totalRevenue": 613446,
+     "futureProjectCosts": 694647,
+     "futureProjectRevenue": 817456,
+     "endingBalance": -179920,
+     "surplus": -57111,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -179920,
+     "capitalExpenditures": 0,
+     "adminCosts": 2285,
+     "debtPrincipal": 116000,
+     "debtInterest": 9434,
+     "totalExpenditures": 131784,
+     "taxIncrement": 105357,
+     "debtProceeds": 0,
+     "totalRevenue": 125475,
+     "futureProjectCosts": 568501,
+     "futureProjectRevenue": 680624,
+     "endingBalance": -186229,
+     "surplus": -74106,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -186229,
+     "capitalExpenditures": 0,
+     "adminCosts": 2354,
+     "debtPrincipal": 118000,
+     "debtInterest": 6535,
+     "totalExpenditures": 129202,
+     "taxIncrement": 101571,
+     "debtProceeds": 0,
+     "totalRevenue": 124557,
+     "futureProjectCosts": 448280,
+     "futureProjectRevenue": 588374,
+     "endingBalance": -190874,
+     "surplus": -50780,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -190874,
+     "capitalExpenditures": 0,
+     "adminCosts": 2410,
+     "debtPrincipal": 120000,
+     "debtInterest": 3920,
+     "totalExpenditures": 128141,
+     "taxIncrement": 112340,
+     "debtProceeds": 0,
+     "totalRevenue": 123999,
+     "futureProjectCosts": 318560,
+     "futureProjectRevenue": 481845,
+     "endingBalance": -195016,
+     "surplus": -31731,
+     "worksheetIncrement": 112340,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 10847
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 54091
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 46515
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 887
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -195016,
+     "capitalExpenditures": 0,
+     "adminCosts": 2573,
+     "debtPrincipal": 126000,
+     "debtInterest": 1272,
+     "totalExpenditures": 131739,
+     "taxIncrement": 118164,
+     "debtProceeds": 0,
+     "totalRevenue": 127355,
+     "futureProjectCosts": 187838,
+     "futureProjectRevenue": 412147,
+     "endingBalance": -199400,
+     "surplus": 24909,
+     "worksheetIncrement": 118164,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 10120
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 56631
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 50500
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 913
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-005",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2000-05-26",
+   "terminationDate": "2027-05-26",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 1583900,
+     "baseValue": 966800,
+     "increment": 617100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 1583900,
+     "baseValue": 966800,
+     "increment": 617100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 1583900,
+     "baseValue": 966800,
+     "increment": 617100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 48378,
+     "capitalExpenditures": 0,
+     "adminCosts": 303,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1504,
+     "taxIncrement": 15181,
+     "debtProceeds": 0,
+     "totalRevenue": 15181,
+     "futureProjectCosts": 15030,
+     "futureProjectRevenue": 152110,
+     "endingBalance": 62055,
+     "surplus": 199135,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 62055,
+     "capitalExpenditures": 0,
+     "adminCosts": 303,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2349,
+     "taxIncrement": 15211,
+     "debtProceeds": 0,
+     "totalRevenue": 15444,
+     "futureProjectCosts": 36030,
+     "futureProjectRevenue": 130194,
+     "endingBalance": 75150,
+     "surplus": 169314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 75150,
+     "capitalExpenditures": 0,
+     "adminCosts": 2462,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4035,
+     "taxIncrement": 14466,
+     "debtProceeds": 0,
+     "totalRevenue": 14466,
+     "futureProjectCosts": 32754,
+     "futureProjectRevenue": 115184,
+     "endingBalance": 85581,
+     "surplus": 168011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 85581,
+     "capitalExpenditures": 0,
+     "adminCosts": 2339,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4187,
+     "taxIncrement": 14398,
+     "debtProceeds": 0,
+     "totalRevenue": 14398,
+     "futureProjectCosts": 28046,
+     "futureProjectRevenue": 101435,
+     "endingBalance": 95792,
+     "surplus": 169181,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 95792,
+     "capitalExpenditures": 0,
+     "adminCosts": 2285,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3974,
+     "taxIncrement": 14491,
+     "debtProceeds": 0,
+     "totalRevenue": 14491,
+     "futureProjectCosts": 12354,
+     "futureProjectRevenue": 12057,
+     "endingBalance": 106309,
+     "surplus": 106012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "43276-006",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2002-09-09",
+   "terminationDate": "2025-09-09",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 16271800,
+     "baseValue": 10983800,
+     "increment": 5288000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 11472700,
+     "baseValue": 10983800,
+     "increment": 488900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 17903600,
+     "baseValue": 10983800,
+     "increment": 6919800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 19575600,
+     "baseValue": 10983800,
+     "increment": 8591800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 19335900,
+     "baseValue": 9574900,
+     "increment": 9761000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 20555400,
+     "baseValue": 9574900,
+     "increment": 10980500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1399,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80767,
+     "debtInterest": 37479,
+     "totalExpenditures": 120952,
+     "taxIncrement": 133765,
+     "debtProceeds": 0,
+     "totalRevenue": 186922,
+     "futureProjectCosts": 1131310,
+     "futureProjectRevenue": 1891578,
+     "endingBalance": 67369,
+     "surplus": 827637,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 67369,
+     "capitalExpenditures": 0,
+     "adminCosts": 335,
+     "debtPrincipal": 83840,
+     "debtInterest": 34406,
+     "totalExpenditures": 121852,
+     "taxIncrement": 161836,
+     "debtProceeds": 0,
+     "totalRevenue": 217293,
+     "futureProjectCosts": 1016779,
+     "futureProjectRevenue": 2091591,
+     "endingBalance": 162810,
+     "surplus": 1237622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 162810,
+     "capitalExpenditures": 0,
+     "adminCosts": 2463,
+     "debtPrincipal": 86942,
+     "debtInterest": 31304,
+     "totalExpenditures": 130047,
+     "taxIncrement": 213211,
+     "debtProceeds": 0,
+     "totalRevenue": 274280,
+     "futureProjectCosts": 893901,
+     "futureProjectRevenue": 1278290,
+     "endingBalance": 307043,
+     "surplus": 691432,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 307043,
+     "capitalExpenditures": 0,
+     "adminCosts": 2339,
+     "debtPrincipal": 448479,
+     "debtInterest": 34219,
+     "totalExpenditures": 490197,
+     "taxIncrement": 123374,
+     "debtProceeds": 0,
+     "totalRevenue": 190053,
+     "futureProjectCosts": 369633,
+     "futureProjectRevenue": 1003110,
+     "endingBalance": 6899,
+     "surplus": 640376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 6899,
+     "capitalExpenditures": 0,
+     "adminCosts": 2284,
+     "debtPrincipal": 27411,
+     "debtInterest": 10771,
+     "totalExpenditures": 44530,
+     "taxIncrement": 11480,
+     "debtProceeds": 0,
+     "totalRevenue": 72549,
+     "futureProjectCosts": 339327,
+     "futureProjectRevenue": 956688,
+     "endingBalance": 34918,
+     "surplus": 652279,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 34918,
+     "capitalExpenditures": 0,
+     "adminCosts": 2354,
+     "debtPrincipal": 28438,
+     "debtInterest": 9744,
+     "totalExpenditures": 42347,
+     "taxIncrement": 135195,
+     "debtProceeds": 0,
+     "totalRevenue": 196263,
+     "futureProjectCosts": 290095,
+     "futureProjectRevenue": 809368,
+     "endingBalance": 188834,
+     "surplus": 708107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 188834,
+     "capitalExpenditures": 0,
+     "adminCosts": 2411,
+     "debtPrincipal": 29481,
+     "debtInterest": 8701,
+     "totalExpenditures": 42404,
+     "taxIncrement": 151509,
+     "debtProceeds": 0,
+     "totalRevenue": 212578,
+     "futureProjectCosts": 246333,
+     "futureProjectRevenue": 721161,
+     "endingBalance": 359008,
+     "surplus": 833836,
+     "worksheetIncrement": 151509,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 14629
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 72951
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 62733
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1196
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 359008,
+     "capitalExpenditures": 0,
+     "adminCosts": 2573,
+     "debtPrincipal": 30610,
+     "debtInterest": 7573,
+     "totalExpenditures": 44031,
+     "taxIncrement": 169769,
+     "debtProceeds": 0,
+     "totalRevenue": 280553,
+     "futureProjectCosts": 200065,
+     "futureProjectRevenue": 457136,
+     "endingBalance": 595530,
+     "surplus": 852601,
+     "worksheetIncrement": 169769,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 14540
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 81362
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 72555
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1312
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "43276-008",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2010-08-09",
+   "terminationDate": "2030-08-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 45816200,
+     "baseValue": 49192200,
+     "increment": -3376000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 46072900,
+     "baseValue": 49192200,
+     "increment": -3119300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 52398600,
+     "baseValue": 49192200,
+     "increment": 3206400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 61328900,
+     "baseValue": 49192200,
+     "increment": 12136700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 61878400,
+     "baseValue": 44455400,
+     "increment": 17423000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 75580300,
+     "baseValue": 44455400,
+     "increment": 31124900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 65767500,
+     "baseValue": 44455400,
+     "increment": 21312100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 11676,
+     "capitalExpenditures": 0,
+     "adminCosts": 307,
+     "debtPrincipal": 27305,
+     "debtInterest": 4826,
+     "totalExpenditures": 33638,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 13545,
+     "futureProjectCosts": 180250,
+     "futureProjectRevenue": 176085,
+     "endingBalance": -8417,
+     "surplus": -12582,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -8417,
+     "capitalExpenditures": 0,
+     "adminCosts": 307,
+     "debtPrincipal": 28056,
+     "debtInterest": 4076,
+     "totalExpenditures": 34486,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 13873,
+     "futureProjectCosts": 176617,
+     "futureProjectRevenue": 166476,
+     "endingBalance": -29030,
+     "surplus": -39171,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -29030,
+     "capitalExpenditures": 0,
+     "adminCosts": 2463,
+     "debtPrincipal": 28819,
+     "debtInterest": 3313,
+     "totalExpenditures": 36167,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 13873,
+     "futureProjectCosts": 141488,
+     "futureProjectRevenue": 152603,
+     "endingBalance": -51324,
+     "surplus": -40209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -51324,
+     "capitalExpenditures": 0,
+     "adminCosts": 2339,
+     "debtPrincipal": 29620,
+     "debtInterest": 2511,
+     "totalExpenditures": 36085,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 13873,
+     "futureProjectCosts": 179394,
+     "futureProjectRevenue": 213730,
+     "endingBalance": -73536,
+     "surplus": -39200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -73536,
+     "capitalExpenditures": 0,
+     "adminCosts": 2285,
+     "debtPrincipal": 30435,
+     "debtInterest": 1697,
+     "totalExpenditures": 111106,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 88873,
+     "futureProjectCosts": 107518,
+     "futureProjectRevenue": 688661,
+     "endingBalance": -95769,
+     "surplus": 485374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -95769,
+     "capitalExpenditures": 0,
+     "adminCosts": 2354,
+     "debtPrincipal": 31272,
+     "debtInterest": 860,
+     "totalExpenditures": 62822,
+     "taxIncrement": 62645,
+     "debtProceeds": 0,
+     "totalRevenue": 98043,
+     "futureProjectCosts": 84501,
+     "futureProjectRevenue": 1843624,
+     "endingBalance": -60548,
+     "surplus": 1698575,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -60548,
+     "capitalExpenditures": 0,
+     "adminCosts": 2409,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 91495,
+     "taxIncrement": 214020,
+     "debtProceeds": 0,
+     "totalRevenue": 310168,
+     "futureProjectCosts": 3595314,
+     "futureProjectRevenue": 4449043,
+     "endingBalance": 158125,
+     "surplus": 1011854,
+     "worksheetIncrement": 214020,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 20665
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 103049
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 88616
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1690
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 158125,
+     "capitalExpenditures": 414408,
+     "adminCosts": 3822,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 673887,
+     "taxIncrement": 303031,
+     "debtProceeds": 1678963,
+     "totalRevenue": 2264850,
+     "futureProjectCosts": 3438218,
+     "futureProjectRevenue": 3812689,
+     "endingBalance": 1749088,
+     "surplus": 2123559,
+     "worksheetIncrement": 303031,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 25953
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 145228
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 129508
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 2342
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-009",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2012-09-10",
+   "terminationDate": "2032-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 25018400,
+     "baseValue": 4900,
+     "increment": 25013500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 25600400,
+     "baseValue": 4900,
+     "increment": 25595500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 24949100,
+     "baseValue": 4900,
+     "increment": 24944200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 28910600,
+     "baseValue": 4900,
+     "increment": 28905700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 26212000,
+     "baseValue": 4900,
+     "increment": 26207100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 25896300,
+     "baseValue": 4900,
+     "increment": 25891400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 25677900,
+     "baseValue": 4900,
+     "increment": 25673000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2433498,
+     "capitalExpenditures": 0,
+     "adminCosts": 1104,
+     "debtPrincipal": 354876,
+     "debtInterest": 135657,
+     "totalExpenditures": 1861736,
+     "taxIncrement": 578658,
+     "debtProceeds": 0,
+     "totalRevenue": 583756,
+     "futureProjectCosts": 5655705,
+     "futureProjectRevenue": 9277485,
+     "endingBalance": 1155518,
+     "surplus": 4777298,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1155518,
+     "capitalExpenditures": 0,
+     "adminCosts": 1104,
+     "debtPrincipal": 365010,
+     "debtInterest": 129023,
+     "totalExpenditures": 497184,
+     "taxIncrement": 613401,
+     "debtProceeds": 0,
+     "totalRevenue": 627501,
+     "futureProjectCosts": 5196591,
+     "futureProjectRevenue": 7313765,
+     "endingBalance": 1285835,
+     "surplus": 3403009,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1285835,
+     "capitalExpenditures": 0,
+     "adminCosts": 2462,
+     "debtPrincipal": 370146,
+     "debtInterest": 121637,
+     "totalExpenditures": 495818,
+     "taxIncrement": 573313,
+     "debtProceeds": 0,
+     "totalRevenue": 578535,
+     "futureProjectCosts": 4701997,
+     "futureProjectRevenue": 7654569,
+     "endingBalance": 1368552,
+     "surplus": 4321124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1368552,
+     "capitalExpenditures": 0,
+     "adminCosts": 2341,
+     "debtPrincipal": 2480289,
+     "debtInterest": 145709,
+     "totalExpenditures": 2638832,
+     "taxIncrement": 583591,
+     "debtProceeds": 2115000,
+     "totalRevenue": 2720459,
+     "futureProjectCosts": 3813161,
+     "futureProjectRevenue": 7275073,
+     "endingBalance": 1450179,
+     "surplus": 4912091,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1450179,
+     "capitalExpenditures": 0,
+     "adminCosts": 2285,
+     "debtPrincipal": 1495435,
+     "debtInterest": 45931,
+     "totalExpenditures": 1545339,
+     "taxIncrement": 601034,
+     "debtProceeds": 0,
+     "totalRevenue": 606256,
+     "futureProjectCosts": 2281403,
+     "futureProjectRevenue": 5418233,
+     "endingBalance": 511096,
+     "surplus": 3647926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 511096,
+     "capitalExpenditures": 0,
+     "adminCosts": 2354,
+     "debtPrincipal": 280585,
+     "debtInterest": 25146,
+     "totalExpenditures": 309896,
+     "taxIncrement": 487345,
+     "debtProceeds": 0,
+     "totalRevenue": 492567,
+     "futureProjectCosts": 1968849,
+     "futureProjectRevenue": 5149495,
+     "endingBalance": 693767,
+     "surplus": 3874413,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 693767,
+     "capitalExpenditures": 0,
+     "adminCosts": 2411,
+     "debtPrincipal": 270000,
+     "debtInterest": 21543,
+     "totalExpenditures": 295765,
+     "taxIncrement": 509728,
+     "debtProceeds": 0,
+     "totalRevenue": 514950,
+     "futureProjectCosts": 1673073,
+     "futureProjectRevenue": 5235429,
+     "endingBalance": 912952,
+     "surplus": 4475308,
+     "worksheetIncrement": 509728,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 49218
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 245431
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 211054
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 4025
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 912952,
+     "capitalExpenditures": 0,
+     "adminCosts": 2574,
+     "debtPrincipal": 275000,
+     "debtInterest": 18418,
+     "totalExpenditures": 297886,
+     "taxIncrement": 455810,
+     "debtProceeds": 0,
+     "totalRevenue": 578585,
+     "futureProjectCosts": 1378111,
+     "futureProjectRevenue": 3870719,
+     "endingBalance": 1193651,
+     "surplus": 3686259,
+     "worksheetIncrement": 455810,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 39037
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 218448
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 194802
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 3523
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-010",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2013-04-22",
+   "terminationDate": "2040-04-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 9650600,
+     "baseValue": 5791100,
+     "increment": 3859500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 9736600,
+     "baseValue": 5791100,
+     "increment": 3945500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 10957000,
+     "baseValue": 5791100,
+     "increment": 5165900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 12966900,
+     "baseValue": 5791100,
+     "increment": 7175800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 13667900,
+     "baseValue": 5648100,
+     "increment": 8019800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 16535800,
+     "baseValue": 5648100,
+     "increment": 10887700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 14394500,
+     "baseValue": 5648100,
+     "increment": 8746400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 319981,
+     "capitalExpenditures": 0,
+     "adminCosts": 307,
+     "debtPrincipal": 16610,
+     "debtInterest": 13321,
+     "totalExpenditures": 31438,
+     "taxIncrement": 94270,
+     "debtProceeds": 0,
+     "totalRevenue": 94270,
+     "futureProjectCosts": 483477,
+     "futureProjectRevenue": 2351198,
+     "endingBalance": 382813,
+     "surplus": 2250534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 382813,
+     "capitalExpenditures": 0,
+     "adminCosts": 307,
+     "debtPrincipal": 17233,
+     "debtInterest": 12698,
+     "totalExpenditures": 32284,
+     "taxIncrement": 102226,
+     "debtProceeds": 0,
+     "totalRevenue": 103672,
+     "futureProjectCosts": 507324,
+     "futureProjectRevenue": 2425332,
+     "endingBalance": 454201,
+     "surplus": 2372209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 454201,
+     "capitalExpenditures": 0,
+     "adminCosts": 2463,
+     "debtPrincipal": 17846,
+     "debtInterest": 12085,
+     "totalExpenditures": 33967,
+     "taxIncrement": 110242,
+     "debtProceeds": 0,
+     "totalRevenue": 117955,
+     "futureProjectCosts": 475326,
+     "futureProjectRevenue": 2052939,
+     "endingBalance": 538189,
+     "surplus": 2115802,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 538189,
+     "capitalExpenditures": 0,
+     "adminCosts": 2338,
+     "debtPrincipal": 303533,
+     "debtInterest": 16301,
+     "totalExpenditures": 323787,
+     "taxIncrement": 90046,
+     "debtProceeds": 0,
+     "totalRevenue": 104026,
+     "futureProjectCosts": 80410,
+     "futureProjectRevenue": 2007234,
+     "endingBalance": 318428,
+     "surplus": 2245252,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 318428,
+     "capitalExpenditures": 0,
+     "adminCosts": 2285,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3974,
+     "taxIncrement": 92648,
+     "debtProceeds": 0,
+     "totalRevenue": 100361,
+     "futureProjectCosts": 95426,
+     "futureProjectRevenue": 2064190,
+     "endingBalance": 414815,
+     "surplus": 2383579,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 414815,
+     "capitalExpenditures": 0,
+     "adminCosts": 2354,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4164,
+     "taxIncrement": 100928,
+     "debtProceeds": 0,
+     "totalRevenue": 108641,
+     "futureProjectCosts": 86746,
+     "futureProjectRevenue": 2416545,
+     "endingBalance": 519292,
+     "surplus": 2849091,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 519292,
+     "capitalExpenditures": 0,
+     "adminCosts": 2410,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4221,
+     "taxIncrement": 126539,
+     "debtProceeds": 0,
+     "totalRevenue": 134252,
+     "futureProjectCosts": 84481,
+     "futureProjectRevenue": 3667102,
+     "endingBalance": 649323,
+     "surplus": 4231944,
+     "worksheetIncrement": 126539,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 12218
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 60928
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 52394
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 999
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 649323,
+     "capitalExpenditures": 0,
+     "adminCosts": 2574,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4468,
+     "taxIncrement": 139485,
+     "debtProceeds": 0,
+     "totalRevenue": 202783,
+     "futureProjectCosts": 1256605,
+     "futureProjectRevenue": 2980946,
+     "endingBalance": 847638,
+     "surplus": 2571979,
+     "worksheetIncrement": 139485,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 11946
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 66849
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 59612
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1078
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-011",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2022-07-11",
+   "terminationDate": "2049-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 18584200,
+     "baseValue": 15731700,
+     "increment": 2852500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 19592900,
+     "baseValue": 15434500,
+     "increment": 4158400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 30416700,
+     "baseValue": 15434500,
+     "increment": 14982200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 26499700,
+     "baseValue": 15434500,
+     "increment": 11065200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -17711,
+     "capitalExpenditures": 0,
+     "adminCosts": 2320,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7050,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2056304,
+     "futureProjectRevenue": 4513030,
+     "endingBalance": -24761,
+     "surplus": 2431965,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -24761,
+     "capitalExpenditures": 0,
+     "adminCosts": 2408,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 687377,
+     "taxIncrement": 50301,
+     "debtProceeds": 460000,
+     "totalRevenue": 650718,
+     "futureProjectCosts": 1340953,
+     "futureProjectRevenue": 5576978,
+     "endingBalance": -61420,
+     "surplus": 4174605,
+     "worksheetIncrement": 50301,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 4857
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 24220
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 20827
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 397
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -61420,
+     "capitalExpenditures": 224040,
+     "adminCosts": 10063,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 239397,
+     "taxIncrement": 72325,
+     "debtProceeds": 0,
+     "totalRevenue": 162236,
+     "futureProjectCosts": 1596985,
+     "futureProjectRevenue": 6387669,
+     "endingBalance": -138581,
+     "surplus": 4652103,
+     "worksheetIncrement": 72325,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 6194
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 34662
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 30910
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 559
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "43276-012",
+   "coMuniCode": "43276",
+   "municipality": "RHINELANDER",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "ONEIDA",
+   "createdDate": "2022-07-11",
+   "terminationDate": "2042-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 447400,
+     "baseValue": 265900,
+     "increment": 181500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 12073200,
+     "baseValue": 265900,
+     "increment": 11807300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 14619100,
+     "baseValue": 265900,
+     "increment": 14353200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 12662400,
+     "baseValue": 265900,
+     "increment": 12396500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -23673,
+     "capitalExpenditures": 0,
+     "adminCosts": 2321,
+     "debtPrincipal": 0,
+     "debtInterest": 21995,
+     "totalExpenditures": 527508,
+     "taxIncrement": 0,
+     "debtProceeds": 541912,
+     "totalRevenue": 541912,
+     "futureProjectCosts": 4175380,
+     "futureProjectRevenue": 4809398,
+     "endingBalance": -9269,
+     "surplus": 624749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -9269,
+     "capitalExpenditures": 0,
+     "adminCosts": 2411,
+     "debtPrincipal": 0,
+     "debtInterest": 22938,
+     "totalExpenditures": 952074,
+     "taxIncrement": 3201,
+     "debtProceeds": 910000,
+     "totalRevenue": 913201,
+     "futureProjectCosts": 3319547,
+     "futureProjectRevenue": 3985382,
+     "endingBalance": -48142,
+     "surplus": 617693,
+     "worksheetIncrement": 3201,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 309
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 1541
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 1326
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 25
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -48142,
+     "capitalExpenditures": 0,
+     "adminCosts": 2573,
+     "debtPrincipal": 74565,
+     "debtInterest": 74014,
+     "totalExpenditures": 179559,
+     "taxIncrement": 205360,
+     "debtProceeds": 0,
+     "totalRevenue": 222853,
+     "futureProjectCosts": 3200729,
+     "futureProjectRevenue": 4196474,
+     "endingBalance": -4848,
+     "surplus": 990897,
+     "worksheetIncrement": 205360,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ONEIDA",
+       "amount": 17588
+      },
+      {
+       "kind": "municipal",
+       "name": "RHINELANDER",
+       "amount": 98419
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RHINELANDER",
+       "amount": 87766
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1587
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

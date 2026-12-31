@@ -1,0 +1,4533 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "CLARK",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "10201-005",
+   "coMuniCode": "10201",
+   "municipality": "ABBOTSFORD",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2008-09-24",
+   "terminationDate": "2028-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 593500,
+     "baseValue": 458800,
+     "increment": 134700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 592500,
+     "baseValue": 458800,
+     "increment": 133700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 1379000,
+     "baseValue": 458800,
+     "increment": 920200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 1387200,
+     "baseValue": 458800,
+     "increment": 928400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 2600100,
+     "baseValue": 458800,
+     "increment": 2141300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 2116800,
+     "baseValue": 458800,
+     "increment": 1658000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 2309500,
+     "baseValue": 458800,
+     "increment": 1850700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 185850,
+     "capitalExpenditures": 121027,
+     "adminCosts": 0,
+     "debtPrincipal": 27065,
+     "debtInterest": 2835,
+     "totalExpenditures": 151730,
+     "taxIncrement": 60821,
+     "debtProceeds": 0,
+     "totalRevenue": 62506,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96626,
+     "surplus": 96626,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 96626,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 28573,
+     "debtInterest": 1737,
+     "totalExpenditures": 31748,
+     "taxIncrement": 54494,
+     "debtProceeds": 0,
+     "totalRevenue": 54544,
+     "futureProjectCosts": 32305,
+     "futureProjectRevenue": 395302,
+     "endingBalance": 119422,
+     "surplus": 482419,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 119422,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12009,
+     "debtInterest": 649,
+     "totalExpenditures": 12808,
+     "taxIncrement": 39485,
+     "debtProceeds": 0,
+     "totalRevenue": 48304,
+     "futureProjectCosts": 18400,
+     "futureProjectRevenue": 32624,
+     "endingBalance": 154918,
+     "surplus": 169142,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 154918,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 3580,
+     "debtProceeds": 0,
+     "totalRevenue": 18852,
+     "futureProjectCosts": 17050,
+     "futureProjectRevenue": 45118,
+     "endingBalance": 173620,
+     "surplus": 201688,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 173621,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 5596,
+     "debtProceeds": 0,
+     "totalRevenue": 16011,
+     "futureProjectCosts": 15700,
+     "futureProjectRevenue": 501289,
+     "endingBalance": 189482,
+     "surplus": 675071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 189482,
+     "capitalExpenditures": 1064409,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1064559,
+     "taxIncrement": 71570,
+     "debtProceeds": 739000,
+     "totalRevenue": 1147098,
+     "futureProjectCosts": 834405,
+     "futureProjectRevenue": 468898,
+     "endingBalance": 272021,
+     "surplus": -93486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 272021,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 354000,
+     "debtInterest": 30813,
+     "totalExpenditures": 384963,
+     "taxIncrement": 78108,
+     "debtProceeds": 0,
+     "totalRevenue": 88523,
+     "futureProjectCosts": 449444,
+     "futureProjectRevenue": 774520,
+     "endingBalance": -24419,
+     "surplus": 300657,
+     "worksheetIncrement": 78108,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 6456
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 24749
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 32665
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4085
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 10153
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -24419,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70876,
+     "debtInterest": 16448,
+     "totalExpenditures": 93174,
+     "taxIncrement": 154864,
+     "debtProceeds": 0,
+     "totalRevenue": 175462,
+     "futureProjectCosts": 355770,
+     "futureProjectRevenue": 583274,
+     "endingBalance": 57869,
+     "surplus": 285373,
+     "worksheetIncrement": 154864,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 14173
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 48588
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 66120
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7995
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 17988
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10201-006",
+   "coMuniCode": "10201",
+   "municipality": "ABBOTSFORD",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "MARATHON",
+   "createdDate": "2016-09-21",
+   "terminationDate": "2036-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 17873300,
+     "baseValue": 2947100,
+     "increment": 14926200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 24584700,
+     "baseValue": 2947100,
+     "increment": 21637600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 27490200,
+     "baseValue": 2947100,
+     "increment": 24543100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 27872100,
+     "baseValue": 2947100,
+     "increment": 24925000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 27147400,
+     "baseValue": 2301900,
+     "increment": 24845500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 38271600,
+     "baseValue": 2301900,
+     "increment": 35969700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 45756300,
+     "baseValue": 2301900,
+     "increment": 43454400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -118678,
+     "capitalExpenditures": 1350894,
+     "adminCosts": 9118,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1467971,
+     "taxIncrement": 260251,
+     "debtProceeds": 2325000,
+     "totalRevenue": 2585251,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 998602,
+     "surplus": 998602,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1004638,
+     "capitalExpenditures": 1029920,
+     "adminCosts": 17428,
+     "debtPrincipal": 75000,
+     "debtInterest": 77758,
+     "totalExpenditures": 1351386,
+     "taxIncrement": 401573,
+     "debtProceeds": 0,
+     "totalRevenue": 420169,
+     "futureProjectCosts": 4110882,
+     "futureProjectRevenue": 7620365,
+     "endingBalance": 73421,
+     "surplus": 3582904,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 73421,
+     "capitalExpenditures": 1214861,
+     "adminCosts": 9751,
+     "debtPrincipal": 210000,
+     "debtInterest": 96750,
+     "totalExpenditures": 1721782,
+     "taxIncrement": 417309,
+     "debtProceeds": 1020000,
+     "totalRevenue": 1473412,
+     "futureProjectCosts": 3921922,
+     "futureProjectRevenue": 14873392,
+     "endingBalance": -174949,
+     "surplus": 10776521,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -174949,
+     "capitalExpenditures": 875246,
+     "adminCosts": 20846,
+     "debtPrincipal": 275000,
+     "debtInterest": 103152,
+     "totalExpenditures": 1328284,
+     "taxIncrement": 868882,
+     "debtProceeds": 0,
+     "totalRevenue": 1353361,
+     "futureProjectCosts": 3435620,
+     "futureProjectRevenue": 14844107,
+     "endingBalance": -149872,
+     "surplus": 11258615,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -149872,
+     "capitalExpenditures": 803036,
+     "adminCosts": 55534,
+     "debtPrincipal": 285000,
+     "debtInterest": 91205,
+     "totalExpenditures": 1247091,
+     "taxIncrement": 921757,
+     "debtProceeds": 0,
+     "totalRevenue": 964854,
+     "futureProjectCosts": 3038735,
+     "futureProjectRevenue": 14365632,
+     "endingBalance": -432109,
+     "surplus": 10894788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -432109,
+     "capitalExpenditures": 1167744,
+     "adminCosts": 55836,
+     "debtPrincipal": 290000,
+     "debtInterest": 81068,
+     "totalExpenditures": 1706443,
+     "taxIncrement": 949655,
+     "debtProceeds": 0,
+     "totalRevenue": 1020209,
+     "futureProjectCosts": 2650518,
+     "futureProjectRevenue": 13466875,
+     "endingBalance": -1118343,
+     "surplus": 9698014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1118343,
+     "capitalExpenditures": 398190,
+     "adminCosts": 24250,
+     "debtPrincipal": 305000,
+     "debtInterest": 70688,
+     "totalExpenditures": 926424,
+     "taxIncrement": 953907,
+     "debtProceeds": 0,
+     "totalRevenue": 1033908,
+     "futureProjectCosts": 2257680,
+     "futureProjectRevenue": 13304596,
+     "endingBalance": -1010859,
+     "surplus": 10036057,
+     "worksheetIncrement": 953906,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 173317
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 287747
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 379778
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 47498
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 65567
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1010859,
+     "capitalExpenditures": 946097,
+     "adminCosts": 25987,
+     "debtPrincipal": 315000,
+     "debtInterest": 59608,
+     "totalExpenditures": 1500015,
+     "taxIncrement": 1015465,
+     "debtProceeds": 0,
+     "totalRevenue": 1237255,
+     "futureProjectCosts": 1913923,
+     "futureProjectRevenue": 15347642,
+     "endingBalance": -1273619,
+     "surplus": 12160100,
+     "worksheetIncrement": 1015465,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 164455
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 307218
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 418070
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 50549
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 75173
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10201-007",
+   "coMuniCode": "10201",
+   "municipality": "ABBOTSFORD",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2016-09-21",
+   "terminationDate": "2036-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 2070800,
+     "baseValue": 1619500,
+     "increment": 451300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1619500,
+     "increment": 462400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1619500,
+     "increment": 462400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1619500,
+     "increment": 462400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1267400,
+     "increment": 814500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1267400,
+     "increment": 814500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 2081900,
+     "baseValue": 1267400,
+     "increment": 814500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6035,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6035,
+     "surplus": -6035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -6035,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12296,
+     "debtProceeds": 0,
+     "totalRevenue": 12296,
+     "futureProjectCosts": 12550,
+     "futureProjectRevenue": 224532,
+     "endingBalance": 6111,
+     "surplus": 218093,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 6111,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12474,
+     "debtProceeds": 0,
+     "totalRevenue": 12474,
+     "futureProjectCosts": 12400,
+     "futureProjectRevenue": 203931,
+     "endingBalance": 18435,
+     "surplus": 209966,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 18435,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11996,
+     "debtProceeds": 0,
+     "totalRevenue": 11996,
+     "futureProjectCosts": 12250,
+     "futureProjectRevenue": 254894,
+     "endingBalance": 30281,
+     "surplus": 272925,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 30281,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 15931,
+     "debtProceeds": 0,
+     "totalRevenue": 15931,
+     "futureProjectCosts": 12100,
+     "futureProjectRevenue": 166586,
+     "endingBalance": 46062,
+     "surplus": 200548,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 46062,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11106,
+     "debtProceeds": 0,
+     "totalRevenue": 11106,
+     "futureProjectCosts": 11950,
+     "futureProjectRevenue": 153720,
+     "endingBalance": 57018,
+     "surplus": 198788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 57018,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10980,
+     "debtProceeds": 0,
+     "totalRevenue": 10980,
+     "futureProjectCosts": 11800,
+     "futureProjectRevenue": 245297,
+     "endingBalance": 67848,
+     "surplus": 301345,
+     "worksheetIncrement": 10980,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 3215
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 3125
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 4124
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 516
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 67847,
+     "capitalExpenditures": 12668,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13881,
+     "taxIncrement": 18869,
+     "debtProceeds": 0,
+     "totalRevenue": 18869,
+     "futureProjectCosts": 11650,
+     "futureProjectRevenue": 215710,
+     "endingBalance": 72835,
+     "surplus": 276895,
+     "worksheetIncrement": 18869,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 5391
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 5337
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 7263
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 878
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10211-002",
+   "coMuniCode": "10211",
+   "municipality": "COLBY",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": true,
+   "filesUnderCounty": "MARATHON",
+   "createdDate": "1993-09-29",
+   "terminationDate": "2020-09-29",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 6294200,
+     "baseValue": 257500,
+     "increment": 6036700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -513212,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 434457,
+     "debtInterest": 32362,
+     "totalExpenditures": 486969,
+     "taxIncrement": 468912,
+     "debtProceeds": 0,
+     "totalRevenue": 479812,
+     "futureProjectCosts": 810622,
+     "futureProjectRevenue": 1527007,
+     "endingBalance": -520369,
+     "surplus": 196016,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -520369,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 449641,
+     "debtInterest": 24344,
+     "totalExpenditures": 474135,
+     "taxIncrement": 502336,
+     "debtProceeds": 0,
+     "totalRevenue": 519209,
+     "futureProjectCosts": 336572,
+     "futureProjectRevenue": 1075432,
+     "endingBalance": -475295,
+     "surplus": 263565,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -475295,
+     "capitalExpenditures": 0,
+     "adminCosts": 9750,
+     "debtPrincipal": 317726,
+     "debtInterest": 13656,
+     "totalExpenditures": 341532,
+     "taxIncrement": 530216,
+     "debtProceeds": 0,
+     "totalRevenue": 547630,
+     "futureProjectCosts": 297284,
+     "futureProjectRevenue": 566481,
+     "endingBalance": -269197,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10211-004",
+   "coMuniCode": "10211",
+   "municipality": "COLBY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "MARATHON",
+   "createdDate": "2022-06-07",
+   "terminationDate": "2042-06-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 4433700,
+     "baseValue": 3180800,
+     "increment": 1252900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 4663000,
+     "baseValue": 3180800,
+     "increment": 1482200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 4681800,
+     "baseValue": 3180800,
+     "increment": 1501000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 5362900,
+     "baseValue": 3180800,
+     "increment": 2182100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -13000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 107590,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 18150,
+     "futureProjectRevenue": 603378,
+     "endingBalance": -120590,
+     "surplus": 464638,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -120590,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13097,
+     "taxIncrement": 30169,
+     "debtProceeds": 0,
+     "totalRevenue": 30169,
+     "futureProjectCosts": 17850,
+     "futureProjectRevenue": 837490,
+     "endingBalance": -103518,
+     "surplus": 716122,
+     "worksheetIncrement": 30169,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 8712
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 9992
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 9221
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1593
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 651
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -103518,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30262,
+     "taxIncrement": 44078,
+     "debtProceeds": 0,
+     "totalRevenue": 48585,
+     "futureProjectCosts": 17700,
+     "futureProjectRevenue": 588523,
+     "endingBalance": -85195,
+     "surplus": 485628,
+     "worksheetIncrement": 44078,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 9811
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 14300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 14768
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2463
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 2736
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10116-001",
+   "coMuniCode": "10116",
+   "municipality": "DORCHESTER",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1992-09-28",
+   "terminationDate": "2022-09-28",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1992,
+     "currentValue": 6851300,
+     "baseValue": 233000,
+     "increment": 6618300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1992,
+     "currentValue": 7174200,
+     "baseValue": 233000,
+     "increment": 6941200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1992,
+     "currentValue": 6969800,
+     "baseValue": 233000,
+     "increment": 6736800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -542540,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 19368,
+     "totalExpenditures": 19518,
+     "taxIncrement": 159270,
+     "debtProceeds": 0,
+     "totalRevenue": 162056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -400002,
+     "surplus": -400002,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -400002,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13189,
+     "totalExpenditures": 13339,
+     "taxIncrement": 152238,
+     "debtProceeds": 0,
+     "totalRevenue": 165031,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -248310,
+     "surplus": -248310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -248310,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 6066,
+     "totalExpenditures": 6216,
+     "taxIncrement": 167501,
+     "debtProceeds": 0,
+     "totalRevenue": 181059,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -73467,
+     "surplus": -73467,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -81550,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 163488,
+     "debtProceeds": 0,
+     "totalRevenue": 179981,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 98281,
+     "surplus": 98281,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 98281,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 163464,
+     "debtProceeds": 0,
+     "totalRevenue": 175845,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 273976,
+     "surplus": 273976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10116-002",
+   "coMuniCode": "10116",
+   "municipality": "DORCHESTER",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1995-09-25",
+   "terminationDate": "2022-09-25",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 25051400,
+     "baseValue": 15499400,
+     "increment": 9552000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 26149100,
+     "baseValue": 15499400,
+     "increment": 10649700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 27946300,
+     "baseValue": 15499400,
+     "increment": 12446900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1106588,
+     "capitalExpenditures": 26003,
+     "adminCosts": 236,
+     "debtPrincipal": 0,
+     "debtInterest": 40121,
+     "totalExpenditures": 130710,
+     "taxIncrement": 197039,
+     "debtProceeds": 0,
+     "totalRevenue": 393583,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -843715,
+     "surplus": -843715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -843715,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 32087,
+     "totalExpenditures": 32237,
+     "taxIncrement": 185319,
+     "debtProceeds": 0,
+     "totalRevenue": 197098,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -678854,
+     "surplus": -678854,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -678854,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 24330,
+     "totalExpenditures": 24480,
+     "taxIncrement": 203898,
+     "debtProceeds": 0,
+     "totalRevenue": 220401,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -482933,
+     "surplus": -482933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -474781,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 13931,
+     "totalExpenditures": 14081,
+     "taxIncrement": 235958,
+     "debtProceeds": 0,
+     "totalRevenue": 259761,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -229101,
+     "surplus": -229101,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -229099,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 250799,
+     "debtProceeds": 0,
+     "totalRevenue": 269920,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 40671,
+     "surplus": 40671,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10131-001",
+   "coMuniCode": "10131",
+   "municipality": "GRANTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2008-10-08",
+   "terminationDate": "2034-10-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 2209200,
+     "baseValue": 1363000,
+     "increment": 846200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 2208000,
+     "baseValue": 1363000,
+     "increment": 845000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 2330000,
+     "baseValue": 1363000,
+     "increment": 967000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 2885500,
+     "baseValue": 1363000,
+     "increment": 1522500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 3167400,
+     "baseValue": 1363000,
+     "increment": 1804400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 3472800,
+     "baseValue": 1363000,
+     "increment": 2109800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 4248200,
+     "baseValue": 1363000,
+     "increment": 2885200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2534,
+     "capitalExpenditures": 2498,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2648,
+     "taxIncrement": 9905,
+     "debtProceeds": 0,
+     "totalRevenue": 9906,
+     "futureProjectCosts": 15000,
+     "futureProjectRevenue": 10000,
+     "endingBalance": 4724,
+     "surplus": -276,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -276,
+     "capitalExpenditures": 9425,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9575,
+     "taxIncrement": 13819,
+     "debtProceeds": 0,
+     "totalRevenue": 13824,
+     "futureProjectCosts": 30000,
+     "futureProjectRevenue": 15078,
+     "endingBalance": 3973,
+     "surplus": -10949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 3973,
+     "capitalExpenditures": 5843,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5993,
+     "taxIncrement": 15169,
+     "debtProceeds": 0,
+     "totalRevenue": 15174,
+     "futureProjectCosts": 210000,
+     "futureProjectRevenue": 105000,
+     "endingBalance": 13154,
+     "surplus": -91846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 13154,
+     "capitalExpenditures": 11892,
+     "adminCosts": 0,
+     "debtPrincipal": 5274,
+     "debtInterest": 391,
+     "totalExpenditures": 17707,
+     "taxIncrement": 20185,
+     "debtProceeds": 0,
+     "totalRevenue": 20192,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 105000,
+     "endingBalance": 15639,
+     "surplus": -379361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 15639,
+     "capitalExpenditures": 892,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6711,
+     "taxIncrement": 19508,
+     "debtProceeds": 0,
+     "totalRevenue": 19618,
+     "futureProjectCosts": 502520,
+     "futureProjectRevenue": 78472,
+     "endingBalance": 28546,
+     "surplus": -395502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 28546,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24150,
+     "taxIncrement": 26610,
+     "debtProceeds": 0,
+     "totalRevenue": 26720,
+     "futureProjectCosts": 502520,
+     "futureProjectRevenue": 215798,
+     "endingBalance": 31116,
+     "surplus": -255606,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 21575,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 21575,
+     "debtProceeds": 0,
+     "totalRevenue": 21586,
+     "futureProjectCosts": 502520,
+     "futureProjectRevenue": 215798,
+     "endingBalance": 43161,
+     "surplus": -243561,
+     "worksheetIncrement": 26611,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 8583
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTON",
+       "amount": 5003
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTON AREA",
+       "amount": 7112
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 877
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 30444,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 224,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 30518,
+     "surplus": 30518,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10231-001",
+   "coMuniCode": "10231",
+   "municipality": "GREENWOOD",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1991-09-27",
+   "terminationDate": "2022-04-07",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1991,
+     "currentValue": 1328900,
+     "baseValue": 239000,
+     "increment": 1089900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1991,
+     "currentValue": 1501400,
+     "baseValue": 239000,
+     "increment": 1262400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -139938,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 7500,
+     "debtInterest": 663,
+     "totalExpenditures": 8958,
+     "taxIncrement": 30997,
+     "debtProceeds": 0,
+     "totalRevenue": 30997,
+     "futureProjectCosts": 15632,
+     "futureProjectRevenue": 129605,
+     "endingBalance": -117899,
+     "surplus": -3926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -117899,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 7500,
+     "debtInterest": 326,
+     "totalExpenditures": 8360,
+     "taxIncrement": 32211,
+     "debtProceeds": 0,
+     "totalRevenue": 72433,
+     "futureProjectCosts": 7850,
+     "futureProjectRevenue": 98836,
+     "endingBalance": -53826,
+     "surplus": 37160,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -53826,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1229,
+     "taxIncrement": 32945,
+     "debtProceeds": 0,
+     "totalRevenue": 32945,
+     "futureProjectCosts": 6900,
+     "futureProjectRevenue": 66601,
+     "endingBalance": -22110,
+     "surplus": 37591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -22110,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1580,
+     "taxIncrement": 33301,
+     "debtProceeds": 0,
+     "totalRevenue": 33301,
+     "futureProjectCosts": 45905,
+     "futureProjectRevenue": 36294,
+     "endingBalance": 9611,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10231-002",
+   "coMuniCode": "10231",
+   "municipality": "GREENWOOD",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1998-03-17",
+   "terminationDate": "2024-03-17",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 268000,
+     "baseValue": 58300,
+     "increment": 209700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 279700,
+     "baseValue": 58300,
+     "increment": 221400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 338400,
+     "baseValue": 58300,
+     "increment": 280100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 349100,
+     "baseValue": 58300,
+     "increment": 290800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -79450,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 795,
+     "taxIncrement": 8665,
+     "debtProceeds": 0,
+     "totalRevenue": 8665,
+     "futureProjectCosts": 10650,
+     "futureProjectRevenue": 40881,
+     "endingBalance": -71580,
+     "surplus": -41349,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -71580,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 534,
+     "taxIncrement": 5787,
+     "debtProceeds": 0,
+     "totalRevenue": 5841,
+     "futureProjectCosts": 10700,
+     "futureProjectRevenue": 37948,
+     "endingBalance": -66273,
+     "surplus": -39025,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -66273,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1231,
+     "taxIncrement": 6325,
+     "debtProceeds": 0,
+     "totalRevenue": 6325,
+     "futureProjectCosts": 9750,
+     "futureProjectRevenue": 32036,
+     "endingBalance": -61179,
+     "surplus": -38893,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -61179,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1508,
+     "taxIncrement": 6407,
+     "debtProceeds": 0,
+     "totalRevenue": 6407,
+     "futureProjectCosts": 8800,
+     "futureProjectRevenue": 25461,
+     "endingBalance": -56280,
+     "surplus": -39619,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -56280,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1487,
+     "taxIncrement": 6365,
+     "debtProceeds": 0,
+     "totalRevenue": 6365,
+     "futureProjectCosts": 9950,
+     "futureProjectRevenue": 21011,
+     "endingBalance": -51402,
+     "surplus": -40341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -51402,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2493,
+     "taxIncrement": 7004,
+     "debtProceeds": 0,
+     "totalRevenue": 7004,
+     "futureProjectCosts": 8300,
+     "futureProjectRevenue": 13755,
+     "endingBalance": -46891,
+     "surplus": -41436,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10231-003",
+   "coMuniCode": "10231",
+   "municipality": "GREENWOOD",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2019-08-21",
+   "terminationDate": "2039-08-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 416700,
+     "baseValue": 394700,
+     "increment": 22000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 2439200,
+     "baseValue": 394700,
+     "increment": 2044500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 3405100,
+     "baseValue": 394700,
+     "increment": 3010400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 3531800,
+     "baseValue": 394700,
+     "increment": 3137100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 6706300,
+     "baseValue": 394700,
+     "increment": 6311600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 7102700,
+     "baseValue": 394700,
+     "increment": 6708000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 7768400,
+     "baseValue": 394700,
+     "increment": 7373700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -15500,
+     "capitalExpenditures": 105547,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 106777,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 7803571,
+     "futureProjectRevenue": 7795000,
+     "endingBalance": -122277,
+     "surplus": -130848,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -122277,
+     "capitalExpenditures": 53663,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55172,
+     "taxIncrement": 672,
+     "debtProceeds": 0,
+     "totalRevenue": 672,
+     "futureProjectCosts": 7376479,
+     "futureProjectRevenue": 7703780,
+     "endingBalance": -176777,
+     "surplus": 150524,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -176777,
+     "capitalExpenditures": 111519,
+     "adminCosts": 2030,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 143162,
+     "taxIncrement": 58780,
+     "debtProceeds": 0,
+     "totalRevenue": 58780,
+     "futureProjectCosts": 5697376,
+     "futureProjectRevenue": 5925274,
+     "endingBalance": -261159,
+     "surplus": -33261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -261159,
+     "capitalExpenditures": 60406,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 25780,
+     "totalExpenditures": 116914,
+     "taxIncrement": 75274,
+     "debtProceeds": 0,
+     "totalRevenue": 75274,
+     "futureProjectCosts": 5728986,
+     "futureProjectRevenue": 5824193,
+     "endingBalance": -302799,
+     "surplus": -207592,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -302799,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9520,
+     "totalExpenditures": 41826,
+     "taxIncrement": 74193,
+     "debtProceeds": 0,
+     "totalRevenue": 74193,
+     "futureProjectCosts": 5501537,
+     "futureProjectRevenue": 5839393,
+     "endingBalance": -270432,
+     "surplus": 67424,
+     "worksheetIncrement": 74193,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 21814
+      },
+      {
+       "kind": "municipal",
+       "name": "GREENWOOD",
+       "amount": 26630
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREENWOOD",
+       "amount": 23669
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2080
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -270432,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7701,
+     "totalExpenditures": 102050,
+     "taxIncrement": 144696,
+     "debtProceeds": 0,
+     "totalRevenue": 144904,
+     "futureProjectCosts": 6168301,
+     "futureProjectRevenue": 6253533,
+     "endingBalance": -227578,
+     "surplus": -142346,
+     "worksheetIncrement": 144696,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 41777
+      },
+      {
+       "kind": "municipal",
+       "name": "GREENWOOD",
+       "amount": 47669
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GREENWOOD",
+       "amount": 51067
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4183
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10246-001",
+   "coMuniCode": "10246",
+   "municipality": "LOYAL",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1995-08-29",
+   "terminationDate": "2022-08-29",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 101384,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 98898,
+     "taxIncrement": 71247,
+     "debtProceeds": 0,
+     "totalRevenue": 71247,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 73733,
+     "surplus": 73733,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10246-002",
+   "coMuniCode": "10246",
+   "municipality": "LOYAL",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2006-08-15",
+   "terminationDate": "2026-08-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 9898600,
+     "baseValue": 4567400,
+     "increment": 5331200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 10381200,
+     "baseValue": 4567400,
+     "increment": 5813800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 523049,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 90974,
+     "debtProceeds": 0,
+     "totalRevenue": 90974,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 70000,
+     "endingBalance": 614023,
+     "surplus": 284023,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 613094,
+     "capitalExpenditures": 537993,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 538743,
+     "taxIncrement": 89743,
+     "debtProceeds": 0,
+     "totalRevenue": 95473,
+     "futureProjectCosts": 90000,
+     "futureProjectRevenue": 116000,
+     "endingBalance": 169824,
+     "surplus": 195824,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 170016,
+     "capitalExpenditures": 93041,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 93991,
+     "taxIncrement": 116109,
+     "debtProceeds": 0,
+     "totalRevenue": 116109,
+     "futureProjectCosts": 90000,
+     "futureProjectRevenue": 120000,
+     "endingBalance": 192134,
+     "surplus": 222134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 192224,
+     "capitalExpenditures": 50954,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51779,
+     "taxIncrement": 150663,
+     "debtProceeds": 0,
+     "totalRevenue": 150663,
+     "futureProjectCosts": 244849,
+     "futureProjectRevenue": 120000,
+     "endingBalance": 291108,
+     "surplus": 166259,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10261-002",
+   "coMuniCode": "10261",
+   "municipality": "NEILLSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1999-08-30",
+   "terminationDate": "2024-04-15",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 3568600,
+     "baseValue": 107200,
+     "increment": 3461400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 3594900,
+     "baseValue": 107200,
+     "increment": 3487700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 3968400,
+     "baseValue": 107200,
+     "increment": 3861200
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 6409600,
+     "baseValue": 107200,
+     "increment": 6302400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -286935,
+     "capitalExpenditures": 0,
+     "adminCosts": 28,
+     "debtPrincipal": 70181,
+     "debtInterest": 8028,
+     "totalExpenditures": 78387,
+     "taxIncrement": 85028,
+     "debtProceeds": 0,
+     "totalRevenue": 85425,
+     "futureProjectCosts": 260397,
+     "futureProjectRevenue": 540294,
+     "endingBalance": -279897,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -279897,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 71938,
+     "debtInterest": 6271,
+     "totalExpenditures": 78389,
+     "taxIncrement": 81825,
+     "debtProceeds": 0,
+     "totalRevenue": 82877,
+     "futureProjectCosts": 182187,
+     "futureProjectRevenue": 457596,
+     "endingBalance": -275409,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -275409,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 73735,
+     "debtInterest": 4474,
+     "totalExpenditures": 78389,
+     "taxIncrement": 84234,
+     "debtProceeds": 0,
+     "totalRevenue": 113304,
+     "futureProjectCosts": 103977,
+     "futureProjectRevenue": 344471,
+     "endingBalance": -240494,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -240494,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 75589,
+     "debtInterest": 2621,
+     "totalExpenditures": 78390,
+     "taxIncrement": 86203,
+     "debtProceeds": 0,
+     "totalRevenue": 86609,
+     "futureProjectCosts": 25767,
+     "futureProjectRevenue": 258042,
+     "endingBalance": -232275,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -232275,
+     "capitalExpenditures": 0,
+     "adminCosts": 20,
+     "debtPrincipal": 24992,
+     "debtInterest": 724,
+     "totalExpenditures": 25886,
+     "taxIncrement": 91174,
+     "debtProceeds": 0,
+     "totalRevenue": 91699,
+     "futureProjectCosts": 5020,
+     "futureProjectRevenue": 171482,
+     "endingBalance": -166462,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -166462,
+     "capitalExpenditures": 0,
+     "adminCosts": 22,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 172,
+     "taxIncrement": 83459,
+     "debtProceeds": 0,
+     "totalRevenue": 83984,
+     "futureProjectCosts": 52252,
+     "futureProjectRevenue": 134902,
+     "endingBalance": -82650,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10261-003",
+   "coMuniCode": "10261",
+   "municipality": "NEILLSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2006-08-22",
+   "terminationDate": "2027-02-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3380300,
+     "baseValue": 304800,
+     "increment": 3075500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 3243600,
+     "baseValue": 304800,
+     "increment": 2938800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 3186200,
+     "baseValue": 304800,
+     "increment": 2881400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 3903700,
+     "baseValue": 304800,
+     "increment": 3598900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 3595200,
+     "baseValue": 304800,
+     "increment": 3290400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 4236600,
+     "baseValue": 304800,
+     "increment": 3931800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 4247100,
+     "baseValue": 304800,
+     "increment": 3942300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -130,
+     "capitalExpenditures": 0,
+     "adminCosts": 27,
+     "debtPrincipal": 77584,
+     "debtInterest": 19308,
+     "totalExpenditures": 97069,
+     "taxIncrement": 75523,
+     "debtProceeds": 0,
+     "totalRevenue": 96959,
+     "futureProjectCosts": 775128,
+     "futureProjectRevenue": 775368,
+     "endingBalance": -240,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -240,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 79523,
+     "debtInterest": 17369,
+     "totalExpenditures": 97072,
+     "taxIncrement": 72912,
+     "debtProceeds": 0,
+     "totalRevenue": 97534,
+     "futureProjectCosts": 678237,
+     "futureProjectRevenue": 678015,
+     "endingBalance": 222,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 222,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 81511,
+     "debtInterest": 15380,
+     "totalExpenditures": 97071,
+     "taxIncrement": 75239,
+     "debtProceeds": 0,
+     "totalRevenue": 96960,
+     "futureProjectCosts": 581346,
+     "futureProjectRevenue": 581235,
+     "endingBalance": 111,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 111,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 83549,
+     "debtInterest": 13342,
+     "totalExpenditures": 97071,
+     "taxIncrement": 76598,
+     "debtProceeds": 0,
+     "totalRevenue": 96960,
+     "futureProjectCosts": 484455,
+     "futureProjectRevenue": 484455,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 21,
+     "debtPrincipal": 85638,
+     "debtInterest": 11254,
+     "totalExpenditures": 97063,
+     "taxIncrement": 76827,
+     "debtProceeds": 0,
+     "totalRevenue": 96961,
+     "futureProjectCosts": 387564,
+     "futureProjectRevenue": 387666,
+     "endingBalance": -102,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -102,
+     "capitalExpenditures": 0,
+     "adminCosts": 21,
+     "debtPrincipal": 87779,
+     "debtInterest": 9113,
+     "totalExpenditures": 97063,
+     "taxIncrement": 62285,
+     "debtProceeds": 0,
+     "totalRevenue": 96961,
+     "futureProjectCosts": 290673,
+     "futureProjectRevenue": 290877,
+     "endingBalance": -204,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -204,
+     "capitalExpenditures": 0,
+     "adminCosts": 24,
+     "debtPrincipal": 89973,
+     "debtInterest": 6918,
+     "totalExpenditures": 97065,
+     "taxIncrement": 77012,
+     "debtProceeds": 0,
+     "totalRevenue": 96960,
+     "futureProjectCosts": 203782,
+     "futureProjectRevenue": 194091,
+     "endingBalance": -309,
+     "surplus": -10000,
+     "worksheetIncrement": 77028,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 25020
+      },
+      {
+       "kind": "municipal",
+       "name": "NEILLSVILLE",
+       "amount": 29902
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEILLSVILLE",
+       "amount": 19705
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2385
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -309,
+     "capitalExpenditures": 0,
+     "adminCosts": 35,
+     "debtPrincipal": 92223,
+     "debtInterest": 4669,
+     "totalExpenditures": 97077,
+     "taxIncrement": 69224,
+     "debtProceeds": 0,
+     "totalRevenue": 104109,
+     "futureProjectCosts": 110832,
+     "futureProjectRevenue": 104109,
+     "endingBalance": 6723,
+     "surplus": 0,
+     "worksheetIncrement": 69228,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 21778
+      },
+      {
+       "kind": "municipal",
+       "name": "NEILLSVILLE",
+       "amount": 25835
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEILLSVILLE",
+       "amount": 19430
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2181
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10261-004",
+   "coMuniCode": "10261",
+   "municipality": "NEILLSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2021-09-14",
+   "terminationDate": "2041-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 7850500,
+     "baseValue": 6430400,
+     "increment": 1420100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 9347700,
+     "baseValue": 6430400,
+     "increment": 2917300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 12391000,
+     "baseValue": 6331600,
+     "increment": 6059400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 14707400,
+     "baseValue": 6331600,
+     "increment": 8375800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 14230900,
+     "baseValue": 6331600,
+     "increment": 7899300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 387753,
+     "adminCosts": 713,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 619987,
+     "taxIncrement": 0,
+     "debtProceeds": 1200000,
+     "totalRevenue": 1201046,
+     "futureProjectCosts": 2058088,
+     "futureProjectRevenue": 1477029,
+     "endingBalance": 581059,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 581059,
+     "capitalExpenditures": 203026,
+     "adminCosts": 22,
+     "debtPrincipal": 68654,
+     "debtInterest": 39177,
+     "totalExpenditures": 356029,
+     "taxIncrement": 30701,
+     "debtProceeds": 0,
+     "totalRevenue": 36175,
+     "futureProjectCosts": 1730237,
+     "futureProjectRevenue": 1469032,
+     "endingBalance": 261205,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 261205,
+     "capitalExpenditures": 119221,
+     "adminCosts": 23,
+     "debtPrincipal": 71419,
+     "debtInterest": 36412,
+     "totalExpenditures": 372225,
+     "taxIncrement": 62444,
+     "debtProceeds": 0,
+     "totalRevenue": 66157,
+     "futureProjectCosts": 1361725,
+     "futureProjectRevenue": 1406588,
+     "endingBalance": -44863,
+     "surplus": 0,
+     "worksheetIncrement": 62439,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 20287
+      },
+      {
+       "kind": "municipal",
+       "name": "NEILLSVILLE",
+       "amount": 24246
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEILLSVILLE",
+       "amount": 15977
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1934
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -44863,
+     "capitalExpenditures": 0,
+     "adminCosts": 35,
+     "debtPrincipal": 73719,
+     "debtInterest": 34112,
+     "totalExpenditures": 208016,
+     "taxIncrement": 127491,
+     "debtProceeds": 0,
+     "totalRevenue": 129340,
+     "futureProjectCosts": 1158439,
+     "futureProjectRevenue": 1281978,
+     "endingBalance": -123539,
+     "surplus": 0,
+     "worksheetIncrement": 127486,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 40109
+      },
+      {
+       "kind": "municipal",
+       "name": "NEILLSVILLE",
+       "amount": 47581
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEILLSVILLE",
+       "amount": 35785
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4016
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10261-005",
+   "coMuniCode": "10261",
+   "municipality": "NEILLSVILLE",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 4535700,
+     "baseValue": 4338700,
+     "increment": 197000
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "10265-003",
+   "coMuniCode": "10265",
+   "municipality": "OWEN",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "3D",
+   "tidTypeDesc": "Reh/Cons post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1996-09-24",
+   "terminationDate": "2033-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 972900,
+     "baseValue": 6100,
+     "increment": 966800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 1049200,
+     "baseValue": 6100,
+     "increment": 1043100
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 1751200,
+     "baseValue": 6100,
+     "increment": 1745100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 1878400,
+     "baseValue": 6100,
+     "increment": 1872300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1996,
+     "currentValue": 2278100,
+     "baseValue": 6100,
+     "increment": 2272000
+    },
+    {
+     "year": 2025,
+     "baseYear": 1996,
+     "currentValue": 2292100,
+     "baseValue": 6100,
+     "increment": 2286000
+    },
+    {
+     "year": 2026,
+     "baseYear": 1996,
+     "currentValue": 1396700,
+     "baseValue": 6100,
+     "increment": 1390600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -303474,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 2625,
+     "totalExpenditures": 38740,
+     "taxIncrement": 21100,
+     "debtProceeds": 0,
+     "totalRevenue": 43950,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -298264,
+     "surplus": -298264,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -298264,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 1147,
+     "totalExpenditures": 36607,
+     "taxIncrement": 21100,
+     "debtProceeds": 0,
+     "totalRevenue": 39418,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -295453,
+     "surplus": -295453,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -295453,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 400,
+     "taxIncrement": 22246,
+     "debtProceeds": 0,
+     "totalRevenue": 28296,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -267557,
+     "surplus": -267557,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -267557,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 664,
+     "taxIncrement": 25697,
+     "debtProceeds": 0,
+     "totalRevenue": 25697,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -242524,
+     "surplus": -242524,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -242524,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2750,
+     "taxIncrement": 26709,
+     "debtProceeds": 0,
+     "totalRevenue": 26709,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 218565,
+     "endingBalance": -218565,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -218565,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2000,
+     "taxIncrement": 41534,
+     "debtProceeds": 0,
+     "totalRevenue": 42566,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 177999,
+     "endingBalance": -177999,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -177999,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2751,
+     "taxIncrement": 42597,
+     "debtProceeds": 0,
+     "totalRevenue": 42597,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 138153,
+     "endingBalance": -138153,
+     "surplus": 0,
+     "worksheetIncrement": 42594,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 13020
+      },
+      {
+       "kind": "municipal",
+       "name": "OWEN",
+       "amount": 14245
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 14091
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1241
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -138153,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2673,
+     "taxIncrement": 48547,
+     "debtProceeds": 0,
+     "totalRevenue": 48549,
+     "futureProjectCosts": 31384,
+     "futureProjectRevenue": 123661,
+     "endingBalance": -92277,
+     "surplus": 0,
+     "worksheetIncrement": 48538,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 15041
+      },
+      {
+       "kind": "municipal",
+       "name": "OWEN",
+       "amount": 16665
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 15335
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1506
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10265-004",
+   "coMuniCode": "10265",
+   "municipality": "OWEN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2004-09-28",
+   "terminationDate": "2037-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 17113200,
+     "baseValue": 2268400,
+     "increment": 14844800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 16765100,
+     "baseValue": 2268400,
+     "increment": 14496700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 18378500,
+     "baseValue": 2268400,
+     "increment": 16110100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 20273400,
+     "baseValue": 2268400,
+     "increment": 18005000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 19060300,
+     "baseValue": 2268400,
+     "increment": 16791900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 21065400,
+     "baseValue": 2268400,
+     "increment": 18797000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 17668300,
+     "baseValue": 2268400,
+     "increment": 15399900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 583056,
+     "capitalExpenditures": 166376,
+     "adminCosts": 0,
+     "debtPrincipal": 85013,
+     "debtInterest": 150500,
+     "totalExpenditures": 405539,
+     "taxIncrement": 280331,
+     "debtProceeds": 0,
+     "totalRevenue": 439989,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 617506,
+     "surplus": 617506,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 589536,
+     "capitalExpenditures": 260907,
+     "adminCosts": 0,
+     "debtPrincipal": 1486347,
+     "debtInterest": 127788,
+     "totalExpenditures": 3248683,
+     "taxIncrement": 312431,
+     "debtProceeds": 4084000,
+     "totalRevenue": 4519095,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1859948,
+     "surplus": 1859948,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2029595,
+     "capitalExpenditures": 129379,
+     "adminCosts": 0,
+     "debtPrincipal": 1682398,
+     "debtInterest": 307841,
+     "totalExpenditures": 2156226,
+     "taxIncrement": 362203,
+     "debtProceeds": 0,
+     "totalRevenue": 530177,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 403546,
+     "surplus": 403546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 403546,
+     "capitalExpenditures": 403285,
+     "adminCosts": 0,
+     "debtPrincipal": 159464,
+     "debtInterest": 176210,
+     "totalExpenditures": 781418,
+     "taxIncrement": 394568,
+     "debtProceeds": 0,
+     "totalRevenue": 541910,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 164038,
+     "surplus": 164038,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 164038,
+     "capitalExpenditures": 2126871,
+     "adminCosts": 0,
+     "debtPrincipal": 164027,
+     "debtInterest": 238713,
+     "totalExpenditures": 2635932,
+     "taxIncrement": 371336,
+     "debtProceeds": 1919000,
+     "totalRevenue": 2850688,
+     "futureProjectCosts": 378794,
+     "futureProjectRevenue": 0,
+     "endingBalance": 378794,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 378794,
+     "capitalExpenditures": 1390396,
+     "adminCosts": 5700,
+     "debtPrincipal": 169605,
+     "debtInterest": 243723,
+     "totalExpenditures": 1809424,
+     "taxIncrement": 383852,
+     "debtProceeds": 0,
+     "totalRevenue": 498220,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 932410,
+     "endingBalance": -932410,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -932410,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 177000,
+     "debtInterest": 243952,
+     "totalExpenditures": 563896,
+     "taxIncrement": 409603,
+     "debtProceeds": 0,
+     "totalRevenue": 590552,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 905754,
+     "endingBalance": -905754,
+     "surplus": 0,
+     "worksheetIncrement": 409607,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 125197
+      },
+      {
+       "kind": "municipal",
+       "name": "OWEN",
+       "amount": 136976
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 135494
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 11936
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -905754,
+     "capitalExpenditures": 3500,
+     "adminCosts": 3257,
+     "debtPrincipal": 185000,
+     "debtInterest": 236498,
+     "totalExpenditures": 428255,
+     "taxIncrement": 358727,
+     "debtProceeds": 0,
+     "totalRevenue": 782205,
+     "futureProjectCosts": 6431018,
+     "futureProjectRevenue": 6982822,
+     "endingBalance": -551804,
+     "surplus": 0,
+     "worksheetIncrement": 358736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 111144
+      },
+      {
+       "kind": "municipal",
+       "name": "OWEN",
+       "amount": 123138
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 113316
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 11129
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10286-004",
+   "coMuniCode": "10286",
+   "municipality": "THORP",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1993-11-08",
+   "terminationDate": "2020-11-08",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 6764300,
+     "baseValue": 636000,
+     "increment": 6128300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 42513,
+     "capitalExpenditures": 0,
+     "adminCosts": 4236,
+     "debtPrincipal": 17974,
+     "debtInterest": 4707,
+     "totalExpenditures": 101392,
+     "taxIncrement": 116127,
+     "debtProceeds": 0,
+     "totalRevenue": 131102,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 72223,
+     "surplus": 72223,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 72224,
+     "capitalExpenditures": 0,
+     "adminCosts": 5098,
+     "debtPrincipal": 18920,
+     "debtInterest": 3857,
+     "totalExpenditures": 101565,
+     "taxIncrement": 121393,
+     "debtProceeds": 0,
+     "totalRevenue": 129428,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 100087,
+     "surplus": 100087,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 100086,
+     "capitalExpenditures": 0,
+     "adminCosts": 5843,
+     "debtPrincipal": 27300,
+     "debtInterest": 4871,
+     "totalExpenditures": 86315,
+     "taxIncrement": 132406,
+     "debtProceeds": 0,
+     "totalRevenue": 155949,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 169720,
+     "surplus": 169720,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10286-005",
+   "coMuniCode": "10286",
+   "municipality": "THORP",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1999-02-23",
+   "terminationDate": "2022-02-23",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 8899300,
+     "baseValue": 285400,
+     "increment": 8613900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 9285200,
+     "baseValue": 285400,
+     "increment": 8999800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -159513,
+     "capitalExpenditures": 0,
+     "adminCosts": 4236,
+     "debtPrincipal": 57569,
+     "debtInterest": 13152,
+     "totalExpenditures": 74957,
+     "taxIncrement": 187177,
+     "debtProceeds": 0,
+     "totalRevenue": 187575,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -46895,
+     "surplus": -46895,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -46894,
+     "capitalExpenditures": 0,
+     "adminCosts": 5098,
+     "debtPrincipal": 61064,
+     "debtInterest": 11643,
+     "totalExpenditures": 77805,
+     "taxIncrement": 181913,
+     "debtProceeds": 0,
+     "totalRevenue": 187947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 63248,
+     "surplus": 63248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 63248,
+     "capitalExpenditures": 0,
+     "adminCosts": 5993,
+     "debtPrincipal": 246430,
+     "debtInterest": 13624,
+     "totalExpenditures": 421275,
+     "taxIncrement": 189159,
+     "debtProceeds": 0,
+     "totalRevenue": 466415,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 108388,
+     "surplus": 108388,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 108388,
+     "capitalExpenditures": 0,
+     "adminCosts": 1176,
+     "debtPrincipal": 88943,
+     "debtInterest": 2011,
+     "totalExpenditures": 92130,
+     "taxIncrement": 194326,
+     "debtProceeds": 0,
+     "totalRevenue": 217093,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 233351,
+     "surplus": 233351,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10286-006",
+   "coMuniCode": "10286",
+   "municipality": "THORP",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2000-05-08",
+   "terminationDate": "2023-05-08",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 6539700,
+     "baseValue": 1582000,
+     "increment": 4957700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 6631200,
+     "baseValue": 1582000,
+     "increment": 5049200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -127497,
+     "capitalExpenditures": 0,
+     "adminCosts": 4236,
+     "debtPrincipal": 0,
+     "debtInterest": 11748,
+     "totalExpenditures": 98568,
+     "taxIncrement": 105728,
+     "debtProceeds": 0,
+     "totalRevenue": 108496,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -117569,
+     "surplus": -117569,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -117570,
+     "capitalExpenditures": 0,
+     "adminCosts": 5098,
+     "debtPrincipal": 52115,
+     "debtInterest": 5460,
+     "totalExpenditures": 90237,
+     "taxIncrement": 107254,
+     "debtProceeds": 0,
+     "totalRevenue": 113267,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -94540,
+     "surplus": -94540,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -94540,
+     "capitalExpenditures": 0,
+     "adminCosts": 5665,
+     "debtPrincipal": 78457,
+     "debtInterest": 2760,
+     "totalExpenditures": 116710,
+     "taxIncrement": 115168,
+     "debtProceeds": 0,
+     "totalRevenue": 118003,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -93247,
+     "surplus": -93247,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -93247,
+     "capitalExpenditures": 0,
+     "adminCosts": 1186,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31928,
+     "taxIncrement": 111843,
+     "debtProceeds": 0,
+     "totalRevenue": 114678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10497,
+     "surplus": -10497,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10286-007",
+   "coMuniCode": "10286",
+   "municipality": "THORP",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2022-09-28",
+   "terminationDate": "2042-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 3614700,
+     "baseValue": 3649200,
+     "increment": -34500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 4513400,
+     "baseValue": 3607800,
+     "increment": 905600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 4698500,
+     "baseValue": 3607800,
+     "increment": 1090700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 5155900,
+     "baseValue": 3607800,
+     "increment": 1548100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -16717,
+     "capitalExpenditures": 0,
+     "adminCosts": 1193,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1343,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18060,
+     "surplus": -18060,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -18060,
+     "capitalExpenditures": 0,
+     "adminCosts": 937,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1087,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19147,
+     "surplus": -19147,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -19147,
+     "capitalExpenditures": 0,
+     "adminCosts": 849,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4849,
+     "taxIncrement": 15017,
+     "debtProceeds": 0,
+     "totalRevenue": 15017,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8979,
+     "surplus": -8979,
+     "worksheetIncrement": 15016,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 5995
+      },
+      {
+       "kind": "municipal",
+       "name": "THORP",
+       "amount": 2808
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF THORP",
+       "amount": 5614
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 600
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10186-001",
+   "coMuniCode": "10186",
+   "municipality": "UNITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "MARATHON",
+   "createdDate": "1998-06-08",
+   "terminationDate": "2025-06-08",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 1094300,
+     "baseValue": 119500,
+     "increment": 974800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 1047200,
+     "baseValue": 119500,
+     "increment": 927700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 1126900,
+     "baseValue": 119500,
+     "increment": 1007400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 1537800,
+     "baseValue": 119500,
+     "increment": 1418300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1998,
+     "currentValue": 1569100,
+     "baseValue": 119500,
+     "increment": 1449600
+    },
+    {
+     "year": 2025,
+     "baseYear": 1998,
+     "currentValue": 1786000,
+     "baseValue": 119500,
+     "increment": 1666500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 6715,
+     "debtInterest": 0,
+     "totalExpenditures": 6715,
+     "taxIncrement": 3771,
+     "debtProceeds": 0,
+     "totalRevenue": 3771,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -332,
+     "surplus": -332,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 4053,
+     "debtProceeds": 0,
+     "totalRevenue": 4058,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6670,
+     "surplus": 6670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 25860,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 986,
+     "debtProceeds": 0,
+     "totalRevenue": 986,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 26846,
+     "surplus": 26846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2613,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2613,
+     "surplus": 2613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2613,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2613,
+     "surplus": 2613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2700,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 4100,
+     "debtProceeds": 0,
+     "totalRevenue": 4100,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6800,
+     "surplus": 6800,
+     "worksheetIncrement": 27745,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 1510
+      },
+      {
+       "kind": "municipal",
+       "name": "UNITY",
+       "amount": 649
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 1551
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 268
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 122
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 6800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6800,
+     "surplus": 6800,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10191-001",
+   "coMuniCode": "10191",
+   "municipality": "WITHEE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "1996-05-17",
+   "terminationDate": "2022-05-17",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 2817600,
+     "baseValue": 499800,
+     "increment": 2317800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 3099700,
+     "baseValue": 499800,
+     "increment": 2599900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 3704400,
+     "baseValue": 499800,
+     "increment": 3204600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -701937,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 50661,
+     "totalExpenditures": 50811,
+     "taxIncrement": 50392,
+     "debtProceeds": 0,
+     "totalRevenue": 50661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -702087,
+     "surplus": -702087,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -702087,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 21854,
+     "totalExpenditures": 22004,
+     "taxIncrement": 49432,
+     "debtProceeds": 0,
+     "totalRevenue": 51115,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -672976,
+     "surplus": -672976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -672976,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9686,
+     "totalExpenditures": 9836,
+     "taxIncrement": 52373,
+     "debtProceeds": 0,
+     "totalRevenue": 54585,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -628227,
+     "surplus": -628227,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -628228,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6360,
+     "totalExpenditures": 6510,
+     "taxIncrement": 53799,
+     "debtProceeds": 0,
+     "totalRevenue": 56539,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -578199,
+     "surplus": -578199,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -578199,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13997,
+     "totalExpenditures": 14147,
+     "taxIncrement": 58676,
+     "debtProceeds": 0,
+     "totalRevenue": 60888,
+     "futureProjectCosts": 6123,
+     "futureProjectRevenue": 537581,
+     "endingBalance": -531458,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "10191-002",
+   "coMuniCode": "10191",
+   "municipality": "WITHEE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2009-12-17",
+   "terminationDate": "2035-12-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 1153600,
+     "baseValue": 428700,
+     "increment": 724900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 1193000,
+     "baseValue": 428700,
+     "increment": 764300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 1478000,
+     "baseValue": 428700,
+     "increment": 1049300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 1590500,
+     "baseValue": 428700,
+     "increment": 1161800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 1809300,
+     "baseValue": 428700,
+     "increment": 1380600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 1515800,
+     "baseValue": 428700,
+     "increment": 1087100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 2210300,
+     "baseValue": 428700,
+     "increment": 1781600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -344552,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15689,
+     "totalExpenditures": 15839,
+     "taxIncrement": 15511,
+     "debtProceeds": 0,
+     "totalRevenue": 15688,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -344703,
+     "surplus": -344703,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -344702,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 10946,
+     "totalExpenditures": 11096,
+     "taxIncrement": 11185,
+     "debtProceeds": 0,
+     "totalRevenue": 11802,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -343996,
+     "surplus": -343996,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -343996,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5032,
+     "totalExpenditures": 5182,
+     "taxIncrement": 16042,
+     "debtProceeds": 0,
+     "totalRevenue": 17143,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -332035,
+     "surplus": -332035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -332035,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3423,
+     "totalExpenditures": 3573,
+     "taxIncrement": 16826,
+     "debtProceeds": 0,
+     "totalRevenue": 18412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -317196,
+     "surplus": -317196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -317196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7980,
+     "totalExpenditures": 8130,
+     "taxIncrement": 17249,
+     "debtProceeds": 0,
+     "totalRevenue": 18350,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -306976,
+     "surplus": -306976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -306976,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 18480,
+     "totalExpenditures": 18630,
+     "taxIncrement": 21491,
+     "debtProceeds": 0,
+     "totalRevenue": 22592,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -303014,
+     "surplus": -303014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -303014,
+     "capitalExpenditures": 0,
+     "adminCosts": 3153,
+     "debtPrincipal": 0,
+     "debtInterest": 18213,
+     "totalExpenditures": 21516,
+     "taxIncrement": 22597,
+     "debtProceeds": 0,
+     "totalRevenue": 23699,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -300831,
+     "surplus": -300831,
+     "worksheetIncrement": 22597,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 8079
+      },
+      {
+       "kind": "municipal",
+       "name": "WITHEE",
+       "amount": 5005
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 8743
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 770
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -300831,
+     "capitalExpenditures": 0,
+     "adminCosts": 1163,
+     "debtPrincipal": 0,
+     "debtInterest": 12257,
+     "totalExpenditures": 13570,
+     "taxIncrement": 25288,
+     "debtProceeds": 0,
+     "totalRevenue": 31535,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -282866,
+     "surplus": -282866,
+     "worksheetIncrement": 25288,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 9138
+      },
+      {
+       "kind": "municipal",
+       "name": "WITHEE",
+       "amount": 5918
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 9317
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 915
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "10191-003",
+   "coMuniCode": "10191",
+   "municipality": "WITHEE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CLARK",
+   "createdDate": "2011-11-16",
+   "terminationDate": "2031-11-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 798900,
+     "baseValue": 262800,
+     "increment": 536100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 825000,
+     "baseValue": 262800,
+     "increment": 562200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 1132200,
+     "baseValue": 262800,
+     "increment": 869400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 1705600,
+     "baseValue": 262800,
+     "increment": 1442800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 1581200,
+     "baseValue": 262800,
+     "increment": 1318400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 1682000,
+     "baseValue": 262800,
+     "increment": 1419200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 1843200,
+     "baseValue": 262800,
+     "increment": 1580400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -140450,
+     "capitalExpenditures": 3829,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12834,
+     "totalExpenditures": 16813,
+     "taxIncrement": 12834,
+     "debtProceeds": 0,
+     "totalRevenue": 12834,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -144429,
+     "surplus": -144429,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -144429,
+     "capitalExpenditures": 3841,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4563,
+     "totalExpenditures": 8554,
+     "taxIncrement": 9939,
+     "debtProceeds": 0,
+     "totalRevenue": 10297,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -142686,
+     "surplus": -142686,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -142686,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2053,
+     "totalExpenditures": 2203,
+     "taxIncrement": 11838,
+     "debtProceeds": 0,
+     "totalRevenue": 11838,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -133051,
+     "surplus": -133051,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -133051,
+     "capitalExpenditures": 12709,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1414,
+     "totalExpenditures": 14631,
+     "taxIncrement": 12444,
+     "debtProceeds": 0,
+     "totalRevenue": 12444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -135238,
+     "surplus": -135238,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -135238,
+     "capitalExpenditures": 98739,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4619,
+     "totalExpenditures": 103508,
+     "taxIncrement": 12688,
+     "debtProceeds": 0,
+     "totalRevenue": 12688,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -226058,
+     "surplus": -226058,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -226058,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13609,
+     "totalExpenditures": 13759,
+     "taxIncrement": 17807,
+     "debtProceeds": 0,
+     "totalRevenue": 17807,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -222010,
+     "surplus": -222010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -222010,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12941,
+     "totalExpenditures": 13091,
+     "taxIncrement": 28062,
+     "debtProceeds": 0,
+     "totalRevenue": 28062,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -207039,
+     "surplus": -207039,
+     "worksheetIncrement": 28062,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 10033
+      },
+      {
+       "kind": "municipal",
+       "name": "WITHEE",
+       "amount": 6215
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 10858
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 956
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -207039,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8367,
+     "totalExpenditures": 8517,
+     "taxIncrement": 24148,
+     "debtProceeds": 0,
+     "totalRevenue": 24148,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -191408,
+     "surplus": -191408,
+     "worksheetIncrement": 24148,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 8726
+      },
+      {
+       "kind": "municipal",
+       "name": "WITHEE",
+       "amount": 5651
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OWEN-WITHEE",
+       "amount": 8897
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 874
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

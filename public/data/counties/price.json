@@ -1,0 +1,1401 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "PRICE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [
+  {
+   "id": "50271-006",
+   "year": 2024,
+   "reason": "DOR certified no increment for the 2023 levy"
+  }
+ ],
+ "districts": [
+  {
+   "id": "50271-003",
+   "coMuniCode": "50271",
+   "municipality": "PARK FALLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "1994-09-27",
+   "terminationDate": "2024-09-27",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 6903900,
+     "baseValue": 1351800,
+     "increment": 5552100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 6954500,
+     "baseValue": 1351800,
+     "increment": 5602700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 7131800,
+     "baseValue": 1351800,
+     "increment": 5780000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 7908000,
+     "baseValue": 1351800,
+     "increment": 6556200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1481229,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 150000,
+     "debtInterest": 16665,
+     "totalExpenditures": 167815,
+     "taxIncrement": 166532,
+     "debtProceeds": 0,
+     "totalRevenue": 166599,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 666128,
+     "endingBalance": -1482445,
+     "surplus": -816317,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1482445,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 100000,
+     "debtInterest": 13207,
+     "totalExpenditures": 114357,
+     "taxIncrement": 162631,
+     "debtProceeds": 0,
+     "totalRevenue": 163949,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 487893,
+     "endingBalance": -1432853,
+     "surplus": -944960,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1432853,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 161923,
+     "taxIncrement": 173207,
+     "debtProceeds": 0,
+     "totalRevenue": 179832,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 487893,
+     "endingBalance": -1414944,
+     "surplus": -927051,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 245571,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 157424,
+     "taxIncrement": 164625,
+     "debtProceeds": 0,
+     "totalRevenue": 171419,
+     "futureProjectCosts": 485769,
+     "futureProjectRevenue": 493875,
+     "endingBalance": 259566,
+     "surplus": 267672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 259566,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 102999,
+     "taxIncrement": 51443,
+     "debtProceeds": 0,
+     "totalRevenue": 57705,
+     "futureProjectCosts": 485769,
+     "futureProjectRevenue": 493875,
+     "endingBalance": 214272,
+     "surplus": 222378,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 332972,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 147395,
+     "debtProceeds": 0,
+     "totalRevenue": 154122,
+     "futureProjectCosts": 630131,
+     "futureProjectRevenue": 143187,
+     "endingBalance": 486944,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "50271-005",
+   "coMuniCode": "50271",
+   "municipality": "PARK FALLS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "2019-09-09",
+   "terminationDate": "2046-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 7515000,
+     "baseValue": 8211600,
+     "increment": -696600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 14389300,
+     "baseValue": 14774000,
+     "increment": -384700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 21548100,
+     "baseValue": 14774000,
+     "increment": 6774100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 27461000,
+     "baseValue": 14774000,
+     "increment": 12687000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 26774500,
+     "baseValue": 14774000,
+     "increment": 12000500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 28823500,
+     "baseValue": 14774000,
+     "increment": 14049500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 26234300,
+     "baseValue": 14774000,
+     "increment": 11460300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 510049,
+     "adminCosts": 26667,
+     "debtPrincipal": 0,
+     "debtInterest": 40005,
+     "totalExpenditures": 1303874,
+     "taxIncrement": 0,
+     "debtProceeds": 1900000,
+     "totalRevenue": 1920719,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 616845,
+     "surplus": 616845,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 23606,
+     "capitalExpenditures": 675688,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 38010,
+     "totalExpenditures": 713848,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 53953,
+     "futureProjectCosts": 3000000,
+     "futureProjectRevenue": 3000000,
+     "endingBalance": -636289,
+     "surplus": -636289,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1563711,
+     "capitalExpenditures": 389757,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 132987,
+     "totalExpenditures": 1343209,
+     "taxIncrement": 118698,
+     "debtProceeds": 0,
+     "totalRevenue": 118699,
+     "futureProjectCosts": 3000000,
+     "futureProjectRevenue": 3000000,
+     "endingBalance": 339201,
+     "surplus": 339201,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 294214,
+     "capitalExpenditures": 337350,
+     "adminCosts": 6925,
+     "debtPrincipal": 0,
+     "debtInterest": 104000,
+     "totalExpenditures": 710452,
+     "taxIncrement": 172745,
+     "debtProceeds": 0,
+     "totalRevenue": 195610,
+     "futureProjectCosts": 6679279,
+     "futureProjectRevenue": 7100000,
+     "endingBalance": -220628,
+     "surplus": 200093,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -548753,
+     "capitalExpenditures": 625522,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 71000,
+     "totalExpenditures": 768910,
+     "taxIncrement": 277159,
+     "debtProceeds": 0,
+     "totalRevenue": 778840,
+     "futureProjectCosts": 8178508,
+     "futureProjectRevenue": 9289089,
+     "endingBalance": -538823,
+     "surplus": 571758,
+     "worksheetIncrement": 277159,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 69698
+      },
+      {
+       "kind": "municipal",
+       "name": "PARK FALLS",
+       "amount": 120150
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHEQUAMEGON",
+       "amount": 73159
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 14152
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1743689,
+     "capitalExpenditures": 275936,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 186222,
+     "totalExpenditures": 584325,
+     "taxIncrement": 262064,
+     "debtProceeds": 0,
+     "totalRevenue": 493425,
+     "futureProjectCosts": 7920728,
+     "futureProjectRevenue": 7976476,
+     "endingBalance": 1652789,
+     "surplus": 1708537,
+     "worksheetIncrement": 262064,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 67267
+      },
+      {
+       "kind": "municipal",
+       "name": "PARK FALLS",
+       "amount": 115839
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHEQUAMEGON",
+       "amount": 66020
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 12938
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "50271-006",
+   "coMuniCode": "50271",
+   "municipality": "PARK FALLS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "2023-06-12",
+   "terminationDate": "2050-06-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 5328200,
+     "baseValue": 5324300,
+     "increment": 3900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 5496700,
+     "baseValue": 5324300,
+     "increment": 172400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 3254500,
+     "baseValue": 5324300,
+     "increment": -2069800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 500000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 505301,
+     "taxIncrement": 85,
+     "debtProceeds": 0,
+     "totalRevenue": 85,
+     "futureProjectCosts": 115687468,
+     "futureProjectRevenue": 145212542,
+     "endingBalance": -505216,
+     "surplus": 29019858,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -505216,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7373,
+     "taxIncrement": 85,
+     "debtProceeds": 0,
+     "totalRevenue": 85,
+     "futureProjectCosts": 130000,
+     "futureProjectRevenue": 500381,
+     "endingBalance": -512504,
+     "surplus": -142123,
+     "worksheetIncrement": 85,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 22
+      },
+      {
+       "kind": "municipal",
+       "name": "PARK FALLS",
+       "amount": 38
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHEQUAMEGON",
+       "amount": 21
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "50272-002",
+   "coMuniCode": "50272",
+   "municipality": "PHILLIPS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "1995-09-12",
+   "terminationDate": "2022-09-12",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 149600,
+     "baseValue": 100000,
+     "increment": 49600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 149800,
+     "baseValue": 100000,
+     "increment": 49800
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 178800,
+     "baseValue": 100000,
+     "increment": 78800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -57176,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 1448,
+     "totalExpenditures": 1598,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 30,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58744,
+     "surplus": -58744,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -58744,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 1448,
+     "totalExpenditures": 1598,
+     "taxIncrement": 113,
+     "debtProceeds": 0,
+     "totalRevenue": 1099,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59243,
+     "surplus": -59243,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -59243,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1448,
+     "totalExpenditures": 1598,
+     "taxIncrement": 1138,
+     "debtProceeds": 0,
+     "totalRevenue": 1238,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59603,
+     "surplus": -59603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -59603,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1448,
+     "totalExpenditures": 1598,
+     "taxIncrement": 1296,
+     "debtProceeds": 0,
+     "totalRevenue": 1331,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59870,
+     "surplus": -59870,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -59870,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1448,
+     "debtInterest": 0,
+     "totalExpenditures": 1598,
+     "taxIncrement": 1256,
+     "debtProceeds": 0,
+     "totalRevenue": 1265,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -60203,
+     "surplus": -60203,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "50272-003",
+   "coMuniCode": "50272",
+   "municipality": "PHILLIPS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "1995-09-12",
+   "terminationDate": "2026-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 3892500,
+     "baseValue": 2177100,
+     "increment": 1715400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 3906100,
+     "baseValue": 2177100,
+     "increment": 1729000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 4981200,
+     "baseValue": 2177100,
+     "increment": 2804100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 5003000,
+     "baseValue": 2177100,
+     "increment": 2825900
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 5080600,
+     "baseValue": 2081100,
+     "increment": 2999500
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 5748300,
+     "baseValue": 2081100,
+     "increment": 3667200
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 6375600,
+     "baseValue": 2081100,
+     "increment": 4294500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1554130,
+     "capitalExpenditures": 3230,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 26045,
+     "taxIncrement": 40480,
+     "debtProceeds": 0,
+     "totalRevenue": 40665,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1539510,
+     "surplus": -1539510,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1539510,
+     "capitalExpenditures": 3311,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 26126,
+     "taxIncrement": 36893,
+     "debtProceeds": 0,
+     "totalRevenue": 37828,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1527808,
+     "surplus": -1527808,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1527809,
+     "capitalExpenditures": 3529,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 26344,
+     "taxIncrement": 40442,
+     "debtProceeds": 0,
+     "totalRevenue": 41230,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1512923,
+     "surplus": -1512923,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1512924,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 22815,
+     "taxIncrement": 44839,
+     "debtProceeds": 0,
+     "totalRevenue": 45493,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1490246,
+     "surplus": -1490246,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1490246,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 22665,
+     "debtInterest": 0,
+     "totalExpenditures": 22815,
+     "taxIncrement": 43591,
+     "debtProceeds": 0,
+     "totalRevenue": 45612,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1467449,
+     "surplus": -1467449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1467449,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 22665,
+     "debtInterest": 0,
+     "totalExpenditures": 22815,
+     "taxIncrement": 63017,
+     "debtProceeds": 0,
+     "totalRevenue": 64121,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1426143,
+     "surplus": -1426143,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1426143,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 22815,
+     "taxIncrement": 57929,
+     "debtProceeds": 0,
+     "totalRevenue": 59044,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1389914,
+     "surplus": -1389914,
+     "worksheetIncrement": 57929,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 15525
+      },
+      {
+       "kind": "municipal",
+       "name": "PHILLIPS",
+       "amount": 20089
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PHILLIPS",
+       "amount": 19163
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 3152
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1389914,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 22665,
+     "totalExpenditures": 22815,
+     "taxIncrement": 61749,
+     "debtProceeds": 0,
+     "totalRevenue": 66919,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1345810,
+     "surplus": -1345810,
+     "worksheetIncrement": 61749,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 16813
+      },
+      {
+       "kind": "municipal",
+       "name": "PHILLIPS",
+       "amount": 20892
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PHILLIPS",
+       "amount": 20810
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 3234
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "50272-004",
+   "coMuniCode": "50272",
+   "municipality": "PHILLIPS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "1995-09-12",
+   "terminationDate": "2026-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 15498100,
+     "baseValue": 753500,
+     "increment": 14744600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 15532700,
+     "baseValue": 753500,
+     "increment": 14779200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 15829500,
+     "baseValue": 753500,
+     "increment": 15076000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 16576500,
+     "baseValue": 753500,
+     "increment": 15823000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 17096900,
+     "baseValue": 748500,
+     "increment": 16348400
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 21851300,
+     "baseValue": 748500,
+     "increment": 21102800
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 23543800,
+     "baseValue": 748500,
+     "increment": 22795300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1313001,
+     "capitalExpenditures": 437199,
+     "adminCosts": 150,
+     "debtPrincipal": 305000,
+     "debtInterest": 76281,
+     "totalExpenditures": 818630,
+     "taxIncrement": 378432,
+     "debtProceeds": 0,
+     "totalRevenue": 378900,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 873271,
+     "surplus": 873271,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 873271,
+     "capitalExpenditures": 10911,
+     "adminCosts": 150,
+     "debtPrincipal": 310000,
+     "debtInterest": 68968,
+     "totalExpenditures": 390029,
+     "taxIncrement": 363791,
+     "debtProceeds": 0,
+     "totalRevenue": 365030,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 848272,
+     "surplus": 848272,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 848272,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 325000,
+     "debtInterest": 51840,
+     "totalExpenditures": 376990,
+     "taxIncrement": 363464,
+     "debtProceeds": 0,
+     "totalRevenue": 364793,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 836075,
+     "surplus": 836075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 836076,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 335000,
+     "debtInterest": 45309,
+     "totalExpenditures": 380459,
+     "taxIncrement": 385408,
+     "debtProceeds": 0,
+     "totalRevenue": 386550,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 842167,
+     "surplus": 842167,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 842167,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 345000,
+     "debtInterest": 35303,
+     "totalExpenditures": 380453,
+     "taxIncrement": 372612,
+     "debtProceeds": 0,
+     "totalRevenue": 372720,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 834434,
+     "surplus": 834434,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 834433,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 355000,
+     "debtInterest": 25003,
+     "totalExpenditures": 380153,
+     "taxIncrement": 338769,
+     "debtProceeds": 0,
+     "totalRevenue": 339886,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 794166,
+     "surplus": 794166,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 794166,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 18383,
+     "totalExpenditures": 118533,
+     "taxIncrement": 324358,
+     "debtProceeds": 0,
+     "totalRevenue": 325516,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1001149,
+     "surplus": 1001149,
+     "worksheetIncrement": 324358,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 86926
+      },
+      {
+       "kind": "municipal",
+       "name": "PHILLIPS",
+       "amount": 112482
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PHILLIPS",
+       "amount": 107300
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 17650
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1001150,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 105000,
+     "debtInterest": 15523,
+     "totalExpenditures": 120673,
+     "taxIncrement": 336557,
+     "debtProceeds": 0,
+     "totalRevenue": 349834,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1230311,
+     "surplus": 1230311,
+     "worksheetIncrement": 336557,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 91639
+      },
+      {
+       "kind": "municipal",
+       "name": "PHILLIPS",
+       "amount": 113870
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PHILLIPS",
+       "amount": 113422
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 17626
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "50171-003",
+   "coMuniCode": "50171",
+   "municipality": "PRENTICE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": "2011-09-26",
+   "terminationDate": "2031-09-26",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 80700,
+     "baseValue": 62000,
+     "increment": 18700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 87300,
+     "baseValue": 62000,
+     "increment": 25300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 108000,
+     "baseValue": 62000,
+     "increment": 46000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 143000,
+     "baseValue": 62000,
+     "increment": 81000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 129200,
+     "baseValue": 62000,
+     "increment": 67200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 159000,
+     "baseValue": 62000,
+     "increment": 97000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1829,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 492,
+     "debtProceeds": 0,
+     "totalRevenue": 496,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2325,
+     "surplus": 2325,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2324,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 497,
+     "debtProceeds": 0,
+     "totalRevenue": 503,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2827,
+     "surplus": 2827,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2828,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 528,
+     "debtProceeds": 0,
+     "totalRevenue": 534,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3362,
+     "surplus": 3362,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 3361,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 428,
+     "debtProceeds": 0,
+     "totalRevenue": 435,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 575,
+     "endingBalance": 3796,
+     "surplus": 4371,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 575,
+     "debtProceeds": 0,
+     "totalRevenue": 583,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 905,
+     "endingBalance": 4379,
+     "surplus": 5284,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4379,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 907,
+     "debtProceeds": 0,
+     "totalRevenue": 911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5290,
+     "surplus": 5290,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 5290,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 1318,
+     "debtProceeds": 0,
+     "totalRevenue": 1338,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6478,
+     "surplus": 6478,
+     "worksheetIncrement": 1317,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 459
+      },
+      {
+       "kind": "municipal",
+       "name": "PRENTICE",
+       "amount": 253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRENTICE",
+       "amount": 515
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 91
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 6628,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 1203,
+     "debtProceeds": 0,
+     "totalRevenue": 1224,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7702,
+     "surplus": 7702,
+     "worksheetIncrement": 1203,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PRICE",
+       "amount": 399
+      },
+      {
+       "kind": "municipal",
+       "name": "PRENTICE",
+       "amount": 222
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRENTICE",
+       "amount": 509
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 73
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "50171-004",
+   "coMuniCode": "50171",
+   "municipality": "PRENTICE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PRICE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 1711600,
+     "baseValue": 1681400,
+     "increment": 30200
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  }
+ ]
+}

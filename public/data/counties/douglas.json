@@ -1,0 +1,2096 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "DOUGLAS",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "16181-002",
+   "coMuniCode": "16181",
+   "municipality": "SOLON SPRINGS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "1999-09-07",
+   "terminationDate": "2025-09-07",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 2657200,
+     "baseValue": 312900,
+     "increment": 2344300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 2840500,
+     "baseValue": 312900,
+     "increment": 2527600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 3359700,
+     "baseValue": 312900,
+     "increment": 3046800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 4183800,
+     "baseValue": 312900,
+     "increment": 3870900
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 4140100,
+     "baseValue": 312900,
+     "increment": 3827200
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 5151700,
+     "baseValue": 312900,
+     "increment": 4838800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 185797,
+     "capitalExpenditures": 36469,
+     "adminCosts": 3276,
+     "debtPrincipal": 34000,
+     "debtInterest": 852,
+     "totalExpenditures": 74597,
+     "taxIncrement": 44164,
+     "debtProceeds": 24043,
+     "totalRevenue": 68362,
+     "futureProjectCosts": 303250,
+     "futureProjectRevenue": 303250,
+     "endingBalance": 179562,
+     "surplus": 179562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 179561,
+     "capitalExpenditures": 605892,
+     "adminCosts": 2100,
+     "debtPrincipal": 31006,
+     "debtInterest": 472,
+     "totalExpenditures": 639470,
+     "taxIncrement": 45782,
+     "debtProceeds": 228115,
+     "totalRevenue": 275450,
+     "futureProjectCosts": 30000,
+     "futureProjectRevenue": 73205,
+     "endingBalance": -184459,
+     "surplus": -141254,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -184459,
+     "capitalExpenditures": 19861,
+     "adminCosts": 4148,
+     "debtPrincipal": 54979,
+     "debtInterest": 8543,
+     "totalExpenditures": 87531,
+     "taxIncrement": 42729,
+     "debtProceeds": 180187,
+     "totalRevenue": 263352,
+     "futureProjectCosts": 54400,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -8638,
+     "surplus": 136962,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -8640,
+     "capitalExpenditures": 0,
+     "adminCosts": 3762,
+     "debtPrincipal": 51013,
+     "debtInterest": 11461,
+     "totalExpenditures": 66236,
+     "taxIncrement": 46594,
+     "debtProceeds": 4905,
+     "totalRevenue": 51961,
+     "futureProjectCosts": 54400,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -22915,
+     "surplus": 122685,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -22915,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 52692,
+     "debtInterest": 9781,
+     "totalExpenditures": 68781,
+     "taxIncrement": 45284,
+     "debtProceeds": 0,
+     "totalRevenue": 45607,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -46089,
+     "surplus": -46089,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1694,
+     "capitalExpenditures": 2000,
+     "adminCosts": 2231,
+     "debtPrincipal": 54514,
+     "debtInterest": 7959,
+     "totalExpenditures": 66704,
+     "taxIncrement": 45343,
+     "debtProceeds": 0,
+     "totalRevenue": 45666,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19344,
+     "surplus": -19344,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1365,
+     "capitalExpenditures": 2000,
+     "adminCosts": 3176,
+     "debtPrincipal": 56376,
+     "debtInterest": 6095,
+     "totalExpenditures": 67647,
+     "taxIncrement": 51106,
+     "debtProceeds": 0,
+     "totalRevenue": 51429,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -14853,
+     "surplus": -14853,
+     "worksheetIncrement": 51107,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 13665
+      },
+      {
+       "kind": "municipal",
+       "name": "SOLON SPRINGS",
+       "amount": 12533
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOLON SPRINGS",
+       "amount": 23934
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 974
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3070,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 58353,
+     "debtInterest": 4119,
+     "totalExpenditures": 67710,
+     "taxIncrement": 47063,
+     "debtProceeds": 0,
+     "totalRevenue": 49380,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15260,
+     "surplus": -15260,
+     "worksheetIncrement": 48265,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 11889
+      },
+      {
+       "kind": "municipal",
+       "name": "SOLON SPRINGS",
+       "amount": 11708
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOLON SPRINGS",
+       "amount": 22572
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 894
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16181-003",
+   "coMuniCode": "16181",
+   "municipality": "SOLON SPRINGS",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2011-04-04",
+   "terminationDate": "2037-04-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 1380400,
+     "baseValue": 53900,
+     "increment": 1326500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 1843500,
+     "baseValue": 53900,
+     "increment": 1789600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 1935200,
+     "baseValue": 53900,
+     "increment": 1881300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 2555000,
+     "baseValue": 53900,
+     "increment": 2501100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 2573600,
+     "baseValue": 53900,
+     "increment": 2519700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 1748400,
+     "baseValue": 53900,
+     "increment": 1694500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 2474600,
+     "baseValue": 53900,
+     "increment": 2420700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 38561,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12369,
+     "debtInterest": 0,
+     "totalExpenditures": 14519,
+     "taxIncrement": 21671,
+     "debtProceeds": 0,
+     "totalRevenue": 21764,
+     "futureProjectCosts": 14869,
+     "futureProjectRevenue": 21763,
+     "endingBalance": 45806,
+     "surplus": 52700,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 45634,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12369,
+     "debtInterest": 0,
+     "totalExpenditures": 21281,
+     "taxIncrement": 20084,
+     "debtProceeds": 0,
+     "totalRevenue": 20815,
+     "futureProjectCosts": 42417,
+     "futureProjectRevenue": 21763,
+     "endingBalance": 45168,
+     "surplus": 24514,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 45340,
+     "capitalExpenditures": 0,
+     "adminCosts": 10400,
+     "debtPrincipal": 12369,
+     "debtInterest": 0,
+     "totalExpenditures": 22769,
+     "taxIncrement": 19316,
+     "debtProceeds": 0,
+     "totalRevenue": 19318,
+     "futureProjectCosts": 23959,
+     "futureProjectRevenue": 20000,
+     "endingBalance": 41889,
+     "surplus": 37930,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1166,
+     "capitalExpenditures": 0,
+     "adminCosts": 2151,
+     "debtPrincipal": 12369,
+     "debtInterest": 0,
+     "totalExpenditures": 18032,
+     "taxIncrement": 26365,
+     "debtProceeds": 0,
+     "totalRevenue": 28200,
+     "futureProjectCosts": 71334,
+     "futureProjectRevenue": 60000,
+     "endingBalance": 11334,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 11330,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8677,
+     "debtInterest": 0,
+     "totalExpenditures": 37025,
+     "taxIncrement": 32062,
+     "debtProceeds": 0,
+     "totalRevenue": 32535,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6840,
+     "surplus": 6840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 8129,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9888,
+     "taxIncrement": 27997,
+     "debtProceeds": 0,
+     "totalRevenue": 30232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 28473,
+     "surplus": 28473,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 28475,
+     "capitalExpenditures": 2000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 48779,
+     "taxIncrement": 33020,
+     "debtProceeds": 0,
+     "totalRevenue": 34429,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14125,
+     "surplus": 14125,
+     "worksheetIncrement": 33022,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 8829
+      },
+      {
+       "kind": "municipal",
+       "name": "SOLON SPRINGS",
+       "amount": 8098
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOLON SPRINGS",
+       "amount": 15464
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 629
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 14128,
+     "capitalExpenditures": 30000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39285,
+     "taxIncrement": 30983,
+     "debtProceeds": 0,
+     "totalRevenue": 32668,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7511,
+     "surplus": 7511,
+     "worksheetIncrement": 31776,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 7827
+      },
+      {
+       "kind": "municipal",
+       "name": "SOLON SPRINGS",
+       "amount": 7707
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOLON SPRINGS",
+       "amount": 14860
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 589
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-007",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "1996-09-26",
+   "terminationDate": "2023-04-05",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 20913100,
+     "baseValue": 7399500,
+     "increment": 13513600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 25258700,
+     "baseValue": 7399500,
+     "increment": 17859200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 26521800,
+     "baseValue": 7399500,
+     "increment": 19122300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 351303,
+     "capitalExpenditures": 0,
+     "adminCosts": 4189,
+     "debtPrincipal": 49300,
+     "debtInterest": 2420,
+     "totalExpenditures": 356059,
+     "taxIncrement": 269832,
+     "debtProceeds": 0,
+     "totalRevenue": 281797,
+     "futureProjectCosts": 688381,
+     "futureProjectRevenue": 3237971,
+     "endingBalance": 277041,
+     "surplus": 2826631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 277041,
+     "capitalExpenditures": 0,
+     "adminCosts": 4087,
+     "debtPrincipal": 17000,
+     "debtInterest": 1435,
+     "totalExpenditures": 172672,
+     "taxIncrement": 281266,
+     "debtProceeds": 0,
+     "totalRevenue": 294383,
+     "futureProjectCosts": 54947,
+     "futureProjectRevenue": 2914890,
+     "endingBalance": 398752,
+     "surplus": 3258695,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 398752,
+     "capitalExpenditures": 0,
+     "adminCosts": 29106,
+     "debtPrincipal": 17000,
+     "debtInterest": 1094,
+     "totalExpenditures": 677350,
+     "taxIncrement": 264990,
+     "debtProceeds": 0,
+     "totalRevenue": 330334,
+     "futureProjectCosts": 36852,
+     "futureProjectRevenue": 2932303,
+     "endingBalance": 51736,
+     "surplus": 2947187,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 51736,
+     "capitalExpenditures": 0,
+     "adminCosts": 29017,
+     "debtPrincipal": 35700,
+     "debtInterest": 754,
+     "totalExpenditures": 315621,
+     "taxIncrement": 293231,
+     "debtProceeds": 0,
+     "totalRevenue": 400342,
+     "futureProjectCosts": 803507,
+     "futureProjectRevenue": 717050,
+     "endingBalance": 136457,
+     "surplus": 50000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 136457,
+     "capitalExpenditures": 0,
+     "adminCosts": 12472,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28746,
+     "taxIncrement": 358525,
+     "debtProceeds": 0,
+     "totalRevenue": 397486,
+     "futureProjectCosts": 774762,
+     "futureProjectRevenue": 368771,
+     "endingBalance": 505197,
+     "surplus": 99206,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16281-008",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "1997-09-02",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 17787000,
+     "baseValue": 1882700,
+     "increment": 15904300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 543191,
+     "capitalExpenditures": 0,
+     "adminCosts": 44053,
+     "debtPrincipal": 354291,
+     "debtInterest": 26881,
+     "totalExpenditures": 425375,
+     "taxIncrement": 431538,
+     "debtProceeds": 0,
+     "totalRevenue": 463119,
+     "futureProjectCosts": 1036094,
+     "futureProjectRevenue": 1294613,
+     "endingBalance": 580935,
+     "surplus": 839454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 580935,
+     "capitalExpenditures": 0,
+     "adminCosts": 4599,
+     "debtPrincipal": 326884,
+     "debtInterest": 21761,
+     "totalExpenditures": 353394,
+     "taxIncrement": 417006,
+     "debtProceeds": 0,
+     "totalRevenue": 466774,
+     "futureProjectCosts": 1650097,
+     "futureProjectRevenue": 947786,
+     "endingBalance": 694315,
+     "surplus": -7996,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 694314,
+     "capitalExpenditures": 0,
+     "adminCosts": 21019,
+     "debtPrincipal": 329533,
+     "debtInterest": 14840,
+     "totalExpenditures": 365542,
+     "taxIncrement": 421405,
+     "debtProceeds": 0,
+     "totalRevenue": 445036,
+     "futureProjectCosts": 689904,
+     "futureProjectRevenue": 345106,
+     "endingBalance": 773808,
+     "surplus": 429010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16281-009",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2002-02-19",
+   "terminationDate": "2022-03-01",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 29756100,
+     "baseValue": 8175600,
+     "increment": 21580500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 57974500,
+     "baseValue": 8175600,
+     "increment": 49798900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1005262,
+     "capitalExpenditures": 0,
+     "adminCosts": 24693,
+     "debtPrincipal": 175700,
+     "debtInterest": 51765,
+     "totalExpenditures": 252308,
+     "taxIncrement": 442639,
+     "debtProceeds": 0,
+     "totalRevenue": 471732,
+     "futureProjectCosts": 1896974,
+     "futureProjectRevenue": 4142033,
+     "endingBalance": 1224686,
+     "surplus": 3469745,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1224686,
+     "capitalExpenditures": 126244,
+     "adminCosts": 17716,
+     "debtPrincipal": 163000,
+     "debtInterest": 41219,
+     "totalExpenditures": 1124400,
+     "taxIncrement": 431952,
+     "debtProceeds": 0,
+     "totalRevenue": 955202,
+     "futureProjectCosts": 1240467,
+     "futureProjectRevenue": 3249270,
+     "endingBalance": 1055488,
+     "surplus": 3064291,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1055488,
+     "capitalExpenditures": 0,
+     "adminCosts": 22132,
+     "debtPrincipal": 189710,
+     "debtInterest": 33921,
+     "totalExpenditures": 326396,
+     "taxIncrement": 404744,
+     "debtProceeds": 0,
+     "totalRevenue": 456281,
+     "futureProjectCosts": 932130,
+     "futureProjectRevenue": 2341366,
+     "endingBalance": 1185373,
+     "surplus": 2594609,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1185373,
+     "capitalExpenditures": 0,
+     "adminCosts": 4017,
+     "debtPrincipal": 212500,
+     "debtInterest": 27438,
+     "totalExpenditures": 264131,
+     "taxIncrement": 468274,
+     "debtProceeds": 0,
+     "totalRevenue": 692284,
+     "futureProjectCosts": 2633270,
+     "futureProjectRevenue": 999718,
+     "endingBalance": 1613526,
+     "surplus": -20026,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16281-011",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2008-05-06",
+   "terminationDate": "2023-04-05",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 10955500,
+     "baseValue": 2387000,
+     "increment": 8568500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 10985600,
+     "baseValue": 1937000,
+     "increment": 9048600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 13029100,
+     "baseValue": 1937000,
+     "increment": 11092100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -122233,
+     "capitalExpenditures": 0,
+     "adminCosts": 129944,
+     "debtPrincipal": 105000,
+     "debtInterest": 53286,
+     "totalExpenditures": 288380,
+     "taxIncrement": 29434,
+     "debtProceeds": 0,
+     "totalRevenue": 329434,
+     "futureProjectCosts": 2065584,
+     "futureProjectRevenue": 3703881,
+     "endingBalance": -81179,
+     "surplus": 1557118,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -81179,
+     "capitalExpenditures": 0,
+     "adminCosts": 7587,
+     "debtPrincipal": 105000,
+     "debtInterest": 50320,
+     "totalExpenditures": 163057,
+     "taxIncrement": 74054,
+     "debtProceeds": 0,
+     "totalRevenue": 224054,
+     "futureProjectCosts": 1634844,
+     "futureProjectRevenue": 3238196,
+     "endingBalance": -20182,
+     "surplus": 1583170,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -20182,
+     "capitalExpenditures": 0,
+     "adminCosts": 4046,
+     "debtPrincipal": 105000,
+     "debtInterest": 47986,
+     "totalExpenditures": 157182,
+     "taxIncrement": 170431,
+     "debtProceeds": 0,
+     "totalRevenue": 800431,
+     "futureProjectCosts": 1284991,
+     "futureProjectRevenue": 3346686,
+     "endingBalance": 623067,
+     "surplus": 2684762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 623067,
+     "capitalExpenditures": 0,
+     "adminCosts": 4017,
+     "debtPrincipal": 110000,
+     "debtInterest": 43475,
+     "totalExpenditures": 162943,
+     "taxIncrement": 185927,
+     "debtProceeds": 0,
+     "totalRevenue": 435927,
+     "futureProjectCosts": 1264655,
+     "futureProjectRevenue": 363303,
+     "endingBalance": 896051,
+     "surplus": -5301,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 896051,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 965000,
+     "debtInterest": 23950,
+     "totalExpenditures": 993945,
+     "taxIncrement": 181652,
+     "debtProceeds": 0,
+     "totalRevenue": 181652,
+     "futureProjectCosts": 270710,
+     "futureProjectRevenue": 181651,
+     "endingBalance": 83758,
+     "surplus": -5301,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16281-012",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2012-05-15",
+   "terminationDate": "2032-05-15",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -23240,
+     "capitalExpenditures": 0,
+     "adminCosts": 4693,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4693,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27933,
+     "surplus": -27933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -27933,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 27933,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "16281-013",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2014-09-02",
+   "terminationDate": "2034-09-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 27424200,
+     "baseValue": 2400400,
+     "increment": 25023800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 15273700,
+     "baseValue": 2400400,
+     "increment": 12873300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 22132400,
+     "baseValue": 2400400,
+     "increment": 19732000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 25224500,
+     "baseValue": 2400400,
+     "increment": 22824100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 34621600,
+     "baseValue": 2400400,
+     "increment": 32221200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 43242600,
+     "baseValue": 2400400,
+     "increment": 40842200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 43285500,
+     "baseValue": 2400400,
+     "increment": 40885100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -56544,
+     "capitalExpenditures": 0,
+     "adminCosts": 14776,
+     "debtPrincipal": 0,
+     "debtInterest": 53378,
+     "totalExpenditures": 818304,
+     "taxIncrement": 55479,
+     "debtProceeds": 1415000,
+     "totalRevenue": 1471904,
+     "futureProjectCosts": 3571373,
+     "futureProjectRevenue": 4317050,
+     "endingBalance": 597056,
+     "surplus": 1342733,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 597056,
+     "capitalExpenditures": 3940,
+     "adminCosts": 13528,
+     "debtPrincipal": 0,
+     "debtInterest": 65440,
+     "totalExpenditures": 662560,
+     "taxIncrement": 116251,
+     "debtProceeds": 0,
+     "totalRevenue": 125707,
+     "futureProjectCosts": 3046075,
+     "futureProjectRevenue": 4720097,
+     "endingBalance": 60203,
+     "surplus": 1734225,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 60203,
+     "capitalExpenditures": 10933,
+     "adminCosts": 11715,
+     "debtPrincipal": 0,
+     "debtInterest": 49105,
+     "totalExpenditures": 151903,
+     "taxIncrement": 135752,
+     "debtProceeds": 0,
+     "totalRevenue": 144849,
+     "futureProjectCosts": 2917373,
+     "futureProjectRevenue": 8144834,
+     "endingBalance": 53149,
+     "surplus": 5280610,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 53149,
+     "capitalExpenditures": 0,
+     "adminCosts": 4196,
+     "debtPrincipal": 75000,
+     "debtInterest": 49105,
+     "totalExpenditures": 213163,
+     "taxIncrement": 542990,
+     "debtProceeds": 0,
+     "totalRevenue": 546757,
+     "futureProjectCosts": 2589228,
+     "futureProjectRevenue": 3618058,
+     "endingBalance": 386743,
+     "surplus": 1415573,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 386743,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 75000,
+     "debtInterest": 46855,
+     "totalExpenditures": 246418,
+     "taxIncrement": 258433,
+     "debtProceeds": 0,
+     "totalRevenue": 261140,
+     "futureProjectCosts": 2342810,
+     "futureProjectRevenue": 3430005,
+     "endingBalance": 401465,
+     "surplus": 1488660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 401465,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 80000,
+     "debtInterest": 44605,
+     "totalExpenditures": 208420,
+     "taxIncrement": 329351,
+     "debtProceeds": 0,
+     "totalRevenue": 370447,
+     "futureProjectCosts": 2134390,
+     "futureProjectRevenue": 3059558,
+     "endingBalance": 563492,
+     "surplus": 1488660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 563492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 42126,
+     "totalExpenditures": 205204,
+     "taxIncrement": 336974,
+     "debtProceeds": 0,
+     "totalRevenue": 430614,
+     "futureProjectCosts": 1929187,
+     "futureProjectRevenue": 2628945,
+     "endingBalance": 788902,
+     "surplus": 1488660,
+     "worksheetIncrement": 336974,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 76655
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 112115
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 142462
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5742
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 788902,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 42938,
+     "totalExpenditures": 364594,
+     "taxIncrement": 475251,
+     "debtProceeds": 0,
+     "totalRevenue": 535309,
+     "futureProjectCosts": 836963,
+     "futureProjectRevenue": 1366007,
+     "endingBalance": 959617,
+     "surplus": 1488661,
+     "worksheetIncrement": 475251,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 97728
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 149177
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 220622
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 7724
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-014",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2019-04-16",
+   "terminationDate": "2047-04-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 156600,
+     "baseValue": 147700,
+     "increment": 8900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 468100,
+     "baseValue": 147700,
+     "increment": 320400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 8458400,
+     "baseValue": 147700,
+     "increment": 8310700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 9492200,
+     "baseValue": 147700,
+     "increment": 9344500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 6426300,
+     "baseValue": 147700,
+     "increment": 6278600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 7961700,
+     "baseValue": 147700,
+     "increment": 7814000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 7785500,
+     "baseValue": 147700,
+     "increment": 7637800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -60428,
+     "capitalExpenditures": 0,
+     "adminCosts": 24331,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24481,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 438712,
+     "futureProjectCosts": 1335000,
+     "futureProjectRevenue": 3088072,
+     "endingBalance": 353803,
+     "surplus": 2106875,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 353803,
+     "capitalExpenditures": 0,
+     "adminCosts": 5486,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9759,
+     "taxIncrement": 193,
+     "debtProceeds": 0,
+     "totalRevenue": 193,
+     "futureProjectCosts": 1357500,
+     "futureProjectRevenue": 2754817,
+     "endingBalance": 344237,
+     "surplus": 1741554,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 344237,
+     "capitalExpenditures": 0,
+     "adminCosts": 400150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 474978,
+     "taxIncrement": 6432,
+     "debtProceeds": 0,
+     "totalRevenue": 6432,
+     "futureProjectCosts": 882523,
+     "futureProjectRevenue": 2748385,
+     "endingBalance": -124309,
+     "surplus": 1741553,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -124309,
+     "capitalExpenditures": 0,
+     "adminCosts": 38380,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43275,
+     "taxIncrement": 138716,
+     "debtProceeds": 0,
+     "totalRevenue": 153367,
+     "futureProjectCosts": 839248,
+     "futureProjectRevenue": 2595018,
+     "endingBalance": -14217,
+     "surplus": 1741553,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -14217,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 80855,
+     "taxIncrement": 137962,
+     "debtProceeds": 0,
+     "totalRevenue": 150868,
+     "futureProjectCosts": 758393,
+     "futureProjectRevenue": 2444150,
+     "endingBalance": 55796,
+     "surplus": 1741553,
+     "worksheetIncrement": 137962,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 31383
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 45902
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 58326
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2351
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 55796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22073,
+     "totalExpenditures": 76667,
+     "taxIncrement": 92607,
+     "debtProceeds": 0,
+     "totalRevenue": 136995,
+     "futureProjectCosts": 1069384,
+     "futureProjectRevenue": 1919497,
+     "endingBalance": 116124,
+     "surplus": 966237,
+     "worksheetIncrement": 92607,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 19043
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 29069
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 42990
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1505
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-015",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2019-10-01",
+   "terminationDate": "2040-10-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 15833100,
+     "baseValue": 377900,
+     "increment": 15455200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 18054000,
+     "baseValue": 377900,
+     "increment": 17676100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 20604000,
+     "baseValue": 377900,
+     "increment": 20226100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 20802000,
+     "baseValue": 377900,
+     "increment": 20424100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 24211500,
+     "baseValue": 377900,
+     "increment": 23833600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 24326900,
+     "baseValue": 377900,
+     "increment": 23949000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -8379,
+     "capitalExpenditures": 0,
+     "adminCosts": 5158,
+     "debtPrincipal": 0,
+     "debtInterest": 29888,
+     "totalExpenditures": 35196,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 5755401,
+     "futureProjectRevenue": 8147072,
+     "endingBalance": -43575,
+     "surplus": 2348096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -43575,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 120000,
+     "debtInterest": 28688,
+     "totalExpenditures": 373611,
+     "taxIncrement": 310265,
+     "debtProceeds": 0,
+     "totalRevenue": 407354,
+     "futureProjectCosts": 5381790,
+     "futureProjectRevenue": 7739718,
+     "endingBalance": -9832,
+     "surplus": 2348096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -9832,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 125000,
+     "debtInterest": 26237,
+     "totalExpenditures": 370556,
+     "taxIncrement": 295036,
+     "debtProceeds": 113597,
+     "totalRevenue": 408633,
+     "futureProjectCosts": 5011234,
+     "futureProjectRevenue": 7331085,
+     "endingBalance": 28245,
+     "surplus": 2348096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 28245,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 23338,
+     "totalExpenditures": 372953,
+     "taxIncrement": 298617,
+     "debtProceeds": 0,
+     "totalRevenue": 410975,
+     "futureProjectCosts": 4638282,
+     "futureProjectRevenue": 6920111,
+     "endingBalance": 66267,
+     "surplus": 2348096,
+     "worksheetIncrement": 298617,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 67929
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 99354
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 126246
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5088
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 66267,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 130000,
+     "debtInterest": 28095,
+     "totalExpenditures": 393969,
+     "taxIncrement": 301248,
+     "debtProceeds": 0,
+     "totalRevenue": 377957,
+     "futureProjectCosts": 3458810,
+     "futureProjectRevenue": 5756651,
+     "endingBalance": 50255,
+     "surplus": 2348096,
+     "worksheetIncrement": 301248,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 61947
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 94559
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 139846
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 4896
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-016",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2021-06-15",
+   "terminationDate": "2041-06-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2074900,
+     "baseValue": 1954500,
+     "increment": 120400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2340600,
+     "baseValue": 1954500,
+     "increment": 386100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 1591400,
+     "baseValue": 1954500,
+     "increment": -363100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 3230700,
+     "baseValue": 1954500,
+     "increment": 1276200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 8728400,
+     "baseValue": 1937600,
+     "increment": 6790800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28206,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 22771793,
+     "futureProjectRevenue": 6943657,
+     "endingBalance": -28206,
+     "surplus": -15856342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -28206,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2387,
+     "taxIncrement": 2010,
+     "debtProceeds": 0,
+     "totalRevenue": 2010,
+     "futureProjectCosts": 22769406,
+     "futureProjectRevenue": 6941647,
+     "endingBalance": -28583,
+     "surplus": -15856342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -28583,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59891,
+     "taxIncrement": 5700,
+     "debtProceeds": 0,
+     "totalRevenue": 5700,
+     "futureProjectCosts": 22709515,
+     "futureProjectRevenue": 6935947,
+     "endingBalance": -82774,
+     "surplus": -15856342,
+     "worksheetIncrement": 5700,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 1297
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 1896
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 2410
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 97
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -82774,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32924,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 22668881,
+     "futureProjectRevenue": 6928237,
+     "endingBalance": -115698,
+     "surplus": -15856342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-017",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2021-06-15",
+   "terminationDate": "2048-06-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 204700,
+     "baseValue": 0,
+     "increment": 204700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 13257800,
+     "baseValue": 0,
+     "increment": 13257800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 19005200,
+     "baseValue": 0,
+     "increment": 19005200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 24411900,
+     "baseValue": 0,
+     "increment": 24411900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 23441900,
+     "baseValue": 0,
+     "increment": 23441900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35627,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 8149821,
+     "futureProjectRevenue": 11118582,
+     "endingBalance": -35627,
+     "surplus": 2933134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -35627,
+     "capitalExpenditures": 723069,
+     "adminCosts": 5700,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 847704,
+     "taxIncrement": 3417,
+     "debtProceeds": 0,
+     "totalRevenue": 3417,
+     "futureProjectCosts": 7302118,
+     "futureProjectRevenue": 11115165,
+     "endingBalance": -879914,
+     "surplus": 2933133,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -879914,
+     "capitalExpenditures": 8365,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 191106,
+     "taxIncrement": 195737,
+     "debtProceeds": 0,
+     "totalRevenue": 195737,
+     "futureProjectCosts": 7111011,
+     "futureProjectRevenue": 10919428,
+     "endingBalance": -875283,
+     "surplus": 2933134,
+     "worksheetIncrement": 195737,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 44526
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 65124
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 82752
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3335
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -875283,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13067,
+     "totalExpenditures": 269385,
+     "taxIncrement": 280320,
+     "debtProceeds": 0,
+     "totalRevenue": 280320,
+     "futureProjectCosts": 6362153,
+     "futureProjectRevenue": 10159634,
+     "endingBalance": -864348,
+     "surplus": 2933133,
+     "worksheetIncrement": 280320,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOUGLAS",
+       "amount": 57644
+      },
+      {
+       "kind": "municipal",
+       "name": "SUPERIOR",
+       "amount": 87990
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SUPERIOR",
+       "amount": 130130
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 4556
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-018",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": "2022-12-20",
+   "terminationDate": "2043-12-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 6988400,
+     "baseValue": 8122600,
+     "increment": -1134200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 11594200,
+     "baseValue": 8122600,
+     "increment": 3471600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 11017100,
+     "baseValue": 7634800,
+     "increment": 3382300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 42748,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4568071,
+     "futureProjectRevenue": 5145282,
+     "endingBalance": -42748,
+     "surplus": 534463,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -42748,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26614,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4541457,
+     "futureProjectRevenue": 5145282,
+     "endingBalance": -69362,
+     "surplus": 534463,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "16281-019",
+   "coMuniCode": "16281",
+   "municipality": "SUPERIOR",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOUGLAS",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 3381500,
+     "baseValue": 1370700,
+     "increment": 2010800
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  }
+ ]
+}

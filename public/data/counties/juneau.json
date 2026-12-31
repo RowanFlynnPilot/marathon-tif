@@ -1,0 +1,3798 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "JUNEAU",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "29111-001",
+   "coMuniCode": "29111",
+   "municipality": "CAMP DOUGLAS",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1995-04-19",
+   "terminationDate": "2022-04-19",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 6192400,
+     "baseValue": 630200,
+     "increment": 5562200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 5704300,
+     "baseValue": 630200,
+     "increment": 5074100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 44146,
+     "capitalExpenditures": 0,
+     "adminCosts": 1694,
+     "debtPrincipal": 96900,
+     "debtInterest": 7552,
+     "totalExpenditures": 106146,
+     "taxIncrement": 154599,
+     "debtProceeds": 0,
+     "totalRevenue": 154604,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 92604,
+     "surplus": 92604,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4312,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 98786,
+     "debtInterest": 5729,
+     "totalExpenditures": 121695,
+     "taxIncrement": 130205,
+     "debtProceeds": 0,
+     "totalRevenue": 131407,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14024,
+     "surplus": 14024,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 25013,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100813,
+     "debtInterest": 3640,
+     "totalExpenditures": 104603,
+     "taxIncrement": 130205,
+     "debtProceeds": 0,
+     "totalRevenue": 131153,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 51563,
+     "surplus": 51563,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 51564,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85191,
+     "debtInterest": 1686,
+     "totalExpenditures": 87027,
+     "taxIncrement": 135712,
+     "debtProceeds": 0,
+     "totalRevenue": 136407,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 100944,
+     "surplus": 100944,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29221-002",
+   "coMuniCode": "29221",
+   "municipality": "ELROY",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1999-09-14",
+   "terminationDate": "2030-09-14",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 680100,
+     "baseValue": 273200,
+     "increment": 406900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 654200,
+     "baseValue": 273200,
+     "increment": 381000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 612000,
+     "baseValue": 273200,
+     "increment": 338800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 951800,
+     "baseValue": 273200,
+     "increment": 678600
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 1026800,
+     "baseValue": 273200,
+     "increment": 753600
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 1135800,
+     "baseValue": 266200,
+     "increment": 869600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -32604,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2196,
+     "taxIncrement": 5813,
+     "debtProceeds": 0,
+     "totalRevenue": 5819,
+     "futureProjectCosts": 17550,
+     "futureProjectRevenue": 69696,
+     "endingBalance": -28981,
+     "surplus": 23165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -28981,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2624,
+     "taxIncrement": 7739,
+     "debtProceeds": 0,
+     "totalRevenue": 7793,
+     "futureProjectCosts": 221200,
+     "futureProjectRevenue": 246515,
+     "endingBalance": -23812,
+     "surplus": 1503,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -23812,
+     "capitalExpenditures": 4500,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21449,
+     "taxIncrement": 8963,
+     "debtProceeds": 0,
+     "totalRevenue": 9257,
+     "futureProjectCosts": 425400,
+     "futureProjectRevenue": 243033,
+     "endingBalance": -36004,
+     "surplus": -218371,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -36004,
+     "capitalExpenditures": 227454,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 253752,
+     "taxIncrement": 11303,
+     "debtProceeds": 0,
+     "totalRevenue": 155176,
+     "futureProjectCosts": 49750,
+     "futureProjectRevenue": 56765,
+     "endingBalance": -134580,
+     "surplus": -127565,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -134580,
+     "capitalExpenditures": 2945,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21598,
+     "taxIncrement": 10202,
+     "debtProceeds": 0,
+     "totalRevenue": 113696,
+     "futureProjectCosts": 64157,
+     "futureProjectRevenue": 84016,
+     "endingBalance": -42482,
+     "surplus": -22623,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -42482,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2110,
+     "taxIncrement": 8566,
+     "debtProceeds": 0,
+     "totalRevenue": 8860,
+     "futureProjectCosts": 55507,
+     "futureProjectRevenue": 62063,
+     "endingBalance": -35732,
+     "surplus": -29176,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -35732,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2110,
+     "taxIncrement": 15141,
+     "debtProceeds": 0,
+     "totalRevenue": 15435,
+     "futureProjectCosts": 52857,
+     "futureProjectRevenue": 92646,
+     "endingBalance": -22407,
+     "surplus": 17382,
+     "worksheetIncrement": 15141,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 3591
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 6042
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 4815
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 693
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -22407,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2120,
+     "taxIncrement": 18767,
+     "debtProceeds": 0,
+     "totalRevenue": 19292,
+     "futureProjectCosts": 13831,
+     "futureProjectRevenue": 19066,
+     "endingBalance": -5235,
+     "surplus": 0,
+     "worksheetIncrement": 18766,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 4348
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 6027
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 7666
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 726
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29221-003",
+   "coMuniCode": "29221",
+   "municipality": "ELROY",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1999-09-14",
+   "terminationDate": "2036-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 3751200,
+     "baseValue": 2436500,
+     "increment": 1314700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 3917500,
+     "baseValue": 2436500,
+     "increment": 1481000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 3331500,
+     "baseValue": 2436500,
+     "increment": 895000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 6671900,
+     "baseValue": 2436500,
+     "increment": 4235400
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 12247800,
+     "baseValue": 2436500,
+     "increment": 9811300
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 13613300,
+     "baseValue": 2293800,
+     "increment": 11319500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 14432900,
+     "baseValue": 2293800,
+     "increment": 12139100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -182573,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3446,
+     "taxIncrement": 14996,
+     "debtProceeds": 0,
+     "totalRevenue": 47448,
+     "futureProjectCosts": 437050,
+     "futureProjectRevenue": 627290,
+     "endingBalance": -138571,
+     "surplus": 51669,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -138571,
+     "capitalExpenditures": 354,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13176,
+     "taxIncrement": 21240,
+     "debtProceeds": 0,
+     "totalRevenue": 21571,
+     "futureProjectCosts": 147700,
+     "futureProjectRevenue": 613800,
+     "endingBalance": -130176,
+     "surplus": 335924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -130176,
+     "capitalExpenditures": 110169,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 115114,
+     "taxIncrement": 31471,
+     "debtProceeds": 54441,
+     "totalRevenue": 130495,
+     "futureProjectCosts": 1499922,
+     "futureProjectRevenue": 1623520,
+     "endingBalance": -114795,
+     "surplus": 8803,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -114795,
+     "capitalExpenditures": 241448,
+     "adminCosts": 2854,
+     "debtPrincipal": 8535,
+     "debtInterest": 1431,
+     "totalExpenditures": 392901,
+     "taxIncrement": 37320,
+     "debtProceeds": 1626000,
+     "totalRevenue": 1734824,
+     "futureProjectCosts": 3046931,
+     "futureProjectRevenue": 1517110,
+     "endingBalance": 1227128,
+     "surplus": -302693,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1227128,
+     "capitalExpenditures": 1255610,
+     "adminCosts": 0,
+     "debtPrincipal": 79359,
+     "debtInterest": 60257,
+     "totalExpenditures": 1908462,
+     "taxIncrement": 39656,
+     "debtProceeds": 0,
+     "totalRevenue": 1861270,
+     "futureProjectCosts": 3945739,
+     "futureProjectRevenue": 2021966,
+     "endingBalance": 1179936,
+     "surplus": -743837,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1179936,
+     "capitalExpenditures": 1951501,
+     "adminCosts": 0,
+     "debtPrincipal": 91641,
+     "debtInterest": 47975,
+     "totalExpenditures": 2268571,
+     "taxIncrement": 22629,
+     "debtProceeds": 529000,
+     "totalRevenue": 1099194,
+     "futureProjectCosts": 2758743,
+     "futureProjectRevenue": 1376670,
+     "endingBalance": 10559,
+     "surplus": -1371514,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 10559,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 94495,
+     "debtInterest": 61238,
+     "totalExpenditures": 171663,
+     "taxIncrement": 94502,
+     "debtProceeds": 0,
+     "totalRevenue": 187831,
+     "futureProjectCosts": 2585698,
+     "futureProjectRevenue": 2289029,
+     "endingBalance": 26727,
+     "surplus": -269942,
+     "worksheetIncrement": 94502,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 22414
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 37707
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 30055
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4326
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 26727,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 97438,
+     "debtInterest": 78408,
+     "totalExpenditures": 178166,
+     "taxIncrement": 244324,
+     "debtProceeds": 0,
+     "totalRevenue": 392718,
+     "futureProjectCosts": 4146617,
+     "futureProjectRevenue": 3905338,
+     "endingBalance": 241279,
+     "surplus": 0,
+     "worksheetIncrement": 244324,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 56606
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 78473
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 99798
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 9447
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29221-004",
+   "coMuniCode": "29221",
+   "municipality": "ELROY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1999-09-14",
+   "terminationDate": "2032-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 4305400,
+     "baseValue": 1311300,
+     "increment": 2994100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 4359700,
+     "baseValue": 1311300,
+     "increment": 3048400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 4290600,
+     "baseValue": 1311300,
+     "increment": 2979300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 5684600,
+     "baseValue": 1311300,
+     "increment": 4373300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 5409400,
+     "baseValue": 1311300,
+     "increment": 4098100
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 5612000,
+     "baseValue": 1239300,
+     "increment": 4372700
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 5939500,
+     "baseValue": 1239300,
+     "increment": 4700200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -244048,
+     "capitalExpenditures": 23976,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 21161,
+     "totalExpenditures": 87333,
+     "taxIncrement": 70174,
+     "debtProceeds": 0,
+     "totalRevenue": 88935,
+     "futureProjectCosts": 485199,
+     "futureProjectRevenue": 1090845,
+     "endingBalance": -242446,
+     "surplus": 363200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -242446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 19561,
+     "totalExpenditures": 62184,
+     "taxIncrement": 72332,
+     "debtProceeds": 0,
+     "totalRevenue": 73308,
+     "futureProjectCosts": 224719,
+     "futureProjectRevenue": 1099000,
+     "endingBalance": -231322,
+     "surplus": 642959,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -231322,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 17979,
+     "totalExpenditures": 60549,
+     "taxIncrement": 78107,
+     "debtProceeds": 0,
+     "totalRevenue": 78508,
+     "futureProjectCosts": 912993,
+     "futureProjectRevenue": 1002858,
+     "endingBalance": -213363,
+     "surplus": -123498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -213363,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 5200,
+     "totalExpenditures": 48387,
+     "taxIncrement": 83172,
+     "debtProceeds": 0,
+     "totalRevenue": 83172,
+     "futureProjectCosts": 865143,
+     "futureProjectRevenue": 919287,
+     "endingBalance": -178578,
+     "surplus": -124434,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -178578,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 25921,
+     "totalExpenditures": 68155,
+     "taxIncrement": 81624,
+     "debtProceeds": 0,
+     "totalRevenue": 82025,
+     "futureProjectCosts": 818893,
+     "futureProjectRevenue": 820250,
+     "endingBalance": -164708,
+     "surplus": -163351,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -164708,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 7765,
+     "totalExpenditures": 59873,
+     "taxIncrement": 75328,
+     "debtProceeds": 0,
+     "totalRevenue": 75729,
+     "futureProjectCosts": 644830,
+     "futureProjectRevenue": 681556,
+     "endingBalance": -148852,
+     "surplus": -112126,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -148851,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5240,
+     "totalExpenditures": 7350,
+     "taxIncrement": 97578,
+     "debtProceeds": 0,
+     "totalRevenue": 97979,
+     "futureProjectCosts": 624891,
+     "futureProjectRevenue": 783828,
+     "endingBalance": -58222,
+     "surplus": 100715,
+     "worksheetIncrement": 97578,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 23144
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 38934
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 31033
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4467
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -58222,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2440,
+     "totalExpenditures": 51208,
+     "taxIncrement": 102052,
+     "debtProceeds": 0,
+     "totalRevenue": 109430,
+     "futureProjectCosts": 717164,
+     "futureProjectRevenue": 717164,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 102052,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 23644
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 32777
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 41685
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3946
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29221-005",
+   "coMuniCode": "29221",
+   "municipality": "ELROY",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1999-09-14",
+   "terminationDate": "2032-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 2816100,
+     "baseValue": 36500,
+     "increment": 2779600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 2948600,
+     "baseValue": 36500,
+     "increment": 2912100
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 2389000,
+     "baseValue": 36500,
+     "increment": 2352500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 3971400,
+     "baseValue": 36500,
+     "increment": 3934900
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 3979100,
+     "baseValue": 36500,
+     "increment": 3942600
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 4191600,
+     "baseValue": 36500,
+     "increment": 4155100
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 4438400,
+     "baseValue": 36500,
+     "increment": 4401900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 15304,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 4305,
+     "totalExpenditures": 51501,
+     "taxIncrement": 49180,
+     "debtProceeds": 0,
+     "totalRevenue": 51924,
+     "futureProjectCosts": 220015,
+     "futureProjectRevenue": 694320,
+     "endingBalance": 15727,
+     "surplus": 490032,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 11727,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 3693,
+     "totalExpenditures": 51315,
+     "taxIncrement": 46279,
+     "debtProceeds": 0,
+     "totalRevenue": 46691,
+     "futureProjectCosts": 184172,
+     "futureProjectRevenue": 1008140,
+     "endingBalance": 7103,
+     "surplus": 831071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 7103,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 2993,
+     "totalExpenditures": 52615,
+     "taxIncrement": 72066,
+     "debtProceeds": 0,
+     "totalRevenue": 73345,
+     "futureProjectCosts": 776879,
+     "futureProjectRevenue": 926676,
+     "endingBalance": 27833,
+     "surplus": 177630,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 27833,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 2223,
+     "totalExpenditures": 106671,
+     "taxIncrement": 77213,
+     "debtProceeds": 0,
+     "totalRevenue": 82839,
+     "futureProjectCosts": 667316,
+     "futureProjectRevenue": 849453,
+     "endingBalance": 4001,
+     "surplus": 186138,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4001,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 1383,
+     "totalExpenditures": 82839,
+     "taxIncrement": 77976,
+     "debtProceeds": 0,
+     "totalRevenue": 79255,
+     "futureProjectCosts": 588580,
+     "futureProjectRevenue": 792550,
+     "endingBalance": 417,
+     "surplus": 204387,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 416,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 473,
+     "totalExpenditures": 65635,
+     "taxIncrement": 59480,
+     "debtProceeds": 0,
+     "totalRevenue": 64234,
+     "futureProjectCosts": 551591,
+     "futureProjectRevenue": 546835,
+     "endingBalance": -985,
+     "surplus": -5741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -985,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 86105,
+     "taxIncrement": 87797,
+     "debtProceeds": 0,
+     "totalRevenue": 92090,
+     "futureProjectCosts": 612839,
+     "futureProjectRevenue": 712606,
+     "endingBalance": 5000,
+     "surplus": 104767,
+     "worksheetIncrement": 87797,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 20824
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 35032
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 27922
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4019
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 5000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 106510,
+     "taxIncrement": 98180,
+     "debtProceeds": 0,
+     "totalRevenue": 101510,
+     "futureProjectCosts": 801440,
+     "futureProjectRevenue": 801440,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 98180,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 22747
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 31534
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 40103
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3796
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29221-006",
+   "coMuniCode": "29221",
+   "municipality": "ELROY",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2014-02-11",
+   "terminationDate": "2034-02-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 1715000,
+     "baseValue": 818500,
+     "increment": 896500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 2483700,
+     "baseValue": 818500,
+     "increment": 1665200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 2352300,
+     "baseValue": 818500,
+     "increment": 1533800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 2809800,
+     "baseValue": 818500,
+     "increment": 1991300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 2710700,
+     "baseValue": 818500,
+     "increment": 1892200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 2932700,
+     "baseValue": 769400,
+     "increment": 2163300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 3129600,
+     "baseValue": 769400,
+     "increment": 2360200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -23658,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15039,
+     "debtInterest": 9961,
+     "totalExpenditures": 27197,
+     "taxIncrement": 20948,
+     "debtProceeds": 0,
+     "totalRevenue": 25000,
+     "futureProjectCosts": 559559,
+     "futureProjectRevenue": 330336,
+     "endingBalance": -25855,
+     "surplus": -255078,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -25855,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15671,
+     "debtInterest": 9329,
+     "totalExpenditures": 27622,
+     "taxIncrement": 20646,
+     "debtProceeds": 0,
+     "totalRevenue": 25172,
+     "futureProjectCosts": 317109,
+     "futureProjectRevenue": 375000,
+     "endingBalance": -28305,
+     "surplus": 29586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -28305,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 206449,
+     "debtInterest": 17600,
+     "totalExpenditures": 226619,
+     "taxIncrement": 23521,
+     "debtProceeds": 219713,
+     "totalRevenue": 245292,
+     "futureProjectCosts": 347579,
+     "futureProjectRevenue": 356347,
+     "endingBalance": -9632,
+     "surplus": -864,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -9632,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19676,
+     "debtInterest": 5776,
+     "totalExpenditures": 28064,
+     "taxIncrement": 24903,
+     "debtProceeds": 0,
+     "totalRevenue": 32739,
+     "futureProjectCosts": 315774,
+     "futureProjectRevenue": 330894,
+     "endingBalance": -4957,
+     "surplus": 10163,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -4957,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19851,
+     "debtInterest": 5601,
+     "totalExpenditures": 27686,
+     "taxIncrement": 44588,
+     "debtProceeds": 0,
+     "totalRevenue": 45167,
+     "futureProjectCosts": 288491,
+     "futureProjectRevenue": 541686,
+     "endingBalance": 12524,
+     "surplus": 265719,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 12524,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20408,
+     "debtInterest": 5045,
+     "totalExpenditures": 27562,
+     "taxIncrement": 38781,
+     "debtProceeds": 0,
+     "totalRevenue": 39360,
+     "futureProjectCosts": 256686,
+     "futureProjectRevenue": 432636,
+     "endingBalance": 24322,
+     "surplus": 200272,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 24322,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20979,
+     "debtInterest": 4474,
+     "totalExpenditures": 27565,
+     "taxIncrement": 44431,
+     "debtProceeds": 0,
+     "totalRevenue": 45010,
+     "futureProjectCosts": 179214,
+     "futureProjectRevenue": 449805,
+     "endingBalance": 41767,
+     "surplus": 312358,
+     "worksheetIncrement": 44431,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 10538
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 17728
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 14131
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2034
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 41767,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 21566,
+     "debtInterest": 3886,
+     "totalExpenditures": 27512,
+     "taxIncrement": 47120,
+     "debtProceeds": 0,
+     "totalRevenue": 50745,
+     "futureProjectCosts": 541750,
+     "futureProjectRevenue": 476750,
+     "endingBalance": 65000,
+     "surplus": 0,
+     "worksheetIncrement": 47120,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 10917
+      },
+      {
+       "kind": "municipal",
+       "name": "ELROY",
+       "amount": 15134
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ROYALL",
+       "amount": 19247
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 1822
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29251-001E",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2009-11-10",
+   "terminationDate": "2032-11-10",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -58628,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 41540,
+     "debtProceeds": 0,
+     "totalRevenue": 41540,
+     "futureProjectCosts": 3650,
+     "futureProjectRevenue": 42481,
+     "endingBalance": -17738,
+     "surplus": 21093,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29251-002",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1995-09-26",
+   "terminationDate": "2022-04-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 20623200,
+     "baseValue": 2684900,
+     "increment": 17938300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 23914100,
+     "baseValue": 2684900,
+     "increment": 21229200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1156497,
+     "capitalExpenditures": 2708,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 26223,
+     "totalExpenditures": 181442,
+     "taxIncrement": 446049,
+     "debtProceeds": 0,
+     "totalRevenue": 462463,
+     "futureProjectCosts": 714760,
+     "futureProjectRevenue": 2409613,
+     "endingBalance": -875476,
+     "surplus": 819377,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -875476,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 165000,
+     "debtInterest": 54548,
+     "totalExpenditures": 225784,
+     "taxIncrement": 477246,
+     "debtProceeds": 0,
+     "totalRevenue": 500587,
+     "futureProjectCosts": 498482,
+     "futureProjectRevenue": 1986544,
+     "endingBalance": -600673,
+     "surplus": 887389,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -600673,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 170000,
+     "debtInterest": 40080,
+     "totalExpenditures": 212995,
+     "taxIncrement": 488804,
+     "debtProceeds": 0,
+     "totalRevenue": 500738,
+     "futureProjectCosts": 285752,
+     "futureProjectRevenue": 1486032,
+     "endingBalance": -312930,
+     "surplus": 887350,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -312930,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 170000,
+     "debtInterest": 22959,
+     "totalExpenditures": 195627,
+     "taxIncrement": 492779,
+     "debtProceeds": 0,
+     "totalRevenue": 494226,
+     "futureProjectCosts": 83562,
+     "futureProjectRevenue": 533190,
+     "endingBalance": -14331,
+     "surplus": 435297,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29251-003",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1995-09-26",
+   "terminationDate": "2022-04-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 42593700,
+     "baseValue": 9184500,
+     "increment": 33409200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 48169300,
+     "baseValue": 9184500,
+     "increment": 38984800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 119327,
+     "capitalExpenditures": 18508,
+     "adminCosts": 0,
+     "debtPrincipal": 590000,
+     "debtInterest": 46599,
+     "totalExpenditures": 777854,
+     "taxIncrement": 617010,
+     "debtProceeds": 0,
+     "totalRevenue": 693947,
+     "futureProjectCosts": 2496945,
+     "futureProjectRevenue": 3219428,
+     "endingBalance": 35420,
+     "surplus": 757903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 35420,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 600000,
+     "debtInterest": 38490,
+     "totalExpenditures": 643951,
+     "taxIncrement": 637365,
+     "debtProceeds": 0,
+     "totalRevenue": 698514,
+     "futureProjectCosts": 1856455,
+     "futureProjectRevenue": 3270742,
+     "endingBalance": 89983,
+     "surplus": 1504270,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 89983,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 610000,
+     "debtInterest": 28790,
+     "totalExpenditures": 641230,
+     "taxIncrement": 783925,
+     "debtProceeds": 0,
+     "totalRevenue": 833885,
+     "futureProjectCosts": 1215015,
+     "futureProjectRevenue": 2840416,
+     "endingBalance": 282638,
+     "surplus": 1908039,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 282638,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 625000,
+     "debtInterest": 17315,
+     "totalExpenditures": 646578,
+     "taxIncrement": 917578,
+     "debtProceeds": 0,
+     "totalRevenue": 1069081,
+     "futureProjectCosts": 565975,
+     "futureProjectRevenue": 1015273,
+     "endingBalance": 705141,
+     "surplus": 1154439,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29251-004",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2022-09-29",
+   "terminationDate": "2049-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 24870200,
+     "baseValue": 21105000,
+     "increment": 3765200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 31076800,
+     "baseValue": 23661100,
+     "increment": 7415700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 42038400,
+     "baseValue": 23661100,
+     "increment": 18377300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 44809200,
+     "baseValue": 23661100,
+     "increment": 21148100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -18494,
+     "capitalExpenditures": 480,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9055,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 185900,
+     "futureProjectRevenue": 1193238,
+     "endingBalance": -27549,
+     "surplus": 979789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -27549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6368,
+     "taxIncrement": 84978,
+     "debtProceeds": 0,
+     "totalRevenue": 88639,
+     "futureProjectCosts": 178750,
+     "futureProjectRevenue": 3903996,
+     "endingBalance": 54722,
+     "surplus": 3779968,
+     "worksheetIncrement": 84977,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 19926
+      },
+      {
+       "kind": "municipal",
+       "name": "MAUSTON",
+       "amount": 31600
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAUSTON",
+       "amount": 29606
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3846
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 54722,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10683,
+     "taxIncrement": 155479,
+     "debtProceeds": 0,
+     "totalRevenue": 172502,
+     "futureProjectCosts": 178800,
+     "futureProjectRevenue": 8499387,
+     "endingBalance": 216541,
+     "surplus": 8537128,
+     "worksheetIncrement": 155479,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 42785
+      },
+      {
+       "kind": "municipal",
+       "name": "MAUSTON",
+       "amount": 54777
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAUSTON",
+       "amount": 50776
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 7141
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29251-005",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2022-09-29",
+   "terminationDate": "2042-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 19367100,
+     "baseValue": 16827200,
+     "increment": 2539900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 23652100,
+     "baseValue": 16827200,
+     "increment": 6824900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 27253100,
+     "baseValue": 16827200,
+     "increment": 10425900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 32309500,
+     "baseValue": 16827200,
+     "increment": 15482300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -15493,
+     "capitalExpenditures": 15906,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 68382,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 55900,
+     "futureProjectRevenue": 2506578,
+     "endingBalance": -83875,
+     "surplus": 2366803,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -83875,
+     "capitalExpenditures": 60201,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 67945,
+     "taxIncrement": 57323,
+     "debtProceeds": 0,
+     "totalRevenue": 60984,
+     "futureProjectCosts": 719140,
+     "futureProjectRevenue": 3594165,
+     "endingBalance": -90836,
+     "surplus": 2784189,
+     "worksheetIncrement": 57323,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 13441
+      },
+      {
+       "kind": "municipal",
+       "name": "MAUSTON",
+       "amount": 21316
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAUSTON",
+       "amount": 19971
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2595
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -90836,
+     "capitalExpenditures": 570570,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 620283,
+     "taxIncrement": 143092,
+     "debtProceeds": 0,
+     "totalRevenue": 179676,
+     "futureProjectCosts": 178800,
+     "futureProjectRevenue": 4829119,
+     "endingBalance": -531443,
+     "surplus": 4118876,
+     "worksheetIncrement": 143092,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 39376
+      },
+      {
+       "kind": "municipal",
+       "name": "MAUSTON",
+       "amount": 50414
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAUSTON",
+       "amount": 46730
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 6572
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29251-006",
+   "coMuniCode": "29251",
+   "municipality": "MAUSTON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 19193100,
+     "baseValue": 14548300,
+     "increment": 4644800
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "29161-002",
+   "coMuniCode": "29161",
+   "municipality": "NECEDAH",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1S",
+   "tidTypeDesc": "Reg pre-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1995-08-31",
+   "terminationDate": "2035-08-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 6327400,
+     "baseValue": 1233500,
+     "increment": 5093900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 6830800,
+     "baseValue": 1233500,
+     "increment": 5597300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 8152000,
+     "baseValue": 1233500,
+     "increment": 6918500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 8892200,
+     "baseValue": 1233500,
+     "increment": 7658700
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 9299400,
+     "baseValue": 1233500,
+     "increment": 8065900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 10946600,
+     "baseValue": 1233500,
+     "increment": 9713100
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 10374300,
+     "baseValue": 1233500,
+     "increment": 9140800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -585401,
+     "capitalExpenditures": 0,
+     "adminCosts": 3768,
+     "debtPrincipal": 83807,
+     "debtInterest": 141018,
+     "totalExpenditures": 228593,
+     "taxIncrement": 124706,
+     "debtProceeds": 0,
+     "totalRevenue": 219821,
+     "futureProjectCosts": 3831355,
+     "futureProjectRevenue": 2223841,
+     "endingBalance": -594173,
+     "surplus": -2201687,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -594173,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 84828,
+     "debtInterest": 135044,
+     "totalExpenditures": 230409,
+     "taxIncrement": 137890,
+     "debtProceeds": 0,
+     "totalRevenue": 225149,
+     "futureProjectCosts": 3763101,
+     "futureProjectRevenue": 3195441,
+     "endingBalance": -599433,
+     "surplus": -1167093,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -599433,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2184308,
+     "debtInterest": 175248,
+     "totalExpenditures": 2383491,
+     "taxIncrement": 140572,
+     "debtProceeds": 2099962,
+     "totalRevenue": 2250902,
+     "futureProjectCosts": 3042670,
+     "futureProjectRevenue": 3747483,
+     "endingBalance": -732022,
+     "surplus": -27209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -732022,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 180009,
+     "debtInterest": 50279,
+     "totalExpenditures": 235376,
+     "taxIncrement": 146460,
+     "debtProceeds": 0,
+     "totalRevenue": 146828,
+     "futureProjectCosts": 2761105,
+     "futureProjectRevenue": 3581675,
+     "endingBalance": -820570,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -820570,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 160132,
+     "debtInterest": 71554,
+     "totalExpenditures": 234936,
+     "taxIncrement": 153890,
+     "debtProceeds": 0,
+     "totalRevenue": 163602,
+     "futureProjectCosts": 2434190,
+     "futureProjectRevenue": 3326094,
+     "endingBalance": -891904,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -891904,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 166524,
+     "debtInterest": 68315,
+     "totalExpenditures": 238146,
+     "taxIncrement": 175732,
+     "debtProceeds": 0,
+     "totalRevenue": 175850,
+     "futureProjectCosts": 2195422,
+     "futureProjectRevenue": 3149622,
+     "endingBalance": -954200,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -954200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 163636,
+     "debtInterest": 65215,
+     "totalExpenditures": 234901,
+     "taxIncrement": 181874,
+     "debtProceeds": 0,
+     "totalRevenue": 185992,
+     "futureProjectCosts": 1933137,
+     "futureProjectRevenue": 2936246,
+     "endingBalance": -1003109,
+     "surplus": 0,
+     "worksheetIncrement": 181874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 40530
+      },
+      {
+       "kind": "municipal",
+       "name": "NECEDAH",
+       "amount": 85888
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NECEDAH AREA",
+       "amount": 47633
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 7823
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1003109,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 137812,
+     "debtInterest": 61571,
+     "totalExpenditures": 203133,
+     "taxIncrement": 188824,
+     "debtProceeds": 0,
+     "totalRevenue": 200636,
+     "futureProjectCosts": 1731813,
+     "futureProjectRevenue": 3232518,
+     "endingBalance": -1005606,
+     "surplus": 495099,
+     "worksheetIncrement": 188824,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 46536
+      },
+      {
+       "kind": "municipal",
+       "name": "NECEDAH",
+       "amount": 84522
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NECEDAH AREA",
+       "amount": 49999
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 7767
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29161-003",
+   "coMuniCode": "29161",
+   "municipality": "NECEDAH",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1995-08-31",
+   "terminationDate": "2035-08-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 13786100,
+     "baseValue": 7296300,
+     "increment": 6489800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 15080900,
+     "baseValue": 7296300,
+     "increment": 7784600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 16784200,
+     "baseValue": 7296300,
+     "increment": 9487900
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 17774700,
+     "baseValue": 7296300,
+     "increment": 10478400
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 18392400,
+     "baseValue": 7296300,
+     "increment": 11096100
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 20327200,
+     "baseValue": 7296300,
+     "increment": 13030900
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 21245500,
+     "baseValue": 7296300,
+     "increment": 13949200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1093363,
+     "capitalExpenditures": 0,
+     "adminCosts": 3667,
+     "debtPrincipal": 24548,
+     "debtInterest": 33408,
+     "totalExpenditures": 156623,
+     "taxIncrement": 140273,
+     "debtProceeds": 0,
+     "totalRevenue": 141329,
+     "futureProjectCosts": 2086632,
+     "futureProjectRevenue": 2610356,
+     "endingBalance": -1108657,
+     "surplus": -584933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1108657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 29220,
+     "debtInterest": 30083,
+     "totalExpenditures": 159313,
+     "taxIncrement": 157322,
+     "debtProceeds": 0,
+     "totalRevenue": 159313,
+     "futureProjectCosts": 1807251,
+     "futureProjectRevenue": 2915908,
+     "endingBalance": -1108657,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1108657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40074,
+     "debtInterest": 26278,
+     "totalExpenditures": 71884,
+     "taxIncrement": 171524,
+     "debtProceeds": 0,
+     "totalRevenue": 173114,
+     "futureProjectCosts": 2082594,
+     "futureProjectRevenue": 2985520,
+     "endingBalance": -1007427,
+     "surplus": -104501,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1007427,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22065,
+     "totalExpenditures": 77050,
+     "taxIncrement": 186595,
+     "debtProceeds": 0,
+     "totalRevenue": 187677,
+     "futureProjectCosts": 2108112,
+     "futureProjectRevenue": 3004912,
+     "endingBalance": -896800,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -896800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 51809,
+     "debtInterest": 18537,
+     "totalExpenditures": 73594,
+     "taxIncrement": 214027,
+     "debtProceeds": 0,
+     "totalRevenue": 215617,
+     "futureProjectCosts": 1817434,
+     "futureProjectRevenue": 2572211,
+     "endingBalance": -754777,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -754777,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 56793,
+     "debtInterest": 13475,
+     "totalExpenditures": 73576,
+     "taxIncrement": 240995,
+     "debtProceeds": 0,
+     "totalRevenue": 242585,
+     "futureProjectCosts": 1666500,
+     "futureProjectRevenue": 2252268,
+     "endingBalance": -585768,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -585768,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 47003,
+     "debtInterest": 8555,
+     "totalExpenditures": 59207,
+     "taxIncrement": 248835,
+     "debtProceeds": 0,
+     "totalRevenue": 250425,
+     "futureProjectCosts": 1325835,
+     "futureProjectRevenue": 1720385,
+     "endingBalance": -394550,
+     "surplus": 0,
+     "worksheetIncrement": 248835,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 55453
+      },
+      {
+       "kind": "municipal",
+       "name": "NECEDAH",
+       "amount": 117509
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NECEDAH AREA",
+       "amount": 65170
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10703
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -394550,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3580,
+     "totalExpenditures": 7330,
+     "taxIncrement": 259761,
+     "debtProceeds": 0,
+     "totalRevenue": 286021,
+     "futureProjectCosts": 1675563,
+     "futureProjectRevenue": 1566783,
+     "endingBalance": -115859,
+     "surplus": -224639,
+     "worksheetIncrement": 259761,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 64019
+      },
+      {
+       "kind": "municipal",
+       "name": "NECEDAH",
+       "amount": 116275
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NECEDAH AREA",
+       "amount": 68782
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10685
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29261-009",
+   "coMuniCode": "29261",
+   "municipality": "NEW LISBON",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1991-07-02",
+   "terminationDate": "2028-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1991,
+     "currentValue": 387700,
+     "baseValue": 8300,
+     "increment": 379400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1991,
+     "currentValue": 431900,
+     "baseValue": 8300,
+     "increment": 423600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1991,
+     "currentValue": 386300,
+     "baseValue": 8300,
+     "increment": 378000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1991,
+     "currentValue": 488800,
+     "baseValue": 8300,
+     "increment": 480500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1991,
+     "currentValue": 562900,
+     "baseValue": 8300,
+     "increment": 554600
+    },
+    {
+     "year": 2025,
+     "baseYear": 1991,
+     "currentValue": 591700,
+     "baseValue": 8300,
+     "increment": 583400
+    },
+    {
+     "year": 2026,
+     "baseYear": 1991,
+     "currentValue": 665000,
+     "baseValue": 8300,
+     "increment": 656700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -123600,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1190,
+     "totalExpenditures": 1340,
+     "taxIncrement": 9306,
+     "debtProceeds": 0,
+     "totalRevenue": 9306,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -115634,
+     "surplus": -115634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -115634,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1111,
+     "totalExpenditures": 1261,
+     "taxIncrement": 9132,
+     "debtProceeds": 0,
+     "totalRevenue": 9222,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -107673,
+     "surplus": -107673,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -107673,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1030,
+     "totalExpenditures": 1180,
+     "taxIncrement": 9488,
+     "debtProceeds": 0,
+     "totalRevenue": 9488,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -99365,
+     "surplus": -99365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -99365,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 949,
+     "totalExpenditures": 1189,
+     "taxIncrement": 9215,
+     "debtProceeds": 0,
+     "totalRevenue": 9215,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -91339,
+     "surplus": -91339,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -91339,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 865,
+     "totalExpenditures": 1015,
+     "taxIncrement": 9886,
+     "debtProceeds": 0,
+     "totalRevenue": 9886,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -82468,
+     "surplus": -82468,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -82468,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 786,
+     "totalExpenditures": 936,
+     "taxIncrement": 7634,
+     "debtProceeds": 0,
+     "totalRevenue": 7634,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -75770,
+     "surplus": -75770,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -75770,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 713,
+     "totalExpenditures": 863,
+     "taxIncrement": 9113,
+     "debtProceeds": 0,
+     "totalRevenue": 9113,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -67520,
+     "surplus": -67520,
+     "worksheetIncrement": 9113,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 2543
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 2888
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 3191
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 491
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -67520,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 626,
+     "totalExpenditures": 776,
+     "taxIncrement": 9963,
+     "debtProceeds": 0,
+     "totalRevenue": 9963,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58333,
+     "surplus": -58333,
+     "worksheetIncrement": 9963,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 3200
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 2883
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 3346
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 534
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29261-010",
+   "coMuniCode": "29261",
+   "municipality": "NEW LISBON",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1991-07-02",
+   "terminationDate": "2028-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1991,
+     "currentValue": 286900,
+     "baseValue": 9900,
+     "increment": 277000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1991,
+     "currentValue": 319400,
+     "baseValue": 9900,
+     "increment": 309500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1991,
+     "currentValue": 285700,
+     "baseValue": 9900,
+     "increment": 275800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1991,
+     "currentValue": 284000,
+     "baseValue": 9900,
+     "increment": 274100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1991,
+     "currentValue": 366600,
+     "baseValue": 9900,
+     "increment": 356700
+    },
+    {
+     "year": 2025,
+     "baseYear": 1991,
+     "currentValue": 385400,
+     "baseValue": 9900,
+     "increment": 375500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1991,
+     "currentValue": 433000,
+     "baseValue": 9900,
+     "increment": 423100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -42924,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 396,
+     "totalExpenditures": 546,
+     "taxIncrement": 6783,
+     "debtProceeds": 0,
+     "totalRevenue": 6783,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -36687,
+     "surplus": -36687,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -36687,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 334,
+     "totalExpenditures": 484,
+     "taxIncrement": 6659,
+     "debtProceeds": 0,
+     "totalRevenue": 6725,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -30446,
+     "surplus": -30446,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -30446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 271,
+     "totalExpenditures": 421,
+     "taxIncrement": 6924,
+     "debtProceeds": 0,
+     "totalRevenue": 6924,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -23943,
+     "surplus": -23943,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -23943,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 207,
+     "totalExpenditures": 422,
+     "taxIncrement": 6728,
+     "debtProceeds": 0,
+     "totalRevenue": 6728,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17637,
+     "surplus": -17637,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -17637,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 141,
+     "totalExpenditures": 292,
+     "taxIncrement": 7223,
+     "debtProceeds": 0,
+     "totalRevenue": 7223,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10706,
+     "surplus": -10706,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10706,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 80,
+     "totalExpenditures": 230,
+     "taxIncrement": 5570,
+     "debtProceeds": 0,
+     "totalRevenue": 5570,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5366,
+     "surplus": -5366,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -5366,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 28,
+     "totalExpenditures": 178,
+     "taxIncrement": 5198,
+     "debtProceeds": 0,
+     "totalRevenue": 5198,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -346,
+     "surplus": -346,
+     "worksheetIncrement": 5198,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 1450
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 1648
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 1820
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 280
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -346,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 6407,
+     "debtProceeds": 0,
+     "totalRevenue": 6407,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5911,
+     "surplus": 5911,
+     "worksheetIncrement": 6408,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 2058
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 1854
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 2152
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 343
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29261-011",
+   "coMuniCode": "29261",
+   "municipality": "NEW LISBON",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "1997-07-07",
+   "terminationDate": "2020-07-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 12753500,
+     "baseValue": 179500,
+     "increment": 12574000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -419664,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 19733,
+     "totalExpenditures": 140508,
+     "taxIncrement": 282888,
+     "debtProceeds": 0,
+     "totalRevenue": 285901,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -274271,
+     "surplus": -274271,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -274271,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 13065,
+     "totalExpenditures": 138840,
+     "taxIncrement": 317294,
+     "debtProceeds": 0,
+     "totalRevenue": 323104,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -90007,
+     "surplus": -90007,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -90007,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 130000,
+     "debtInterest": 9447,
+     "totalExpenditures": 140222,
+     "taxIncrement": 310357,
+     "debtProceeds": 0,
+     "totalRevenue": 321296,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 91067,
+     "surplus": 91067,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "29261-012",
+   "coMuniCode": "29261",
+   "municipality": "NEW LISBON",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2010-09-20",
+   "terminationDate": "2030-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 3698600,
+     "baseValue": 1140800,
+     "increment": 2557800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 4095000,
+     "baseValue": 1140800,
+     "increment": 2954200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 3644600,
+     "baseValue": 1140800,
+     "increment": 2503800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 4952800,
+     "baseValue": 1140800,
+     "increment": 3812000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 5514500,
+     "baseValue": 1140800,
+     "increment": 4373700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 5796900,
+     "baseValue": 1140800,
+     "increment": 4656100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 6513900,
+     "baseValue": 1140800,
+     "increment": 5373100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -363090,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 96,
+     "totalExpenditures": 246,
+     "taxIncrement": 62274,
+     "debtProceeds": 0,
+     "totalRevenue": 62397,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -300939,
+     "surplus": -300939,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -300939,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 97,
+     "totalExpenditures": 247,
+     "taxIncrement": 58869,
+     "debtProceeds": 0,
+     "totalRevenue": 59594,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -241592,
+     "surplus": -241592,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -241592,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 98,
+     "totalExpenditures": 248,
+     "taxIncrement": 64035,
+     "debtProceeds": 0,
+     "totalRevenue": 67183,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -174657,
+     "surplus": -174657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -174657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 99,
+     "totalExpenditures": 249,
+     "taxIncrement": 62124,
+     "debtProceeds": 0,
+     "totalRevenue": 67696,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -107210,
+     "surplus": -107210,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -107210,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 100,
+     "totalExpenditures": 250,
+     "taxIncrement": 68945,
+     "debtProceeds": 0,
+     "totalRevenue": 72094,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35366,
+     "surplus": -35366,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -35366,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 50563,
+     "debtProceeds": 0,
+     "totalRevenue": 53712,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 18196,
+     "surplus": 18196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 18196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7631,
+     "taxIncrement": 72295,
+     "debtProceeds": 0,
+     "totalRevenue": 75444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 86009,
+     "surplus": 86009,
+     "worksheetIncrement": 72295,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 20173
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 22914
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 25314
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3894
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 86009,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 78571,
+     "debtProceeds": 0,
+     "totalRevenue": 82042,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 167901,
+     "surplus": 167901,
+     "worksheetIncrement": 78571,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 25234
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 22737
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 26388
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4212
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29261-013",
+   "coMuniCode": "29261",
+   "municipality": "NEW LISBON",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2010-09-20",
+   "terminationDate": "2037-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 192000,
+     "baseValue": 157200,
+     "increment": 34800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 213200,
+     "baseValue": 157200,
+     "increment": 56000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 215400,
+     "baseValue": 157200,
+     "increment": 58200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 237700,
+     "baseValue": 157200,
+     "increment": 80500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 255800,
+     "baseValue": 157200,
+     "increment": 98600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 268900,
+     "baseValue": 157200,
+     "increment": 111700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 302200,
+     "baseValue": 157200,
+     "increment": 145000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -45752,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 96,
+     "totalExpenditures": 246,
+     "taxIncrement": 452,
+     "debtProceeds": 0,
+     "totalRevenue": 452,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45546,
+     "surplus": -45546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -45546,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 97,
+     "totalExpenditures": 247,
+     "taxIncrement": 593,
+     "debtProceeds": 0,
+     "totalRevenue": 597,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45196,
+     "surplus": -45196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -45196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 98,
+     "totalExpenditures": 248,
+     "taxIncrement": 936,
+     "debtProceeds": 0,
+     "totalRevenue": 936,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -44508,
+     "surplus": -44508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -44508,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 99,
+     "totalExpenditures": 253,
+     "taxIncrement": 845,
+     "debtProceeds": 0,
+     "totalRevenue": 845,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -43916,
+     "surplus": -43916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -43916,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 100,
+     "totalExpenditures": 251,
+     "taxIncrement": 1308,
+     "debtProceeds": 0,
+     "totalRevenue": 1308,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -42859,
+     "surplus": -42859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -42859,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 101,
+     "totalExpenditures": 251,
+     "taxIncrement": 1174,
+     "debtProceeds": 0,
+     "totalRevenue": 1174,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -41936,
+     "surplus": -41936,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -41936,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 102,
+     "totalExpenditures": 252,
+     "taxIncrement": 1527,
+     "debtProceeds": 0,
+     "totalRevenue": 1527,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -40661,
+     "surplus": -40661,
+     "worksheetIncrement": 1527,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 426
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 484
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 535
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 82
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -40661,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 103,
+     "totalExpenditures": 253,
+     "taxIncrement": 1770,
+     "debtProceeds": 0,
+     "totalRevenue": 1770,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -39144,
+     "surplus": -39144,
+     "worksheetIncrement": 1771,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JUNEAU",
+       "amount": 568
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW LISBON",
+       "amount": 512
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW LISBON",
+       "amount": 595
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 95
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "29291-004",
+   "coMuniCode": "29291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2006-07-31",
+   "terminationDate": "2026-07-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 571300,
+     "baseValue": 549700,
+     "increment": 21600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 520300,
+     "baseValue": 549700,
+     "increment": -29400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 419900,
+     "baseValue": 549700,
+     "increment": -129800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 537800,
+     "baseValue": 549700,
+     "increment": -11900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 522300,
+     "baseValue": 549700,
+     "increment": -27400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 551500,
+     "baseValue": 549700,
+     "increment": 1800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 578700,
+     "baseValue": 549700,
+     "increment": 29000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 114435,
+     "capitalExpenditures": 0,
+     "adminCosts": 4793,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4943,
+     "taxIncrement": 20791,
+     "debtProceeds": 0,
+     "totalRevenue": 21890,
+     "futureProjectCosts": 306382,
+     "futureProjectRevenue": 175000,
+     "endingBalance": 131382,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 131382,
+     "capitalExpenditures": 0,
+     "adminCosts": 4967,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4967,
+     "taxIncrement": 35273,
+     "debtProceeds": 0,
+     "totalRevenue": 38518,
+     "futureProjectCosts": 479933,
+     "futureProjectRevenue": 315000,
+     "endingBalance": 164933,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 164933,
+     "capitalExpenditures": 0,
+     "adminCosts": 7983,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7983,
+     "taxIncrement": 50578,
+     "debtProceeds": 0,
+     "totalRevenue": 52724,
+     "futureProjectCosts": 569674,
+     "futureProjectRevenue": 360000,
+     "endingBalance": 209674,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 209674,
+     "capitalExpenditures": 0,
+     "adminCosts": 4651,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4801,
+     "taxIncrement": 66439,
+     "debtProceeds": 0,
+     "totalRevenue": 66673,
+     "futureProjectCosts": 546546,
+     "futureProjectRevenue": 275000,
+     "endingBalance": 271546,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 271546,
+     "capitalExpenditures": 0,
+     "adminCosts": 5082,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5232,
+     "taxIncrement": 56104,
+     "debtProceeds": 0,
+     "totalRevenue": 61610,
+     "futureProjectCosts": 567924,
+     "futureProjectRevenue": 240000,
+     "endingBalance": 327924,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 327924,
+     "capitalExpenditures": 290941,
+     "adminCosts": 4470,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 295561,
+     "taxIncrement": 46011,
+     "debtProceeds": 0,
+     "totalRevenue": 59528,
+     "futureProjectCosts": 271891,
+     "futureProjectRevenue": 180000,
+     "endingBalance": 91891,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 91891,
+     "capitalExpenditures": 0,
+     "adminCosts": 4667,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4817,
+     "taxIncrement": 50577,
+     "debtProceeds": 0,
+     "totalRevenue": 56130,
+     "futureProjectCosts": 253204,
+     "futureProjectRevenue": 110000,
+     "endingBalance": 143204,
+     "surplus": 0,
+     "worksheetIncrement": 50577,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 9315
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 21099
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 18281
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1882
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 143206,
+     "capitalExpenditures": 0,
+     "adminCosts": 17233,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17383,
+     "taxIncrement": 57737,
+     "debtProceeds": 0,
+     "totalRevenue": 64018,
+     "futureProjectCosts": 309841,
+     "futureProjectRevenue": 120000,
+     "endingBalance": 189841,
+     "surplus": 0,
+     "worksheetIncrement": 57737,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 10360
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 24211
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 21023
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2143
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

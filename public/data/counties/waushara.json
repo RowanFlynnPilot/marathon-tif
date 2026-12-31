@@ -1,0 +1,1949 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "WAUSHARA",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "69206-010",
+   "coMuniCode": "69206",
+   "municipality": "BERLIN",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1993-07-06",
+   "terminationDate": "2024-04-15",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 8018900,
+     "baseValue": 49300,
+     "increment": 7969600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1993,
+     "currentValue": 8284300,
+     "baseValue": 49300,
+     "increment": 8235000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1993,
+     "currentValue": 7888700,
+     "baseValue": 49300,
+     "increment": 7839400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1993,
+     "currentValue": 8059200,
+     "baseValue": 49300,
+     "increment": 8009900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1332813,
+     "capitalExpenditures": 0,
+     "adminCosts": 310,
+     "debtPrincipal": 0,
+     "debtInterest": 24946,
+     "totalExpenditures": 25406,
+     "taxIncrement": 165770,
+     "debtProceeds": 0,
+     "totalRevenue": 171483,
+     "futureProjectCosts": 47747,
+     "futureProjectRevenue": 1118466,
+     "endingBalance": -1186736,
+     "surplus": -116017,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1186735,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 25703,
+     "totalExpenditures": 26165,
+     "taxIncrement": 180559,
+     "debtProceeds": 0,
+     "totalRevenue": 186411,
+     "futureProjectCosts": 47874,
+     "futureProjectRevenue": 1117562,
+     "endingBalance": -1026489,
+     "surplus": 43199,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1026489,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 16012,
+     "totalExpenditures": 16472,
+     "taxIncrement": 217661,
+     "debtProceeds": 0,
+     "totalRevenue": 223513,
+     "futureProjectCosts": 53848,
+     "futureProjectRevenue": 894643,
+     "endingBalance": -819448,
+     "surplus": 21347,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -819448,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7664,
+     "totalExpenditures": 8127,
+     "taxIncrement": 187455,
+     "debtProceeds": 0,
+     "totalRevenue": 193307,
+     "futureProjectCosts": 23900,
+     "futureProjectRevenue": 587400,
+     "endingBalance": -634268,
+     "surplus": -70768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -634268,
+     "capitalExpenditures": 0,
+     "adminCosts": 466,
+     "debtPrincipal": 0,
+     "debtInterest": 8006,
+     "totalExpenditures": 8472,
+     "taxIncrement": 188529,
+     "debtProceeds": 0,
+     "totalRevenue": 194381,
+     "futureProjectCosts": 11810,
+     "futureProjectRevenue": 347772,
+     "endingBalance": -448359,
+     "surplus": -112397,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -448359,
+     "capitalExpenditures": 0,
+     "adminCosts": 450,
+     "debtPrincipal": 0,
+     "debtInterest": 11713,
+     "totalExpenditures": 12179,
+     "taxIncrement": 166068,
+     "debtProceeds": 0,
+     "totalRevenue": 171920,
+     "futureProjectCosts": 152177,
+     "futureProjectRevenue": 152643,
+     "endingBalance": -288618,
+     "surplus": -288152,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69111-001",
+   "coMuniCode": "69111",
+   "municipality": "COLOMA",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1997-07-31",
+   "terminationDate": "2030-07-31",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -82994,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 700,
+     "taxIncrement": 37519,
+     "debtProceeds": 0,
+     "totalRevenue": 37615,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -46079,
+     "surplus": -46079,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69111-002",
+   "coMuniCode": "69111",
+   "municipality": "COLOMA",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "2005-09-29",
+   "terminationDate": "2030-07-31",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 4895800,
+     "baseValue": 1243100,
+     "increment": 3652700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 5332800,
+     "baseValue": 1243100,
+     "increment": 4089700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 5828300,
+     "baseValue": 1243100,
+     "increment": 4585200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6807500,
+     "baseValue": 1243100,
+     "increment": 5564400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 5852100,
+     "baseValue": 1243100,
+     "increment": 4609000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 7998400,
+     "baseValue": 1243100,
+     "increment": 6755300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 45963,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 122520,
+     "debtInterest": 4687,
+     "totalExpenditures": 139240,
+     "taxIncrement": 73068,
+     "debtProceeds": 0,
+     "totalRevenue": 73211,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20066,
+     "surplus": -20066,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -20066,
+     "capitalExpenditures": 6287,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56641,
+     "taxIncrement": 70351,
+     "debtProceeds": 0,
+     "totalRevenue": 70493,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6214,
+     "surplus": -6214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -6214,
+     "capitalExpenditures": 3794,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 84526,
+     "taxIncrement": 66594,
+     "debtProceeds": 0,
+     "totalRevenue": 69903,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20837,
+     "surplus": -20837,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -20837,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13822,
+     "taxIncrement": 96641,
+     "debtProceeds": 0,
+     "totalRevenue": 101870,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67211,
+     "surplus": 67211,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 67211,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 164222,
+     "taxIncrement": 96081,
+     "debtProceeds": 0,
+     "totalRevenue": 99797,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2786,
+     "surplus": 2786,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2786,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13872,
+     "taxIncrement": 96221,
+     "debtProceeds": 0,
+     "totalRevenue": 100181,
+     "futureProjectCosts": 35943,
+     "futureProjectRevenue": 198968,
+     "endingBalance": 89095,
+     "surplus": 252120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 89095,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 190872,
+     "taxIncrement": 109800,
+     "debtProceeds": 0,
+     "totalRevenue": 113621,
+     "futureProjectCosts": 21272,
+     "futureProjectRevenue": 99484,
+     "endingBalance": 11844,
+     "surplus": 90056,
+     "worksheetIncrement": 109800,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 31859
+      },
+      {
+       "kind": "municipal",
+       "name": "COLOMA",
+       "amount": 44492
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTFIELD",
+       "amount": 29341
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 4108
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 11844,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2550,
+     "taxIncrement": 89605,
+     "debtProceeds": 0,
+     "totalRevenue": 93685,
+     "futureProjectCosts": 6600,
+     "futureProjectRevenue": 127169,
+     "endingBalance": 102979,
+     "surplus": 223548,
+     "worksheetIncrement": 89605,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 24169
+      },
+      {
+       "kind": "municipal",
+       "name": "COLOMA",
+       "amount": 33769
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTFIELD",
+       "amount": 28371
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3296
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69136-001",
+   "coMuniCode": "69136",
+   "municipality": "HANCOCK",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "2016-09-12",
+   "terminationDate": "2036-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 805300,
+     "baseValue": 473900,
+     "increment": 331400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 976600,
+     "baseValue": 473900,
+     "increment": 502700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 1145700,
+     "baseValue": 473900,
+     "increment": 671800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 1230700,
+     "baseValue": 473900,
+     "increment": 756800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 917100,
+     "baseValue": 473900,
+     "increment": 443200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 1279800,
+     "baseValue": 473900,
+     "increment": 805900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 1272000,
+     "baseValue": 473900,
+     "increment": 798100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 485400,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 114400,
+     "debtProceeds": 0,
+     "totalRevenue": 114400,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 599800,
+     "surplus": 599800,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 599800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 170400,
+     "debtProceeds": 0,
+     "totalRevenue": 170400,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 770200,
+     "surplus": 770200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 770200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 35100,
+     "debtProceeds": 0,
+     "totalRevenue": 35100,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 805300,
+     "surplus": 805300,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 805300,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 9861,
+     "debtProceeds": 0,
+     "totalRevenue": 9861,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 815011,
+     "surplus": 815011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 815011,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11706,
+     "debtProceeds": 0,
+     "totalRevenue": 11706,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 826567,
+     "surplus": 826567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 826567,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 14454,
+     "debtProceeds": 0,
+     "totalRevenue": 14454,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 840871,
+     "surplus": 840871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 840871,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 840871,
+     "surplus": 840871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 51492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 7513,
+     "debtProceeds": 0,
+     "totalRevenue": 7612,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 75120,
+     "endingBalance": 58954,
+     "surplus": 134074,
+     "worksheetIncrement": 7513,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 2324
+      },
+      {
+       "kind": "municipal",
+       "name": "HANCOCK",
+       "amount": 1778
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TRI-COUNTY AREA (PLAINFIELD)",
+       "amount": 3111
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 300
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "69171-001",
+   "coMuniCode": "69171",
+   "municipality": "PLAINFIELD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "2015-03-10",
+   "terminationDate": "2042-03-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 4004000,
+     "baseValue": 1952900,
+     "increment": 2051100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 4271200,
+     "baseValue": 1952900,
+     "increment": 2318300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 4910400,
+     "baseValue": 1952900,
+     "increment": 2957500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 5937300,
+     "baseValue": 1952900,
+     "increment": 3984400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 5993600,
+     "baseValue": 1952900,
+     "increment": 4040700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 6232200,
+     "baseValue": 1952900,
+     "increment": 4279300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 6946200,
+     "baseValue": 1952900,
+     "increment": 4993300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -6882,
+     "capitalExpenditures": 0,
+     "adminCosts": 1376,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31686,
+     "taxIncrement": 41047,
+     "debtProceeds": 0,
+     "totalRevenue": 42078,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3510,
+     "surplus": 3510,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 3510,
+     "capitalExpenditures": 0,
+     "adminCosts": 1306,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32596,
+     "taxIncrement": 44921,
+     "debtProceeds": 0,
+     "totalRevenue": 46453,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 17367,
+     "surplus": 17367,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 17367,
+     "capitalExpenditures": 0,
+     "adminCosts": 186,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32399,
+     "taxIncrement": 44207,
+     "debtProceeds": 0,
+     "totalRevenue": 46272,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 31240,
+     "surplus": 31240,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 31240,
+     "capitalExpenditures": 0,
+     "adminCosts": 227,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32229,
+     "taxIncrement": 43346,
+     "debtProceeds": 0,
+     "totalRevenue": 45943,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 44954,
+     "surplus": 44954,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 44954,
+     "capitalExpenditures": 20000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 54038,
+     "taxIncrement": 47039,
+     "debtProceeds": 0,
+     "totalRevenue": 49104,
+     "futureProjectCosts": 274482,
+     "futureProjectRevenue": 1177532,
+     "endingBalance": 40020,
+     "surplus": 943070,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 40020,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32877,
+     "taxIncrement": 53478,
+     "debtProceeds": 0,
+     "totalRevenue": 55543,
+     "futureProjectCosts": 239590,
+     "futureProjectRevenue": 1152160,
+     "endingBalance": 62686,
+     "surplus": 975256,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 62686,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34292,
+     "taxIncrement": 75677,
+     "debtProceeds": 0,
+     "totalRevenue": 77742,
+     "futureProjectCosts": 216331,
+     "futureProjectRevenue": 1378687,
+     "endingBalance": 106136,
+     "surplus": 1268492,
+     "worksheetIncrement": 75677,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 22813
+      },
+      {
+       "kind": "municipal",
+       "name": "PLAINFIELD",
+       "amount": 19067
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TRI-COUNTY AREA (PLAINFIELD)",
+       "amount": 30965
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2832
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 106136,
+     "capitalExpenditures": 76007,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 99566,
+     "taxIncrement": 68682,
+     "debtProceeds": 0,
+     "totalRevenue": 72263,
+     "futureProjectCosts": 193072,
+     "futureProjectRevenue": 1326734,
+     "endingBalance": 78833,
+     "surplus": 1212495,
+     "worksheetIncrement": 68682,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 21189
+      },
+      {
+       "kind": "municipal",
+       "name": "PLAINFIELD",
+       "amount": 16400
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TRI-COUNTY AREA (PLAINFIELD)",
+       "amount": 28364
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2729
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "69176-001",
+   "coMuniCode": "69176",
+   "municipality": "REDGRANITE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1997-06-17",
+   "terminationDate": "2037-06-17",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 12093200,
+     "baseValue": 1459000,
+     "increment": 10634200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 12987000,
+     "baseValue": 1459000,
+     "increment": 11528000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 14559000,
+     "baseValue": 1459000,
+     "increment": 13100000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 15914200,
+     "baseValue": 1459000,
+     "increment": 14455200
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 16930100,
+     "baseValue": 1459000,
+     "increment": 15471100
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 16443300,
+     "baseValue": 1459000,
+     "increment": 14984300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 517053,
+     "capitalExpenditures": 1120646,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 218,
+     "totalExpenditures": 1425141,
+     "taxIncrement": 224120,
+     "debtProceeds": 0,
+     "totalRevenue": 835968,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -72120,
+     "surplus": -72120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -72120,
+     "capitalExpenditures": 911377,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 24670,
+     "totalExpenditures": 1137498,
+     "taxIncrement": 230333,
+     "debtProceeds": 1510000,
+     "totalRevenue": 2144748,
+     "futureProjectCosts": 1510000,
+     "futureProjectRevenue": 230333,
+     "endingBalance": 935130,
+     "surplus": -344537,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 935130,
+     "capitalExpenditures": 500713,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 43901,
+     "totalExpenditures": 720063,
+     "taxIncrement": 231071,
+     "debtProceeds": 0,
+     "totalRevenue": 250056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 465123,
+     "surplus": 465123,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 465123,
+     "capitalExpenditures": 9891,
+     "adminCosts": 0,
+     "debtPrincipal": 130000,
+     "debtInterest": 39750,
+     "totalExpenditures": 198788,
+     "taxIncrement": 230006,
+     "debtProceeds": 0,
+     "totalRevenue": 230821,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 497156,
+     "surplus": 497156,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 497156,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 35775,
+     "totalExpenditures": 180507,
+     "taxIncrement": 243572,
+     "debtProceeds": 0,
+     "totalRevenue": 249879,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 566528,
+     "surplus": 566528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 649190,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 31650,
+     "totalExpenditures": 281114,
+     "taxIncrement": 240964,
+     "debtProceeds": 0,
+     "totalRevenue": 281114,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 649190,
+     "surplus": 649190,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 774735,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 145000,
+     "debtInterest": 27375,
+     "totalExpenditures": 309131,
+     "taxIncrement": 264419,
+     "debtProceeds": 0,
+     "totalRevenue": 309131,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 774735,
+     "surplus": 774735,
+     "worksheetIncrement": 264419,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 82765
+      },
+      {
+       "kind": "municipal",
+       "name": "REDGRANITE",
+       "amount": 88457
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUTOMA AREA",
+       "amount": 82526
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 10671
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 774735,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 155000,
+     "debtInterest": 22875,
+     "totalExpenditures": 285821,
+     "taxIncrement": 252048,
+     "debtProceeds": 0,
+     "totalRevenue": 285821,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 774735,
+     "surplus": 774735,
+     "worksheetIncrement": 252048,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 81128
+      },
+      {
+       "kind": "municipal",
+       "name": "REDGRANITE",
+       "amount": 81786
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUTOMA AREA",
+       "amount": 78069
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 11065
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69176-002",
+   "coMuniCode": "69176",
+   "municipality": "REDGRANITE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1997-06-17",
+   "terminationDate": "2030-06-17",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 453700,
+     "baseValue": 46200,
+     "increment": 407500
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 463600,
+     "baseValue": 46200,
+     "increment": 417400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 475000,
+     "baseValue": 46200,
+     "increment": 428800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 487600,
+     "baseValue": 46200,
+     "increment": 441400
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 500200,
+     "baseValue": 46200,
+     "increment": 454000
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 485200,
+     "baseValue": 46200,
+     "increment": 439000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -120777,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 9051,
+     "debtProceeds": 0,
+     "totalRevenue": 9056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -111871,
+     "surplus": -111871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -111871,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1,
+     "taxIncrement": 9063,
+     "debtProceeds": 0,
+     "totalRevenue": 9068,
+     "futureProjectCosts": 1,
+     "futureProjectRevenue": 9063,
+     "endingBalance": -102804,
+     "surplus": -93742,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -102804,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 8825,
+     "debtProceeds": 0,
+     "totalRevenue": 8830,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -94124,
+     "surplus": -94124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -94124,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 8814,
+     "debtProceeds": 0,
+     "totalRevenue": 8819,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -85305,
+     "surplus": -85305,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -85305,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 8819,
+     "debtProceeds": 0,
+     "totalRevenue": 8824,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -76631,
+     "surplus": -76631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -76303,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7891,
+     "taxIncrement": 7887,
+     "debtProceeds": 0,
+     "totalRevenue": 7891,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -76303,
+     "surplus": -76303,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -76303,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8074,
+     "taxIncrement": 8074,
+     "debtProceeds": 0,
+     "totalRevenue": 8074,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -76303,
+     "surplus": -76303,
+     "worksheetIncrement": 8074,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 2527
+      },
+      {
+       "kind": "municipal",
+       "name": "REDGRANITE",
+       "amount": 2701
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUTOMA AREA",
+       "amount": 2520
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 326
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -70179,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7396,
+     "taxIncrement": 7396,
+     "debtProceeds": 0,
+     "totalRevenue": 7396,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -70179,
+     "surplus": -70179,
+     "worksheetIncrement": 7396,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 2380
+      },
+      {
+       "kind": "municipal",
+       "name": "REDGRANITE",
+       "amount": 2400
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUTOMA AREA",
+       "amount": 2291
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 325
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69291-001",
+   "coMuniCode": "69291",
+   "municipality": "WAUTOMA",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1995-08-28",
+   "terminationDate": "2022-08-28",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 27898100,
+     "baseValue": 4137900,
+     "increment": 23760200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 30561700,
+     "baseValue": 4137900,
+     "increment": 26423800
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 35413500,
+     "baseValue": 4137900,
+     "increment": 31275600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1295186,
+     "capitalExpenditures": 38177,
+     "adminCosts": 0,
+     "debtPrincipal": 385699,
+     "debtInterest": 40994,
+     "totalExpenditures": 554391,
+     "taxIncrement": 490453,
+     "debtProceeds": 0,
+     "totalRevenue": 493031,
+     "futureProjectCosts": 2090000,
+     "futureProjectRevenue": 3450000,
+     "endingBalance": -1356546,
+     "surplus": 3454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1100,
+     "capitalExpenditures": 38000,
+     "adminCosts": 0,
+     "debtPrincipal": 380000,
+     "debtInterest": 40000,
+     "totalExpenditures": 546961,
+     "taxIncrement": 480000,
+     "debtProceeds": 0,
+     "totalRevenue": 482500,
+     "futureProjectCosts": 2090000,
+     "futureProjectRevenue": 3450000,
+     "endingBalance": -65561,
+     "surplus": 1294439,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1394950,
+     "capitalExpenditures": 415879,
+     "adminCosts": 0,
+     "debtPrincipal": 382186,
+     "debtInterest": 29187,
+     "totalExpenditures": 853899,
+     "taxIncrement": 442118,
+     "debtProceeds": 0,
+     "totalRevenue": 449957,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1798892,
+     "surplus": -1798892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1798892,
+     "capitalExpenditures": 1500,
+     "adminCosts": 2625,
+     "debtPrincipal": 679418,
+     "debtInterest": 26082,
+     "totalExpenditures": 709625,
+     "taxIncrement": 574100,
+     "debtProceeds": 0,
+     "totalRevenue": 576889,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1931628,
+     "surplus": -1931628,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1931628,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 33539,
+     "debtInterest": 0,
+     "totalExpenditures": 33539,
+     "taxIncrement": 623826,
+     "debtProceeds": 0,
+     "totalRevenue": 623826,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1341341,
+     "surplus": -1341341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69291-002",
+   "coMuniCode": "69291",
+   "municipality": "WAUTOMA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "1996-06-10",
+   "terminationDate": "2019-06-10",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -21965,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 3259,
+     "debtInterest": 964,
+     "totalExpenditures": 4223,
+     "taxIncrement": 327417,
+     "debtProceeds": 0,
+     "totalRevenue": 327417,
+     "futureProjectCosts": 28000,
+     "futureProjectRevenue": 172000,
+     "endingBalance": 301229,
+     "surplus": 445229,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -20000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 3000,
+     "debtInterest": 964,
+     "totalExpenditures": 3964,
+     "taxIncrement": 320000,
+     "debtProceeds": 0,
+     "totalRevenue": 320000,
+     "futureProjectCosts": 28000,
+     "futureProjectRevenue": 170000,
+     "endingBalance": 296036,
+     "surplus": 438036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69191-002",
+   "coMuniCode": "69191",
+   "municipality": "WILD ROSE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "2000-09-20",
+   "terminationDate": "2027-09-20",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 2358200,
+     "baseValue": 1005000,
+     "increment": 1353200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 2371000,
+     "baseValue": 1005000,
+     "increment": 1366000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 2506400,
+     "baseValue": 1005000,
+     "increment": 1501400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -106013,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2899,
+     "taxIncrement": 26846,
+     "debtProceeds": 0,
+     "totalRevenue": 27137,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -81775,
+     "surplus": -81775,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -81775,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 799,
+     "taxIncrement": 27117,
+     "debtProceeds": 0,
+     "totalRevenue": 27778,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -54796,
+     "surplus": -54796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -54796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3651,
+     "taxIncrement": 28754,
+     "debtProceeds": 0,
+     "totalRevenue": 29406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -29041,
+     "surplus": -29041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -29041,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2800,
+     "taxIncrement": 30874,
+     "debtProceeds": 0,
+     "totalRevenue": 31516,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -325,
+     "surplus": -325,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -325,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2750,
+     "taxIncrement": 30489,
+     "debtProceeds": 0,
+     "totalRevenue": 31141,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 28066,
+     "surplus": 28066,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "69191-003",
+   "coMuniCode": "69191",
+   "municipality": "WILD ROSE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WAUSHARA",
+   "createdDate": "2006-02-15",
+   "terminationDate": "2026-02-15",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 2573100,
+     "baseValue": 835600,
+     "increment": 1737500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 2590000,
+     "baseValue": 835600,
+     "increment": 1754400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 2860900,
+     "baseValue": 835600,
+     "increment": 2025300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 3230000,
+     "baseValue": 835600,
+     "increment": 2394400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 3527500,
+     "baseValue": 835600,
+     "increment": 2691900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -271481,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2899,
+     "taxIncrement": 22579,
+     "debtProceeds": 0,
+     "totalRevenue": 22579,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -251801,
+     "surplus": -251801,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -251801,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 801,
+     "taxIncrement": 23851,
+     "debtProceeds": 0,
+     "totalRevenue": 24157,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -228445,
+     "surplus": -228445,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -228445,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3650,
+     "taxIncrement": 37233,
+     "debtProceeds": 0,
+     "totalRevenue": 39255,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -192840,
+     "surplus": -192840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -192840,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2800,
+     "taxIncrement": 39642,
+     "debtProceeds": 0,
+     "totalRevenue": 43381,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -152259,
+     "surplus": -152259,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -152259,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2750,
+     "taxIncrement": 39158,
+     "debtProceeds": 0,
+     "totalRevenue": 41180,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -113829,
+     "surplus": -113829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -113829,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1250,
+     "taxIncrement": 43465,
+     "debtProceeds": 0,
+     "totalRevenue": 45487,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -69592,
+     "surplus": -69592,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -69592,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4250,
+     "taxIncrement": 48802,
+     "debtProceeds": 0,
+     "totalRevenue": 50824,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -23018,
+     "surplus": -23018,
+     "worksheetIncrement": 48802,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUSHARA",
+       "amount": 13709
+      },
+      {
+       "kind": "municipal",
+       "name": "WILD ROSE",
+       "amount": 18677
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WILD ROSE",
+       "amount": 14648
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 1768
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  }
+ ]
+}

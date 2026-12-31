@@ -1,0 +1,2211 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "JACKSON",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "27206-001",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2000-09-05",
+   "terminationDate": "2019-04-15",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 519309,
+     "capitalExpenditures": 56627,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56777,
+     "taxIncrement": 118822,
+     "debtProceeds": 0,
+     "totalRevenue": 119166,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 581698,
+     "surplus": 581698,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "27206-003",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2002-07-02",
+   "terminationDate": "2028-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 14359700,
+     "baseValue": 496100,
+     "increment": 13863600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 14870900,
+     "baseValue": 496100,
+     "increment": 14374800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 16467300,
+     "baseValue": 496100,
+     "increment": 15971200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 17653100,
+     "baseValue": 496100,
+     "increment": 17157000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 16388600,
+     "baseValue": 496100,
+     "increment": 15892500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 17068000,
+     "baseValue": 496100,
+     "increment": 16571900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 17594800,
+     "baseValue": 496100,
+     "increment": 17098700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1325668,
+     "capitalExpenditures": 84241,
+     "adminCosts": 0,
+     "debtPrincipal": 143482,
+     "debtInterest": 1906,
+     "totalExpenditures": 329779,
+     "taxIncrement": 327848,
+     "debtProceeds": 0,
+     "totalRevenue": 332355,
+     "futureProjectCosts": 3731300,
+     "futureProjectRevenue": 3069380,
+     "endingBalance": 1328244,
+     "surplus": 666324,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1328244,
+     "capitalExpenditures": 1856214,
+     "adminCosts": 10815,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2115786,
+     "taxIncrement": 338121,
+     "debtProceeds": 2165000,
+     "totalRevenue": 2520232,
+     "futureProjectCosts": 2765000,
+     "futureProjectRevenue": 3000000,
+     "endingBalance": 1732690,
+     "surplus": 1967690,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1732690,
+     "capitalExpenditures": 980550,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1045411,
+     "taxIncrement": 348446,
+     "debtProceeds": 0,
+     "totalRevenue": 358412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1045691,
+     "surplus": 1045691,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1045691,
+     "capitalExpenditures": 0,
+     "adminCosts": 9858,
+     "debtPrincipal": 2165000,
+     "debtInterest": 101360,
+     "totalExpenditures": 2347305,
+     "taxIncrement": 348305,
+     "debtProceeds": 1990000,
+     "totalRevenue": 2342921,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1041307,
+     "surplus": 1041307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1041307,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 234000,
+     "debtInterest": 34137,
+     "totalExpenditures": 278287,
+     "taxIncrement": 340046,
+     "debtProceeds": 0,
+     "totalRevenue": 350012,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1113032,
+     "surplus": 1113032,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1113032,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 238000,
+     "debtInterest": 30302,
+     "totalExpenditures": 478452,
+     "taxIncrement": 348275,
+     "debtProceeds": 0,
+     "totalRevenue": 358241,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 992821,
+     "surplus": 992821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 992821,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 243000,
+     "debtInterest": 26186,
+     "totalExpenditures": 279336,
+     "taxIncrement": 339247,
+     "debtProceeds": 0,
+     "totalRevenue": 349213,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1062698,
+     "surplus": 1062698,
+     "worksheetIncrement": 339247,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 84783
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 128901
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 108038
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 17525
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1062698,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 247000,
+     "debtInterest": 21994,
+     "totalExpenditures": 279144,
+     "taxIncrement": 307235,
+     "debtProceeds": 0,
+     "totalRevenue": 334831,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 625000,
+     "endingBalance": 1118385,
+     "surplus": 1243385,
+     "worksheetIncrement": 307234,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 81258
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 115393
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 95281
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 15303
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27206-004",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2002-11-06",
+   "terminationDate": "2023-11-07",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 7411400,
+     "baseValue": 462200,
+     "increment": 6949200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 7705400,
+     "baseValue": 462200,
+     "increment": 7243200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 8565800,
+     "baseValue": 462200,
+     "increment": 8103600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 9188200,
+     "baseValue": 462200,
+     "increment": 8726000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 98298,
+     "capitalExpenditures": 97825,
+     "adminCosts": 0,
+     "debtPrincipal": 57936,
+     "debtInterest": 3596,
+     "totalExpenditures": 518507,
+     "taxIncrement": 99145,
+     "debtProceeds": 359000,
+     "totalRevenue": 458331,
+     "futureProjectCosts": 656441,
+     "futureProjectRevenue": 679000,
+     "endingBalance": 38122,
+     "surplus": 60681,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 38123,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 124922,
+     "debtInterest": 16851,
+     "totalExpenditures": 153010,
+     "taxIncrement": 97039,
+     "debtProceeds": 0,
+     "totalRevenue": 101009,
+     "futureProjectCosts": 200000,
+     "futureProjectRevenue": 485195,
+     "endingBalance": -13878,
+     "surplus": 271317,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -13878,
+     "capitalExpenditures": 141383,
+     "adminCosts": 5000,
+     "debtPrincipal": 129575,
+     "debtInterest": 12184,
+     "totalExpenditures": 313466,
+     "taxIncrement": 168179,
+     "debtProceeds": 165000,
+     "totalRevenue": 336945,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9601,
+     "surplus": 9601,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 9601,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 112068,
+     "debtInterest": 11162,
+     "totalExpenditures": 123380,
+     "taxIncrement": 174590,
+     "debtProceeds": 0,
+     "totalRevenue": 174781,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 61002,
+     "surplus": 61002,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 61002,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 115541,
+     "debtInterest": 7690,
+     "totalExpenditures": 128381,
+     "taxIncrement": 171343,
+     "debtProceeds": 0,
+     "totalRevenue": 175110,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 107731,
+     "surplus": 107731,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 107731,
+     "capitalExpenditures": 0,
+     "adminCosts": 15000,
+     "debtPrincipal": 118969,
+     "debtInterest": 4279,
+     "totalExpenditures": 138398,
+     "taxIncrement": 176711,
+     "debtProceeds": 0,
+     "totalRevenue": 180478,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 149811,
+     "surplus": 149811,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "27206-005",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2007-10-02",
+   "terminationDate": "2027-10-02",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 465400,
+     "baseValue": 721700,
+     "increment": -256300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 541400,
+     "baseValue": 721700,
+     "increment": -180300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 575200,
+     "baseValue": 721700,
+     "increment": -146500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 597400,
+     "baseValue": 721700,
+     "increment": -124300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -11532,
+     "capitalExpenditures": 0,
+     "adminCosts": 30,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 180,
+     "taxIncrement": 1462,
+     "debtProceeds": 0,
+     "totalRevenue": 1462,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10250,
+     "surplus": -10250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -10250,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 42,
+     "debtProceeds": 0,
+     "totalRevenue": 98,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10302,
+     "surplus": -10302,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -10302,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10452,
+     "surplus": -10452,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -10452,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10602,
+     "surplus": -10602,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -10602,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10752,
+     "surplus": -10752,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10602,
+     "capitalExpenditures": 0,
+     "adminCosts": 10650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10800,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 21402,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "27206-006",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2017-05-03",
+   "terminationDate": "2045-05-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 8901000,
+     "baseValue": 7792200,
+     "increment": 1108800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 9296100,
+     "baseValue": 7792200,
+     "increment": 1503900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 10387800,
+     "baseValue": 7792200,
+     "increment": 2595600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 11262200,
+     "baseValue": 7792200,
+     "increment": 3470000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 10353200,
+     "baseValue": 7419400,
+     "increment": 2933800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 12493600,
+     "baseValue": 7419400,
+     "increment": 5074200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 12124600,
+     "baseValue": 7419400,
+     "increment": 4705200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -4900,
+     "capitalExpenditures": 7100,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12250,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 100000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 82850,
+     "surplus": 82850,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 82850,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11400,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 71450,
+     "surplus": 71450,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 71450,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 66300,
+     "surplus": 66300,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 66300,
+     "capitalExpenditures": 138396,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 144491,
+     "taxIncrement": 27857,
+     "debtProceeds": 0,
+     "totalRevenue": 90509,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 12318,
+     "surplus": 12318,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 12318,
+     "capitalExpenditures": 114252,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 114402,
+     "taxIncrement": 35576,
+     "debtProceeds": 0,
+     "totalRevenue": 35576,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -66508,
+     "surplus": -66508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -66509,
+     "capitalExpenditures": 4261,
+     "adminCosts": 4850,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9261,
+     "taxIncrement": 56601,
+     "debtProceeds": 0,
+     "totalRevenue": 256601,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 180831,
+     "surplus": 180831,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 180831,
+     "capitalExpenditures": 10891,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21041,
+     "taxIncrement": 68613,
+     "debtProceeds": 0,
+     "totalRevenue": 68613,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 228403,
+     "surplus": -271597,
+     "worksheetIncrement": 68613,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 17147
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 26070
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 21851
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3545
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 228403,
+     "capitalExpenditures": 8223,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18373,
+     "taxIncrement": 56717,
+     "debtProceeds": 0,
+     "totalRevenue": 65406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 275436,
+     "surplus": 275436,
+     "worksheetIncrement": 56716,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 15001
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 21302
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 17589
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2825
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27206-007",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2017-05-02",
+   "terminationDate": "2038-05-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 105700,
+     "baseValue": 0,
+     "increment": 105700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 292900,
+     "baseValue": 0,
+     "increment": 292900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 329200,
+     "baseValue": 0,
+     "increment": 329200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 353500,
+     "baseValue": 0,
+     "increment": 353500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 337900,
+     "baseValue": 0,
+     "increment": 337900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 386400,
+     "baseValue": 0,
+     "increment": 386400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 448400,
+     "baseValue": 0,
+     "increment": 448400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -18500,
+     "capitalExpenditures": 0,
+     "adminCosts": 20,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 170,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18670,
+     "surplus": -18670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -18670,
+     "capitalExpenditures": 0,
+     "adminCosts": 619,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 769,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19439,
+     "surplus": -19439,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -19439,
+     "capitalExpenditures": 0,
+     "adminCosts": 14,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 164,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19603,
+     "surplus": -19603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -19603,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 2656,
+     "debtProceeds": 0,
+     "totalRevenue": 2656,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17097,
+     "surplus": -17097,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -17097,
+     "capitalExpenditures": 0,
+     "adminCosts": 499,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 649,
+     "taxIncrement": 6929,
+     "debtProceeds": 0,
+     "totalRevenue": 6929,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10817,
+     "surplus": -10817,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10817,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 7179,
+     "debtProceeds": 0,
+     "totalRevenue": 7179,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3788,
+     "surplus": -3788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -3788,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 6990,
+     "debtProceeds": 0,
+     "totalRevenue": 6990,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3052,
+     "surplus": -496948,
+     "worksheetIncrement": 6990,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 1747
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 2656
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 2226
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 361
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3052,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 6532,
+     "debtProceeds": 0,
+     "totalRevenue": 6532,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9434,
+     "surplus": 9434,
+     "worksheetIncrement": 6532,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 1728
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 2453
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 2026
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 325
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27206-008",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2021-09-29",
+   "terminationDate": "2041-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 443600,
+     "baseValue": 338600,
+     "increment": 105000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2968500,
+     "baseValue": 338600,
+     "increment": 2629900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 10693000,
+     "baseValue": 338600,
+     "increment": 10354400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 12168300,
+     "baseValue": 338600,
+     "increment": 11829700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 13721800,
+     "baseValue": 338600,
+     "increment": 13383200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -44802,
+     "capitalExpenditures": 1658935,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3326599,
+     "taxIncrement": 0,
+     "debtProceeds": 2934769,
+     "totalRevenue": 2949296,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -422105,
+     "surplus": -422105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -422105,
+     "capitalExpenditures": 749666,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 128364,
+     "totalExpenditures": 888580,
+     "taxIncrement": 0,
+     "debtProceeds": 1393773,
+     "totalRevenue": 1406962,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96277,
+     "surplus": 96277,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 96277,
+     "capitalExpenditures": 52711,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 98113,
+     "totalExpenditures": 501374,
+     "taxIncrement": 52001,
+     "debtProceeds": 0,
+     "totalRevenue": 155466,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -249631,
+     "surplus": -249631,
+     "worksheetIncrement": 52001,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 12996
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 19758
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 16561
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2686
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -252694,
+     "capitalExpenditures": 1060,
+     "adminCosts": 10000,
+     "debtPrincipal": 120000,
+     "debtInterest": 98113,
+     "totalExpenditures": 229723,
+     "taxIncrement": 307196,
+     "debtProceeds": 250000,
+     "totalRevenue": 560259,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 77842,
+     "surplus": 77842,
+     "worksheetIncrement": 200172,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 81248
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 115378
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 95269
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 15301
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27206-009",
+   "coMuniCode": "27206",
+   "municipality": "BLACK RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2022-06-07",
+   "terminationDate": "2042-06-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 2073800,
+     "baseValue": 1952300,
+     "increment": 121500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 1771800,
+     "baseValue": 1952300,
+     "increment": -180500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 5010200,
+     "baseValue": 1952300,
+     "increment": 3057900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 3615200,
+     "baseValue": 1952300,
+     "increment": 1662900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -16001,
+     "capitalExpenditures": 1385,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1535,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17536,
+     "surplus": -17536,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -17536,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 2403,
+     "debtProceeds": 0,
+     "totalRevenue": 2403,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15283,
+     "surplus": -15283,
+     "worksheetIncrement": 2402,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 601
+      },
+      {
+       "kind": "municipal",
+       "name": "BLACK RIVER FALLS",
+       "amount": 913
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 765
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 124
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -15283,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15433,
+     "surplus": -15433,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27136-001",
+   "coMuniCode": "27136",
+   "municipality": "HIXTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2007-05-07",
+   "terminationDate": "2030-05-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 9406200,
+     "baseValue": 1557000,
+     "increment": 7849200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 10867400,
+     "baseValue": 1557000,
+     "increment": 9310400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 9686900,
+     "baseValue": 1557000,
+     "increment": 8129900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 13184900,
+     "baseValue": 1557000,
+     "increment": 11627900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 14449400,
+     "baseValue": 1379100,
+     "increment": 13070300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 15322000,
+     "baseValue": 1379100,
+     "increment": 13942900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 16338600,
+     "baseValue": 1379100,
+     "increment": 14959500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1509117,
+     "capitalExpenditures": 21100,
+     "adminCosts": 7965,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29065,
+     "taxIncrement": 213120,
+     "debtProceeds": 0,
+     "totalRevenue": 214109,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 2557440,
+     "endingBalance": -1324073,
+     "surplus": 1233367,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1324073,
+     "capitalExpenditures": 153164,
+     "adminCosts": 5100,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 158264,
+     "taxIncrement": 174653,
+     "debtProceeds": 0,
+     "totalRevenue": 188359,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1293978,
+     "surplus": -1293978,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1293978,
+     "capitalExpenditures": 300841,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 302027,
+     "taxIncrement": 175727,
+     "debtProceeds": 0,
+     "totalRevenue": 211342,
+     "futureProjectCosts": 172853,
+     "futureProjectRevenue": 1720932,
+     "endingBalance": -1384663,
+     "surplus": 163416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1384663,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2128,
+     "taxIncrement": 171850,
+     "debtProceeds": 0,
+     "totalRevenue": 229409,
+     "futureProjectCosts": 56000,
+     "futureProjectRevenue": 1213382,
+     "endingBalance": -1157382,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1157381,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2842,
+     "taxIncrement": 191560,
+     "debtProceeds": 0,
+     "totalRevenue": 227194,
+     "futureProjectCosts": 75954,
+     "futureProjectRevenue": 1008983,
+     "endingBalance": -933029,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -933029,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5018,
+     "taxIncrement": 149103,
+     "debtProceeds": 0,
+     "totalRevenue": 184765,
+     "futureProjectCosts": 71043,
+     "futureProjectRevenue": 824325,
+     "endingBalance": -753282,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -753282,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 177383,
+     "debtProceeds": 0,
+     "totalRevenue": 213530,
+     "futureProjectCosts": 24900,
+     "futureProjectRevenue": 1281180,
+     "endingBalance": -539902,
+     "surplus": 716378,
+     "worksheetIncrement": 190881,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 55135
+      },
+      {
+       "kind": "municipal",
+       "name": "HIXTON",
+       "amount": 43167
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 68043
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 11038
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -539752,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 165479,
+     "debtProceeds": 0,
+     "totalRevenue": 200954,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 415720,
+     "endingBalance": -338948,
+     "surplus": 76772,
+     "worksheetIncrement": 208010,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 54834
+      },
+      {
+       "kind": "municipal",
+       "name": "HIXTON",
+       "amount": 38294
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK RIVER FALLS",
+       "amount": 62339
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10012
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27152-001",
+   "coMuniCode": "27152",
+   "municipality": "MERRILLAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "2018-08-14",
+   "terminationDate": "2038-08-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 3672600,
+     "baseValue": 2520600,
+     "increment": 1152000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 3787700,
+     "baseValue": 2520600,
+     "increment": 1267100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 4013500,
+     "baseValue": 2520600,
+     "increment": 1492900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 4895600,
+     "baseValue": 2520600,
+     "increment": 2375000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 5022900,
+     "baseValue": 2520600,
+     "increment": 2502300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 5595900,
+     "baseValue": 2520600,
+     "increment": 3075300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 5506500,
+     "baseValue": 2520600,
+     "increment": 2985900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -14500,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3018700,
+     "futureProjectRevenue": 424460,
+     "endingBalance": -14650,
+     "surplus": -2608890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -14650,
+     "capitalExpenditures": 5237,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5887,
+     "taxIncrement": 22340,
+     "debtProceeds": 0,
+     "totalRevenue": 22340,
+     "futureProjectCosts": 3012813,
+     "futureProjectRevenue": 392490,
+     "endingBalance": 1803,
+     "surplus": -2618520,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1803,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 21805,
+     "debtProceeds": 0,
+     "totalRevenue": 21805,
+     "futureProjectCosts": 3017663,
+     "futureProjectRevenue": 394553,
+     "endingBalance": 22958,
+     "surplus": -2600152,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 22958,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 23209,
+     "debtProceeds": 0,
+     "totalRevenue": 23209,
+     "futureProjectCosts": 3017013,
+     "futureProjectRevenue": 426256,
+     "endingBalance": 45517,
+     "surplus": -2545240,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 45517,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 26641,
+     "debtProceeds": 0,
+     "totalRevenue": 26641,
+     "futureProjectCosts": 3016363,
+     "futureProjectRevenue": 541725,
+     "endingBalance": 71508,
+     "surplus": -2403130,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 71508,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 36115,
+     "debtProceeds": 0,
+     "totalRevenue": 36115,
+     "futureProjectCosts": 3015713,
+     "futureProjectRevenue": 528728,
+     "endingBalance": 106973,
+     "surplus": -2380012,
+     "worksheetIncrement": 36115,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 12013
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILLAN",
+       "amount": 1253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALMA CENTER",
+       "amount": 21274
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1575
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 106973,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 750,
+     "taxIncrement": 37766,
+     "debtProceeds": 0,
+     "totalRevenue": 37766,
+     "futureProjectCosts": 3034800,
+     "futureProjectRevenue": 569443,
+     "endingBalance": 143989,
+     "surplus": -2321368,
+     "worksheetIncrement": 37766,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 13196
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILLAN",
+       "amount": 1298
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALMA CENTER",
+       "amount": 21614
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1658
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "27186-003",
+   "coMuniCode": "27186",
+   "municipality": "TAYLOR",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "1996-12-02",
+   "terminationDate": "2019-12-02",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 74832,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 72947,
+     "debtProceeds": 0,
+     "totalRevenue": 73072,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 147254,
+     "surplus": 147254,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 147254,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 147066,
+     "taxIncrement": 73942,
+     "debtProceeds": 0,
+     "totalRevenue": 73942,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 70839,
+     "endingBalance": 74130,
+     "surplus": 144969,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "27186-004",
+   "coMuniCode": "27186",
+   "municipality": "TAYLOR",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "JACKSON",
+   "createdDate": "1999-06-23",
+   "terminationDate": "2030-06-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 872500,
+     "baseValue": 398800,
+     "increment": 473700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 936700,
+     "baseValue": 398800,
+     "increment": 537900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 1003800,
+     "baseValue": 398800,
+     "increment": 605000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 1140000,
+     "baseValue": 398800,
+     "increment": 741200
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 1140900,
+     "baseValue": 359100,
+     "increment": 781800
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 1208700,
+     "baseValue": 359100,
+     "increment": 849600
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 972900,
+     "baseValue": 359100,
+     "increment": 613800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -342447,
+     "capitalExpenditures": 0,
+     "adminCosts": 11966,
+     "debtPrincipal": 45000,
+     "debtInterest": 0,
+     "totalExpenditures": 56966,
+     "taxIncrement": 12521,
+     "debtProceeds": 0,
+     "totalRevenue": 12666,
+     "futureProjectCosts": 45000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -386747,
+     "surplus": -431747,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -386747,
+     "capitalExpenditures": 33700,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 2763,
+     "totalExpenditures": 85054,
+     "taxIncrement": 11145,
+     "debtProceeds": 0,
+     "totalRevenue": 192223,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 9797,
+     "endingBalance": -279578,
+     "surplus": -269781,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -279578,
+     "capitalExpenditures": 7876,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9309,
+     "taxIncrement": 9797,
+     "debtProceeds": 0,
+     "totalRevenue": 106924,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 10060,
+     "endingBalance": -181963,
+     "surplus": -171903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -181953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2811,
+     "taxIncrement": 10060,
+     "debtProceeds": 0,
+     "totalRevenue": 10550,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 10828,
+     "endingBalance": -174214,
+     "surplus": -163386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -174214,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 10828,
+     "debtProceeds": 0,
+     "totalRevenue": 12094,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 11729,
+     "endingBalance": -162770,
+     "surplus": -151041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -162770,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 11729,
+     "debtProceeds": 0,
+     "totalRevenue": 13003,
+     "futureProjectCosts": 8150,
+     "futureProjectRevenue": 158567,
+     "endingBalance": -150417,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -150417,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8239,
+     "taxIncrement": 13526,
+     "debtProceeds": 0,
+     "totalRevenue": 14807,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 143849,
+     "endingBalance": -143849,
+     "surplus": 0,
+     "worksheetIncrement": 13526,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 3663
+      },
+      {
+       "kind": "municipal",
+       "name": "TAYLOR",
+       "amount": 2535
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 6571
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 757
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -143849,
+     "capitalExpenditures": 0,
+     "adminCosts": 502,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 652,
+     "taxIncrement": 14697,
+     "debtProceeds": 0,
+     "totalRevenue": 16297,
+     "futureProjectCosts": 3250,
+     "futureProjectRevenue": 81485,
+     "endingBalance": -128204,
+     "surplus": -49969,
+     "worksheetIncrement": 14697,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JACKSON",
+       "amount": 3997
+      },
+      {
+       "kind": "municipal",
+       "name": "TAYLOR",
+       "amount": 2634
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLAIR-TAYLOR",
+       "amount": 7313
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 753
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

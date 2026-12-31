@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { VERDICTS, money, moneyCompact, multiple, titleCase } from "./scorecard.js";
+import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, titleCase } from "./scorecard.js";
+import Deal from "./Deal.jsx";
 import annotations from "./annotations.json";
 
 // Shared sqrt scale keeps ±$60K visible next to a −$5.2M outlier.
@@ -215,11 +216,61 @@ function ChartTabs({ snap }) {
   );
 }
 
-function CopyLink({ id }) {
+function JurisdictionBar({ split }) {
+  const [ref, width] = useWidth();
+  const h = 34, gap = 2;
+  const usable = width - gap * (split.parts.length - 1);
+  let x = 0;
+  return (
+    <figure className="split">
+      <h3 className="split__title">{split.year} taxes by jurisdiction</h3>
+      <div ref={ref} style={{ minHeight: h }}>
+        {width > 0 && (
+          <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="split__bar" aria-hidden="true">
+            {split.parts.map((p) => {
+              const w = (p.amount / split.total) * usable;
+              const x0 = x;
+              x += w + gap;
+              return (
+                <g key={p.kind + p.name} className={`split--${p.kind}`}>
+                  <rect x={x0} width={w} height={h} />
+                  {w >= 62 && (
+                    <text x={x0 + w / 2} y={h / 2} dy="0.35em" textAnchor="middle">
+                      {moneyCompact(p.amount)}
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+          </svg>
+        )}
+      </div>
+      <ul className="split__list">
+        {split.parts.map((p) => (
+          <li key={p.kind + p.name}>
+            <span className={`split__swatch split--${p.kind}`} aria-hidden="true" />
+            <span>{p.label}</span>
+            <span className="split__fig">{money(p.amount)}</span>
+          </li>
+        ))}
+        <li className="split__total">
+          <span>Total, as filed</span>
+          <span className="split__fig">{money(split.total)}</span>
+        </li>
+      </ul>
+      <figcaption>
+        Filed taxes divided by each jurisdiction's share under the {split.year - 1} levy rates.
+        DOR's worksheet rates put the total at {money(split.worksheetIncrement)}.
+      </figcaption>
+    </figure>
+  );
+}
+
+function CopyLink({ id, county }) {
   const [copied, setCopied] = useState(false);
   // Inside the iframe, location is still the GitHub Pages URL, so this
   // yields the canonical standalone link in both contexts.
-  const url = `${window.location.origin}${window.location.pathname}?district=${id}`;
+  const url = `${window.location.origin}${window.location.pathname}?${county.query}district=${id}`;
   return (
     <button
       className="copylink"
@@ -254,10 +305,12 @@ function Lifecycle({ createdDate, terminationDate }) {
   );
 }
 
-export default function District({ snap, maxAbsOutlook, initialOpen = false }) {
+export default function District({ snap, county, agreements, maxAbsOutlook, initialOpen = false }) {
   const [open, setOpen] = useState(initialOpen);
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
+  const unsplit = county.unsplit.find((u) => u.id === snap.id && u.year === snap.fin?.year);
+  const split = unsplit ? null : jurisdictionSplit(snap);
   const rootRef = useRef(null);
 
   useEffect(() => {
@@ -283,7 +336,7 @@ export default function District({ snap, maxAbsOutlook, initialOpen = false }) {
           <span className="cell__fig">{moneyCompact(snap.increment)}</span>
         </div>
         <div className="cell cell--num">
-          <span className="cell__label">{snap.fin.year} taxes</span>
+          <span className="cell__label">{snap.fin ? `${snap.fin.year} taxes` : "Taxes"}</span>
           <span className="cell__fig">{moneyCompact(snap.taxIncrement)}</span>
         </div>
         <div className="cell cell--balance">
@@ -292,9 +345,11 @@ export default function District({ snap, maxAbsOutlook, initialOpen = false }) {
           <span className="cell__fig cell__fig--outlook">{moneyCompact(snap.outlook)}</span>
         </div>
         <div className="cell cell--verdict">
-          <span className={`chip chip--${snap.verdict}`}>{verdict.label}</span>
+          {verdict
+            ? <span className={`chip chip--${snap.verdict}`}>{verdict.label}</span>
+            : <span className="cell__type">No annual report yet</span>}
           <span className="cell__term">
-            {snap.status === "terminated"
+            {!snap.fin ? "" : snap.status === "terminated"
               ? snap.staleTermDate
                 ? `last filed ${snap.lastReportYear}`
                 : `closed ${snap.termYear ?? "—"}`
@@ -307,30 +362,43 @@ export default function District({ snap, maxAbsOutlook, initialOpen = false }) {
         <div className="district__detail">
           <p className="detail__blurb">
             {ann && `${ann.note} `}
-            {verdict.blurb}. Created {snap.createdDate?.slice(0, 4) ?? "—"},{" "}
-            {snap.status === "terminated"
-              ? snap.staleTermDate
-                ? `last annual report filed ${snap.lastReportYear}`
-                : `terminated ${snap.terminationDate?.slice(0, 4) ?? "—"}`
-              : `terminates ${snap.terminationDate?.slice(0, 4) ?? "—"}`}.
+            {!snap.fin
+              ? "On DOR's roster, with no annual report filed yet."
+              : `${verdict.blurb}. Created ${snap.createdDate?.slice(0, 4) ?? "—"}, ${
+                  snap.status === "terminated"
+                    ? snap.staleTermDate
+                      ? `last annual report filed ${snap.lastReportYear}`
+                      : `terminated ${snap.terminationDate?.slice(0, 4) ?? "—"}`
+                    : `terminates ${snap.terminationDate?.slice(0, 4) ?? "—"}`}.`}
             {snap.crossCounty &&
-              ` ${titleCase(snap.municipality)} spans county lines: value shown is the Marathon County portion; finances cover the whole district${snap.filesUnderCounty !== "MARATHON" ? `, filed under ${titleCase(snap.filesUnderCounty)} County` : ""}.`}
+              ` ${titleCase(snap.municipality)} spans county lines: value shown is the ${countyName(county.name)} County portion; finances cover the whole district${snap.filesUnderCounty !== county.name ? `, filed under ${countyName(snap.filesUnderCounty)} County` : ""}.`}
           </p>
           {!snap.staleTermDate && (
             <Lifecycle createdDate={snap.createdDate} terminationDate={snap.terminationDate} />
           )}
-          <ChartTabs snap={snap} />
+          {(snap.fin || snap.values.length > 1) && <ChartTabs snap={snap} />}
+          {split && <JurisdictionBar split={split} />}
+          {unsplit && (
+            <p className="detail__blurb">
+              {unsplit.year} taxes by jurisdiction are not shown: {unsplit.reason}.
+            </p>
+          )}
+          {agreements && <Deal agreements={agreements} />}
           <dl className="detail__figures">
             <div><dt>Base value</dt><dd>{money(snap.val?.baseValue)}</dd></div>
             <div><dt>Current value</dt><dd>{money(snap.val?.currentValue)}</dd></div>
             <div><dt>Value growth</dt><dd>{multiple(snap.growth)}</dd></div>
-            <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
-            <div><dt>Remaining costs</dt><dd>{money(snap.fin.futureProjectCosts)}</dd></div>
-            <div><dt>Projected revenue</dt><dd>{money(snap.fin.futureProjectRevenue)}</dd></div>
-            <div><dt>Fund balance</dt><dd>{money(snap.fin.endingBalance)}</dd></div>
-            <div><dt>Filed outlook</dt><dd>{money(snap.fin.surplus)}</dd></div>
+            {snap.fin && (
+              <>
+                <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
+                <div><dt>Remaining costs</dt><dd>{money(snap.fin.futureProjectCosts)}</dd></div>
+                <div><dt>Projected revenue</dt><dd>{money(snap.fin.futureProjectRevenue)}</dd></div>
+                <div><dt>Fund balance</dt><dd>{money(snap.fin.endingBalance)}</dd></div>
+                <div><dt>Filed outlook</dt><dd>{money(snap.fin.surplus)}</dd></div>
+              </>
+            )}
           </dl>
-          <CopyLink id={snap.id} />
+          <CopyLink id={snap.id} county={county} />
         </div>
       )}
     </div>

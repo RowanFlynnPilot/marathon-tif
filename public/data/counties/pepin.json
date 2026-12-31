@@ -1,0 +1,1195 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "PEPIN",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "46216-003",
+   "coMuniCode": "46216",
+   "municipality": "DURAND",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2007-05-02",
+   "terminationDate": "2037-05-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 13553300,
+     "baseValue": 10391700,
+     "increment": 3161600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 14151200,
+     "baseValue": 10391700,
+     "increment": 3759500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 16140600,
+     "baseValue": 10391700,
+     "increment": 5748900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 20558700,
+     "baseValue": 10391700,
+     "increment": 10167000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 21828100,
+     "baseValue": 10391700,
+     "increment": 11436400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 25358600,
+     "baseValue": 10391700,
+     "increment": 14966900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 21346300,
+     "baseValue": 10391700,
+     "increment": 10954600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 104393,
+     "capitalExpenditures": 0,
+     "adminCosts": 1466,
+     "debtPrincipal": 49588,
+     "debtInterest": 24748,
+     "totalExpenditures": 75802,
+     "taxIncrement": 102663,
+     "debtProceeds": 0,
+     "totalRevenue": 103858,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 132449,
+     "surplus": 132449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 132719,
+     "capitalExpenditures": 0,
+     "adminCosts": 950,
+     "debtPrincipal": 51448,
+     "debtInterest": 22892,
+     "totalExpenditures": 75290,
+     "taxIncrement": 55242,
+     "debtProceeds": 0,
+     "totalRevenue": 56466,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 113895,
+     "surplus": 113895,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 113627,
+     "capitalExpenditures": 0,
+     "adminCosts": 990,
+     "debtPrincipal": 53320,
+     "debtInterest": 21020,
+     "totalExpenditures": 75330,
+     "taxIncrement": 47300,
+     "debtProceeds": 0,
+     "totalRevenue": 48524,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 86821,
+     "surplus": 86821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 113627,
+     "capitalExpenditures": 0,
+     "adminCosts": 990,
+     "debtPrincipal": 55376,
+     "debtInterest": 18963,
+     "totalExpenditures": 75329,
+     "taxIncrement": 72320,
+     "debtProceeds": 0,
+     "totalRevenue": 73544,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 111842,
+     "surplus": 111842,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 85305,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 66000,
+     "debtInterest": 9714,
+     "totalExpenditures": 75864,
+     "taxIncrement": 83115,
+     "debtProceeds": 0,
+     "totalRevenue": 88414,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 97855,
+     "surplus": 97855,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 97855,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 63000,
+     "debtInterest": 8539,
+     "totalExpenditures": 71689,
+     "taxIncrement": 116205,
+     "debtProceeds": 0,
+     "totalRevenue": 121504,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 147670,
+     "surplus": 147670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 147670,
+     "capitalExpenditures": 0,
+     "adminCosts": 3300,
+     "debtPrincipal": 64000,
+     "debtInterest": 7190,
+     "totalExpenditures": 94230,
+     "taxIncrement": 195752,
+     "debtProceeds": 0,
+     "totalRevenue": 201051,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 254491,
+     "surplus": 254491,
+     "worksheetIncrement": 195752,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 63476
+      },
+      {
+       "kind": "municipal",
+       "name": "DURAND",
+       "amount": 63912
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DURAND",
+       "amount": 61624
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 6740
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 254491,
+     "capitalExpenditures": 0,
+     "adminCosts": 2513,
+     "debtPrincipal": 66000,
+     "debtInterest": 11321,
+     "totalExpenditures": 79834,
+     "taxIncrement": 197892,
+     "debtProceeds": 0,
+     "totalRevenue": 266927,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 441584,
+     "surplus": 441584,
+     "worksheetIncrement": 197892,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 63586
+      },
+      {
+       "kind": "municipal",
+       "name": "DURAND",
+       "amount": 62690
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DURAND",
+       "amount": 64036
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7580
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "46171-003",
+   "coMuniCode": "46171",
+   "municipality": "PEPIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2011-09-29",
+   "terminationDate": "2031-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 11908300,
+     "baseValue": 4820700,
+     "increment": 7087600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 13209200,
+     "baseValue": 4820700,
+     "increment": 8388500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 16168800,
+     "baseValue": 4820700,
+     "increment": 11348100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 17497000,
+     "baseValue": 4820700,
+     "increment": 12676300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 19390800,
+     "baseValue": 4820700,
+     "increment": 14570100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 22638700,
+     "baseValue": 4820700,
+     "increment": 17818000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 21249200,
+     "baseValue": 4820700,
+     "increment": 16428500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 10997,
+     "capitalExpenditures": 152185,
+     "adminCosts": 0,
+     "debtPrincipal": 12662,
+     "debtInterest": 6166,
+     "totalExpenditures": 250416,
+     "taxIncrement": 146674,
+     "debtProceeds": 165000,
+     "totalRevenue": 312023,
+     "futureProjectCosts": 330000,
+     "futureProjectRevenue": 330000,
+     "endingBalance": 72604,
+     "surplus": 72604,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 72604,
+     "capitalExpenditures": 11052,
+     "adminCosts": 380,
+     "debtPrincipal": 22395,
+     "debtInterest": 12287,
+     "totalExpenditures": 138597,
+     "taxIncrement": 160332,
+     "debtProceeds": 0,
+     "totalRevenue": 160982,
+     "futureProjectCosts": 1463462,
+     "futureProjectRevenue": 2106456,
+     "endingBalance": 94989,
+     "surplus": 737983,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 94989,
+     "capitalExpenditures": 0,
+     "adminCosts": 113,
+     "debtPrincipal": 20217,
+     "debtInterest": 14465,
+     "totalExpenditures": 119169,
+     "taxIncrement": 152255,
+     "debtProceeds": 0,
+     "totalRevenue": 154275,
+     "futureProjectCosts": 2060520,
+     "futureProjectRevenue": 1851300,
+     "endingBalance": 130095,
+     "surplus": -79125,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 466438,
+     "capitalExpenditures": 0,
+     "adminCosts": 2613,
+     "debtPrincipal": 349226,
+     "debtInterest": 17062,
+     "totalExpenditures": 466382,
+     "taxIncrement": 174234,
+     "debtProceeds": 0,
+     "totalRevenue": 175010,
+     "futureProjectCosts": 1926333,
+     "futureProjectRevenue": 1677066,
+     "endingBalance": 175066,
+     "surplus": -74201,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 175067,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 28000,
+     "debtInterest": 5661,
+     "totalExpenditures": 130119,
+     "taxIncrement": 203236,
+     "debtProceeds": 0,
+     "totalRevenue": 208291,
+     "futureProjectCosts": 1796214,
+     "futureProjectRevenue": 1468775,
+     "endingBalance": 253239,
+     "surplus": -74200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 253239,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 194601,
+     "taxIncrement": 256246,
+     "debtProceeds": 0,
+     "totalRevenue": 265487,
+     "futureProjectCosts": 1670898,
+     "futureProjectRevenue": 1346773,
+     "endingBalance": 324125,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 324125,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 300,
+     "totalExpenditures": 377125,
+     "taxIncrement": 251911,
+     "debtProceeds": 0,
+     "totalRevenue": 263512,
+     "futureProjectCosts": 1293773,
+     "futureProjectRevenue": 1083261,
+     "endingBalance": 210512,
+     "surplus": 0,
+     "worksheetIncrement": 251898,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 79147
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 50291
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 114069
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8404
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 210512,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 300,
+     "totalExpenditures": 258970,
+     "taxIncrement": 266909,
+     "debtProceeds": 0,
+     "totalRevenue": 281080,
+     "futureProjectCosts": 916803,
+     "futureProjectRevenue": 2284890,
+     "endingBalance": 232622,
+     "surplus": 1600709,
+     "worksheetIncrement": 266914,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 81008
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 53679
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 122565
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 9657
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "46171-004",
+   "coMuniCode": "46171",
+   "municipality": "PEPIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2048-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 1774800,
+     "baseValue": 1475600,
+     "increment": 299200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2398200,
+     "baseValue": 1475600,
+     "increment": 922600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 2602200,
+     "baseValue": 1475600,
+     "increment": 1126600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 3188000,
+     "baseValue": 1475600,
+     "increment": 1712400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 3068700,
+     "baseValue": 1475600,
+     "increment": 1593100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1664329,
+     "futureProjectRevenue": 2263137,
+     "endingBalance": -150,
+     "surplus": 598658,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 6759,
+     "debtProceeds": 0,
+     "totalRevenue": 6909,
+     "futureProjectCosts": 1662479,
+     "futureProjectRevenue": 1657570,
+     "endingBalance": 4909,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 4909,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 320,
+     "taxIncrement": 18342,
+     "debtProceeds": 0,
+     "totalRevenue": 18342,
+     "futureProjectCosts": 1662159,
+     "futureProjectRevenue": 1639228,
+     "endingBalance": 22931,
+     "surplus": 0,
+     "worksheetIncrement": 18333,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 5763
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 3662
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 8305
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 612
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 22931,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2171,
+     "taxIncrement": 20639,
+     "debtProceeds": 0,
+     "totalRevenue": 22770,
+     "futureProjectCosts": 1559329,
+     "futureProjectRevenue": 2121677,
+     "endingBalance": 43530,
+     "surplus": 605878,
+     "worksheetIncrement": 20638,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 6264
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 4151
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 9477
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 747
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "46171-005",
+   "coMuniCode": "46171",
+   "municipality": "PEPIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2048-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2363100,
+     "baseValue": 1938000,
+     "increment": 425100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2585100,
+     "baseValue": 1938000,
+     "increment": 647100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 2791600,
+     "baseValue": 1938000,
+     "increment": 853600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 3286100,
+     "baseValue": 1938000,
+     "increment": 1348100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 3067900,
+     "baseValue": 1938000,
+     "increment": 1129900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 641223,
+     "futureProjectRevenue": 668170,
+     "endingBalance": -150,
+     "surplus": 26797,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 117,
+     "totalExpenditures": 70735,
+     "taxIncrement": 9609,
+     "debtProceeds": 0,
+     "totalRevenue": 78644,
+     "futureProjectCosts": 570488,
+     "futureProjectRevenue": 562729,
+     "endingBalance": 7759,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 7759,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10702,
+     "taxIncrement": 12848,
+     "debtProceeds": 0,
+     "totalRevenue": 23732,
+     "futureProjectCosts": 559786,
+     "futureProjectRevenue": 538997,
+     "endingBalance": 20789,
+     "surplus": 0,
+     "worksheetIncrement": 12859,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 4037
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 2565
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 5818
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 428
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 20789,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2170,
+     "taxIncrement": 15649,
+     "debtProceeds": 0,
+     "totalRevenue": 17275,
+     "futureProjectCosts": 606223,
+     "futureProjectRevenue": 653592,
+     "endingBalance": 35894,
+     "surplus": 83263,
+     "worksheetIncrement": 15637,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 4750
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 3147
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 7186
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 566
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "46171-006",
+   "coMuniCode": "46171",
+   "municipality": "PEPIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2048-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 1970800,
+     "baseValue": 1642000,
+     "increment": 328800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2154700,
+     "baseValue": 1642000,
+     "increment": 512700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 2388400,
+     "baseValue": 1642000,
+     "increment": 746400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 2809600,
+     "baseValue": 1642000,
+     "increment": 1167600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 2624100,
+     "baseValue": 1642000,
+     "increment": 982100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 995534,
+     "futureProjectRevenue": 1188737,
+     "endingBalance": -150,
+     "surplus": 193053,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 7435,
+     "debtProceeds": 0,
+     "totalRevenue": 7585,
+     "futureProjectCosts": 993684,
+     "futureProjectRevenue": 988099,
+     "endingBalance": 5585,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 5585,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 320,
+     "taxIncrement": 10029,
+     "debtProceeds": 0,
+     "totalRevenue": 10179,
+     "futureProjectCosts": 993364,
+     "futureProjectRevenue": 977920,
+     "endingBalance": 15444,
+     "surplus": 0,
+     "worksheetIncrement": 10188,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 3151
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 2002
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 4541
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 335
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 15444,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2170,
+     "taxIncrement": 13680,
+     "debtProceeds": 0,
+     "totalRevenue": 14320,
+     "futureProjectCosts": 965534,
+     "futureProjectRevenue": 1178737,
+     "endingBalance": 27594,
+     "surplus": 240797,
+     "worksheetIncrement": 13674,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 4152
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 2751
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 6282
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 495
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "46171-007",
+   "coMuniCode": "46171",
+   "municipality": "PEPIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PEPIN",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2048-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2558400,
+     "baseValue": 1947200,
+     "increment": 611200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 2806300,
+     "baseValue": 1947200,
+     "increment": 859100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 3180100,
+     "baseValue": 1947200,
+     "increment": 1232900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 3732100,
+     "baseValue": 1947200,
+     "increment": 1784900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 3484300,
+     "baseValue": 1947200,
+     "increment": 1537100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1272697,
+     "futureProjectRevenue": 1447107,
+     "endingBalance": -150,
+     "surplus": 174260,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 13811,
+     "debtProceeds": 0,
+     "totalRevenue": 13961,
+     "futureProjectCosts": 1270847,
+     "futureProjectRevenue": 1258886,
+     "endingBalance": 11961,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 11961,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 227559,
+     "taxIncrement": 17069,
+     "debtProceeds": 0,
+     "totalRevenue": 244308,
+     "futureProjectCosts": 1270527,
+     "futureProjectRevenue": 1241817,
+     "endingBalance": 28710,
+     "surplus": 0,
+     "worksheetIncrement": 17072,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 5363
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 3408
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 7729
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 569
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 28710,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2170,
+     "taxIncrement": 22573,
+     "debtProceeds": 0,
+     "totalRevenue": 23108,
+     "futureProjectCosts": 1242697,
+     "futureProjectRevenue": 1437107,
+     "endingBalance": 49648,
+     "surplus": 244058,
+     "worksheetIncrement": 22586,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PEPIN",
+       "amount": 6851
+      },
+      {
+       "kind": "municipal",
+       "name": "PEPIN",
+       "amount": 4540
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PEPIN AREA",
+       "amount": 10365
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 817
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

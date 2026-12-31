@@ -1,0 +1,2885 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "RUSK",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "54106-001",
+   "coMuniCode": "54106",
+   "municipality": "BRUCE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "1997-10-06",
+   "terminationDate": "2020-10-06",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 76000,
+     "baseValue": 11300,
+     "increment": 64700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -41617,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 1210,
+     "debtProceeds": 0,
+     "totalRevenue": 1210,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -41457,
+     "surplus": -41457,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -41457,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 1246,
+     "debtProceeds": 0,
+     "totalRevenue": 1246,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -41261,
+     "surplus": -41261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -41261,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 1413,
+     "debtProceeds": 0,
+     "totalRevenue": 1451,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -40860,
+     "surplus": -40860,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "54106-002",
+   "coMuniCode": "54106",
+   "municipality": "BRUCE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2002-08-28",
+   "terminationDate": "2029-08-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 1921300,
+     "baseValue": 1272400,
+     "increment": 648900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 2173400,
+     "baseValue": 1272400,
+     "increment": 901000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 1471400,
+     "baseValue": 1272400,
+     "increment": 199000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 2062800,
+     "baseValue": 1272400,
+     "increment": 790400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 2140900,
+     "baseValue": 1272400,
+     "increment": 868500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 2506200,
+     "baseValue": 1272400,
+     "increment": 1233800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 3076500,
+     "baseValue": 1272400,
+     "increment": 1804100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -66949,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 8302,
+     "debtInterest": 1450,
+     "totalExpenditures": 11052,
+     "taxIncrement": 8043,
+     "debtProceeds": 0,
+     "totalRevenue": 8115,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -69886,
+     "surplus": -69886,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -69886,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 8658,
+     "debtInterest": 1094,
+     "totalExpenditures": 11052,
+     "taxIncrement": 11591,
+     "debtProceeds": 0,
+     "totalRevenue": 11664,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -69274,
+     "surplus": -69274,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -69274,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9021,
+     "debtInterest": 731,
+     "totalExpenditures": 11052,
+     "taxIncrement": 14897,
+     "debtProceeds": 0,
+     "totalRevenue": 15039,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -65287,
+     "surplus": -65287,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -65287,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9352,
+     "debtInterest": 369,
+     "totalExpenditures": 11021,
+     "taxIncrement": 12332,
+     "debtProceeds": 0,
+     "totalRevenue": 12515,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -63793,
+     "surplus": -63793,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -63793,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 15318,
+     "debtProceeds": 0,
+     "totalRevenue": 15458,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -49685,
+     "surplus": -49685,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -49685,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 3051,
+     "debtProceeds": 0,
+     "totalRevenue": 3192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -47843,
+     "surplus": -47843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -47843,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 11829,
+     "debtProceeds": 0,
+     "totalRevenue": 11970,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -37223,
+     "surplus": -37223,
+     "worksheetIncrement": 11829,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 4152
+      },
+      {
+       "kind": "municipal",
+       "name": "BRUCE",
+       "amount": 2573
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRUCE",
+       "amount": 4905
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 199
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -37223,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 12635,
+     "debtProceeds": 0,
+     "totalRevenue": 13697,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -24876,
+     "surplus": -24876,
+     "worksheetIncrement": 12635,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 4768
+      },
+      {
+       "kind": "municipal",
+       "name": "BRUCE",
+       "amount": 2986
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRUCE",
+       "amount": 4673
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 208
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54136-002",
+   "coMuniCode": "54136",
+   "municipality": "HAWKINS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2005-05-02",
+   "terminationDate": "2025-05-02",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 0,
+     "baseValue": 59400,
+     "increment": -59400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 0,
+     "baseValue": 59400,
+     "increment": -59400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "54136-003",
+   "coMuniCode": "54136",
+   "municipality": "HAWKINS",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2010-09-20",
+   "terminationDate": "2037-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 606200,
+     "baseValue": 96600,
+     "increment": 509600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 555100,
+     "baseValue": 96600,
+     "increment": 458500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 635200,
+     "baseValue": 96600,
+     "increment": 538600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 832700,
+     "baseValue": 96600,
+     "increment": 736100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 792800,
+     "baseValue": 96600,
+     "increment": 696200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 752400,
+     "baseValue": 96600,
+     "increment": 655800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 759200,
+     "baseValue": 96600,
+     "increment": 662600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 26110,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7800,
+     "taxIncrement": 11695,
+     "debtProceeds": 0,
+     "totalRevenue": 11805,
+     "futureProjectCosts": 62500,
+     "futureProjectRevenue": 60000,
+     "endingBalance": 30115,
+     "surplus": 27615,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 24768,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7800,
+     "taxIncrement": 10873,
+     "debtProceeds": 0,
+     "totalRevenue": 10959,
+     "futureProjectCosts": 54700,
+     "futureProjectRevenue": 54000,
+     "endingBalance": 27927,
+     "surplus": 27227,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 28663,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7800,
+     "taxIncrement": 10563,
+     "debtProceeds": 0,
+     "totalRevenue": 10698,
+     "futureProjectCosts": 47500,
+     "futureProjectRevenue": 48000,
+     "endingBalance": 31561,
+     "surplus": 32061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 31735,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7800,
+     "taxIncrement": 9287,
+     "debtProceeds": 0,
+     "totalRevenue": 9435,
+     "futureProjectCosts": 40750,
+     "futureProjectRevenue": 45000,
+     "endingBalance": 33370,
+     "surplus": 37620,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 26100,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7650,
+     "taxIncrement": 8135,
+     "debtProceeds": 0,
+     "totalRevenue": 8408,
+     "futureProjectCosts": 34750,
+     "futureProjectRevenue": 60000,
+     "endingBalance": 26858,
+     "surplus": 52108,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 27737,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7941,
+     "taxIncrement": 9864,
+     "debtProceeds": 0,
+     "totalRevenue": 10112,
+     "futureProjectCosts": 53550,
+     "futureProjectRevenue": 67620,
+     "endingBalance": 29908,
+     "surplus": 43978,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 23818,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27027,
+     "taxIncrement": 9822,
+     "debtProceeds": 0,
+     "totalRevenue": 10070,
+     "futureProjectCosts": 19300,
+     "futureProjectRevenue": 59448,
+     "endingBalance": 6861,
+     "surplus": 47009,
+     "worksheetIncrement": 9864,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 3686
+      },
+      {
+       "kind": "municipal",
+       "name": "HAWKINS",
+       "amount": 2267
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FLAMBEAU",
+       "amount": 3685
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 184
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 52767,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7650,
+     "taxIncrement": 9822,
+     "debtProceeds": 0,
+     "totalRevenue": 9933,
+     "futureProjectCosts": 10300,
+     "futureProjectRevenue": 39600,
+     "endingBalance": 55050,
+     "surplus": 84350,
+     "worksheetIncrement": 9822,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 3659
+      },
+      {
+       "kind": "municipal",
+       "name": "HAWKINS",
+       "amount": 2304
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FLAMBEAU",
+       "amount": 3692
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 167
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54136-004",
+   "coMuniCode": "54136",
+   "municipality": "HAWKINS",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 3675300,
+     "baseValue": 1794500,
+     "increment": 1880800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 3702000,
+     "baseValue": 1794500,
+     "increment": 1907500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19527,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 19527,
+     "futureProjectCosts": 593713,
+     "futureProjectRevenue": 637124,
+     "endingBalance": 0,
+     "surplus": 43411,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-005",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4S",
+   "tidTypeDesc": "Industrial post-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "1997-03-25",
+   "terminationDate": "2037-03-25",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -172777,
+     "capitalExpenditures": 0,
+     "adminCosts": 790,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 940,
+     "taxIncrement": 44073,
+     "debtProceeds": 0,
+     "totalRevenue": 44292,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -129425,
+     "surplus": -129425,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -129425,
+     "capitalExpenditures": 0,
+     "adminCosts": 730,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 880,
+     "taxIncrement": 46081,
+     "debtProceeds": 0,
+     "totalRevenue": 46929,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -83376,
+     "surplus": -83376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "54246-008",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2003-05-27",
+   "terminationDate": "2030-05-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 5199200,
+     "baseValue": 860000,
+     "increment": 4339200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 5189100,
+     "baseValue": 860000,
+     "increment": 4329100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 5639600,
+     "baseValue": 860000,
+     "increment": 4779600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 6050300,
+     "baseValue": 860000,
+     "increment": 5190300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 6340900,
+     "baseValue": 854700,
+     "increment": 5486200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 7300900,
+     "baseValue": 854700,
+     "increment": 6446200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 5873100,
+     "baseValue": 854700,
+     "increment": 5018400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 251816,
+     "capitalExpenditures": 69402,
+     "adminCosts": 2200,
+     "debtPrincipal": 23360,
+     "debtInterest": 9506,
+     "totalExpenditures": 104618,
+     "taxIncrement": 102730,
+     "debtProceeds": 0,
+     "totalRevenue": 107714,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 254912,
+     "surplus": 254912,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 254912,
+     "capitalExpenditures": 120729,
+     "adminCosts": 750,
+     "debtPrincipal": 17253,
+     "debtInterest": 7910,
+     "totalExpenditures": 151587,
+     "taxIncrement": 93280,
+     "debtProceeds": 0,
+     "totalRevenue": 99349,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 202674,
+     "surplus": 202674,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 202674,
+     "capitalExpenditures": 282265,
+     "adminCosts": 14197,
+     "debtPrincipal": 18099,
+     "debtInterest": 6177,
+     "totalExpenditures": 331386,
+     "taxIncrement": 145193,
+     "debtProceeds": 0,
+     "totalRevenue": 533054,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 404342,
+     "surplus": 404342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 404342,
+     "capitalExpenditures": 62828,
+     "adminCosts": 4116,
+     "debtPrincipal": 19021,
+     "debtInterest": 5255,
+     "totalExpenditures": 101228,
+     "taxIncrement": 125600,
+     "debtProceeds": 0,
+     "totalRevenue": 173960,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 477074,
+     "surplus": 477074,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 477074,
+     "capitalExpenditures": 262147,
+     "adminCosts": 3915,
+     "debtPrincipal": 19972,
+     "debtInterest": 4304,
+     "totalExpenditures": 362688,
+     "taxIncrement": 121115,
+     "debtProceeds": 0,
+     "totalRevenue": 141584,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 255970,
+     "surplus": 255970,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 255970,
+     "capitalExpenditures": 424446,
+     "adminCosts": 4048,
+     "debtPrincipal": 20971,
+     "debtInterest": 3305,
+     "totalExpenditures": 454099,
+     "taxIncrement": 117491,
+     "debtProceeds": 0,
+     "totalRevenue": 122511,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -75618,
+     "surplus": -75618,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -75618,
+     "capitalExpenditures": 60141,
+     "adminCosts": 10422,
+     "debtPrincipal": 22013,
+     "debtInterest": 2263,
+     "totalExpenditures": 124720,
+     "taxIncrement": 119311,
+     "debtProceeds": 0,
+     "totalRevenue": 209781,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9443,
+     "surplus": 9443,
+     "worksheetIncrement": 119311,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 26098
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 45171
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 46736
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1306
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 9443,
+     "capitalExpenditures": 126339,
+     "adminCosts": 9136,
+     "debtPrincipal": 23120,
+     "debtInterest": 1156,
+     "totalExpenditures": 203565,
+     "taxIncrement": 118739,
+     "debtProceeds": 0,
+     "totalRevenue": 173934,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20188,
+     "surplus": -20188,
+     "worksheetIncrement": 118739,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 28837
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 41584
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 47003
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1315
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-009",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2006-08-14",
+   "terminationDate": "2037-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 12307300,
+     "baseValue": 2883600,
+     "increment": 9423700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 7136200,
+     "baseValue": 482300,
+     "increment": 6653900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 7898100,
+     "baseValue": 482300,
+     "increment": 7415800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 8371000,
+     "baseValue": 482300,
+     "increment": 7888700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 9037700,
+     "baseValue": 460900,
+     "increment": 8576800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 10391900,
+     "baseValue": 460900,
+     "increment": 9931000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 8088300,
+     "baseValue": 460900,
+     "increment": 7627400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 222386,
+     "capitalExpenditures": 119494,
+     "adminCosts": 785,
+     "debtPrincipal": 67286,
+     "debtInterest": 11865,
+     "totalExpenditures": 199580,
+     "taxIncrement": 299752,
+     "debtProceeds": 0,
+     "totalRevenue": 312679,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 335485,
+     "surplus": 335485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 374729,
+     "capitalExpenditures": 226510,
+     "adminCosts": 2057,
+     "debtPrincipal": 14686,
+     "debtInterest": 182,
+     "totalExpenditures": 243585,
+     "taxIncrement": 270900,
+     "debtProceeds": 0,
+     "totalRevenue": 286696,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 417840,
+     "surplus": 417840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 417840,
+     "capitalExpenditures": 202210,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 3662,
+     "totalExpenditures": 640724,
+     "taxIncrement": 207242,
+     "debtProceeds": 0,
+     "totalRevenue": 222884,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 284334,
+     "adminCosts": 3258,
+     "debtPrincipal": 10000,
+     "debtInterest": 2250,
+     "totalExpenditures": 300777,
+     "taxIncrement": 272774,
+     "debtProceeds": 0,
+     "totalRevenue": 285387,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15390,
+     "surplus": -15390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -15390,
+     "capitalExpenditures": 198915,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 1950,
+     "totalExpenditures": 211800,
+     "taxIncrement": 186156,
+     "debtProceeds": 0,
+     "totalRevenue": 201743,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -25447,
+     "surplus": -25447,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -25447,
+     "capitalExpenditures": 104743,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 1650,
+     "totalExpenditures": 117685,
+     "taxIncrement": 182293,
+     "debtProceeds": 0,
+     "totalRevenue": 191923,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 48791,
+     "surplus": 48791,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 48791,
+     "capitalExpenditures": 104743,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 1350,
+     "totalExpenditures": 122181,
+     "taxIncrement": 181340,
+     "debtProceeds": 0,
+     "totalRevenue": 190322,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 116932,
+     "surplus": 116932,
+     "worksheetIncrement": 181340,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 39666
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 68656
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 71034
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1984
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 116932,
+     "capitalExpenditures": 104743,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 900,
+     "totalExpenditures": 121831,
+     "taxIncrement": 185629,
+     "debtProceeds": 0,
+     "totalRevenue": 210559,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 205660,
+     "surplus": 205660,
+     "worksheetIncrement": 185629,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 45081
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 65009
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 73483
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2056
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-010",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2007-07-09",
+   "terminationDate": "2027-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 1858000,
+     "baseValue": 403500,
+     "increment": 1454500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 2010300,
+     "baseValue": 403500,
+     "increment": 1606800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 2019700,
+     "baseValue": 403500,
+     "increment": 1616200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 2033600,
+     "baseValue": 403500,
+     "increment": 1630100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 2047200,
+     "baseValue": 403500,
+     "increment": 1643700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 2096100,
+     "baseValue": 403500,
+     "increment": 1692600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 2081500,
+     "baseValue": 403500,
+     "increment": 1678000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -118019,
+     "capitalExpenditures": 20279,
+     "adminCosts": 2196,
+     "debtPrincipal": 15000,
+     "debtInterest": 7205,
+     "totalExpenditures": 44830,
+     "taxIncrement": 45262,
+     "debtProceeds": 0,
+     "totalRevenue": 45435,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -117414,
+     "surplus": -117414,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -117414,
+     "capitalExpenditures": 12967,
+     "adminCosts": 2177,
+     "debtPrincipal": 15000,
+     "debtInterest": 5619,
+     "totalExpenditures": 35913,
+     "taxIncrement": 43170,
+     "debtProceeds": 0,
+     "totalRevenue": 43987,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -109340,
+     "surplus": -109340,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -109340,
+     "capitalExpenditures": 2967,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 6678,
+     "totalExpenditures": 20635,
+     "taxIncrement": 42635,
+     "debtProceeds": 0,
+     "totalRevenue": 42812,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -87163,
+     "surplus": -87163,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -87163,
+     "capitalExpenditures": 2967,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 4350,
+     "totalExpenditures": 33422,
+     "taxIncrement": 42101,
+     "debtProceeds": 0,
+     "totalRevenue": 42278,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -78307,
+     "surplus": -78307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -78307,
+     "capitalExpenditures": 2967,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 3750,
+     "totalExpenditures": 27912,
+     "taxIncrement": 44953,
+     "debtProceeds": 0,
+     "totalRevenue": 45130,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -61089,
+     "surplus": -61089,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -61089,
+     "capitalExpenditures": 3107,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 3150,
+     "totalExpenditures": 27335,
+     "taxIncrement": 39729,
+     "debtProceeds": 0,
+     "totalRevenue": 39906,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -48518,
+     "surplus": -48518,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -48518,
+     "capitalExpenditures": 2967,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 2550,
+     "totalExpenditures": 26620,
+     "taxIncrement": 37472,
+     "debtProceeds": 0,
+     "totalRevenue": 37649,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -37489,
+     "surplus": -37489,
+     "worksheetIncrement": 37472,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 8197
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 14187
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 14678
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 410
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -37489,
+     "capitalExpenditures": 2967,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 1950,
+     "totalExpenditures": 26120,
+     "taxIncrement": 35575,
+     "debtProceeds": 0,
+     "totalRevenue": 35752,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27857,
+     "surplus": -27857,
+     "worksheetIncrement": 35575,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 8640
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 12459
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 14082
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 394
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-011",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2011-09-12",
+   "terminationDate": "2037-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 6960500,
+     "baseValue": 30200,
+     "increment": 6930300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 7028000,
+     "baseValue": 30200,
+     "increment": 6997800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 7736800,
+     "baseValue": 30200,
+     "increment": 7706600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 8098500,
+     "baseValue": 30200,
+     "increment": 8068300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 9403200,
+     "baseValue": 30200,
+     "increment": 9373000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 10829300,
+     "baseValue": 30200,
+     "increment": 10799100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 8603500,
+     "baseValue": 30200,
+     "increment": 8573300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 184007,
+     "capitalExpenditures": 9533,
+     "adminCosts": 2171,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11854,
+     "taxIncrement": 180472,
+     "debtProceeds": 0,
+     "totalRevenue": 181648,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 353801,
+     "surplus": 353801,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 353801,
+     "capitalExpenditures": 9533,
+     "adminCosts": 2205,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11888,
+     "taxIncrement": 166454,
+     "debtProceeds": 0,
+     "totalRevenue": 170211,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 512124,
+     "surplus": 512124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 512124,
+     "capitalExpenditures": 9533,
+     "adminCosts": 2237,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12670,
+     "taxIncrement": 226888,
+     "debtProceeds": 0,
+     "totalRevenue": 228092,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 727546,
+     "surplus": 727546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 727546,
+     "capitalExpenditures": 9533,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22250,
+     "taxIncrement": 200601,
+     "debtProceeds": 0,
+     "totalRevenue": 201805,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 907101,
+     "surplus": 907101,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 907101,
+     "capitalExpenditures": 9533,
+     "adminCosts": 1305,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11738,
+     "taxIncrement": 195778,
+     "debtProceeds": 0,
+     "totalRevenue": 196982,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1092345,
+     "surplus": 1092345,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1092345,
+     "capitalExpenditures": 9533,
+     "adminCosts": 1840,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12452,
+     "taxIncrement": 189442,
+     "debtProceeds": 0,
+     "totalRevenue": 190646,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1270539,
+     "surplus": 1270539,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1270539,
+     "capitalExpenditures": 9533,
+     "adminCosts": 7279,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 482452,
+     "taxIncrement": 185468,
+     "debtProceeds": 0,
+     "totalRevenue": 186672,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 974759,
+     "surplus": 974759,
+     "worksheetIncrement": 185468,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 40569
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 70219
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 72651
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2029
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 974759,
+     "capitalExpenditures": 18676,
+     "adminCosts": 4854,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29561,
+     "taxIncrement": 202861,
+     "debtProceeds": 0,
+     "totalRevenue": 207163,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1152361,
+     "surplus": 1152361,
+     "worksheetIncrement": 202861,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 49266
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 71044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 80304
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2247
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-012",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2020-09-28",
+   "terminationDate": "2047-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 859200,
+     "baseValue": 0,
+     "increment": 859200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 5374600,
+     "baseValue": 0,
+     "increment": 5374600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 2092500,
+     "baseValue": 0,
+     "increment": 2092500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -900,
+     "surplus": -900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -900,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1800,
+     "surplus": -1800,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1800,
+     "capitalExpenditures": 32078,
+     "adminCosts": 735,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 683863,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -685663,
+     "surplus": -685663,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -685663,
+     "capitalExpenditures": 3154289,
+     "adminCosts": 4529,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3159868,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 3244122,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -601409,
+     "surplus": -601409,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -601409,
+     "capitalExpenditures": 589678,
+     "adminCosts": 6854,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 661019,
+     "taxIncrement": 18596,
+     "debtProceeds": 1410000,
+     "totalRevenue": 1442652,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 180224,
+     "surplus": 180224,
+     "worksheetIncrement": 18596,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 4516
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 6513
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 7361
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 206
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-013",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2041-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 520300,
+     "baseValue": 97500,
+     "increment": 422800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 6274600,
+     "baseValue": 97500,
+     "increment": 6177100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 8547500,
+     "baseValue": 97500,
+     "increment": 8450000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 9847100,
+     "baseValue": 97500,
+     "increment": 9749600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 9246000,
+     "baseValue": 97500,
+     "increment": 9148500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -6888,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -7788,
+     "surplus": -7788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -7788,
+     "capitalExpenditures": 28311,
+     "adminCosts": 735,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30415,
+     "taxIncrement": 10393,
+     "debtProceeds": 0,
+     "totalRevenue": 10393,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27810,
+     "surplus": -27810,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -27810,
+     "capitalExpenditures": 0,
+     "adminCosts": 4530,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 74236,
+     "taxIncrement": 141995,
+     "debtProceeds": 0,
+     "totalRevenue": 141995,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39949,
+     "surplus": 39949,
+     "worksheetIncrement": 141995,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 31059
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 53760
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 55622
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1554
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 39949,
+     "capitalExpenditures": 16820,
+     "adminCosts": 5854,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 83048,
+     "taxIncrement": 182885,
+     "debtProceeds": 0,
+     "totalRevenue": 183433,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 140334,
+     "surplus": 140334,
+     "worksheetIncrement": 182885,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 44415
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 64048
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 72396
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2026
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-014",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2041-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 4247400,
+     "baseValue": 2002800,
+     "increment": 2244600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 4597800,
+     "baseValue": 2002800,
+     "increment": 2595000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 3792500,
+     "baseValue": 1272000,
+     "increment": 2520500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 4049300,
+     "baseValue": 1272000,
+     "increment": 2777300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 4107600,
+     "baseValue": 1272000,
+     "increment": 2835600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -19182,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39224,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58406,
+     "surplus": -58406,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -58406,
+     "capitalExpenditures": 1390982,
+     "adminCosts": 735,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1392646,
+     "taxIncrement": 55176,
+     "debtProceeds": 0,
+     "totalRevenue": 1168338,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -282714,
+     "surplus": -282714,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -282714,
+     "capitalExpenditures": 264709,
+     "adminCosts": 4530,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 275834,
+     "taxIncrement": 59652,
+     "debtProceeds": 0,
+     "totalRevenue": 59652,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -498896,
+     "surplus": -498896,
+     "worksheetIncrement": 59652,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 13048
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 22584
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 23367
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 653
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -498896,
+     "capitalExpenditures": 754895,
+     "adminCosts": 9587,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 791348,
+     "taxIncrement": 54552,
+     "debtProceeds": 615000,
+     "totalRevenue": 756138,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -534106,
+     "surplus": -534106,
+     "worksheetIncrement": 54552,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 13248
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 19105
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 21595
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 604
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-015",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2048-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 5500,
+     "baseValue": 50200,
+     "increment": -44700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 50200,
+     "increment": -50200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 16500,
+     "baseValue": 50200,
+     "increment": -33700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 19100,
+     "baseValue": 50200,
+     "increment": -31100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 11300,
+     "baseValue": 50200,
+     "increment": -38900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -12508,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3501,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16009,
+     "surplus": -16009,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -16009,
+     "capitalExpenditures": 41085,
+     "adminCosts": 370,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 42355,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58364,
+     "surplus": -58364,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -58364,
+     "capitalExpenditures": 0,
+     "adminCosts": 1540,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2590,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 60954,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1000,
+     "adminCosts": 2588,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4881,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 4881,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54246-016",
+   "coMuniCode": "54246",
+   "municipality": "LADYSMITH",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2048-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 528500,
+     "baseValue": 0,
+     "increment": 528500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 621800,
+     "baseValue": 0,
+     "increment": 621800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 1068600,
+     "baseValue": 0,
+     "increment": 1068600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 766600,
+     "baseValue": 0,
+     "increment": 766600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 930,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1930,
+     "surplus": -1930,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1930,
+     "capitalExpenditures": 32155,
+     "adminCosts": 735,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 33818,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -35748,
+     "surplus": -35748,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -35748,
+     "capitalExpenditures": 0,
+     "adminCosts": 4530,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 905580,
+     "taxIncrement": 12149,
+     "debtProceeds": 0,
+     "totalRevenue": 476739,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -464589,
+     "surplus": -464589,
+     "worksheetIncrement": 12149,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 2657
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 4600
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 4759
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 133
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -464589,
+     "capitalExpenditures": 0,
+     "adminCosts": 4854,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7147,
+     "taxIncrement": 13458,
+     "debtProceeds": 0,
+     "totalRevenue": 13458,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -458278,
+     "surplus": -458278,
+     "worksheetIncrement": 13458,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 3268
+      },
+      {
+       "kind": "municipal",
+       "name": "LADYSMITH",
+       "amount": 4713
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LADYSMITH",
+       "amount": 5328
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 149
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "54191-001",
+   "coMuniCode": "54191",
+   "municipality": "WEYERHAEUSER",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "RUSK",
+   "createdDate": "2013-09-11",
+   "terminationDate": "2033-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 19481400,
+     "baseValue": 728700,
+     "increment": 18752700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 12329100,
+     "baseValue": 728700,
+     "increment": 11600400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 14759500,
+     "baseValue": 728700,
+     "increment": 14030800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 15376300,
+     "baseValue": 728700,
+     "increment": 14647600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 11414100,
+     "baseValue": 638900,
+     "increment": 10775200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 11968400,
+     "baseValue": 638900,
+     "increment": 11329500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 12876900,
+     "baseValue": 638900,
+     "increment": 12238000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 385143,
+     "capitalExpenditures": 215701,
+     "adminCosts": 900,
+     "debtPrincipal": 130167,
+     "debtInterest": 3181,
+     "totalExpenditures": 350099,
+     "taxIncrement": 493929,
+     "debtProceeds": 64932,
+     "totalRevenue": 558861,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 593905,
+     "surplus": 593905,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 593905,
+     "capitalExpenditures": 1207353,
+     "adminCosts": 1598,
+     "debtPrincipal": 203661,
+     "debtInterest": 3631,
+     "totalExpenditures": 1416393,
+     "taxIncrement": 500455,
+     "debtProceeds": 271034,
+     "totalRevenue": 1724489,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 902001,
+     "surplus": 902001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 902001,
+     "capitalExpenditures": 268604,
+     "adminCosts": 1680,
+     "debtPrincipal": 2700,
+     "debtInterest": 3541,
+     "totalExpenditures": 276675,
+     "taxIncrement": 539097,
+     "debtProceeds": 0,
+     "totalRevenue": 584867,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1210193,
+     "surplus": 1210193,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1210193,
+     "capitalExpenditures": 878246,
+     "adminCosts": 1830,
+     "debtPrincipal": 0,
+     "debtInterest": 3483,
+     "totalExpenditures": 889709,
+     "taxIncrement": 493861,
+     "debtProceeds": 0,
+     "totalRevenue": 499861,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 820345,
+     "surplus": 820345,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 836212,
+     "capitalExpenditures": 563493,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 565428,
+     "taxIncrement": 323680,
+     "debtProceeds": 0,
+     "totalRevenue": 636252,
+     "futureProjectCosts": 1545000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 907036,
+     "surplus": -637964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 907036,
+     "capitalExpenditures": 453983,
+     "adminCosts": 2250,
+     "debtPrincipal": 9915,
+     "debtInterest": 0,
+     "totalExpenditures": 466148,
+     "taxIncrement": 340664,
+     "debtProceeds": 0,
+     "totalRevenue": 494018,
+     "futureProjectCosts": 1497000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 934906,
+     "surplus": -562094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 934906,
+     "capitalExpenditures": 341309,
+     "adminCosts": 2720,
+     "debtPrincipal": 9915,
+     "debtInterest": 0,
+     "totalExpenditures": 353944,
+     "taxIncrement": 318952,
+     "debtProceeds": 0,
+     "totalRevenue": 320202,
+     "futureProjectCosts": 225473,
+     "futureProjectRevenue": 0,
+     "endingBalance": 901164,
+     "surplus": 675691,
+     "worksheetIncrement": 318952,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 76948
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYERHAEUSER",
+       "amount": 138300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHETEK-WEYERHAEUSER AREA",
+       "amount": 100019
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3685
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 901164,
+     "capitalExpenditures": 247191,
+     "adminCosts": 3203,
+     "debtPrincipal": 9915,
+     "debtInterest": 0,
+     "totalExpenditures": 283203,
+     "taxIncrement": 219908,
+     "debtProceeds": 0,
+     "totalRevenue": 219908,
+     "futureProjectCosts": 2400000,
+     "futureProjectRevenue": 1600000,
+     "endingBalance": 837869,
+     "surplus": 37869,
+     "worksheetIncrement": 219908,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "RUSK",
+       "amount": 59161
+      },
+      {
+       "kind": "municipal",
+       "name": "WEYERHAEUSER",
+       "amount": 86586
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHETEK-WEYERHAEUSER AREA",
+       "amount": 71578
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2583
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

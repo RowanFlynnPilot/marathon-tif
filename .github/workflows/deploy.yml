@@ -26,6 +26,8 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      # agreements.json is entered by hand; a bad entry must not go live.
+      - run: python3 validate_data.py
       - run: npm ci
       - run: npm run build
       - uses: actions/configure-pages@v6

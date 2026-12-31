@@ -1,0 +1,3678 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "SHAWANO",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "58106-001",
+   "coMuniCode": "58106",
+   "municipality": "BIRNAMWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1997-07-28",
+   "terminationDate": "2020-07-28",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 22802100,
+     "baseValue": 13300900,
+     "increment": 9501200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3790,
+     "capitalExpenditures": 0,
+     "adminCosts": 649,
+     "debtPrincipal": 0,
+     "debtInterest": 12321,
+     "totalExpenditures": 157403,
+     "taxIncrement": 152964,
+     "debtProceeds": 0,
+     "totalRevenue": 155531,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1918,
+     "surplus": 1918,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1918,
+     "capitalExpenditures": 0,
+     "adminCosts": 816,
+     "debtPrincipal": 0,
+     "debtInterest": 12089,
+     "totalExpenditures": 160212,
+     "taxIncrement": 190644,
+     "debtProceeds": 0,
+     "totalRevenue": 193273,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 34979,
+     "surplus": 34979,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -260304,
+     "capitalExpenditures": 0,
+     "adminCosts": 12614,
+     "debtPrincipal": 0,
+     "debtInterest": 23501,
+     "totalExpenditures": 160196,
+     "taxIncrement": 417871,
+     "debtProceeds": 0,
+     "totalRevenue": 420500,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58107-001",
+   "coMuniCode": "58107",
+   "municipality": "BONDUEL",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1994-09-14",
+   "terminationDate": "2025-03-13",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 16777500,
+     "baseValue": 1981600,
+     "increment": 14795900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 18784500,
+     "baseValue": 1981600,
+     "increment": 16802900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 17560100,
+     "baseValue": 1981600,
+     "increment": 15578500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 22347800,
+     "baseValue": 1981600,
+     "increment": 20366200
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 22849000,
+     "baseValue": 1897300,
+     "increment": 20951700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1414455,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45346,
+     "debtInterest": 71089,
+     "totalExpenditures": 116585,
+     "taxIncrement": 319828,
+     "debtProceeds": 0,
+     "totalRevenue": 320361,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1210679,
+     "surplus": -1210679,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1210679,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 56683,
+     "debtInterest": 61010,
+     "totalExpenditures": 119738,
+     "taxIncrement": 303088,
+     "debtProceeds": 0,
+     "totalRevenue": 307103,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1023314,
+     "surplus": -1023314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1023314,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 56683,
+     "debtInterest": 56087,
+     "totalExpenditures": 114920,
+     "taxIncrement": 359411,
+     "debtProceeds": 0,
+     "totalRevenue": 361568,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -776666,
+     "surplus": -776666,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -776666,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 59201,
+     "debtInterest": 36456,
+     "totalExpenditures": 97807,
+     "taxIncrement": 352426,
+     "debtProceeds": 0,
+     "totalRevenue": 353111,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -521362,
+     "surplus": -521362,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -521362,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 58302,
+     "debtInterest": 21599,
+     "totalExpenditures": 82051,
+     "taxIncrement": 382622,
+     "debtProceeds": 0,
+     "totalRevenue": 385057,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -218356,
+     "surplus": -218356,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -218356,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32390,
+     "debtInterest": 9692,
+     "totalExpenditures": 44232,
+     "taxIncrement": 337767,
+     "debtProceeds": 0,
+     "totalRevenue": 340296,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 77708,
+     "surplus": 77708,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 77708,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19434,
+     "debtInterest": 1934,
+     "totalExpenditures": 23149,
+     "taxIncrement": 401689,
+     "debtProceeds": 0,
+     "totalRevenue": 404801,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 459360,
+     "surplus": 459360,
+     "worksheetIncrement": 401689,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 78490
+      },
+      {
+       "kind": "municipal",
+       "name": "BONDUEL",
+       "amount": 171361
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BONDUEL",
+       "amount": 139606
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 12232
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58107-002",
+   "coMuniCode": "58107",
+   "municipality": "BONDUEL",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2024-09-25",
+   "terminationDate": "2044-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 7234000,
+     "baseValue": 5633300,
+     "increment": 1600700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 13033100,
+     "baseValue": 5633300,
+     "increment": 7399800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -18217,
+     "capitalExpenditures": 0,
+     "adminCosts": 15709,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15709,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 27096,
+     "futureProjectCosts": 14652534,
+     "futureProjectRevenue": 16993910,
+     "endingBalance": -6830,
+     "surplus": 2334546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58107-003",
+   "coMuniCode": "58107",
+   "municipality": "BONDUEL",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2024-09-25",
+   "terminationDate": "2051-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 7439800,
+     "baseValue": 5802000,
+     "increment": 1637800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 9168900,
+     "baseValue": 5802000,
+     "increment": 3366900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -16228,
+     "capitalExpenditures": 0,
+     "adminCosts": 3128,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3128,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12585,
+     "futureProjectCosts": 2114177,
+     "futureProjectRevenue": 3713673,
+     "endingBalance": -6771,
+     "surplus": 1592725,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58108-002",
+   "coMuniCode": "58108",
+   "municipality": "BOWLER",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1997-04-14",
+   "terminationDate": "2024-04-14",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 219300,
+     "baseValue": 37400,
+     "increment": 181900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 231800,
+     "baseValue": 37400,
+     "increment": 194400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 250600,
+     "baseValue": 37400,
+     "increment": 213200
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 251500,
+     "baseValue": 37400,
+     "increment": 214100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 24376,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 2858,
+     "debtProceeds": 0,
+     "totalRevenue": 2858,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27234,
+     "surplus": 27234,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 27234,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3188,
+     "debtProceeds": 0,
+     "totalRevenue": 3188,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 30422,
+     "surplus": 30422,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 30422,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3208,
+     "debtProceeds": 0,
+     "totalRevenue": 3208,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 33630,
+     "surplus": 33630,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 33630,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3027,
+     "debtProceeds": 0,
+     "totalRevenue": 3027,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36657,
+     "surplus": 36657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 36657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3194,
+     "debtProceeds": 0,
+     "totalRevenue": 3194,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39851,
+     "surplus": 39851,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 39851,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3098,
+     "debtProceeds": 0,
+     "totalRevenue": 3098,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 42949,
+     "surplus": 42949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58131-001",
+   "coMuniCode": "58131",
+   "municipality": "GRESHAM",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2011-06-28",
+   "terminationDate": "2031-06-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 1534600,
+     "baseValue": 1251500,
+     "increment": 283100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 1575000,
+     "baseValue": 1251500,
+     "increment": 323500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 1755900,
+     "baseValue": 1251500,
+     "increment": 504400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 1787200,
+     "baseValue": 1251500,
+     "increment": 535700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 1794000,
+     "baseValue": 1251500,
+     "increment": 542500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 1988300,
+     "baseValue": 1251500,
+     "increment": 736800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 2289300,
+     "baseValue": 1251500,
+     "increment": 1037800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -76925,
+     "capitalExpenditures": 0,
+     "adminCosts": 808,
+     "debtPrincipal": 2547,
+     "debtInterest": 1472,
+     "totalExpenditures": 4827,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -81752,
+     "surplus": -81752,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -81752,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 2547,
+     "debtInterest": 1417,
+     "totalExpenditures": 4114,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 47,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -85819,
+     "surplus": -85819,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -85819,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 2547,
+     "debtInterest": 1965,
+     "totalExpenditures": 4662,
+     "taxIncrement": 5882,
+     "debtProceeds": 0,
+     "totalRevenue": 6024,
+     "futureProjectCosts": 2981556,
+     "futureProjectRevenue": 3163129,
+     "endingBalance": -84457,
+     "surplus": 97116,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -84457,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 2546,
+     "debtInterest": 1198,
+     "totalExpenditures": 3894,
+     "taxIncrement": 6674,
+     "debtProceeds": 0,
+     "totalRevenue": 6674,
+     "futureProjectCosts": 2981556,
+     "futureProjectRevenue": 3163129,
+     "endingBalance": -81677,
+     "surplus": 99896,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -81678,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2091,
+     "debtInterest": 903,
+     "totalExpenditures": 3144,
+     "taxIncrement": 7647,
+     "debtProceeds": 0,
+     "totalRevenue": 7694,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -77128,
+     "surplus": -77128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -77129,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 2546,
+     "debtInterest": 831,
+     "totalExpenditures": 3527,
+     "taxIncrement": 11666,
+     "debtProceeds": 0,
+     "totalRevenue": 12290,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -68366,
+     "surplus": -68366,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -68366,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2321,
+     "debtInterest": 507,
+     "totalExpenditures": 2828,
+     "taxIncrement": 12230,
+     "debtProceeds": 0,
+     "totalRevenue": 15806,
+     "futureProjectCosts": 1747189,
+     "futureProjectRevenue": 2004549,
+     "endingBalance": -55388,
+     "surplus": 201972,
+     "worksheetIncrement": 12230,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 2064
+      },
+      {
+       "kind": "municipal",
+       "name": "GRESHAM",
+       "amount": 2075
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRESHAM",
+       "amount": 7769
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 322
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -55388,
+     "capitalExpenditures": 16698,
+     "adminCosts": 150,
+     "debtPrincipal": 2405,
+     "debtInterest": 1157,
+     "totalExpenditures": 20410,
+     "taxIncrement": 12260,
+     "debtProceeds": 0,
+     "totalRevenue": 13833,
+     "futureProjectCosts": 1729184,
+     "futureProjectRevenue": 1990716,
+     "endingBalance": -61965,
+     "surplus": 199567,
+     "worksheetIncrement": 12260,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 2149
+      },
+      {
+       "kind": "municipal",
+       "name": "GRESHAM",
+       "amount": 2210
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRESHAM",
+       "amount": 7596
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 305
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58131-002",
+   "coMuniCode": "58131",
+   "municipality": "GRESHAM",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2015-09-08",
+   "terminationDate": "2035-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 3380300,
+     "baseValue": 2482000,
+     "increment": 898300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 3833600,
+     "baseValue": 2482000,
+     "increment": 1351600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 4586100,
+     "baseValue": 2482000,
+     "increment": 2104100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 5066900,
+     "baseValue": 2482000,
+     "increment": 2584900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 4968100,
+     "baseValue": 2482000,
+     "increment": 2486100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 6004700,
+     "baseValue": 2482000,
+     "increment": 3522700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 7587700,
+     "baseValue": 2482000,
+     "increment": 5105700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -10794,
+     "capitalExpenditures": 0,
+     "adminCosts": 808,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 808,
+     "taxIncrement": 888,
+     "debtProceeds": 0,
+     "totalRevenue": 888,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10714,
+     "surplus": -10714,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -10714,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 3025,
+     "debtProceeds": 0,
+     "totalRevenue": 3121,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -7743,
+     "surplus": -7743,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -7743,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 7135,
+     "debtProceeds": 0,
+     "totalRevenue": 7135,
+     "futureProjectCosts": 2552604,
+     "futureProjectRevenue": 3856569,
+     "endingBalance": -758,
+     "surplus": 1303207,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -758,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 21789,
+     "debtProceeds": 0,
+     "totalRevenue": 21789,
+     "futureProjectCosts": 2552604,
+     "futureProjectRevenue": 3856569,
+     "endingBalance": 20881,
+     "surplus": 1324846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 20271,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 31947,
+     "debtProceeds": 0,
+     "totalRevenue": 32043,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 52164,
+     "surplus": 52164,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 52164,
+     "capitalExpenditures": 17000,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17150,
+     "taxIncrement": 48664,
+     "debtProceeds": 0,
+     "totalRevenue": 48760,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 83774,
+     "surplus": 83774,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 83773,
+     "capitalExpenditures": 300,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 300,
+     "taxIncrement": 59013,
+     "debtProceeds": 0,
+     "totalRevenue": 59109,
+     "futureProjectCosts": 1710374,
+     "futureProjectRevenue": 2861354,
+     "endingBalance": 142582,
+     "surplus": 1293562,
+     "worksheetIncrement": 59013,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 9962
+      },
+      {
+       "kind": "municipal",
+       "name": "GRESHAM",
+       "amount": 10013
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRESHAM",
+       "amount": 37486
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1552
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 142582,
+     "capitalExpenditures": 5246,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5396,
+     "taxIncrement": 56183,
+     "debtProceeds": 0,
+     "totalRevenue": 56279,
+     "futureProjectCosts": 1704978,
+     "futureProjectRevenue": 2805075,
+     "endingBalance": 193465,
+     "surplus": 1293562,
+     "worksheetIncrement": 56183,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 9846
+      },
+      {
+       "kind": "municipal",
+       "name": "GRESHAM",
+       "amount": 10126
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRESHAM",
+       "amount": 34811
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1400
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58151-001",
+   "coMuniCode": "58151",
+   "municipality": "MATTOON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2023-09-11",
+   "terminationDate": "2043-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 983600,
+     "baseValue": 867200,
+     "increment": 116400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 1102900,
+     "baseValue": 867200,
+     "increment": 235700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 1374100,
+     "baseValue": 867200,
+     "increment": 506900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58281-002",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1992-09-30",
+   "terminationDate": "2020-02-13",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 378137,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 318,
+     "totalExpenditures": 318,
+     "taxIncrement": 335308,
+     "debtProceeds": 0,
+     "totalRevenue": 346586,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 724405,
+     "surplus": 724405,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58281-003",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1995-09-13",
+   "terminationDate": "2020-02-13",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 44234,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 178,
+     "totalExpenditures": 178,
+     "taxIncrement": 77367,
+     "debtProceeds": 0,
+     "totalRevenue": 78777,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 122833,
+     "surplus": 122833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58281-004",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2000-09-13",
+   "terminationDate": "2027-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 21975200,
+     "baseValue": 13105100,
+     "increment": 8870100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 25162700,
+     "baseValue": 13105100,
+     "increment": 12057600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 30473800,
+     "baseValue": 13105100,
+     "increment": 17368700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 34605900,
+     "baseValue": 13105100,
+     "increment": 21500800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 22800000,
+     "baseValue": 13105100,
+     "increment": 9694900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 31661100,
+     "baseValue": 13105100,
+     "increment": 18556000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 30106900,
+     "baseValue": 12063100,
+     "increment": 18043800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 58841,
+     "capitalExpenditures": 13280,
+     "adminCosts": 25000,
+     "debtPrincipal": 296704,
+     "debtInterest": 56915,
+     "totalExpenditures": 455086,
+     "taxIncrement": 265882,
+     "debtProceeds": 0,
+     "totalRevenue": 309535,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -86710,
+     "surplus": -86710,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -86710,
+     "capitalExpenditures": 66085,
+     "adminCosts": 25000,
+     "debtPrincipal": 300000,
+     "debtInterest": 43683,
+     "totalExpenditures": 657087,
+     "taxIncrement": 314873,
+     "debtProceeds": 100000,
+     "totalRevenue": 569689,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -174108,
+     "surplus": -174108,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -174108,
+     "capitalExpenditures": 11913,
+     "adminCosts": 301,
+     "debtPrincipal": 315000,
+     "debtInterest": 35378,
+     "totalExpenditures": 748802,
+     "taxIncrement": 260908,
+     "debtProceeds": 0,
+     "totalRevenue": 303794,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -619116,
+     "surplus": -619116,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -619116,
+     "capitalExpenditures": 198205,
+     "adminCosts": 280,
+     "debtPrincipal": 315000,
+     "debtInterest": 28658,
+     "totalExpenditures": 597310,
+     "taxIncrement": 222870,
+     "debtProceeds": 330000,
+     "totalRevenue": 630577,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -585849,
+     "surplus": -585849,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -585849,
+     "capitalExpenditures": 146078,
+     "adminCosts": 200,
+     "debtPrincipal": 265000,
+     "debtInterest": 27493,
+     "totalExpenditures": 448055,
+     "taxIncrement": 302919,
+     "debtProceeds": 0,
+     "totalRevenue": 377493,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -656411,
+     "surplus": -656411,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -656411,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 185000,
+     "debtInterest": 21433,
+     "totalExpenditures": 236583,
+     "taxIncrement": 359659,
+     "debtProceeds": 0,
+     "totalRevenue": 433310,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -459684,
+     "surplus": -459684,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -156918,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 185000,
+     "debtInterest": 16334,
+     "totalExpenditures": 205834,
+     "taxIncrement": 427232,
+     "debtProceeds": 0,
+     "totalRevenue": 447391,
+     "futureProjectCosts": 560130,
+     "futureProjectRevenue": 1167205,
+     "endingBalance": 84639,
+     "surplus": 691714,
+     "worksheetIncrement": 427232,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 82862
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 188156
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 143301
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 12913
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -137785,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 192000,
+     "debtInterest": 10980,
+     "totalExpenditures": 203130,
+     "taxIncrement": 188710,
+     "debtProceeds": 0,
+     "totalRevenue": 262692,
+     "futureProjectCosts": 353000,
+     "futureProjectRevenue": 504412,
+     "endingBalance": -78223,
+     "surplus": 73189,
+     "worksheetIncrement": 188710,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 38397
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 84369
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 60485
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5459
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58281-005",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2001-04-11",
+   "terminationDate": "2024-04-11",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 6028100,
+     "baseValue": 314300,
+     "increment": 5713800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 5610600,
+     "baseValue": 314300,
+     "increment": 5296300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 5958300,
+     "baseValue": 314300,
+     "increment": 5644000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 6793800,
+     "baseValue": 314300,
+     "increment": 6479500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 668663,
+     "capitalExpenditures": 0,
+     "adminCosts": 25000,
+     "debtPrincipal": 160000,
+     "debtInterest": 33082,
+     "totalExpenditures": 218232,
+     "taxIncrement": 114606,
+     "debtProceeds": 0,
+     "totalRevenue": 122914,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 573345,
+     "surplus": 573345,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 573345,
+     "capitalExpenditures": 33500,
+     "adminCosts": 28500,
+     "debtPrincipal": 170000,
+     "debtInterest": 20858,
+     "totalExpenditures": 535163,
+     "taxIncrement": 109780,
+     "debtProceeds": 0,
+     "totalRevenue": 116845,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 155027,
+     "surplus": 155027,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 155027,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 175000,
+     "debtInterest": 13275,
+     "totalExpenditures": 213425,
+     "taxIncrement": 125652,
+     "debtProceeds": 0,
+     "totalRevenue": 126516,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 68118,
+     "surplus": 68118,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 68118,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 185000,
+     "debtInterest": 7875,
+     "totalExpenditures": 223898,
+     "taxIncrement": 143565,
+     "debtProceeds": 0,
+     "totalRevenue": 144272,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -11508,
+     "surplus": -11508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -11508,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 170000,
+     "debtInterest": 2550,
+     "totalExpenditures": 172700,
+     "taxIncrement": 133057,
+     "debtProceeds": 0,
+     "totalRevenue": 133920,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -50288,
+     "surplus": -50288,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -50288,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7649,
+     "taxIncrement": 116872,
+     "debtProceeds": 0,
+     "totalRevenue": 117735,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59798,
+     "surplus": 59798,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58281-006",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2014-07-09",
+   "terminationDate": "2041-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 41898300,
+     "baseValue": 34897300,
+     "increment": 7001000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 41938200,
+     "baseValue": 34897300,
+     "increment": 7040900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 49974300,
+     "baseValue": 34897300,
+     "increment": 15077000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 45917400,
+     "baseValue": 34897300,
+     "increment": 11020100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 46564500,
+     "baseValue": 34897300,
+     "increment": 11667200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 52776100,
+     "baseValue": 34897300,
+     "increment": 17878800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 52304400,
+     "baseValue": 31481000,
+     "increment": 20823400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 153976,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 170000,
+     "debtInterest": 41201,
+     "totalExpenditures": 296351,
+     "taxIncrement": 126975,
+     "debtProceeds": 0,
+     "totalRevenue": 139143,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3232,
+     "surplus": -3232,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3232,
+     "capitalExpenditures": 125731,
+     "adminCosts": 75,
+     "debtPrincipal": 180000,
+     "debtInterest": 37733,
+     "totalExpenditures": 494189,
+     "taxIncrement": 205551,
+     "debtProceeds": 700000,
+     "totalRevenue": 1018854,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 521433,
+     "surplus": 521433,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 521433,
+     "capitalExpenditures": 116727,
+     "adminCosts": 23,
+     "debtPrincipal": 265000,
+     "debtInterest": 44357,
+     "totalExpenditures": 600473,
+     "taxIncrement": 71671,
+     "debtProceeds": 0,
+     "totalRevenue": 144615,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 65575,
+     "surplus": 65575,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 65575,
+     "capitalExpenditures": 276976,
+     "adminCosts": 57,
+     "debtPrincipal": 245000,
+     "debtInterest": 49875,
+     "totalExpenditures": 603532,
+     "taxIncrement": 177414,
+     "debtProceeds": 225000,
+     "totalRevenue": 486709,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51248,
+     "surplus": -51248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -51248,
+     "capitalExpenditures": 0,
+     "adminCosts": 548,
+     "debtPrincipal": 275000,
+     "debtInterest": 47790,
+     "totalExpenditures": 323488,
+     "taxIncrement": 178413,
+     "debtProceeds": 0,
+     "totalRevenue": 255079,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -119657,
+     "surplus": -119657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -119657,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 280000,
+     "debtInterest": 40159,
+     "totalExpenditures": 545006,
+     "taxIncrement": 313716,
+     "debtProceeds": 400000,
+     "totalRevenue": 761611,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96948,
+     "surplus": 96948,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 115252,
+     "capitalExpenditures": 0,
+     "adminCosts": 14799,
+     "debtPrincipal": 290000,
+     "debtInterest": 50750,
+     "totalExpenditures": 366051,
+     "taxIncrement": 218975,
+     "debtProceeds": 0,
+     "totalRevenue": 262885,
+     "futureProjectCosts": 1300752,
+     "futureProjectRevenue": 1622111,
+     "endingBalance": 12086,
+     "surplus": 333445,
+     "worksheetIncrement": 218975,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 42470
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 96438
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 73448
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 6619
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -4493,
+     "capitalExpenditures": 235243,
+     "adminCosts": 14373,
+     "debtPrincipal": 296000,
+     "debtInterest": 41978,
+     "totalExpenditures": 647963,
+     "taxIncrement": 227101,
+     "debtProceeds": 0,
+     "totalRevenue": 316902,
+     "futureProjectCosts": 1139175,
+     "futureProjectRevenue": 332704,
+     "endingBalance": -335554,
+     "surplus": -1142025,
+     "worksheetIncrement": 227101,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 46208
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 101533
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 72790
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 6570
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58281-007",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2016-09-07",
+   "terminationDate": "2036-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 28305900,
+     "baseValue": 6988200,
+     "increment": 21317700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 43802500,
+     "baseValue": 6988200,
+     "increment": 36814300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 59901200,
+     "baseValue": 6988200,
+     "increment": 52913000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 67242500,
+     "baseValue": 6988200,
+     "increment": 60254300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 78434500,
+     "baseValue": 6988200,
+     "increment": 71446300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 86140700,
+     "baseValue": 6988200,
+     "increment": 79152500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 88333200,
+     "baseValue": 6667300,
+     "increment": 81665900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 149762,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 65000,
+     "debtInterest": 17474,
+     "totalExpenditures": 90344,
+     "taxIncrement": 87,
+     "debtProceeds": 0,
+     "totalRevenue": 1231,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60649,
+     "surplus": 60649,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 60649,
+     "capitalExpenditures": 75410,
+     "adminCosts": 0,
+     "debtPrincipal": 65000,
+     "debtInterest": 16150,
+     "totalExpenditures": 228763,
+     "taxIncrement": 203048,
+     "debtProceeds": 500000,
+     "totalRevenue": 712150,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 544036,
+     "surplus": 544036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 544036,
+     "capitalExpenditures": 164605,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 22300,
+     "totalExpenditures": 443422,
+     "taxIncrement": 209532,
+     "debtProceeds": 0,
+     "totalRevenue": 658432,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 759046,
+     "surplus": 759046,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 759046,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 27775,
+     "totalExpenditures": 424722,
+     "taxIncrement": 535628,
+     "debtProceeds": 100000,
+     "totalRevenue": 635846,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 970170,
+     "surplus": 970170,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 970170,
+     "capitalExpenditures": 370000,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 26700,
+     "totalExpenditures": 1383824,
+     "taxIncrement": 924875,
+     "debtProceeds": 0,
+     "totalRevenue": 927182,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 513528,
+     "surplus": 513528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 513528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 23125,
+     "totalExpenditures": 1479374,
+     "taxIncrement": 1095687,
+     "debtProceeds": 0,
+     "totalRevenue": 1095692,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 129846,
+     "surplus": 129846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 129849,
+     "capitalExpenditures": 0,
+     "adminCosts": 80916,
+     "debtPrincipal": 125000,
+     "debtInterest": 19475,
+     "totalExpenditures": 1522906,
+     "taxIncrement": 1197285,
+     "debtProceeds": 0,
+     "totalRevenue": 1369931,
+     "futureProjectCosts": 5669324,
+     "futureProjectRevenue": 6990234,
+     "endingBalance": -23126,
+     "surplus": 1297784,
+     "worksheetIncrement": 1197285,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 232215
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 527294
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 401588
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 36188
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -337199,
+     "capitalExpenditures": 336448,
+     "adminCosts": 77988,
+     "debtPrincipal": 135000,
+     "debtInterest": 15425,
+     "totalExpenditures": 1664468,
+     "taxIncrement": 1390693,
+     "debtProceeds": 0,
+     "totalRevenue": 1469224,
+     "futureProjectCosts": 477474,
+     "futureProjectRevenue": 1702911,
+     "endingBalance": -532443,
+     "surplus": 692994,
+     "worksheetIncrement": 1390693,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 282964
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 621753
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 445745
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 40231
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58281-008",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2018-09-19",
+   "terminationDate": "2045-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 176200,
+     "baseValue": 215900,
+     "increment": -39700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 0,
+     "baseValue": 215900,
+     "increment": -215900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 1843300,
+     "baseValue": 215900,
+     "increment": 1627400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 2448600,
+     "baseValue": 215900,
+     "increment": 2232700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 7912600,
+     "baseValue": 215900,
+     "increment": 7696700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 7570100,
+     "baseValue": 215900,
+     "increment": 7354200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 7220700,
+     "baseValue": 215900,
+     "increment": 7004800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -10035,
+     "capitalExpenditures": 125150,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 217232,
+     "taxIncrement": 0,
+     "debtProceeds": 250000,
+     "totalRevenue": 252864,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25597,
+     "surplus": 25597,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 25597,
+     "capitalExpenditures": 63905,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 3675,
+     "totalExpenditures": 373016,
+     "taxIncrement": 473,
+     "debtProceeds": 0,
+     "totalRevenue": 1280,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -346139,
+     "surplus": -346139,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -346139,
+     "capitalExpenditures": 20038,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 7050,
+     "totalExpenditures": 197238,
+     "taxIncrement": 0,
+     "debtProceeds": 465000,
+     "totalRevenue": 616180,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 72803,
+     "surplus": 72803,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 72803,
+     "capitalExpenditures": 302003,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 15250,
+     "totalExpenditures": 390903,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 398716,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 80616,
+     "surplus": 80616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 80616,
+     "capitalExpenditures": 6057,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 13625,
+     "totalExpenditures": 230456,
+     "taxIncrement": 33699,
+     "debtProceeds": 200000,
+     "totalRevenue": 233699,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 83859,
+     "surplus": 83859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 83859,
+     "capitalExpenditures": 0,
+     "adminCosts": 2998,
+     "debtPrincipal": 70000,
+     "debtInterest": 21325,
+     "totalExpenditures": 137837,
+     "taxIncrement": 44365,
+     "debtProceeds": 0,
+     "totalRevenue": 44365,
+     "futureProjectCosts": 757734,
+     "futureProjectRevenue": 818210,
+     "endingBalance": -9613,
+     "surplus": 50863,
+     "worksheetIncrement": 44365,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 8604
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 19539
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 14881
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1341
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -9613,
+     "capitalExpenditures": 0,
+     "adminCosts": 8392,
+     "debtPrincipal": 70000,
+     "debtInterest": 19550,
+     "totalExpenditures": 128861,
+     "taxIncrement": 149815,
+     "debtProceeds": 0,
+     "totalRevenue": 149815,
+     "futureProjectCosts": 652050,
+     "futureProjectRevenue": 131272,
+     "endingBalance": 11341,
+     "surplus": -509437,
+     "worksheetIncrement": 149815,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 30483
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 66979
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 48019
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4334
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58281-009",
+   "coMuniCode": "58281",
+   "municipality": "SHAWANO",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2022-04-13",
+   "terminationDate": "2050-04-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 18800900,
+     "baseValue": 17842300,
+     "increment": 958600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 17842300,
+     "baseValue": 17842300,
+     "increment": 0
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 20290100,
+     "baseValue": 17842300,
+     "increment": 2447800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 19663800,
+     "baseValue": 17079200,
+     "increment": 2584600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 823600,
+     "capitalExpenditures": 137431,
+     "adminCosts": 138,
+     "debtPrincipal": 0,
+     "debtInterest": 45240,
+     "totalExpenditures": 462716,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 36231,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 397115,
+     "surplus": 397115,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 431056,
+     "capitalExpenditures": 0,
+     "adminCosts": 1287,
+     "debtPrincipal": 0,
+     "debtInterest": 45240,
+     "totalExpenditures": 142672,
+     "taxIncrement": 19048,
+     "debtProceeds": 0,
+     "totalRevenue": 35237,
+     "futureProjectCosts": 1417000,
+     "futureProjectRevenue": 126863,
+     "endingBalance": 323621,
+     "surplus": -966516,
+     "worksheetIncrement": 19048,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 3694
+      },
+      {
+       "kind": "municipal",
+       "name": "SHAWANO",
+       "amount": 8389
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHAWANO",
+       "amount": 6389
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 576
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -55017,
+     "capitalExpenditures": 140670,
+     "adminCosts": 10319,
+     "debtPrincipal": 0,
+     "debtInterest": 45240,
+     "totalExpenditures": 369752,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 142344,
+     "futureProjectCosts": 1368010,
+     "futureProjectRevenue": 365826,
+     "endingBalance": -282425,
+     "surplus": -1284609,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58186-001",
+   "coMuniCode": "58186",
+   "municipality": "TIGERTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "1996-09-16",
+   "terminationDate": "2023-10-02",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 2064800,
+     "baseValue": 124900,
+     "increment": 1939900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 2269300,
+     "baseValue": 124900,
+     "increment": 2144400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 2574000,
+     "baseValue": 124900,
+     "increment": 2449100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 3090000,
+     "baseValue": 124900,
+     "increment": 2965100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -224900,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 52047,
+     "debtProceeds": 0,
+     "totalRevenue": 52087,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 172963,
+     "endingBalance": -172963,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -172963,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 51929,
+     "debtProceeds": 0,
+     "totalRevenue": 52277,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 120836,
+     "endingBalance": -120836,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -120836,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 400,
+     "taxIncrement": 45239,
+     "debtProceeds": 0,
+     "totalRevenue": 46673,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 74563,
+     "endingBalance": -74563,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -74563,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 437,
+     "taxIncrement": 43457,
+     "debtProceeds": 0,
+     "totalRevenue": 45976,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 29024,
+     "endingBalance": -29024,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -29024,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 485,
+     "taxIncrement": 43268,
+     "debtProceeds": 0,
+     "totalRevenue": 44702,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 16914,
+     "endingBalance": 15193,
+     "surplus": 32107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 15193,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1164,
+     "taxIncrement": 42425,
+     "debtProceeds": 0,
+     "totalRevenue": 43859,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 46720,
+     "endingBalance": 57888,
+     "surplus": 104608,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58186-002",
+   "coMuniCode": "58186",
+   "municipality": "TIGERTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2014-09-30",
+   "terminationDate": "2040-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 1391800,
+     "baseValue": 637900,
+     "increment": 753900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 1212100,
+     "baseValue": 637900,
+     "increment": 574200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 1302300,
+     "baseValue": 637900,
+     "increment": 664400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 1377800,
+     "baseValue": 637900,
+     "increment": 739900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 1386600,
+     "baseValue": 637900,
+     "increment": 748700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 1410200,
+     "baseValue": 637900,
+     "increment": 772300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 2793300,
+     "baseValue": 637900,
+     "increment": 2155400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -77681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 4392,
+     "debtInterest": 1092,
+     "totalExpenditures": 6994,
+     "taxIncrement": 11483,
+     "debtProceeds": 0,
+     "totalRevenue": 11614,
+     "futureProjectCosts": 1074039,
+     "futureProjectRevenue": 0,
+     "endingBalance": -73061,
+     "surplus": -1147100,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -73061,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 4501,
+     "debtInterest": 983,
+     "totalExpenditures": 6095,
+     "taxIncrement": 14987,
+     "debtProceeds": 0,
+     "totalRevenue": 15189,
+     "futureProjectCosts": 1067039,
+     "futureProjectRevenue": 0,
+     "endingBalance": -63967,
+     "surplus": -1131006,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -63967,
+     "capitalExpenditures": 0,
+     "adminCosts": 785,
+     "debtPrincipal": 9906,
+     "debtInterest": 1094,
+     "totalExpenditures": 12035,
+     "taxIncrement": 15018,
+     "debtProceeds": 0,
+     "totalRevenue": 15152,
+     "futureProjectCosts": 1055004,
+     "futureProjectRevenue": 0,
+     "endingBalance": -60850,
+     "surplus": -1115854,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -60850,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9098,
+     "debtInterest": 404,
+     "totalExpenditures": 12875,
+     "taxIncrement": 16888,
+     "debtProceeds": 0,
+     "totalRevenue": 22038,
+     "futureProjectCosts": 51687,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51687,
+     "surplus": -103374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -51906,
+     "capitalExpenditures": 2661,
+     "adminCosts": 2863,
+     "debtPrincipal": 10595,
+     "debtInterest": 373,
+     "totalExpenditures": 16977,
+     "taxIncrement": 11586,
+     "debtProceeds": 0,
+     "totalRevenue": 11721,
+     "futureProjectCosts": 1025152,
+     "futureProjectRevenue": 11509,
+     "endingBalance": -57162,
+     "surplus": -1070805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -57162,
+     "capitalExpenditures": 15098,
+     "adminCosts": 0,
+     "debtPrincipal": 5224,
+     "debtInterest": 26,
+     "totalExpenditures": 21511,
+     "taxIncrement": 11509,
+     "debtProceeds": 0,
+     "totalRevenue": 11644,
+     "futureProjectCosts": 1003641,
+     "futureProjectRevenue": 11658,
+     "endingBalance": -67029,
+     "surplus": -1059012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -67030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3249,
+     "taxIncrement": 11659,
+     "debtProceeds": 0,
+     "totalRevenue": 11794,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58485,
+     "surplus": -58485,
+     "worksheetIncrement": 11658,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 2852
+      },
+      {
+       "kind": "municipal",
+       "name": "TIGERTON",
+       "amount": 3118
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TIGERTON",
+       "amount": 4864
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 825
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -58485,
+     "capitalExpenditures": 208974,
+     "adminCosts": 630,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 209604,
+     "taxIncrement": 11643,
+     "debtProceeds": 0,
+     "totalRevenue": 11777,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -256312,
+     "surplus": -256312,
+     "worksheetIncrement": 11643,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 2965
+      },
+      {
+       "kind": "municipal",
+       "name": "TIGERTON",
+       "amount": 2951
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TIGERTON",
+       "amount": 4920
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 807
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58186-003",
+   "coMuniCode": "58186",
+   "municipality": "TIGERTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 1248300,
+     "baseValue": 1491800,
+     "increment": -243500
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "58191-001",
+   "coMuniCode": "58191",
+   "municipality": "WITTENBERG",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2000-09-25",
+   "terminationDate": "2033-09-25",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 6997200,
+     "baseValue": 201400,
+     "increment": 6795800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 7042800,
+     "baseValue": 201400,
+     "increment": 6841400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 7196100,
+     "baseValue": 201400,
+     "increment": 6994700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 7191400,
+     "baseValue": 201400,
+     "increment": 6990000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 6840400,
+     "baseValue": 201400,
+     "increment": 6639000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -368989,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 27559,
+     "totalExpenditures": 122926,
+     "taxIncrement": 100828,
+     "debtProceeds": 0,
+     "totalRevenue": 115162,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -376753,
+     "surplus": -376753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -376753,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 23534,
+     "totalExpenditures": 121572,
+     "taxIncrement": 141009,
+     "debtProceeds": 0,
+     "totalRevenue": 157727,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -340598,
+     "surplus": -340598,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -340598,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 19160,
+     "totalExpenditures": 126915,
+     "taxIncrement": 145614,
+     "debtProceeds": 0,
+     "totalRevenue": 160758,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -306755,
+     "surplus": -306755,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -306755,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 14224,
+     "totalExpenditures": 136840,
+     "taxIncrement": 138407,
+     "debtProceeds": 0,
+     "totalRevenue": 153645,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -289950,
+     "surplus": -289950,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -289950,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60000,
+     "debtInterest": 10344,
+     "totalExpenditures": 94774,
+     "taxIncrement": 134293,
+     "debtProceeds": 0,
+     "totalRevenue": 150502,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -234222,
+     "surplus": -234222,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -234222,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 7344,
+     "totalExpenditures": 84920,
+     "taxIncrement": 127060,
+     "debtProceeds": 0,
+     "totalRevenue": 149050,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -170092,
+     "surplus": -170092,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -170092,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 76875,
+     "debtInterest": 3854,
+     "totalExpenditures": 85182,
+     "taxIncrement": 117184,
+     "debtProceeds": 0,
+     "totalRevenue": 136226,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -119048,
+     "surplus": -119048,
+     "worksheetIncrement": 117184,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 26939
+      },
+      {
+       "kind": "municipal",
+       "name": "WITTENBERG",
+       "amount": 31512
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WITTENBERG-BIRNAMWOOD",
+       "amount": 50936
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7797
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "58191-002",
+   "coMuniCode": "58191",
+   "municipality": "WITTENBERG",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2010-11-01",
+   "terminationDate": "2030-11-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 2552300,
+     "baseValue": 1407900,
+     "increment": 1144400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 3591900,
+     "baseValue": 1407900,
+     "increment": 2184000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 3559700,
+     "baseValue": 1407900,
+     "increment": 2151800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 3723600,
+     "baseValue": 1407900,
+     "increment": 2315700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 3617900,
+     "baseValue": 1407900,
+     "increment": 2210000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 4039500,
+     "baseValue": 1407900,
+     "increment": 2631600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 3205400,
+     "baseValue": 1407900,
+     "increment": 1797500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 69125,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 22680,
+     "debtProceeds": 0,
+     "totalRevenue": 24321,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 93446,
+     "surplus": 93446,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 93446,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 21696,
+     "debtProceeds": 0,
+     "totalRevenue": 23892,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117338,
+     "surplus": 117338,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 117338,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 23907,
+     "debtProceeds": 0,
+     "totalRevenue": 26206,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 143544,
+     "surplus": 143544,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 143544,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 21872,
+     "debtProceeds": 0,
+     "totalRevenue": 23553,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 167097,
+     "surplus": 167097,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 167097,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 39405,
+     "debtProceeds": 0,
+     "totalRevenue": 42893,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 209990,
+     "surplus": 209990,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 209990,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 38272,
+     "debtProceeds": 0,
+     "totalRevenue": 45775,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 255765,
+     "surplus": 255765,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 255765,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21445,
+     "taxIncrement": 37657,
+     "debtProceeds": 0,
+     "totalRevenue": 46467,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 280787,
+     "surplus": 280787,
+     "worksheetIncrement": 38821,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 8657
+      },
+      {
+       "kind": "municipal",
+       "name": "WITTENBERG",
+       "amount": 10126
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WITTENBERG-BIRNAMWOOD",
+       "amount": 16368
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2506
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 280787,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 193114,
+     "taxIncrement": 51102,
+     "debtProceeds": 0,
+     "totalRevenue": 68914,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 156587,
+     "surplus": 156587,
+     "worksheetIncrement": 34807,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 12850
+      },
+      {
+       "kind": "municipal",
+       "name": "WITTENBERG",
+       "amount": 13397
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WITTENBERG-BIRNAMWOOD",
+       "amount": 21357
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 3498
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58191-003",
+   "coMuniCode": "58191",
+   "municipality": "WITTENBERG",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2015-09-28",
+   "terminationDate": "2035-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 6855900,
+     "baseValue": 3300,
+     "increment": 6852600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 6656800,
+     "baseValue": 3300,
+     "increment": 6653500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 6447300,
+     "baseValue": 3300,
+     "increment": 6444000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 6420000,
+     "baseValue": 3300,
+     "increment": 6416700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 5169400,
+     "baseValue": 3300,
+     "increment": 5166100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 5180100,
+     "baseValue": 3300,
+     "increment": 5176800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 5180100,
+     "baseValue": 3300,
+     "increment": 5176800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -21599,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 58690,
+     "debtProceeds": 0,
+     "totalRevenue": 58690,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 37091,
+     "surplus": 37091,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 37091,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 94102,
+     "taxIncrement": 147477,
+     "debtProceeds": 0,
+     "totalRevenue": 148809,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 91798,
+     "surplus": 91798,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 91798,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 94094,
+     "taxIncrement": 149047,
+     "debtProceeds": 0,
+     "totalRevenue": 149047,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 146751,
+     "surplus": 146751,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 146751,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 85086,
+     "taxIncrement": 139564,
+     "debtProceeds": 0,
+     "totalRevenue": 139564,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 201229,
+     "surplus": 201229,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 201229,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76574,
+     "taxIncrement": 130604,
+     "debtProceeds": 0,
+     "totalRevenue": 132388,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 257043,
+     "surplus": 257043,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 257043,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 63704,
+     "taxIncrement": 117057,
+     "debtProceeds": 0,
+     "totalRevenue": 124863,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 318202,
+     "surplus": 318202,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 318202,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 68080,
+     "taxIncrement": 107578,
+     "debtProceeds": 0,
+     "totalRevenue": 117751,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 367873,
+     "surplus": 367873,
+     "worksheetIncrement": 107573,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 24731
+      },
+      {
+       "kind": "municipal",
+       "name": "WITTENBERG",
+       "amount": 28929
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WITTENBERG-BIRNAMWOOD",
+       "amount": 46760
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7158
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 367873,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56827,
+     "taxIncrement": 107701,
+     "debtProceeds": 0,
+     "totalRevenue": 121675,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 432721,
+     "surplus": 432721,
+     "worksheetIncrement": 81366,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHAWANO",
+       "amount": 27083
+      },
+      {
+       "kind": "municipal",
+       "name": "WITTENBERG",
+       "amount": 28236
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WITTENBERG-BIRNAMWOOD",
+       "amount": 45010
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7372
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "58191-004",
+   "coMuniCode": "58191",
+   "municipality": "WITTENBERG",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHAWANO",
+   "createdDate": "2024-05-07",
+   "terminationDate": "2045-05-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 763400,
+     "baseValue": 0,
+     "increment": 763400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 3529400,
+     "baseValue": 0,
+     "increment": 3529400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -83706,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 142972,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 44550,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -182128,
+     "surplus": -182128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

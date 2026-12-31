@@ -1,0 +1,7404 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "SAUK",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "56206-006",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1999-07-27",
+   "terminationDate": "2022-07-27",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 43840200,
+     "baseValue": 8158000,
+     "increment": 35682200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 42481600,
+     "baseValue": 8158000,
+     "increment": 34323600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 45982700,
+     "baseValue": 8158000,
+     "increment": 37824700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 362623,
+     "capitalExpenditures": 0,
+     "adminCosts": 129,
+     "debtPrincipal": 355000,
+     "debtInterest": 34751,
+     "totalExpenditures": 673205,
+     "taxIncrement": 825487,
+     "debtProceeds": 0,
+     "totalRevenue": 856076,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 545494,
+     "surplus": 545494,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 545494,
+     "capitalExpenditures": 0,
+     "adminCosts": 9706,
+     "debtPrincipal": 365000,
+     "debtInterest": 28041,
+     "totalExpenditures": 782320,
+     "taxIncrement": 896366,
+     "debtProceeds": 0,
+     "totalRevenue": 941132,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 704306,
+     "surplus": 704306,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 704306,
+     "capitalExpenditures": 0,
+     "adminCosts": 222,
+     "debtPrincipal": 370000,
+     "debtInterest": 21106,
+     "totalExpenditures": 640887,
+     "taxIncrement": 753502,
+     "debtProceeds": 0,
+     "totalRevenue": 811588,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 875007,
+     "surplus": 875007,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 875007,
+     "capitalExpenditures": 0,
+     "adminCosts": 24039,
+     "debtPrincipal": 340000,
+     "debtInterest": 14204,
+     "totalExpenditures": 816277,
+     "taxIncrement": 880467,
+     "debtProceeds": 0,
+     "totalRevenue": 964412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1023142,
+     "surplus": 1023142,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1023142,
+     "capitalExpenditures": 2500,
+     "adminCosts": 1,
+     "debtPrincipal": 0,
+     "debtInterest": 435000,
+     "totalExpenditures": 1953725,
+     "taxIncrement": 811933,
+     "debtProceeds": 0,
+     "totalRevenue": 930583,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56206-007",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2006-06-02",
+   "terminationDate": "2032-06-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 10677700,
+     "baseValue": 248300,
+     "increment": 10429400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 10674000,
+     "baseValue": 248300,
+     "increment": 10425700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 10673500,
+     "baseValue": 248300,
+     "increment": 10425200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 10673500,
+     "baseValue": 248300,
+     "increment": 10425200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 10673500,
+     "baseValue": 248300,
+     "increment": 10425200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 10673500,
+     "baseValue": 248300,
+     "increment": 10425200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 10673500,
+     "baseValue": 248300,
+     "increment": 10425200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -295563,
+     "capitalExpenditures": 0,
+     "adminCosts": 565,
+     "debtPrincipal": 292776,
+     "debtInterest": 61206,
+     "totalExpenditures": 355222,
+     "taxIncrement": 216688,
+     "debtProceeds": 0,
+     "totalRevenue": 357908,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -292877,
+     "surplus": -292877,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -292875,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 338620,
+     "debtInterest": 57100,
+     "totalExpenditures": 396420,
+     "taxIncrement": 221075,
+     "debtProceeds": 0,
+     "totalRevenue": 346759,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -342536,
+     "surplus": -342536,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -342536,
+     "capitalExpenditures": 0,
+     "adminCosts": 339,
+     "debtPrincipal": 319576,
+     "debtInterest": 50514,
+     "totalExpenditures": 375704,
+     "taxIncrement": 222188,
+     "debtProceeds": 0,
+     "totalRevenue": 384584,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -333656,
+     "surplus": -333656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -333656,
+     "capitalExpenditures": 0,
+     "adminCosts": 21,
+     "debtPrincipal": 325000,
+     "debtInterest": 41509,
+     "totalExpenditures": 369802,
+     "taxIncrement": 257682,
+     "debtProceeds": 0,
+     "totalRevenue": 394725,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -308733,
+     "surplus": -308733,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -308733,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 335000,
+     "debtInterest": 36210,
+     "totalExpenditures": 371210,
+     "taxIncrement": 246623,
+     "debtProceeds": 0,
+     "totalRevenue": 449077,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -230866,
+     "surplus": -230866,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -230866,
+     "capitalExpenditures": 0,
+     "adminCosts": 1752,
+     "debtPrincipal": 360000,
+     "debtInterest": 29972,
+     "totalExpenditures": 393426,
+     "taxIncrement": 218290,
+     "debtProceeds": 0,
+     "totalRevenue": 227250,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -397042,
+     "surplus": -397042,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -397042,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 305000,
+     "debtInterest": 25451,
+     "totalExpenditures": 333804,
+     "taxIncrement": 200665,
+     "debtProceeds": 0,
+     "totalRevenue": 358854,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -371992,
+     "surplus": -371992,
+     "worksheetIncrement": 200665,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 34146
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 79153
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 80467
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6899
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -371992,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 11951,
+     "totalExpenditures": 235512,
+     "taxIncrement": 193850,
+     "debtProceeds": 0,
+     "totalRevenue": 309832,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -297672,
+     "surplus": -297672,
+     "worksheetIncrement": 193850,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 31945
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 76793
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 78504
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6608
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56206-008",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2006-06-27",
+   "terminationDate": "2039-06-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 19331200,
+     "baseValue": 17516600,
+     "increment": 1814600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 22357400,
+     "baseValue": 17516600,
+     "increment": 4840800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 18907600,
+     "baseValue": 17516600,
+     "increment": 1391000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 34210100,
+     "baseValue": 26988500,
+     "increment": 7221600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 37055400,
+     "baseValue": 26027100,
+     "increment": 11028300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 38463000,
+     "baseValue": 26027100,
+     "increment": 12435900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 38151600,
+     "baseValue": 26027100,
+     "increment": 12124500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -355447,
+     "capitalExpenditures": 0,
+     "adminCosts": 2315,
+     "debtPrincipal": 825000,
+     "debtInterest": 55852,
+     "totalExpenditures": 1383658,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1192777,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -546328,
+     "surplus": -546328,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -546328,
+     "capitalExpenditures": 23873,
+     "adminCosts": 1105,
+     "debtPrincipal": 225000,
+     "debtInterest": 54753,
+     "totalExpenditures": 323624,
+     "taxIncrement": 4176,
+     "debtProceeds": 0,
+     "totalRevenue": 388587,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -481365,
+     "surplus": -481365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -481365,
+     "capitalExpenditures": 19338,
+     "adminCosts": 399,
+     "debtPrincipal": 220000,
+     "debtInterest": 48979,
+     "totalExpenditures": 308215,
+     "taxIncrement": 44583,
+     "debtProceeds": 0,
+     "totalRevenue": 298151,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -491429,
+     "surplus": -491429,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -491429,
+     "capitalExpenditures": 158612,
+     "adminCosts": 21,
+     "debtPrincipal": 255000,
+     "debtInterest": 44211,
+     "totalExpenditures": 469338,
+     "taxIncrement": 44834,
+     "debtProceeds": 0,
+     "totalRevenue": 479402,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -481365,
+     "surplus": -481365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -481365,
+     "capitalExpenditures": 17425,
+     "adminCosts": 174,
+     "debtPrincipal": 1490000,
+     "debtInterest": 40416,
+     "totalExpenditures": 1568276,
+     "taxIncrement": 114510,
+     "debtProceeds": 0,
+     "totalRevenue": 1572537,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -477104,
+     "surplus": -477104,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -477104,
+     "capitalExpenditures": 2345,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 182,
+     "totalExpenditures": 3477,
+     "taxIncrement": 29126,
+     "debtProceeds": 842848,
+     "totalRevenue": 905811,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 425230,
+     "surplus": 425230,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 425230,
+     "capitalExpenditures": 2163,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 184,
+     "totalExpenditures": 4137,
+     "taxIncrement": 139002,
+     "debtProceeds": 0,
+     "totalRevenue": 193176,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 614269,
+     "surplus": 614269,
+     "worksheetIncrement": 139002,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 23653
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 54830
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 55740
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4779
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 614269,
+     "capitalExpenditures": 159227,
+     "adminCosts": 58,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 162864,
+     "taxIncrement": 205065,
+     "debtProceeds": 0,
+     "totalRevenue": 248661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 700066,
+     "surplus": 700066,
+     "worksheetIncrement": 205065,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 33792
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 81236
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 83046
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6991
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56206-009",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2007-12-11",
+   "terminationDate": "2034-12-11",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 0,
+     "baseValue": 344100,
+     "increment": -344100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 0,
+     "baseValue": 344100,
+     "increment": -344100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 39,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 714,
+     "taxIncrement": 1741,
+     "debtProceeds": 0,
+     "totalRevenue": 1747,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1033,
+     "surplus": 1033,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1033,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 700,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 25,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 358,
+     "surplus": 358,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 358,
+     "capitalExpenditures": 2200,
+     "adminCosts": 194,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3119,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2761,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 36,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 936,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 936,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56206-010",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2020-09-22",
+   "terminationDate": "2047-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 3640300,
+     "baseValue": 3598800,
+     "increment": 41500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 9488300,
+     "baseValue": 3598800,
+     "increment": 5889500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 13722300,
+     "baseValue": 3598800,
+     "increment": 10123500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 14933100,
+     "baseValue": 3564200,
+     "increment": 11368900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 15085400,
+     "baseValue": 3564200,
+     "increment": 11521200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 15658100,
+     "baseValue": 3564200,
+     "increment": 12093900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -14674,
+     "capitalExpenditures": 4500,
+     "adminCosts": 9409,
+     "debtPrincipal": 0,
+     "debtInterest": 4,
+     "totalExpenditures": 14813,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -29487,
+     "surplus": -29487,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -29487,
+     "capitalExpenditures": 349783,
+     "adminCosts": 13191,
+     "debtPrincipal": 0,
+     "debtInterest": 17747,
+     "totalExpenditures": 422358,
+     "taxIncrement": 982,
+     "debtProceeds": 1025000,
+     "totalRevenue": 1074436,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 622591,
+     "surplus": 622591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 622591,
+     "capitalExpenditures": 654599,
+     "adminCosts": 9851,
+     "debtPrincipal": 0,
+     "debtInterest": 55943,
+     "totalExpenditures": 839767,
+     "taxIncrement": 123318,
+     "debtProceeds": 0,
+     "totalRevenue": 153046,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -64130,
+     "surplus": -64130,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -64130,
+     "capitalExpenditures": 44757,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 43125,
+     "totalExpenditures": 249622,
+     "taxIncrement": 194858,
+     "debtProceeds": 0,
+     "totalRevenue": 205800,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -107952,
+     "surplus": -107952,
+     "worksheetIncrement": 194858,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 33158
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 76862
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 78139
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6699
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -107952,
+     "capitalExpenditures": 8440,
+     "adminCosts": 58,
+     "debtPrincipal": 0,
+     "debtInterest": 44679,
+     "totalExpenditures": 211195,
+     "taxIncrement": 211398,
+     "debtProceeds": 0,
+     "totalRevenue": 436186,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 117039,
+     "surplus": 117039,
+     "worksheetIncrement": 211398,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 34836
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 83745
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 85611
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7206
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56206-011",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2020-09-22",
+   "terminationDate": "2040-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 11357200,
+     "baseValue": 10673500,
+     "increment": 683700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 14132200,
+     "baseValue": 10673500,
+     "increment": 3458700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 48621200,
+     "baseValue": 38926400,
+     "increment": 9694800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 57423200,
+     "baseValue": 36784400,
+     "increment": 20638800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 80144300,
+     "baseValue": 36784400,
+     "increment": 43359900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 79843400,
+     "baseValue": 36784400,
+     "increment": 43059000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -14707,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4,
+     "totalExpenditures": 905,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15612,
+     "surplus": -15612,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -15612,
+     "capitalExpenditures": 17935,
+     "adminCosts": 174,
+     "debtPrincipal": 0,
+     "debtInterest": 1050,
+     "totalExpenditures": 65888,
+     "taxIncrement": 16173,
+     "debtProceeds": 0,
+     "totalRevenue": 16173,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -65327,
+     "surplus": -65327,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -65327,
+     "capitalExpenditures": 3007674,
+     "adminCosts": 7812,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3046471,
+     "taxIncrement": 72421,
+     "debtProceeds": 2437820,
+     "totalRevenue": 2510691,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -601107,
+     "surplus": -601107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -601107,
+     "capitalExpenditures": 366769,
+     "adminCosts": 3973,
+     "debtPrincipal": 0,
+     "debtInterest": 132138,
+     "totalExpenditures": 517579,
+     "taxIncrement": 186606,
+     "debtProceeds": 912913,
+     "totalRevenue": 1102661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16025,
+     "surplus": -16025,
+     "worksheetIncrement": 186606,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 31754
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 73607
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 74829
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 6416
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -16325,
+     "capitalExpenditures": 0,
+     "adminCosts": 58,
+     "debtPrincipal": 0,
+     "debtInterest": 151929,
+     "totalExpenditures": 326728,
+     "taxIncrement": 383766,
+     "debtProceeds": 0,
+     "totalRevenue": 441161,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 98108,
+     "surplus": 98108,
+     "worksheetIncrement": 383766,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 63240
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 152028
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 155416
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 13082
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56206-012",
+   "coMuniCode": "56206",
+   "municipality": "BARABOO",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2021-06-08",
+   "terminationDate": "2041-06-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 21320900,
+     "baseValue": 17242400,
+     "increment": 4078500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 32965300,
+     "baseValue": 17242400,
+     "increment": 15722900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 45564500,
+     "baseValue": 16788100,
+     "increment": 28776400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 66457100,
+     "baseValue": 16788100,
+     "increment": 49669000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 73727200,
+     "baseValue": 16788100,
+     "increment": 56939100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -80282,
+     "capitalExpenditures": 4158773,
+     "adminCosts": 8732,
+     "debtPrincipal": 0,
+     "debtInterest": 29000,
+     "totalExpenditures": 4218850,
+     "taxIncrement": 0,
+     "debtProceeds": 3022146,
+     "totalRevenue": 3550665,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -748467,
+     "surplus": -748467,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -748467,
+     "capitalExpenditures": 1991270,
+     "adminCosts": 6275,
+     "debtPrincipal": 0,
+     "debtInterest": 92102,
+     "totalExpenditures": 2117972,
+     "taxIncrement": 85398,
+     "debtProceeds": 2697280,
+     "totalRevenue": 2782678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -83761,
+     "surplus": -83761,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -83761,
+     "capitalExpenditures": 60284,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 141201,
+     "totalExpenditures": 271475,
+     "taxIncrement": 302636,
+     "debtProceeds": 0,
+     "totalRevenue": 306587,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -48649,
+     "surplus": -48649,
+     "worksheetIncrement": 302636,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 51498
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 119375
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 121358
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 10405
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -48649,
+     "capitalExpenditures": 12500,
+     "adminCosts": 58,
+     "debtPrincipal": 0,
+     "debtInterest": 141817,
+     "totalExpenditures": 492881,
+     "taxIncrement": 485257,
+     "debtProceeds": 0,
+     "totalRevenue": 510794,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -30736,
+     "surplus": -30736,
+     "worksheetIncrement": 535080,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 79965
+      },
+      {
+       "kind": "municipal",
+       "name": "BARABOO",
+       "amount": 192233
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 196517
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 16542
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56146-002",
+   "coMuniCode": "56146",
+   "municipality": "LAKE DELTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2000-09-28",
+   "terminationDate": "2023-09-28",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 98807100,
+     "baseValue": 36368600,
+     "increment": 62438500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 102849600,
+     "baseValue": 36368600,
+     "increment": 66481000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 118179900,
+     "baseValue": 36368600,
+     "increment": 81811300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 129979700,
+     "baseValue": 36368600,
+     "increment": 93611100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1398201,
+     "capitalExpenditures": 102905,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 731057,
+     "taxIncrement": 1230643,
+     "debtProceeds": 0,
+     "totalRevenue": 1277959,
+     "futureProjectCosts": 6554806,
+     "futureProjectRevenue": 5328558,
+     "endingBalance": 1945103,
+     "surplus": 718855,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1945103,
+     "capitalExpenditures": 57097,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 782744,
+     "taxIncrement": 861682,
+     "debtProceeds": 0,
+     "totalRevenue": 926017,
+     "futureProjectCosts": 3366670,
+     "futureProjectRevenue": 5145760,
+     "endingBalance": 2088376,
+     "surplus": 3867466,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2088376,
+     "capitalExpenditures": 116107,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 742169,
+     "taxIncrement": 1002456,
+     "debtProceeds": 0,
+     "totalRevenue": 1154681,
+     "futureProjectCosts": 2727824,
+     "futureProjectRevenue": 4856486,
+     "endingBalance": 2500888,
+     "surplus": 4629550,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2500888,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1625061,
+     "taxIncrement": 977878,
+     "debtProceeds": 0,
+     "totalRevenue": 1226089,
+     "futureProjectCosts": 5835484,
+     "futureProjectRevenue": 3733568,
+     "endingBalance": 2101916,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2101916,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2201367,
+     "taxIncrement": 1008279,
+     "debtProceeds": 0,
+     "totalRevenue": 1166867,
+     "futureProjectCosts": 3811926,
+     "futureProjectRevenue": 2744510,
+     "endingBalance": 1067416,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1067416,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2214405,
+     "taxIncrement": 1122799,
+     "debtProceeds": 0,
+     "totalRevenue": 1378903,
+     "futureProjectCosts": 1555252,
+     "futureProjectRevenue": 1323338,
+     "endingBalance": 231914,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56146-003",
+   "coMuniCode": "56146",
+   "municipality": "LAKE DELTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2005-07-25",
+   "terminationDate": "2042-07-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 366435000,
+     "baseValue": 43963700,
+     "increment": 322471300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 388867100,
+     "baseValue": 43963700,
+     "increment": 344903400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 437373800,
+     "baseValue": 43963700,
+     "increment": 393410100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 482579800,
+     "baseValue": 43963700,
+     "increment": 438616100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 489398700,
+     "baseValue": 43963700,
+     "increment": 445435000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 476851900,
+     "baseValue": 43963700,
+     "increment": 432888200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 498360800,
+     "baseValue": 43963700,
+     "increment": 454397100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 8917886,
+     "capitalExpenditures": 2808033,
+     "adminCosts": 0,
+     "debtPrincipal": 4200000,
+     "debtInterest": 105468,
+     "totalExpenditures": 8658397,
+     "taxIncrement": 4116612,
+     "debtProceeds": 0,
+     "totalRevenue": 4231679,
+     "futureProjectCosts": 23761877,
+     "futureProjectRevenue": 42883160,
+     "endingBalance": 4491168,
+     "surplus": 23612451,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4491168,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 34640,
+     "totalExpenditures": 15319002,
+     "taxIncrement": 5299843,
+     "debtProceeds": 0,
+     "totalRevenue": 5448002,
+     "futureProjectCosts": 94650000,
+     "futureProjectRevenue": 120250000,
+     "endingBalance": -5379832,
+     "surplus": 20220168,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -5379832,
+     "capitalExpenditures": 2431,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 62628,
+     "totalExpenditures": 3829542,
+     "taxIncrement": 4949583,
+     "debtProceeds": 0,
+     "totalRevenue": 5015481,
+     "futureProjectCosts": 91875000,
+     "futureProjectRevenue": 116431000,
+     "endingBalance": -4193893,
+     "surplus": 20362107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -4193893,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 49256,
+     "totalExpenditures": 58977,
+     "taxIncrement": 5050368,
+     "debtProceeds": 0,
+     "totalRevenue": 5085072,
+     "futureProjectCosts": 95210892,
+     "futureProjectRevenue": 115341267,
+     "endingBalance": 832202,
+     "surplus": 20962577,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 832202,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 35792,
+     "totalExpenditures": 1045824,
+     "taxIncrement": 5230950,
+     "debtProceeds": 0,
+     "totalRevenue": 5371512,
+     "futureProjectCosts": 106421000,
+     "futureProjectRevenue": 114127000,
+     "endingBalance": 5157890,
+     "surplus": 12863890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 5157890,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 22233,
+     "totalExpenditures": 2781783,
+     "taxIncrement": 5399258,
+     "debtProceeds": 0,
+     "totalRevenue": 5867767,
+     "futureProjectCosts": 104758678,
+     "futureProjectRevenue": 112397120,
+     "endingBalance": 8243874,
+     "surplus": 15882316,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 8243874,
+     "capitalExpenditures": 289724,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8579,
+     "totalExpenditures": 2809120,
+     "taxIncrement": 5584512,
+     "debtProceeds": 0,
+     "totalRevenue": 6232633,
+     "futureProjectCosts": 102235000,
+     "futureProjectRevenue": 102765547,
+     "endingBalance": 11667387,
+     "surplus": 12197934,
+     "worksheetIncrement": 5584512,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 1441989
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE DELTON",
+       "amount": 1032945
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 2819313
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 290265
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 11667387,
+     "capitalExpenditures": 2362567,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3365667,
+     "taxIncrement": 5373369,
+     "debtProceeds": 0,
+     "totalRevenue": 6077561,
+     "futureProjectCosts": 99045273,
+     "futureProjectRevenue": 94642420,
+     "endingBalance": 14379281,
+     "surplus": 9976428,
+     "worksheetIncrement": 5373369,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 1368833
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE DELTON",
+       "amount": 952325
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 2769860
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 282351
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56146-004",
+   "coMuniCode": "56146",
+   "municipality": "LAKE DELTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2007-07-23",
+   "terminationDate": "2044-07-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 40938200,
+     "baseValue": 31741000,
+     "increment": 9197200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 46866900,
+     "baseValue": 31741000,
+     "increment": 15125900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 52472300,
+     "baseValue": 31741000,
+     "increment": 20731300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 59559900,
+     "baseValue": 31741000,
+     "increment": 27818900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 55165000,
+     "baseValue": 30672900,
+     "increment": 24492100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 52901700,
+     "baseValue": 30672900,
+     "increment": 22228800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 53946800,
+     "baseValue": 30672900,
+     "increment": 23273900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 125271,
+     "capitalExpenditures": 748115,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 755352,
+     "taxIncrement": 98336,
+     "debtProceeds": 0,
+     "totalRevenue": 801458,
+     "futureProjectCosts": 2912208,
+     "futureProjectRevenue": 14178881,
+     "endingBalance": 171377,
+     "surplus": 11438050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 171377,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1255319,
+     "taxIncrement": 328887,
+     "debtProceeds": 0,
+     "totalRevenue": 1639955,
+     "futureProjectCosts": 1753320,
+     "futureProjectRevenue": 36662220,
+     "endingBalance": 556013,
+     "surplus": 35464913,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 556013,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1972093,
+     "taxIncrement": 418922,
+     "debtProceeds": 0,
+     "totalRevenue": 2381442,
+     "futureProjectCosts": 1612157,
+     "futureProjectRevenue": 26624288,
+     "endingBalance": 965362,
+     "surplus": 25977493,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 965362,
+     "capitalExpenditures": 331359,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 336718,
+     "taxIncrement": 144041,
+     "debtProceeds": 0,
+     "totalRevenue": 1157164,
+     "futureProjectCosts": 3089881,
+     "futureProjectRevenue": 31185528,
+     "endingBalance": 1785808,
+     "surplus": 29881455,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1785808,
+     "capitalExpenditures": 59976,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 315567,
+     "taxIncrement": 229406,
+     "debtProceeds": 0,
+     "totalRevenue": 1637725,
+     "futureProjectCosts": 6545000,
+     "futureProjectRevenue": 30119716,
+     "endingBalance": 3107966,
+     "surplus": 26682682,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3107966,
+     "capitalExpenditures": 83346,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 182490,
+     "taxIncrement": 284522,
+     "debtProceeds": 0,
+     "totalRevenue": 3453988,
+     "futureProjectCosts": 20315000,
+     "futureProjectRevenue": 26621500,
+     "endingBalance": 6379464,
+     "surplus": 12685964,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6206263,
+     "capitalExpenditures": 3106235,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4114599,
+     "taxIncrement": 354194,
+     "debtProceeds": 0,
+     "totalRevenue": 3469896,
+     "futureProjectCosts": 18800000,
+     "futureProjectRevenue": 24010292,
+     "endingBalance": 5561560,
+     "surplus": 10771852,
+     "worksheetIncrement": 354193,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 91457
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE DELTON",
+       "amount": 65514
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 178813
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 18410
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 5561560,
+     "capitalExpenditures": 1452191,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1667762,
+     "taxIncrement": 295453,
+     "debtProceeds": 0,
+     "totalRevenue": 1556866,
+     "futureProjectCosts": 12285000,
+     "futureProjectRevenue": 22537868,
+     "endingBalance": 5450664,
+     "surplus": 15703532,
+     "worksheetIncrement": 295453,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 75265
+      },
+      {
+       "kind": "municipal",
+       "name": "LAKE DELTON",
+       "amount": 52363
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 152300
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 15525
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56149-002",
+   "coMuniCode": "56149",
+   "municipality": "LOGANVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2018-09-27",
+   "terminationDate": "2038-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2064300,
+     "baseValue": 1739100,
+     "increment": 325200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 2179500,
+     "baseValue": 1739100,
+     "increment": 440400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 2524900,
+     "baseValue": 1739100,
+     "increment": 785800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 2610700,
+     "baseValue": 1739100,
+     "increment": 871600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 2703800,
+     "baseValue": 1739100,
+     "increment": 964700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 2935900,
+     "baseValue": 1739100,
+     "increment": 1196800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 3303400,
+     "baseValue": 1739100,
+     "increment": 1564300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -6346,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 702960,
+     "futureProjectRevenue": 709456,
+     "endingBalance": -6496,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -6496,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 699410,
+     "futureProjectRevenue": 706556,
+     "endingBalance": -7146,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -7146,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3683,
+     "taxIncrement": 7555,
+     "debtProceeds": 0,
+     "totalRevenue": 7555,
+     "futureProjectCosts": 690842,
+     "futureProjectRevenue": 694116,
+     "endingBalance": -3274,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -3274,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3966,
+     "taxIncrement": 9556,
+     "debtProceeds": 0,
+     "totalRevenue": 9556,
+     "futureProjectCosts": 681866,
+     "futureProjectRevenue": 679550,
+     "endingBalance": 2316,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2316,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4471,
+     "taxIncrement": 16168,
+     "debtProceeds": 0,
+     "totalRevenue": 16168,
+     "futureProjectCosts": 671540,
+     "futureProjectRevenue": 657527,
+     "endingBalance": 14013,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 14013,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4129,
+     "taxIncrement": 16625,
+     "debtProceeds": 0,
+     "totalRevenue": 16625,
+     "futureProjectCosts": 669790,
+     "futureProjectRevenue": 643281,
+     "endingBalance": 26509,
+     "surplus": 0,
+     "worksheetIncrement": 16625,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 3096
+      },
+      {
+       "kind": "municipal",
+       "name": "LOGANVILLE",
+       "amount": 6851
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 6101
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 577
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 26509,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4182,
+     "taxIncrement": 18100,
+     "debtProceeds": 0,
+     "totalRevenue": 18100,
+     "futureProjectCosts": 637783,
+     "futureProjectRevenue": 597356,
+     "endingBalance": 40427,
+     "surplus": 0,
+     "worksheetIncrement": 18100,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 3190
+      },
+      {
+       "kind": "municipal",
+       "name": "LOGANVILLE",
+       "amount": 7546
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 6753
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 611
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56151-001",
+   "coMuniCode": "56151",
+   "municipality": "MERRIMAC",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 10976600,
+     "baseValue": 12661000,
+     "increment": -1684400
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "56161-001",
+   "coMuniCode": "56161",
+   "municipality": "NORTH FREEDOM",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1997-09-29",
+   "terminationDate": "2031-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 5622200,
+     "baseValue": 3027800,
+     "increment": 2594400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 5947500,
+     "baseValue": 3027800,
+     "increment": 2919700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 7000900,
+     "baseValue": 3027800,
+     "increment": 3973100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 8005900,
+     "baseValue": 3027800,
+     "increment": 4978100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 8186500,
+     "baseValue": 3027800,
+     "increment": 5158700
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 8564300,
+     "baseValue": 3027800,
+     "increment": 5536500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1997,
+     "currentValue": 8703700,
+     "baseValue": 3027800,
+     "increment": 5675900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 194681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 27000,
+     "debtInterest": 8810,
+     "totalExpenditures": 35960,
+     "taxIncrement": 60130,
+     "debtProceeds": 0,
+     "totalRevenue": 60268,
+     "futureProjectCosts": 262000,
+     "futureProjectRevenue": 232000,
+     "endingBalance": 218989,
+     "surplus": 188989,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -170373,
+     "capitalExpenditures": 169852,
+     "adminCosts": 0,
+     "debtPrincipal": 27000,
+     "debtInterest": 9303,
+     "totalExpenditures": 206305,
+     "taxIncrement": 50734,
+     "debtProceeds": 0,
+     "totalRevenue": 51201,
+     "futureProjectCosts": 100000,
+     "futureProjectRevenue": 174000,
+     "endingBalance": -325477,
+     "surplus": -251477,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -187168,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 76919,
+     "debtInterest": 10018,
+     "totalExpenditures": 87237,
+     "taxIncrement": 55291,
+     "debtProceeds": 0,
+     "totalRevenue": 87085,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 220000,
+     "endingBalance": -187320,
+     "surplus": -317320,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -187320,
+     "capitalExpenditures": 0,
+     "adminCosts": 584,
+     "debtPrincipal": 31948,
+     "debtInterest": 8211,
+     "totalExpenditures": 40893,
+     "taxIncrement": 60026,
+     "debtProceeds": 0,
+     "totalRevenue": 62977,
+     "futureProjectCosts": 362887,
+     "futureProjectRevenue": 520000,
+     "endingBalance": -165236,
+     "surplus": -8123,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -165236,
+     "capitalExpenditures": 0,
+     "adminCosts": 472,
+     "debtPrincipal": 57261,
+     "debtInterest": 9197,
+     "totalExpenditures": 68903,
+     "taxIncrement": 72846,
+     "debtProceeds": 0,
+     "totalRevenue": 74295,
+     "futureProjectCosts": 297295,
+     "futureProjectRevenue": 600000,
+     "endingBalance": -159844,
+     "surplus": 142861,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -159844,
+     "capitalExpenditures": 0,
+     "adminCosts": 131,
+     "debtPrincipal": 98085,
+     "debtInterest": 6646,
+     "totalExpenditures": 108396,
+     "taxIncrement": 72847,
+     "debtProceeds": 0,
+     "totalRevenue": 153496,
+     "futureProjectCosts": 189299,
+     "futureProjectRevenue": 420000,
+     "endingBalance": -114744,
+     "surplus": 115957,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 151394,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41000,
+     "debtInterest": 4170,
+     "totalExpenditures": 45820,
+     "taxIncrement": 85066,
+     "debtProceeds": 0,
+     "totalRevenue": 85449,
+     "futureProjectCosts": 155586,
+     "futureProjectRevenue": 86050,
+     "endingBalance": 191023,
+     "surplus": 121487,
+     "worksheetIncrement": 85066,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16305
+      },
+      {
+       "kind": "municipal",
+       "name": "NORTH FREEDOM",
+       "amount": 27043
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 38424
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3294
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 191023,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 38000,
+     "debtInterest": 3125,
+     "totalExpenditures": 42907,
+     "taxIncrement": 86050,
+     "debtProceeds": 0,
+     "totalRevenue": 86832,
+     "futureProjectCosts": 113010,
+     "futureProjectRevenue": 516816,
+     "endingBalance": 234948,
+     "surplus": 638754,
+     "worksheetIncrement": 86050,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 15807
+      },
+      {
+       "kind": "municipal",
+       "name": "NORTH FREEDOM",
+       "amount": 28127
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 38846
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3270
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56171-002",
+   "coMuniCode": "56171",
+   "municipality": "PLAIN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2006-07-12",
+   "terminationDate": "2039-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 3590100,
+     "baseValue": 169500,
+     "increment": 3420600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 3886000,
+     "baseValue": 169500,
+     "increment": 3716500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 4536900,
+     "baseValue": 169500,
+     "increment": 4367400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 4920200,
+     "baseValue": 169500,
+     "increment": 4750700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 5489800,
+     "baseValue": 169500,
+     "increment": 5320300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 7201100,
+     "baseValue": 169500,
+     "increment": 7031600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 8441700,
+     "baseValue": 169500,
+     "increment": 8272200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -507978,
+     "capitalExpenditures": 0,
+     "adminCosts": 27,
+     "debtPrincipal": 151068,
+     "debtInterest": 56805,
+     "totalExpenditures": 210344,
+     "taxIncrement": 130276,
+     "debtProceeds": 0,
+     "totalRevenue": 210173,
+     "futureProjectCosts": 2625025,
+     "futureProjectRevenue": 1885978,
+     "endingBalance": -508149,
+     "surplus": -1247196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -508149,
+     "capitalExpenditures": 0,
+     "adminCosts": 821,
+     "debtPrincipal": 139533,
+     "debtInterest": 54505,
+     "totalExpenditures": 197699,
+     "taxIncrement": 80995,
+     "debtProceeds": 0,
+     "totalRevenue": 197698,
+     "futureProjectCosts": 2014588,
+     "futureProjectRevenue": 2182796,
+     "endingBalance": -508150,
+     "surplus": -339942,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -508150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 147854,
+     "debtInterest": 50761,
+     "totalExpenditures": 203602,
+     "taxIncrement": 86751,
+     "debtProceeds": 0,
+     "totalRevenue": 203602,
+     "futureProjectCosts": 1809058,
+     "futureProjectRevenue": 2871020,
+     "endingBalance": -508150,
+     "surplus": 553812,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -508150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 157758,
+     "debtInterest": 44953,
+     "totalExpenditures": 205734,
+     "taxIncrement": 86399,
+     "debtProceeds": 0,
+     "totalRevenue": 205734,
+     "futureProjectCosts": 1644125,
+     "futureProjectRevenue": 2777743,
+     "endingBalance": -508150,
+     "surplus": 625468,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -508150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 162640,
+     "debtInterest": 23987,
+     "totalExpenditures": 190052,
+     "taxIncrement": 89572,
+     "debtProceeds": 0,
+     "totalRevenue": 190052,
+     "futureProjectCosts": 1674352,
+     "futureProjectRevenue": 2704734,
+     "endingBalance": -508150,
+     "surplus": 522232,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -508150,
+     "capitalExpenditures": 84973,
+     "adminCosts": 0,
+     "debtPrincipal": 131429,
+     "debtInterest": 29491,
+     "totalExpenditures": 253638,
+     "taxIncrement": 92762,
+     "debtProceeds": 0,
+     "totalRevenue": 253638,
+     "futureProjectCosts": 1556356,
+     "futureProjectRevenue": 2579716,
+     "endingBalance": -508150,
+     "surplus": 515210,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -508150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 142802,
+     "debtInterest": 18118,
+     "totalExpenditures": 179306,
+     "taxIncrement": 94247,
+     "debtProceeds": 0,
+     "totalRevenue": 250056,
+     "futureProjectCosts": 1408115,
+     "futureProjectRevenue": 2501070,
+     "endingBalance": -437400,
+     "surplus": 655555,
+     "worksheetIncrement": 94247,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 15618
+      },
+      {
+       "kind": "municipal",
+       "name": "PLAIN",
+       "amount": 38004
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER VALLEY (SPRING GREEN)",
+       "amount": 37481
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3144
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -437400,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140719,
+     "debtInterest": 14627,
+     "totalExpenditures": 157816,
+     "taxIncrement": 98791,
+     "debtProceeds": 0,
+     "totalRevenue": 157816,
+     "futureProjectCosts": 1249811,
+     "futureProjectRevenue": 2686399,
+     "endingBalance": -437400,
+     "surplus": 999188,
+     "worksheetIncrement": 98791,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16349
+      },
+      {
+       "kind": "municipal",
+       "name": "PLAIN",
+       "amount": 39950
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER VALLEY (SPRING GREEN)",
+       "amount": 39120
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3372
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56172-003",
+   "coMuniCode": "56172",
+   "municipality": "PRAIRIE DU SAC",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1996-08-27",
+   "terminationDate": "2023-08-27",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 196004,
+     "capitalExpenditures": 0,
+     "adminCosts": 6962,
+     "debtPrincipal": 20000,
+     "debtInterest": 4012,
+     "totalExpenditures": 167701,
+     "taxIncrement": 290773,
+     "debtProceeds": 0,
+     "totalRevenue": 295845,
+     "futureProjectCosts": 281258,
+     "futureProjectRevenue": 290956,
+     "endingBalance": 324148,
+     "surplus": 333846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56172-004",
+   "coMuniCode": "56172",
+   "municipality": "PRAIRIE DU SAC",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2008-08-26",
+   "terminationDate": "2028-08-26",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 16782400,
+     "baseValue": 483300,
+     "increment": 16299100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 18885600,
+     "baseValue": 483300,
+     "increment": 18402300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 272032,
+     "capitalExpenditures": 120000,
+     "adminCosts": 4493,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 490799,
+     "taxIncrement": 363915,
+     "debtProceeds": 120000,
+     "totalRevenue": 515877,
+     "futureProjectCosts": 1176078,
+     "futureProjectRevenue": 3983188,
+     "endingBalance": 297110,
+     "surplus": 3104220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 297110,
+     "capitalExpenditures": 0,
+     "adminCosts": 4360,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 394213,
+     "taxIncrement": 340885,
+     "debtProceeds": 0,
+     "totalRevenue": 378506,
+     "futureProjectCosts": 1039022,
+     "futureProjectRevenue": 3782844,
+     "endingBalance": 281403,
+     "surplus": 3025225,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 280177,
+     "capitalExpenditures": 0,
+     "adminCosts": 4413,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 338911,
+     "taxIncrement": 321278,
+     "debtProceeds": 0,
+     "totalRevenue": 353962,
+     "futureProjectCosts": 643086,
+     "futureProjectRevenue": 749419,
+     "endingBalance": 295228,
+     "surplus": 401561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 461949,
+     "capitalExpenditures": 0,
+     "adminCosts": 1913,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 130583,
+     "taxIncrement": 339109,
+     "debtProceeds": 0,
+     "totalRevenue": 371792,
+     "futureProjectCosts": 704960,
+     "futureProjectRevenue": 398333,
+     "endingBalance": 703158,
+     "surplus": 396531,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56172-005",
+   "coMuniCode": "56172",
+   "municipality": "PRAIRIE DU SAC",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2018-05-22",
+   "terminationDate": "2038-05-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2813200,
+     "baseValue": 142200,
+     "increment": 2671000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 3990600,
+     "baseValue": 142200,
+     "increment": 3848400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 4015000,
+     "baseValue": 142200,
+     "increment": 3872800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 4176500,
+     "baseValue": 142200,
+     "increment": 4034300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 3447900,
+     "baseValue": 142200,
+     "increment": 3305700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 12671100,
+     "baseValue": 17192300,
+     "increment": -4521200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 24477600,
+     "baseValue": 8413500,
+     "increment": 16064100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3000,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 8323542,
+     "futureProjectRevenue": 11559676,
+     "endingBalance": -3000,
+     "surplus": 3233134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -20868,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4833,
+     "taxIncrement": 13579,
+     "debtProceeds": 0,
+     "totalRevenue": 13579,
+     "futureProjectCosts": 8320542,
+     "futureProjectRevenue": 8611529,
+     "endingBalance": -12122,
+     "surplus": 278865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 15199,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 66665,
+     "taxIncrement": 55571,
+     "debtProceeds": 0,
+     "totalRevenue": 55571,
+     "futureProjectCosts": 8316817,
+     "futureProjectRevenue": 8375730,
+     "endingBalance": 4105,
+     "surplus": 63018,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12122,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 66666,
+     "taxIncrement": 55571,
+     "debtProceeds": 0,
+     "totalRevenue": 55571,
+     "futureProjectCosts": 8090423,
+     "futureProjectRevenue": 9605859,
+     "endingBalance": -23217,
+     "surplus": 1492219,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -12566,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69474,
+     "taxIncrement": 72361,
+     "debtProceeds": 0,
+     "totalRevenue": 72361,
+     "futureProjectCosts": 772753,
+     "futureProjectRevenue": 1104464,
+     "endingBalance": -9679,
+     "surplus": 322032,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -9680,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 83522,
+     "taxIncrement": 69029,
+     "debtProceeds": 0,
+     "totalRevenue": 69029,
+     "futureProjectCosts": 7189231,
+     "futureProjectRevenue": 9160617,
+     "endingBalance": -24173,
+     "surplus": 1947213,
+     "worksheetIncrement": 69029,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 13263
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU SAC",
+       "amount": 22049
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 31047
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2670
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -24173,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 64678,
+     "taxIncrement": 56108,
+     "debtProceeds": 0,
+     "totalRevenue": 60634,
+     "futureProjectCosts": 18287491,
+     "futureProjectRevenue": 18001860,
+     "endingBalance": -28217,
+     "surplus": -313848,
+     "worksheetIncrement": 56107,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 10159
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU SAC",
+       "amount": 19364
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 24490
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2095
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56172-006",
+   "coMuniCode": "56172",
+   "municipality": "PRAIRIE DU SAC",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2018-09-25",
+   "terminationDate": "2038-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 14845100,
+     "baseValue": 10871000,
+     "increment": 3974100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 15694500,
+     "baseValue": 10871000,
+     "increment": 4823500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 15716600,
+     "baseValue": 10871000,
+     "increment": 4845600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 17671000,
+     "baseValue": 10871000,
+     "increment": 6800000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 14720600,
+     "baseValue": 9988600,
+     "increment": 4732000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 17233200,
+     "baseValue": 9988600,
+     "increment": 7244600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 17991800,
+     "baseValue": 9988600,
+     "increment": 8003200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 14000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 757800,
+     "futureProjectRevenue": 1012076,
+     "endingBalance": -14150,
+     "surplus": 240126,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -16743,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1833,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1106868,
+     "futureProjectRevenue": 2471983,
+     "endingBalance": -18576,
+     "surplus": 1346539,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 16743,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9243,
+     "taxIncrement": 82683,
+     "debtProceeds": 0,
+     "totalRevenue": 82683,
+     "futureProjectCosts": 643700,
+     "futureProjectRevenue": 2422645,
+     "endingBalance": 90183,
+     "surplus": 1869128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -183492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9243,
+     "taxIncrement": 82683,
+     "debtProceeds": 0,
+     "totalRevenue": 82683,
+     "futureProjectCosts": 2162361,
+     "futureProjectRevenue": 3746908,
+     "endingBalance": -110052,
+     "surplus": 1474495,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -94156,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13621,
+     "taxIncrement": 90537,
+     "debtProceeds": 0,
+     "totalRevenue": 90537,
+     "futureProjectCosts": 1769142,
+     "futureProjectRevenue": 2915636,
+     "endingBalance": -17240,
+     "surplus": 1129254,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -17240,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6600,
+     "taxIncrement": 116352,
+     "debtProceeds": 0,
+     "totalRevenue": 116352,
+     "futureProjectCosts": 1762542,
+     "futureProjectRevenue": 2799284,
+     "endingBalance": 92512,
+     "surplus": 1129254,
+     "worksheetIncrement": 116352,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 22356
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU SAC",
+       "amount": 37165
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 52331
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4500
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 92512,
+     "capitalExpenditures": 0,
+     "adminCosts": 3000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15500,
+     "taxIncrement": 80316,
+     "debtProceeds": 0,
+     "totalRevenue": 103060,
+     "futureProjectCosts": 198000,
+     "futureProjectRevenue": 1721468,
+     "endingBalance": 180072,
+     "surplus": 1703540,
+     "worksheetIncrement": 80316,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 14542
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU SAC",
+       "amount": 27719
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 35056
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2999
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56276-003",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1998-03-09",
+   "terminationDate": "2021-03-23",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 5223100,
+     "baseValue": 1249400,
+     "increment": 3973700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -683322,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 2170,
+     "totalExpenditures": 54074,
+     "taxIncrement": 73085,
+     "debtProceeds": 0,
+     "totalRevenue": 338685,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -398711,
+     "surplus": -398711,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -398711,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 55000,
+     "debtInterest": 1433,
+     "totalExpenditures": 62034,
+     "taxIncrement": 75290,
+     "debtProceeds": 0,
+     "totalRevenue": 363275,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -97470,
+     "surplus": -97470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -97470,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 60000,
+     "debtInterest": 510,
+     "totalExpenditures": 62673,
+     "taxIncrement": 73091,
+     "debtProceeds": 0,
+     "totalRevenue": 160143,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56276-004",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1998-05-26",
+   "terminationDate": "2024-01-23",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 18974800,
+     "baseValue": 4085900,
+     "increment": 14888900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 18270400,
+     "baseValue": 4085900,
+     "increment": 14184500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 19611700,
+     "baseValue": 4085900,
+     "increment": 15525800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 20115300,
+     "baseValue": 4085900,
+     "increment": 16029400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 55505,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 1495,
+     "totalExpenditures": 336270,
+     "taxIncrement": 333740,
+     "debtProceeds": 0,
+     "totalRevenue": 334806,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54041,
+     "surplus": 54041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 54041,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 65000,
+     "debtInterest": 488,
+     "totalExpenditures": 351178,
+     "taxIncrement": 345514,
+     "debtProceeds": 0,
+     "totalRevenue": 350721,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 53584,
+     "surplus": 53584,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 53584,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 404236,
+     "taxIncrement": 332509,
+     "debtProceeds": 0,
+     "totalRevenue": 350652,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 354278,
+     "taxIncrement": 327715,
+     "debtProceeds": 0,
+     "totalRevenue": 354278,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1775,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 324507,
+     "taxIncrement": 299526,
+     "debtProceeds": 0,
+     "totalRevenue": 324773,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 266,
+     "surplus": 266,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 266,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 312816,
+     "taxIncrement": 312196,
+     "debtProceeds": 0,
+     "totalRevenue": 323378,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10828,
+     "surplus": 10828,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56276-005",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2000-03-20",
+   "terminationDate": "2021-03-23",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 4826000,
+     "baseValue": 1309000,
+     "increment": 3517000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 40000,
+     "debtInterest": 1540,
+     "totalExpenditures": 74468,
+     "taxIncrement": 74084,
+     "debtProceeds": 0,
+     "totalRevenue": 74468,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 40000,
+     "debtInterest": 980,
+     "totalExpenditures": 77359,
+     "taxIncrement": 72418,
+     "debtProceeds": 0,
+     "totalRevenue": 73725,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3634,
+     "surplus": -3634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3634,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 40000,
+     "debtInterest": 340,
+     "totalExpenditures": 73611,
+     "taxIncrement": 74997,
+     "debtProceeds": 0,
+     "totalRevenue": 77245,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56276-006",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2000-07-10",
+   "terminationDate": "2037-07-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 16791800,
+     "baseValue": 10195300,
+     "increment": 6596500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 9067600,
+     "baseValue": 10195300,
+     "increment": -1127700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 11545900,
+     "baseValue": 6934300,
+     "increment": 4611600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 12807600,
+     "baseValue": 6934300,
+     "increment": 5873300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 12253000,
+     "baseValue": 6934300,
+     "increment": 5318700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 11059600,
+     "baseValue": 6934300,
+     "increment": 4125300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 12828300,
+     "baseValue": 6934300,
+     "increment": 5894000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -817897,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 87500,
+     "debtInterest": 5323,
+     "totalExpenditures": 115197,
+     "taxIncrement": 21700,
+     "debtProceeds": 0,
+     "totalRevenue": 62810,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -870284,
+     "surplus": -870284,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -870284,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 98063,
+     "debtInterest": 30771,
+     "totalExpenditures": 144861,
+     "taxIncrement": 35083,
+     "debtProceeds": 0,
+     "totalRevenue": 54055,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -961090,
+     "surplus": -961090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -961090,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 19041,
+     "debtInterest": 19631,
+     "totalExpenditures": 44765,
+     "taxIncrement": 49704,
+     "debtProceeds": 0,
+     "totalRevenue": 399212,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -606643,
+     "surplus": -606643,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -606643,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 470396,
+     "debtInterest": 18094,
+     "totalExpenditures": 556245,
+     "taxIncrement": 145193,
+     "debtProceeds": 455000,
+     "totalRevenue": 974174,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -188714,
+     "surplus": -188714,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -182547,
+     "capitalExpenditures": 0,
+     "adminCosts": 2095,
+     "debtPrincipal": 25000,
+     "debtInterest": 10799,
+     "totalExpenditures": 61568,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 426985,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 182870,
+     "surplus": 182870,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 182870,
+     "capitalExpenditures": 0,
+     "adminCosts": 1816,
+     "debtPrincipal": 25000,
+     "debtInterest": 6430,
+     "totalExpenditures": 58784,
+     "taxIncrement": 92731,
+     "debtProceeds": 0,
+     "totalRevenue": 409467,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 533553,
+     "surplus": 533553,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 533553,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 30000,
+     "debtInterest": 5880,
+     "totalExpenditures": 62711,
+     "taxIncrement": 106846,
+     "debtProceeds": 0,
+     "totalRevenue": 111899,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 582741,
+     "surplus": 582741,
+     "worksheetIncrement": 106846,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 19237
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 42609
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 41113
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3887
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 582741,
+     "capitalExpenditures": 1785,
+     "adminCosts": 3250,
+     "debtPrincipal": 30000,
+     "debtInterest": 5280,
+     "totalExpenditures": 64110,
+     "taxIncrement": 94852,
+     "debtProceeds": 0,
+     "totalRevenue": 108374,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 627005,
+     "surplus": 627005,
+     "worksheetIncrement": 94852,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16297
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 37952
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 37231
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3372
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56276-007",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2001-08-13",
+   "terminationDate": "2021-03-23",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 979100,
+     "baseValue": 147600,
+     "increment": 831500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -31985,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 440,
+     "taxIncrement": 17032,
+     "debtProceeds": 0,
+     "totalRevenue": 17032,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15393,
+     "surplus": -15393,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -15393,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3630,
+     "taxIncrement": 17547,
+     "debtProceeds": 0,
+     "totalRevenue": 17757,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1266,
+     "surplus": -1266,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1266,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2164,
+     "taxIncrement": 17907,
+     "debtProceeds": 0,
+     "totalRevenue": 17946,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14516,
+     "surplus": 14516,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56276-008",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2008-09-22",
+   "terminationDate": "2031-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 5157200,
+     "baseValue": 1619700,
+     "increment": 3537500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 4441600,
+     "baseValue": 1619700,
+     "increment": 2821900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 5678100,
+     "baseValue": 1619700,
+     "increment": 4058400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 6376500,
+     "baseValue": 1619700,
+     "increment": 4756800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 6867500,
+     "baseValue": 1619700,
+     "increment": 5247800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 10376700,
+     "baseValue": 1619700,
+     "increment": 8757000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 10823100,
+     "baseValue": 1619700,
+     "increment": 9203400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -408483,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2552,
+     "taxIncrement": 56750,
+     "debtProceeds": 0,
+     "totalRevenue": 56788,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -354247,
+     "surplus": -354247,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -354247,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3630,
+     "taxIncrement": 63984,
+     "debtProceeds": 0,
+     "totalRevenue": 86154,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -271723,
+     "surplus": -271723,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -271723,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2165,
+     "taxIncrement": 70432,
+     "debtProceeds": 0,
+     "totalRevenue": 91878,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -182010,
+     "surplus": -182010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -182010,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6220,
+     "taxIncrement": 77863,
+     "debtProceeds": 0,
+     "totalRevenue": 102710,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -85520,
+     "surplus": -85520,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -85520,
+     "capitalExpenditures": 298234,
+     "adminCosts": 3775,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 336021,
+     "taxIncrement": 59588,
+     "debtProceeds": 311431,
+     "totalRevenue": 398133,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -23408,
+     "surplus": -23408,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -23408,
+     "capitalExpenditures": 9052,
+     "adminCosts": 1817,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29797,
+     "taxIncrement": 81607,
+     "debtProceeds": 735000,
+     "totalRevenue": 817770,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 764565,
+     "surplus": 764565,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 764565,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2297,
+     "taxIncrement": 86535,
+     "debtProceeds": 0,
+     "totalRevenue": 87300,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 849568,
+     "surplus": 849568,
+     "worksheetIncrement": 86535,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 15580
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 34509
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 33298
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3148
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 806864,
+     "capitalExpenditures": 0,
+     "adminCosts": 250,
+     "debtPrincipal": 125000,
+     "debtInterest": 48634,
+     "totalExpenditures": 884562,
+     "taxIncrement": 93588,
+     "debtProceeds": 0,
+     "totalRevenue": 100475,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22777,
+     "surplus": 22777,
+     "worksheetIncrement": 93588,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16080
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 37447
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 36735
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3326
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56276-009",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2016-07-11",
+   "terminationDate": "2036-07-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 55563700,
+     "baseValue": 36196600,
+     "increment": 19367100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 58304800,
+     "baseValue": 36196600,
+     "increment": 22108200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 77529200,
+     "baseValue": 42045800,
+     "increment": 35483400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 87065800,
+     "baseValue": 41585300,
+     "increment": 45480500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 86761100,
+     "baseValue": 41585300,
+     "increment": 45175800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 94722300,
+     "baseValue": 41585300,
+     "increment": 53137000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 102988000,
+     "baseValue": 41585300,
+     "increment": 61402700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -39241,
+     "capitalExpenditures": 2117929,
+     "adminCosts": 9687,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2141830,
+     "taxIncrement": 0,
+     "debtProceeds": 1335000,
+     "totalRevenue": 1335000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -846071,
+     "surplus": -846071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -846071,
+     "capitalExpenditures": 241698,
+     "adminCosts": 1202,
+     "debtPrincipal": 65295,
+     "debtInterest": 61885,
+     "totalExpenditures": 900231,
+     "taxIncrement": 75156,
+     "debtProceeds": 535000,
+     "totalRevenue": 635656,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1110646,
+     "surplus": -1110646,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1110646,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 76253,
+     "debtInterest": 64588,
+     "totalExpenditures": 345093,
+     "taxIncrement": 384156,
+     "debtProceeds": 0,
+     "totalRevenue": 402397,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1053342,
+     "surplus": -1053342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1053342,
+     "capitalExpenditures": 223672,
+     "adminCosts": 1150,
+     "debtPrincipal": 1728452,
+     "debtInterest": 66487,
+     "totalExpenditures": 2267161,
+     "taxIncrement": 426283,
+     "debtProceeds": 2625000,
+     "totalRevenue": 3119745,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -200758,
+     "surplus": -200758,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -200758,
+     "capitalExpenditures": 1235716,
+     "adminCosts": 17026,
+     "debtPrincipal": 110000,
+     "debtInterest": 62179,
+     "totalExpenditures": 1745341,
+     "taxIncrement": 466846,
+     "debtProceeds": 2165006,
+     "totalRevenue": 3649886,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1703787,
+     "surplus": 1703787,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1703787,
+     "capitalExpenditures": 2193875,
+     "adminCosts": 3502,
+     "debtPrincipal": 190000,
+     "debtInterest": 37020,
+     "totalExpenditures": 2595856,
+     "taxIncrement": 713508,
+     "debtProceeds": 0,
+     "totalRevenue": 1276585,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 384516,
+     "surplus": 384516,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 384516,
+     "capitalExpenditures": 6298052,
+     "adminCosts": 2615,
+     "debtPrincipal": 0,
+     "debtInterest": 138672,
+     "totalExpenditures": 8093972,
+     "taxIncrement": 827373,
+     "debtProceeds": 4500000,
+     "totalRevenue": 5829438,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1880018,
+     "surplus": -1880018,
+     "worksheetIncrement": 827373,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 148964
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 329948
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 318363
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 30098
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1880018,
+     "capitalExpenditures": 726610,
+     "adminCosts": 1650,
+     "debtPrincipal": 375000,
+     "debtInterest": 367438,
+     "totalExpenditures": 1875895,
+     "taxIncrement": 805651,
+     "debtProceeds": 0,
+     "totalRevenue": 940192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2815721,
+     "surplus": -2815721,
+     "worksheetIncrement": 805651,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 138426
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 322358
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 316231
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 28636
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56276-010",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2048-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 6647500,
+     "baseValue": 5749200,
+     "increment": 898300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 7390900,
+     "baseValue": 5749200,
+     "increment": 1641700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 8953400,
+     "baseValue": 5749200,
+     "increment": 3204200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 8705100,
+     "baseValue": 5749200,
+     "increment": 2955900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 9641800,
+     "baseValue": 5749200,
+     "increment": 3892600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -21075,
+     "capitalExpenditures": 0,
+     "adminCosts": 2165,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2965,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -24040,
+     "surplus": -24040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24040,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 316,
+     "taxIncrement": 18063,
+     "debtProceeds": 0,
+     "totalRevenue": 18063,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6293,
+     "surplus": -6293,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -6293,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15331,
+     "taxIncrement": 29866,
+     "debtProceeds": 0,
+     "totalRevenue": 29866,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 8242,
+     "surplus": 8242,
+     "worksheetIncrement": 29866,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 5377
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 11910
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 11492
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1087
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8242,
+     "capitalExpenditures": 0,
+     "adminCosts": 1850,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12754,
+     "taxIncrement": 57143,
+     "debtProceeds": 0,
+     "totalRevenue": 58892,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54380,
+     "surplus": 54380,
+     "worksheetIncrement": 57143,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 9818
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 22864
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 22430
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2031
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56276-011",
+   "coMuniCode": "56276",
+   "municipality": "REEDSBURG",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2023-08-14",
+   "terminationDate": "2043-08-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 33039800,
+     "baseValue": 30274400,
+     "increment": 2765400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 36807700,
+     "baseValue": 30274400,
+     "increment": 6533300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 43051900,
+     "baseValue": 30274400,
+     "increment": 12777500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 3162377,
+     "capitalExpenditures": 2122480,
+     "adminCosts": 1938,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2624965,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 537412,
+     "surplus": 537412,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 386827,
+     "capitalExpenditures": 1658301,
+     "adminCosts": 73560,
+     "debtPrincipal": 0,
+     "debtInterest": 200780,
+     "totalExpenditures": 2070534,
+     "taxIncrement": 49317,
+     "debtProceeds": 3418849,
+     "totalRevenue": 3468166,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1784459,
+     "surplus": 1784459,
+     "worksheetIncrement": 49317,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 8473
+      },
+      {
+       "kind": "municipal",
+       "name": "REEDSBURG",
+       "amount": 19733
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 19358
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1753
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56176-002",
+   "coMuniCode": "56176",
+   "municipality": "ROCK SPRINGS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2020-08-17",
+   "terminationDate": "2040-08-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 1432400,
+     "baseValue": 1229400,
+     "increment": 203000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 1970400,
+     "baseValue": 1229400,
+     "increment": 741000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 4617400,
+     "baseValue": 1229400,
+     "increment": 3388000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 5097300,
+     "baseValue": 1229400,
+     "increment": 3867900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 5776500,
+     "baseValue": 1229400,
+     "increment": 4547100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 7212400,
+     "baseValue": 1229400,
+     "increment": 5983000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 152758,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 198502,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1801862,
+     "futureProjectRevenue": 2000364,
+     "endingBalance": -198502,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -198502,
+     "capitalExpenditures": 487804,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1443489,
+     "taxIncrement": 3992,
+     "debtProceeds": 0,
+     "totalRevenue": 1074340,
+     "futureProjectCosts": 300000,
+     "futureProjectRevenue": 1828522,
+     "endingBalance": -567651,
+     "surplus": 960871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -504913,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2374,
+     "totalExpenditures": 177336,
+     "taxIncrement": 13823,
+     "debtProceeds": 0,
+     "totalRevenue": 73823,
+     "futureProjectCosts": 185402,
+     "futureProjectRevenue": 1754699,
+     "endingBalance": -608426,
+     "surplus": 960871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -608426,
+     "capitalExpenditures": 62695,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 62695,
+     "taxIncrement": 58466,
+     "debtProceeds": 150000,
+     "totalRevenue": 208466,
+     "futureProjectCosts": 1205000,
+     "futureProjectRevenue": 1780000,
+     "endingBalance": -462655,
+     "surplus": 112345,
+     "worksheetIncrement": 58466,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 11097
+      },
+      {
+       "kind": "municipal",
+       "name": "ROCK SPRINGS",
+       "amount": 21411
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 23716
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2242
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -462655,
+     "capitalExpenditures": 40515,
+     "adminCosts": 2500,
+     "debtPrincipal": 1310,
+     "debtInterest": 35796,
+     "totalExpenditures": 85070,
+     "taxIncrement": 63187,
+     "debtProceeds": 0,
+     "totalRevenue": 63187,
+     "futureProjectCosts": 464585,
+     "futureProjectRevenue": 1433568,
+     "endingBalance": -484538,
+     "surplus": 484445,
+     "worksheetIncrement": 63187,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 11852
+      },
+      {
+       "kind": "municipal",
+       "name": "ROCK SPRINGS",
+       "amount": 21808
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSBURG",
+       "amount": 27075
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2452
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56181-006",
+   "coMuniCode": "56181",
+   "municipality": "SAUK CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2001-10-09",
+   "terminationDate": "2026-03-25",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 8563100,
+     "baseValue": 1206300,
+     "increment": 7356800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 9771900,
+     "baseValue": 1206300,
+     "increment": 8565600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 9484700,
+     "baseValue": 1206300,
+     "increment": 8278400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 14072100,
+     "baseValue": 1206300,
+     "increment": 12865800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 12668800,
+     "baseValue": 1206300,
+     "increment": 11462500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 14034300,
+     "baseValue": 1206300,
+     "increment": 12828000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 731273,
+     "capitalExpenditures": 295025,
+     "adminCosts": 4012,
+     "debtPrincipal": 22235,
+     "debtInterest": 12893,
+     "totalExpenditures": 334165,
+     "taxIncrement": 156652,
+     "debtProceeds": 0,
+     "totalRevenue": 166031,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 563139,
+     "surplus": 563139,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 563139,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 731427,
+     "taxIncrement": 131541,
+     "debtProceeds": 0,
+     "totalRevenue": 192038,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 23750,
+     "surplus": 23750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 23750,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 133875,
+     "taxIncrement": 128077,
+     "debtProceeds": 0,
+     "totalRevenue": 135124,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 24999,
+     "surplus": 24999,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 24999,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 157985,
+     "taxIncrement": 152359,
+     "debtProceeds": 0,
+     "totalRevenue": 158582,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25596,
+     "surplus": 25596,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 25596,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 176728,
+     "taxIncrement": 169085,
+     "debtProceeds": 0,
+     "totalRevenue": 176132,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25000,
+     "surplus": 25000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 25000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 155749,
+     "taxIncrement": 148702,
+     "debtProceeds": 0,
+     "totalRevenue": 155749,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25000,
+     "surplus": 25000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 25000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 222755,
+     "taxIncrement": 215708,
+     "debtProceeds": 0,
+     "totalRevenue": 222755,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25000,
+     "surplus": 25000,
+     "worksheetIncrement": 215707,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 42298
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 65884
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 99012
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 8514
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 25000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 184836,
+     "taxIncrement": 182720,
+     "debtProceeds": 0,
+     "totalRevenue": 193427,
+     "futureProjectCosts": 222235,
+     "futureProjectRevenue": 188644,
+     "endingBalance": 33591,
+     "surplus": 0,
+     "worksheetIncrement": 182720,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 35224
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 55313
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 84917
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7266
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56181-007",
+   "coMuniCode": "56181",
+   "municipality": "SAUK CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2005-03-29",
+   "terminationDate": "2035-03-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 3866900,
+     "baseValue": 706200,
+     "increment": 3160700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4339600,
+     "baseValue": 706200,
+     "increment": 3633400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 4434400,
+     "baseValue": 706200,
+     "increment": 3728200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6733400,
+     "baseValue": 706200,
+     "increment": 6027200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 6975500,
+     "baseValue": 706200,
+     "increment": 6269300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 10163700,
+     "baseValue": 706200,
+     "increment": 9457500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 10502200,
+     "baseValue": 706200,
+     "increment": 9796000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -905856,
+     "capitalExpenditures": 395,
+     "adminCosts": 9633,
+     "debtPrincipal": 114009,
+     "debtInterest": 101083,
+     "totalExpenditures": 225120,
+     "taxIncrement": 63677,
+     "debtProceeds": 0,
+     "totalRevenue": 63816,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1067160,
+     "surplus": -1067160,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1067160,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 428229,
+     "debtInterest": 66494,
+     "totalExpenditures": 499131,
+     "taxIncrement": 55766,
+     "debtProceeds": 310000,
+     "totalRevenue": 1046819,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -519472,
+     "surplus": -519472,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -519472,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1029369,
+     "debtInterest": 64064,
+     "totalExpenditures": 1095838,
+     "taxIncrement": 59770,
+     "debtProceeds": 790000,
+     "totalRevenue": 992205,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -623105,
+     "surplus": -623105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -623105,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 122000,
+     "debtInterest": 28827,
+     "totalExpenditures": 152392,
+     "taxIncrement": 65458,
+     "debtProceeds": 0,
+     "totalRevenue": 223887,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -551610,
+     "surplus": -551610,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -551610,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 127000,
+     "debtInterest": 24781,
+     "totalExpenditures": 153245,
+     "taxIncrement": 71723,
+     "debtProceeds": 0,
+     "totalRevenue": 248365,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -456490,
+     "surplus": -456490,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -456490,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 127018,
+     "debtInterest": 20275,
+     "totalExpenditures": 149520,
+     "taxIncrement": 66968,
+     "debtProceeds": 0,
+     "totalRevenue": 222430,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -383580,
+     "surplus": -383580,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -383580,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 126982,
+     "debtInterest": 15708,
+     "totalExpenditures": 143747,
+     "taxIncrement": 101052,
+     "debtProceeds": 0,
+     "totalRevenue": 318264,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -209063,
+     "surplus": -209063,
+     "worksheetIncrement": 101052,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 19815
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 30864
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 46384
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3989
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -209063,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 9542,
+     "totalExpenditures": 80983,
+     "taxIncrement": 99937,
+     "debtProceeds": 0,
+     "totalRevenue": 285096,
+     "futureProjectCosts": 504266,
+     "futureProjectRevenue": 1421295,
+     "endingBalance": -4950,
+     "surplus": 912079,
+     "worksheetIncrement": 99937,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 19266
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 30253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 46444
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3974
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56181-008",
+   "coMuniCode": "56181",
+   "municipality": "SAUK CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2005-03-29",
+   "terminationDate": "2032-03-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 26503900,
+     "baseValue": 14893500,
+     "increment": 11610400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 30315900,
+     "baseValue": 14893500,
+     "increment": 15422400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 30014000,
+     "baseValue": 14893500,
+     "increment": 15120500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 37159300,
+     "baseValue": 14893500,
+     "increment": 22265800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 34092800,
+     "baseValue": 14893500,
+     "increment": 19199300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 39027200,
+     "baseValue": 14893500,
+     "increment": 24133700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 39568400,
+     "baseValue": 14893500,
+     "increment": 24674900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -497233,
+     "capitalExpenditures": 269606,
+     "adminCosts": 3857,
+     "debtPrincipal": 140505,
+     "debtInterest": 134598,
+     "totalExpenditures": 592992,
+     "taxIncrement": 113158,
+     "debtProceeds": 0,
+     "totalRevenue": 375769,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -714456,
+     "surplus": -714456,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -714456,
+     "capitalExpenditures": 7650,
+     "adminCosts": 0,
+     "debtPrincipal": 333176,
+     "debtInterest": 89611,
+     "totalExpenditures": 435993,
+     "taxIncrement": 152791,
+     "debtProceeds": 190000,
+     "totalRevenue": 587033,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -563416,
+     "surplus": -563416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -563416,
+     "capitalExpenditures": 500,
+     "adminCosts": 0,
+     "debtPrincipal": 2355894,
+     "debtInterest": 98903,
+     "totalExpenditures": 2457446,
+     "taxIncrement": 222341,
+     "debtProceeds": 2135000,
+     "totalRevenue": 2371539,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -649323,
+     "surplus": -649323,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -649323,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 178000,
+     "debtInterest": 46637,
+     "totalExpenditures": 225541,
+     "taxIncrement": 240451,
+     "debtProceeds": 0,
+     "totalRevenue": 250385,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -624479,
+     "surplus": -624479,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -624479,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 188000,
+     "debtInterest": 43359,
+     "totalExpenditures": 232608,
+     "taxIncrement": 304438,
+     "debtProceeds": 0,
+     "totalRevenue": 313469,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -543618,
+     "surplus": -543618,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -543618,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 188000,
+     "debtInterest": 35862,
+     "totalExpenditures": 227645,
+     "taxIncrement": 271604,
+     "debtProceeds": 0,
+     "totalRevenue": 275009,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -496254,
+     "surplus": -496254,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -496254,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 188000,
+     "debtInterest": 31140,
+     "totalExpenditures": 222100,
+     "taxIncrement": 373308,
+     "debtProceeds": 0,
+     "totalRevenue": 375587,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -342767,
+     "surplus": -342767,
+     "worksheetIncrement": 373307,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 73201
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 114020
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 171352
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 14735
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -342767,
+     "capitalExpenditures": 12729,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 26580,
+     "totalExpenditures": 191527,
+     "taxIncrement": 306049,
+     "debtProceeds": 0,
+     "totalRevenue": 314594,
+     "futureProjectCosts": 1735443,
+     "futureProjectRevenue": 2544122,
+     "endingBalance": -219700,
+     "surplus": 588979,
+     "worksheetIncrement": 306049,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 59000
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 92647
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 142232
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 12170
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56181-009",
+   "coMuniCode": "56181",
+   "municipality": "SAUK CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2015-09-08",
+   "terminationDate": "2042-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 4712300,
+     "baseValue": 3331900,
+     "increment": 1380400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 5378500,
+     "baseValue": 3331900,
+     "increment": 2046600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 7123000,
+     "baseValue": 3331900,
+     "increment": 3791100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 17197500,
+     "baseValue": 3331900,
+     "increment": 13865600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 24037900,
+     "baseValue": 3331900,
+     "increment": 20706000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 23956700,
+     "baseValue": 3331900,
+     "increment": 20624800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 25323300,
+     "baseValue": 3331900,
+     "increment": 21991400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1665913,
+     "capitalExpenditures": 943320,
+     "adminCosts": 48818,
+     "debtPrincipal": 80013,
+     "debtInterest": 59331,
+     "totalExpenditures": 1186843,
+     "taxIncrement": 7247,
+     "debtProceeds": 0,
+     "totalRevenue": 39929,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 518999,
+     "surplus": 518999,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 518999,
+     "capitalExpenditures": 115229,
+     "adminCosts": 0,
+     "debtPrincipal": 84085,
+     "debtInterest": 59826,
+     "totalExpenditures": 311157,
+     "taxIncrement": 0,
+     "debtProceeds": 791000,
+     "totalRevenue": 1003728,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1211570,
+     "surplus": 1211570,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1211570,
+     "capitalExpenditures": 109772,
+     "adminCosts": 0,
+     "debtPrincipal": 2573347,
+     "debtInterest": 105208,
+     "totalExpenditures": 2817483,
+     "taxIncrement": 0,
+     "debtProceeds": 2470000,
+     "totalRevenue": 2697441,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1091528,
+     "surplus": 1091528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1091528,
+     "capitalExpenditures": 1050979,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 37657,
+     "totalExpenditures": 1231623,
+     "taxIncrement": 28588,
+     "debtProceeds": 0,
+     "totalRevenue": 183771,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 43676,
+     "surplus": 43676,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 43676,
+     "capitalExpenditures": 51170,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 38065,
+     "totalExpenditures": 322406,
+     "taxIncrement": 40400,
+     "debtProceeds": 0,
+     "totalRevenue": 227238,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51492,
+     "surplus": -51492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -51492,
+     "capitalExpenditures": 26533,
+     "adminCosts": 0,
+     "debtPrincipal": 145000,
+     "debtInterest": 37398,
+     "totalExpenditures": 250177,
+     "taxIncrement": 68098,
+     "debtProceeds": 0,
+     "totalRevenue": 163535,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -138134,
+     "surplus": -138134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -138134,
+     "capitalExpenditures": 40303,
+     "adminCosts": 0,
+     "debtPrincipal": 145000,
+     "debtInterest": 34547,
+     "totalExpenditures": 246351,
+     "taxIncrement": 232470,
+     "debtProceeds": 0,
+     "totalRevenue": 366862,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17623,
+     "surplus": -17623,
+     "worksheetIncrement": 232470,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 45584
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 71004
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 106706
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 9176
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -17623,
+     "capitalExpenditures": 26097,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 28898,
+     "totalExpenditures": 207216,
+     "taxIncrement": 330067,
+     "debtProceeds": 0,
+     "totalRevenue": 433063,
+     "futureProjectCosts": 3892126,
+     "futureProjectRevenue": 5787710,
+     "endingBalance": 208224,
+     "surplus": 2103808,
+     "worksheetIncrement": 330067,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 63630
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 99918
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 153394
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 13125
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56181-010",
+   "coMuniCode": "56181",
+   "municipality": "SAUK CITY",
+   "muniType": "VILLAGE",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2023-09-12",
+   "terminationDate": "2050-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 5228700,
+     "baseValue": 5078000,
+     "increment": 150700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 9459200,
+     "baseValue": 5078000,
+     "increment": 4381200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 9307900,
+     "baseValue": 5078000,
+     "increment": 4229900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -85437,
+     "capitalExpenditures": 1721260,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 76424,
+     "totalExpenditures": 1986433,
+     "taxIncrement": 0,
+     "debtProceeds": 1730000,
+     "totalRevenue": 1787846,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -284024,
+     "surplus": -284024,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -284024,
+     "capitalExpenditures": 43223,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 93197,
+     "totalExpenditures": 208375,
+     "taxIncrement": 2402,
+     "debtProceeds": 0,
+     "totalRevenue": 2402,
+     "futureProjectCosts": 2396967,
+     "futureProjectRevenue": 3480853,
+     "endingBalance": -489997,
+     "surplus": 593889,
+     "worksheetIncrement": 2402,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 463
+      },
+      {
+       "kind": "municipal",
+       "name": "SAUK CITY",
+       "amount": 727
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SAUK PRAIRIE",
+       "amount": 1116
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 96
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56182-006",
+   "coMuniCode": "56182",
+   "municipality": "SPRING GREEN",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2017-04-12",
+   "terminationDate": "2038-04-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 26042200,
+     "baseValue": 18338500,
+     "increment": 7703700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 30135700,
+     "baseValue": 18338500,
+     "increment": 11797200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 27521000,
+     "baseValue": 18338500,
+     "increment": 9182500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 31782100,
+     "baseValue": 18338500,
+     "increment": 13443600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 33880400,
+     "baseValue": 16025900,
+     "increment": 17854500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 43302100,
+     "baseValue": 16025900,
+     "increment": 27276200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 46991600,
+     "baseValue": 16025900,
+     "increment": 30965700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -212478,
+     "capitalExpenditures": 478371,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 21020,
+     "totalExpenditures": 511032,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 343961,
+     "futureProjectCosts": 7510678,
+     "futureProjectRevenue": 8058734,
+     "endingBalance": -379549,
+     "surplus": 168507,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -379549,
+     "capitalExpenditures": 2031746,
+     "adminCosts": 808,
+     "debtPrincipal": 930000,
+     "debtInterest": 26235,
+     "totalExpenditures": 3060675,
+     "taxIncrement": 33056,
+     "debtProceeds": 3135000,
+     "totalRevenue": 3299237,
+     "futureProjectCosts": 4146970,
+     "futureProjectRevenue": 4358713,
+     "endingBalance": -140987,
+     "surplus": 70756,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -140987,
+     "capitalExpenditures": 0,
+     "adminCosts": 851,
+     "debtPrincipal": 0,
+     "debtInterest": 76208,
+     "totalExpenditures": 79693,
+     "taxIncrement": 80208,
+     "debtProceeds": 0,
+     "totalRevenue": 80208,
+     "futureProjectCosts": 4079044,
+     "futureProjectRevenue": 4447650,
+     "endingBalance": -140472,
+     "surplus": 228134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -140472,
+     "capitalExpenditures": 0,
+     "adminCosts": 884,
+     "debtPrincipal": 0,
+     "debtInterest": 85426,
+     "totalExpenditures": 88708,
+     "taxIncrement": 165095,
+     "debtProceeds": 0,
+     "totalRevenue": 165095,
+     "futureProjectCosts": 3990244,
+     "futureProjectRevenue": 4399174,
+     "endingBalance": -64085,
+     "surplus": 344845,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -64085,
+     "capitalExpenditures": 0,
+     "adminCosts": 971,
+     "debtPrincipal": 0,
+     "debtInterest": 85300,
+     "totalExpenditures": 91096,
+     "taxIncrement": 242294,
+     "debtProceeds": 0,
+     "totalRevenue": 242294,
+     "futureProjectCosts": 3905294,
+     "futureProjectRevenue": 4067761,
+     "endingBalance": 87113,
+     "surplus": 249580,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 87113,
+     "capitalExpenditures": 0,
+     "adminCosts": 998,
+     "debtPrincipal": 60000,
+     "debtInterest": 85300,
+     "totalExpenditures": 148848,
+     "taxIncrement": 170685,
+     "debtProceeds": 0,
+     "totalRevenue": 175862,
+     "futureProjectCosts": 3756644,
+     "futureProjectRevenue": 3871837,
+     "endingBalance": 114127,
+     "surplus": 229320,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 114127,
+     "capitalExpenditures": 0,
+     "adminCosts": 1052,
+     "debtPrincipal": 170000,
+     "debtInterest": 82900,
+     "totalExpenditures": 256552,
+     "taxIncrement": 234567,
+     "debtProceeds": 0,
+     "totalRevenue": 238531,
+     "futureProjectCosts": 4282886,
+     "futureProjectRevenue": 4554852,
+     "endingBalance": 96106,
+     "surplus": 368072,
+     "worksheetIncrement": 234567,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 44032
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING GREEN",
+       "amount": 75575
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER VALLEY (SPRING GREEN)",
+       "amount": 106063
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 8897
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 96106,
+     "capitalExpenditures": 0,
+     "adminCosts": 1074,
+     "debtPrincipal": 170000,
+     "debtInterest": 76100,
+     "totalExpenditures": 249924,
+     "taxIncrement": 297668,
+     "debtProceeds": 0,
+     "totalRevenue": 387187,
+     "futureProjectCosts": 4032383,
+     "futureProjectRevenue": 7276733,
+     "endingBalance": 233369,
+     "surplus": 3477719,
+     "worksheetIncrement": 297668,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 54709
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING GREEN",
+       "amount": 100359
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER VALLEY (SPRING GREEN)",
+       "amount": 131282
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 11318
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56191-002",
+   "coMuniCode": "56191",
+   "municipality": "WEST BARABOO",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "1997-09-25",
+   "terminationDate": "2024-09-25",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -822532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 54811,
+     "debtInterest": 12946,
+     "totalExpenditures": 104186,
+     "taxIncrement": 500976,
+     "debtProceeds": 0,
+     "totalRevenue": 502911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -423807,
+     "surplus": -423807,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -423807,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 56647,
+     "debtInterest": 11111,
+     "totalExpenditures": 79872,
+     "taxIncrement": 526191,
+     "debtProceeds": 0,
+     "totalRevenue": 545864,
+     "futureProjectCosts": 314742,
+     "futureProjectRevenue": 517458,
+     "endingBalance": 42185,
+     "surplus": 244901,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "56191-003",
+   "coMuniCode": "56191",
+   "municipality": "WEST BARABOO",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2018-09-13",
+   "terminationDate": "2038-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 1016000,
+     "baseValue": 10611600,
+     "increment": -9595600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 9562100,
+     "baseValue": 10611600,
+     "increment": -1049500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 13115700,
+     "baseValue": 10611600,
+     "increment": 2504100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 13636500,
+     "baseValue": 10611600,
+     "increment": 3024900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 14037200,
+     "baseValue": 10277700,
+     "increment": 3759500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 30913200,
+     "baseValue": 10277700,
+     "increment": 20635500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 30506000,
+     "baseValue": 10277700,
+     "increment": 20228300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28758,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 5753,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 249828,
+     "endingBalance": -23005,
+     "surplus": 226823,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28758,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 5753,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 249828,
+     "endingBalance": -23005,
+     "surplus": 226823,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 219433,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6611,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 212822,
+     "surplus": 212822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 212822,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7029,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2105,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 207898,
+     "surplus": 207898,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 207898,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 42412,
+     "taxIncrement": 48338,
+     "debtProceeds": 0,
+     "totalRevenue": 77835,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 243321,
+     "surplus": 243321,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 243321,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32447,
+     "taxIncrement": 53437,
+     "debtProceeds": 0,
+     "totalRevenue": 84106,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 294980,
+     "surplus": 294980,
+     "worksheetIncrement": 53437,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 10746
+      },
+      {
+       "kind": "municipal",
+       "name": "WEST BARABOO",
+       "amount": 17341
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 23348
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2002
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 294980,
+     "capitalExpenditures": 12273,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58590,
+     "taxIncrement": 64283,
+     "debtProceeds": 0,
+     "totalRevenue": 105948,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 342338,
+     "surplus": 342338,
+     "worksheetIncrement": 64283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 12433
+      },
+      {
+       "kind": "municipal",
+       "name": "WEST BARABOO",
+       "amount": 21157
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARABOO",
+       "amount": 28310
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2383
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56291-002",
+   "coMuniCode": "56291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SAUK",
+   "createdDate": "2000-11-20",
+   "terminationDate": "2031-11-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 38888600,
+     "baseValue": 15582600,
+     "increment": 23306000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 40293200,
+     "baseValue": 15582600,
+     "increment": 24710600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 46914200,
+     "baseValue": 15582600,
+     "increment": 31331600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 84889900,
+     "baseValue": 15582600,
+     "increment": 69307300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 85771000,
+     "baseValue": 14138100,
+     "increment": 71632900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 90413000,
+     "baseValue": 14138100,
+     "increment": 76274900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 133910300,
+     "baseValue": 14138100,
+     "increment": 119772200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2483111,
+     "capitalExpenditures": 0,
+     "adminCosts": 6502,
+     "debtPrincipal": 130000,
+     "debtInterest": 38657,
+     "totalExpenditures": 177509,
+     "taxIncrement": 417569,
+     "debtProceeds": 0,
+     "totalRevenue": 460542,
+     "futureProjectCosts": 6816144,
+     "futureProjectRevenue": 4050000,
+     "endingBalance": 2766144,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2766144,
+     "capitalExpenditures": 0,
+     "adminCosts": 7070,
+     "debtPrincipal": 875000,
+     "debtInterest": 32553,
+     "totalExpenditures": 977775,
+     "taxIncrement": 450025,
+     "debtProceeds": 0,
+     "totalRevenue": 529130,
+     "futureProjectCosts": 5917499,
+     "futureProjectRevenue": 3600000,
+     "endingBalance": 2317499,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2317499,
+     "capitalExpenditures": 1378058,
+     "adminCosts": 19031,
+     "debtPrincipal": 0,
+     "debtInterest": 77864,
+     "totalExpenditures": 1475103,
+     "taxIncrement": 446011,
+     "debtProceeds": 6600000,
+     "totalRevenue": 7229846,
+     "futureProjectCosts": 13472242,
+     "futureProjectRevenue": 5400000,
+     "endingBalance": 8072242,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 8072242,
+     "capitalExpenditures": 3533692,
+     "adminCosts": 17307,
+     "debtPrincipal": 465000,
+     "debtInterest": 65410,
+     "totalExpenditures": 4331559,
+     "taxIncrement": 515065,
+     "debtProceeds": 0,
+     "totalRevenue": 594233,
+     "futureProjectCosts": 15634916,
+     "futureProjectRevenue": 11300000,
+     "endingBalance": 4334916,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4297994,
+     "capitalExpenditures": 1557437,
+     "adminCosts": 20902,
+     "debtPrincipal": 405000,
+     "debtInterest": 61039,
+     "totalExpenditures": 2044528,
+     "taxIncrement": 535956,
+     "debtProceeds": 0,
+     "totalRevenue": 1255873,
+     "futureProjectCosts": 14259339,
+     "futureProjectRevenue": 10750000,
+     "endingBalance": 3509339,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3509339,
+     "capitalExpenditures": 3356517,
+     "adminCosts": 14226,
+     "debtPrincipal": 550000,
+     "debtInterest": 142360,
+     "totalExpenditures": 4313253,
+     "taxIncrement": 611179,
+     "debtProceeds": 3745000,
+     "totalRevenue": 4643315,
+     "futureProjectCosts": 27839401,
+     "futureProjectRevenue": 24000000,
+     "endingBalance": 3839401,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3839401,
+     "capitalExpenditures": 147619,
+     "adminCosts": 15917,
+     "debtPrincipal": 1070000,
+     "debtInterest": 260538,
+     "totalExpenditures": 1494224,
+     "taxIncrement": 1232546,
+     "debtProceeds": 0,
+     "totalRevenue": 1472567,
+     "futureProjectCosts": 25817744,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 3817744,
+     "surplus": 0,
+     "worksheetIncrement": 1232546,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 227005
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 514185
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 445490
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 45866
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3817745,
+     "capitalExpenditures": 1623,
+     "adminCosts": 20733,
+     "debtPrincipal": 1210000,
+     "debtInterest": 187000,
+     "totalExpenditures": 1444506,
+     "taxIncrement": 1223303,
+     "debtProceeds": 0,
+     "totalRevenue": 1708121,
+     "futureProjectCosts": 26081360,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 4081360,
+     "surplus": 0,
+     "worksheetIncrement": 1223303,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 219494
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 512966
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 445437
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 45406
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56291-003",
+   "coMuniCode": "56291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": true,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2005-05-17",
+   "terminationDate": "2045-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 3658900,
+     "baseValue": 1965200,
+     "increment": 1693700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4655700,
+     "baseValue": 1965200,
+     "increment": 2690500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 5300700,
+     "baseValue": 1965200,
+     "increment": 3335500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6936600,
+     "baseValue": 1965200,
+     "increment": 4971400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 6660100,
+     "baseValue": 1877200,
+     "increment": 4782900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 6995500,
+     "baseValue": 1877200,
+     "increment": 5118300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 3363100,
+     "baseValue": 1877200,
+     "increment": 1485900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3684630,
+     "capitalExpenditures": 60863,
+     "adminCosts": 4803,
+     "debtPrincipal": 930000,
+     "debtInterest": 690436,
+     "totalExpenditures": 1814385,
+     "taxIncrement": 1763248,
+     "debtProceeds": 0,
+     "totalRevenue": 1990766,
+     "futureProjectCosts": 49761011,
+     "futureProjectRevenue": 45900000,
+     "endingBalance": 3861011,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 3861011,
+     "capitalExpenditures": 228418,
+     "adminCosts": 7067,
+     "debtPrincipal": 1165000,
+     "debtInterest": 459536,
+     "totalExpenditures": 1987429,
+     "taxIncrement": 2074325,
+     "debtProceeds": 0,
+     "totalRevenue": 2330997,
+     "futureProjectCosts": 48404579,
+     "futureProjectRevenue": 44200000,
+     "endingBalance": 4204579,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 4204579,
+     "capitalExpenditures": 346123,
+     "adminCosts": 16560,
+     "debtPrincipal": 1180000,
+     "debtInterest": 452921,
+     "totalExpenditures": 2121962,
+     "taxIncrement": 1758056,
+     "debtProceeds": 0,
+     "totalRevenue": 1989135,
+     "futureProjectCosts": 46571752,
+     "futureProjectRevenue": 42500000,
+     "endingBalance": 4071752,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 4084309,
+     "capitalExpenditures": 270453,
+     "adminCosts": 11235,
+     "debtPrincipal": 1210000,
+     "debtInterest": 418084,
+     "totalExpenditures": 2346103,
+     "taxIncrement": 1726088,
+     "debtProceeds": 0,
+     "totalRevenue": 1775100,
+     "futureProjectCosts": 29013306,
+     "futureProjectRevenue": 25500000,
+     "endingBalance": 3513306,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3511515,
+     "capitalExpenditures": 267162,
+     "adminCosts": 39111,
+     "debtPrincipal": 1240000,
+     "debtInterest": 382236,
+     "totalExpenditures": 2285452,
+     "taxIncrement": 2046652,
+     "debtProceeds": 0,
+     "totalRevenue": 2126737,
+     "futureProjectCosts": 27352800,
+     "futureProjectRevenue": 24000000,
+     "endingBalance": 3352800,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3352800,
+     "capitalExpenditures": 133372,
+     "adminCosts": 23350,
+     "debtPrincipal": 1270000,
+     "debtInterest": 351499,
+     "totalExpenditures": 2082358,
+     "taxIncrement": 2025902,
+     "debtProceeds": 0,
+     "totalRevenue": 2212481,
+     "futureProjectCosts": 25482923,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 3482923,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3482923,
+     "capitalExpenditures": 3541661,
+     "adminCosts": 15938,
+     "debtPrincipal": 1325000,
+     "debtInterest": 389327,
+     "totalExpenditures": 7520405,
+     "taxIncrement": 1715530,
+     "debtProceeds": 9335000,
+     "totalRevenue": 12946777,
+     "futureProjectCosts": 30909295,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 8909295,
+     "surplus": 0,
+     "worksheetIncrement": 1715530,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 250344
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 686132
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 594464
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 61203
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 107104
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16283
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8768515,
+     "capitalExpenditures": 3453553,
+     "adminCosts": 20758,
+     "debtPrincipal": 1685000,
+     "debtInterest": 777970,
+     "totalExpenditures": 6292212,
+     "taxIncrement": 2007982,
+     "debtProceeds": 0,
+     "totalRevenue": 2561245,
+     "futureProjectCosts": 27037548,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 5037548,
+     "surplus": 0,
+     "worksheetIncrement": 2007981,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 282627
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 808686
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 702227
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 71583
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 128203
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 14656
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "56291-004",
+   "coMuniCode": "56291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "JUNEAU",
+   "createdDate": "2006-07-31",
+   "terminationDate": "2026-07-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 4447100,
+     "baseValue": 1464100,
+     "increment": 2983000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 4050800,
+     "baseValue": 1464100,
+     "increment": 2586700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 3822800,
+     "baseValue": 1464100,
+     "increment": 2358700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 4308100,
+     "baseValue": 1464100,
+     "increment": 2844000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 4845000,
+     "baseValue": 1464100,
+     "increment": 3380900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 5124100,
+     "baseValue": 1464100,
+     "increment": 3660000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 5376400,
+     "baseValue": 1464100,
+     "increment": 3912300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 114435,
+     "capitalExpenditures": 0,
+     "adminCosts": 4793,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4943,
+     "taxIncrement": 20791,
+     "debtProceeds": 0,
+     "totalRevenue": 21890,
+     "futureProjectCosts": 306382,
+     "futureProjectRevenue": 175000,
+     "endingBalance": 131382,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 131382,
+     "capitalExpenditures": 0,
+     "adminCosts": 4967,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4967,
+     "taxIncrement": 35273,
+     "debtProceeds": 0,
+     "totalRevenue": 38518,
+     "futureProjectCosts": 479933,
+     "futureProjectRevenue": 315000,
+     "endingBalance": 164933,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 164933,
+     "capitalExpenditures": 0,
+     "adminCosts": 7983,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7983,
+     "taxIncrement": 50578,
+     "debtProceeds": 0,
+     "totalRevenue": 52724,
+     "futureProjectCosts": 569674,
+     "futureProjectRevenue": 360000,
+     "endingBalance": 209674,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 209674,
+     "capitalExpenditures": 0,
+     "adminCosts": 4651,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4801,
+     "taxIncrement": 66439,
+     "debtProceeds": 0,
+     "totalRevenue": 66673,
+     "futureProjectCosts": 546546,
+     "futureProjectRevenue": 275000,
+     "endingBalance": 271546,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 271546,
+     "capitalExpenditures": 0,
+     "adminCosts": 5082,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5232,
+     "taxIncrement": 56104,
+     "debtProceeds": 0,
+     "totalRevenue": 61610,
+     "futureProjectCosts": 567924,
+     "futureProjectRevenue": 240000,
+     "endingBalance": 327924,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 327924,
+     "capitalExpenditures": 290941,
+     "adminCosts": 4470,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 295561,
+     "taxIncrement": 46011,
+     "debtProceeds": 0,
+     "totalRevenue": 59528,
+     "futureProjectCosts": 271891,
+     "futureProjectRevenue": 180000,
+     "endingBalance": 91891,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 91891,
+     "capitalExpenditures": 0,
+     "adminCosts": 4667,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4817,
+     "taxIncrement": 50577,
+     "debtProceeds": 0,
+     "totalRevenue": 56130,
+     "futureProjectCosts": 253204,
+     "futureProjectRevenue": 110000,
+     "endingBalance": 143204,
+     "surplus": 0,
+     "worksheetIncrement": 50577,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 9315
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 21099
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 18281
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1882
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 143206,
+     "capitalExpenditures": 0,
+     "adminCosts": 17233,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17383,
+     "taxIncrement": 57737,
+     "debtProceeds": 0,
+     "totalRevenue": 64018,
+     "futureProjectCosts": 309841,
+     "futureProjectRevenue": 120000,
+     "endingBalance": 189841,
+     "surplus": 0,
+     "worksheetIncrement": 57737,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 10360
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 24211
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 21023
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2143
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

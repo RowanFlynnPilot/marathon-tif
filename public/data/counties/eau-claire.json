@@ -1,0 +1,3306 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "EAU CLAIRE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "18201-002",
+   "coMuniCode": "18201",
+   "municipality": "ALTOONA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2000-07-31",
+   "terminationDate": "2023-03-23",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 13748800,
+     "baseValue": 1194900,
+     "increment": 12553900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 14267100,
+     "baseValue": 1194900,
+     "increment": 13072200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 13126100,
+     "baseValue": 1194900,
+     "increment": 11931200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2400,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 262752,
+     "taxIncrement": 249198,
+     "debtProceeds": 0,
+     "totalRevenue": 262752,
+     "futureProjectCosts": 1911464,
+     "futureProjectRevenue": 2821286,
+     "endingBalance": 0,
+     "surplus": 909822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 951925,
+     "adminCosts": 10133,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 971514,
+     "taxIncrement": 241306,
+     "debtProceeds": 0,
+     "totalRevenue": 323965,
+     "futureProjectCosts": 226648,
+     "futureProjectRevenue": 1784019,
+     "endingBalance": -647549,
+     "surplus": 909822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -647549,
+     "capitalExpenditures": 22825,
+     "adminCosts": 1991,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43262,
+     "taxIncrement": 249104,
+     "debtProceeds": 0,
+     "totalRevenue": 263995,
+     "futureProjectCosts": 112250,
+     "futureProjectRevenue": 1381695,
+     "endingBalance": -426816,
+     "surplus": 842629,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -426815,
+     "capitalExpenditures": 3384,
+     "adminCosts": 2657,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24487,
+     "taxIncrement": 261639,
+     "debtProceeds": 0,
+     "totalRevenue": 275296,
+     "futureProjectCosts": 70338,
+     "futureProjectRevenue": 825885,
+     "endingBalance": -176006,
+     "surplus": 579541,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -176007,
+     "capitalExpenditures": 0,
+     "adminCosts": 2666,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21112,
+     "taxIncrement": 255610,
+     "debtProceeds": 0,
+     "totalRevenue": 270501,
+     "futureProjectCosts": 228068,
+     "futureProjectRevenue": 241949,
+     "endingBalance": 73382,
+     "surplus": 87263,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "18201-003",
+   "coMuniCode": "18201",
+   "municipality": "ALTOONA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2001-09-13",
+   "terminationDate": "2025-03-27",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 256273400,
+     "baseValue": 4837300,
+     "increment": 251436100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 258680900,
+     "baseValue": 4837300,
+     "increment": 253843600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 273240500,
+     "baseValue": 4837300,
+     "increment": 268403200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 387553000,
+     "baseValue": 4837300,
+     "increment": 382715700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 397393000,
+     "baseValue": 4837300,
+     "increment": 392555700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 896352,
+     "capitalExpenditures": 3077598,
+     "adminCosts": 0,
+     "debtPrincipal": 1896647,
+     "debtInterest": 585847,
+     "totalExpenditures": 5720265,
+     "taxIncrement": 4278138,
+     "debtProceeds": 0,
+     "totalRevenue": 4671420,
+     "futureProjectCosts": 18261338,
+     "futureProjectRevenue": 30136434,
+     "endingBalance": -152493,
+     "surplus": 11722603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -152493,
+     "capitalExpenditures": 4468105,
+     "adminCosts": 84541,
+     "debtPrincipal": 1890571,
+     "debtInterest": 364161,
+     "totalExpenditures": 7125765,
+     "taxIncrement": 4345645,
+     "debtProceeds": 0,
+     "totalRevenue": 4981839,
+     "futureProjectCosts": 18810442,
+     "futureProjectRevenue": 31411454,
+     "endingBalance": -2296419,
+     "surplus": 10304593,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2296419,
+     "capitalExpenditures": 1061320,
+     "adminCosts": 37154,
+     "debtPrincipal": 2004712,
+     "debtInterest": 485169,
+     "totalExpenditures": 3641655,
+     "taxIncrement": 4306208,
+     "debtProceeds": 0,
+     "totalRevenue": 4535588,
+     "futureProjectCosts": 14961171,
+     "futureProjectRevenue": 21000971,
+     "endingBalance": -1402486,
+     "surplus": 4637314,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1402486,
+     "capitalExpenditures": 257437,
+     "adminCosts": 41887,
+     "debtPrincipal": 7852832,
+     "debtInterest": 422894,
+     "totalExpenditures": 8580298,
+     "taxIncrement": 5240235,
+     "debtProceeds": 5860000,
+     "totalRevenue": 11368004,
+     "futureProjectCosts": 13586512,
+     "futureProjectRevenue": 17630125,
+     "endingBalance": 1385220,
+     "surplus": 5428833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1385220,
+     "capitalExpenditures": 161995,
+     "adminCosts": 46465,
+     "debtPrincipal": 2100000,
+     "debtInterest": 241589,
+     "totalExpenditures": 2550049,
+     "taxIncrement": 4963583,
+     "debtProceeds": 0,
+     "totalRevenue": 5192962,
+     "futureProjectCosts": 11535350,
+     "futureProjectRevenue": 10367270,
+     "endingBalance": 4028133,
+     "surplus": 2860053,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4028134,
+     "capitalExpenditures": 338918,
+     "adminCosts": 11770,
+     "debtPrincipal": 2078000,
+     "debtInterest": 157284,
+     "totalExpenditures": 2585972,
+     "taxIncrement": 5130588,
+     "debtProceeds": 0,
+     "totalRevenue": 5344105,
+     "futureProjectCosts": 9407726,
+     "futureProjectRevenue": 12353181,
+     "endingBalance": 6786267,
+     "surplus": 9731722,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6786267,
+     "capitalExpenditures": 43595,
+     "adminCosts": 19373,
+     "debtPrincipal": 2139000,
+     "debtInterest": 108598,
+     "totalExpenditures": 2310566,
+     "taxIncrement": 6224182,
+     "debtProceeds": 0,
+     "totalRevenue": 6646525,
+     "futureProjectCosts": 13222023,
+     "futureProjectRevenue": 6646526,
+     "endingBalance": 11122226,
+     "surplus": 4546729,
+     "worksheetIncrement": 6224182,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 1270405
+      },
+      {
+       "kind": "municipal",
+       "name": "ALTOONA",
+       "amount": 2057676
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALTOONA",
+       "amount": 2642396
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 253705
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "18201-004",
+   "coMuniCode": "18201",
+   "municipality": "ALTOONA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2008-05-22",
+   "terminationDate": "2028-05-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 20482700,
+     "baseValue": 7691500,
+     "increment": 12791200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 28863900,
+     "baseValue": 7691500,
+     "increment": 21172400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 34461200,
+     "baseValue": 7691500,
+     "increment": 26769700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 46758600,
+     "baseValue": 7691500,
+     "increment": 39067100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 42634400,
+     "baseValue": 7691500,
+     "increment": 34942900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 63517600,
+     "baseValue": 6675800,
+     "increment": 56841800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 32026000,
+     "baseValue": 6675800,
+     "increment": 25350200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 492189,
+     "capitalExpenditures": 0,
+     "adminCosts": 13310,
+     "debtPrincipal": 270000,
+     "debtInterest": 6575,
+     "totalExpenditures": 289885,
+     "taxIncrement": 237200,
+     "debtProceeds": 0,
+     "totalRevenue": 275936,
+     "futureProjectCosts": 1489060,
+     "futureProjectRevenue": 2250443,
+     "endingBalance": 478240,
+     "surplus": 1239623,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 478240,
+     "capitalExpenditures": 0,
+     "adminCosts": 13694,
+     "debtPrincipal": 40000,
+     "debtInterest": 4520,
+     "totalExpenditures": 58214,
+     "taxIncrement": 245993,
+     "debtProceeds": 0,
+     "totalRevenue": 288183,
+     "futureProjectCosts": 4786793,
+     "futureProjectRevenue": 4115301,
+     "endingBalance": 708209,
+     "surplus": 36717,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 708209,
+     "capitalExpenditures": 90763,
+     "adminCosts": 19065,
+     "debtPrincipal": 160000,
+     "debtInterest": 3840,
+     "totalExpenditures": 273668,
+     "taxIncrement": 255146,
+     "debtProceeds": 0,
+     "totalRevenue": 288379,
+     "futureProjectCosts": 2964542,
+     "futureProjectRevenue": 3275493,
+     "endingBalance": 722920,
+     "surplus": 1033871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 813133,
+     "capitalExpenditures": 299881,
+     "adminCosts": 16394,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 316275,
+     "taxIncrement": 266664,
+     "debtProceeds": 0,
+     "totalRevenue": 294297,
+     "futureProjectCosts": 2807000,
+     "futureProjectRevenue": 3734202,
+     "endingBalance": 791155,
+     "surplus": 1718357,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 791155,
+     "capitalExpenditures": 1560020,
+     "adminCosts": 15784,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1575804,
+     "taxIncrement": 414165,
+     "debtProceeds": 0,
+     "totalRevenue": 445676,
+     "futureProjectCosts": 2028338,
+     "futureProjectRevenue": 3761784,
+     "endingBalance": -338973,
+     "surplus": 1394473,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -338973,
+     "capitalExpenditures": 639434,
+     "adminCosts": 35073,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 674507,
+     "taxIncrement": 511784,
+     "debtProceeds": 0,
+     "totalRevenue": 546376,
+     "futureProjectCosts": 1674891,
+     "futureProjectRevenue": 3235466,
+     "endingBalance": -467104,
+     "surplus": 1093471,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -467100,
+     "capitalExpenditures": 1500359,
+     "adminCosts": 47946,
+     "debtPrincipal": 0,
+     "debtInterest": 35812,
+     "totalExpenditures": 1584117,
+     "taxIncrement": 635466,
+     "debtProceeds": 0,
+     "totalRevenue": 664815,
+     "futureProjectCosts": 714474,
+     "futureProjectRevenue": 3370215,
+     "endingBalance": -1386402,
+     "surplus": 1269339,
+     "worksheetIncrement": 635467,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 129681
+      },
+      {
+       "kind": "municipal",
+       "name": "ALTOONA",
+       "amount": 210044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALTOONA",
+       "amount": 269034
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 809
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 25898
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1386402,
+     "capitalExpenditures": 0,
+     "adminCosts": 52404,
+     "debtPrincipal": 0,
+     "debtInterest": 30203,
+     "totalExpenditures": 82607,
+     "taxIncrement": 556542,
+     "debtProceeds": 0,
+     "totalRevenue": 674043,
+     "futureProjectCosts": 682461,
+     "futureProjectRevenue": 2968848,
+     "endingBalance": -794966,
+     "surplus": 1491421,
+     "worksheetIncrement": 556542,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 103325
+      },
+      {
+       "kind": "municipal",
+       "name": "ALTOONA",
+       "amount": 188846
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALTOONA",
+       "amount": 240300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 911
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 23160
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18202-004",
+   "coMuniCode": "18202",
+   "municipality": "AUGUSTA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2005-09-15",
+   "terminationDate": "2031-09-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 19679000,
+     "baseValue": 3955700,
+     "increment": 15723300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 19708400,
+     "baseValue": 3955700,
+     "increment": 15752700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 19565300,
+     "baseValue": 3955700,
+     "increment": 15609600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 22394600,
+     "baseValue": 3955700,
+     "increment": 18438900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 19748900,
+     "baseValue": 3955700,
+     "increment": 15793200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 21016400,
+     "baseValue": 3955700,
+     "increment": 17060700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 21402300,
+     "baseValue": 3955700,
+     "increment": 17446600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 38960,
+     "capitalExpenditures": 197221,
+     "adminCosts": 0,
+     "debtPrincipal": 2916,
+     "debtInterest": 108,
+     "totalExpenditures": 200395,
+     "taxIncrement": 381207,
+     "debtProceeds": 0,
+     "totalRevenue": 388139,
+     "futureProjectCosts": 3271730,
+     "futureProjectRevenue": 3059184,
+     "endingBalance": 226704,
+     "surplus": 14158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 226704,
+     "capitalExpenditures": 3752054,
+     "adminCosts": 5913,
+     "debtPrincipal": 2451288,
+     "debtInterest": 0,
+     "totalExpenditures": 6235033,
+     "taxIncrement": 369907,
+     "debtProceeds": 4455318,
+     "totalRevenue": 6473767,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 465438,
+     "surplus": 465438,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1552087,
+     "capitalExpenditures": 98910,
+     "adminCosts": 0,
+     "debtPrincipal": 203581,
+     "debtInterest": 0,
+     "totalExpenditures": 303541,
+     "taxIncrement": 349040,
+     "debtProceeds": 203581,
+     "totalRevenue": 567595,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1288033,
+     "surplus": -1288033,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1305175,
+     "capitalExpenditures": 617838,
+     "adminCosts": 0,
+     "debtPrincipal": 162105,
+     "debtInterest": 19822,
+     "totalExpenditures": 799951,
+     "taxIncrement": 323134,
+     "debtProceeds": 162105,
+     "totalRevenue": 517614,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1587512,
+     "surplus": -1587512,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1587511,
+     "capitalExpenditures": 9940,
+     "adminCosts": 0,
+     "debtPrincipal": 171795,
+     "debtInterest": 18812,
+     "totalExpenditures": 202542,
+     "taxIncrement": 313484,
+     "debtProceeds": 171785,
+     "totalRevenue": 493709,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1296344,
+     "surplus": -1296344,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1296335,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 173496,
+     "debtInterest": 17103,
+     "totalExpenditures": 191799,
+     "taxIncrement": 305485,
+     "debtProceeds": 173496,
+     "totalRevenue": 489714,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -998420,
+     "surplus": -998420,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -998420,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 175213,
+     "debtInterest": 15377,
+     "totalExpenditures": 191895,
+     "taxIncrement": 327932,
+     "debtProceeds": 175213,
+     "totalRevenue": 512821,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -677494,
+     "surplus": -677494,
+     "worksheetIncrement": 327932,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 61207
+      },
+      {
+       "kind": "municipal",
+       "name": "AUGUSTA",
+       "amount": 81308
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUGUSTA",
+       "amount": 173194
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 12223
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -677493,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 176948,
+     "debtInterest": 13634,
+     "totalExpenditures": 191887,
+     "taxIncrement": 259569,
+     "debtProceeds": 176948,
+     "totalRevenue": 517782,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -351598,
+     "surplus": -351598,
+     "worksheetIncrement": 259569,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 46700
+      },
+      {
+       "kind": "municipal",
+       "name": "AUGUSTA",
+       "amount": 62883
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AUGUSTA",
+       "amount": 139518
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 10468
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-007",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "1997-03-11",
+   "terminationDate": "2022-04-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 6840400,
+     "baseValue": 329100,
+     "increment": 6511300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 6547400,
+     "baseValue": 329100,
+     "increment": 6218300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -412415,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 148743,
+     "debtProceeds": 0,
+     "totalRevenue": 148743,
+     "futureProjectCosts": 433423,
+     "futureProjectRevenue": 906821,
+     "endingBalance": -263822,
+     "surplus": 209576,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -263822,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 56166,
+     "totalExpenditures": 56316,
+     "taxIncrement": 126582,
+     "debtProceeds": 0,
+     "totalRevenue": 128422,
+     "futureProjectCosts": 205538,
+     "futureProjectRevenue": 766432,
+     "endingBalance": -191716,
+     "surplus": 369178,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -191715,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5819,
+     "totalExpenditures": 5969,
+     "taxIncrement": 132320,
+     "debtProceeds": 0,
+     "totalRevenue": 133890,
+     "futureProjectCosts": 8287,
+     "futureProjectRevenue": 607315,
+     "endingBalance": -63794,
+     "surplus": 535234,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -63795,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 718,
+     "totalExpenditures": 868,
+     "taxIncrement": 127486,
+     "debtProceeds": 0,
+     "totalRevenue": 128666,
+     "futureProjectCosts": 5600,
+     "futureProjectRevenue": 533651,
+     "endingBalance": 64003,
+     "surplus": 592054,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "18221-008",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2002-09-24",
+   "terminationDate": "2032-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 80967000,
+     "baseValue": 12418400,
+     "increment": 68548600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 78206700,
+     "baseValue": 12418400,
+     "increment": 65788300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 92722400,
+     "baseValue": 12418400,
+     "increment": 80304000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 115550600,
+     "baseValue": 12418400,
+     "increment": 103132200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 135879500,
+     "baseValue": 11430400,
+     "increment": 124449100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 162906500,
+     "baseValue": 11430400,
+     "increment": 151476100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 175506700,
+     "baseValue": 11430400,
+     "increment": 164076300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -3683644,
+     "capitalExpenditures": 918380,
+     "adminCosts": 0,
+     "debtPrincipal": 1040000,
+     "debtInterest": 376561,
+     "totalExpenditures": 2398172,
+     "taxIncrement": 1449784,
+     "debtProceeds": 953776,
+     "totalRevenue": 2647390,
+     "futureProjectCosts": 24997632,
+     "futureProjectRevenue": 29777201,
+     "endingBalance": -3434426,
+     "surplus": 1345143,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3482918,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1130000,
+     "debtInterest": 386624,
+     "totalExpenditures": 1634410,
+     "taxIncrement": 1344174,
+     "debtProceeds": 0,
+     "totalRevenue": 1616134,
+     "futureProjectCosts": 23284282,
+     "futureProjectRevenue": 24767186,
+     "endingBalance": -3501194,
+     "surplus": -2018290,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3501191,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1095000,
+     "debtInterest": 356012,
+     "totalExpenditures": 1568854,
+     "taxIncrement": 1236316,
+     "debtProceeds": 0,
+     "totalRevenue": 1398460,
+     "futureProjectCosts": 22650486,
+     "futureProjectRevenue": 20519137,
+     "endingBalance": -3671585,
+     "surplus": -5802934,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -949886,
+     "capitalExpenditures": 0,
+     "adminCosts": 474,
+     "debtPrincipal": 1070000,
+     "debtInterest": 323963,
+     "totalExpenditures": 2011375,
+     "taxIncrement": 1342127,
+     "debtProceeds": 0,
+     "totalRevenue": 1523299,
+     "futureProjectCosts": 20546756,
+     "futureProjectRevenue": 19709038,
+     "endingBalance": -1437962,
+     "surplus": -2275680,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1437962,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 6076578,
+     "debtInterest": 290513,
+     "totalExpenditures": 7076451,
+     "taxIncrement": 1247602,
+     "debtProceeds": 6065000,
+     "totalRevenue": 7532813,
+     "futureProjectCosts": 18483383,
+     "futureProjectRevenue": 19647308,
+     "endingBalance": -981600,
+     "surplus": 182325,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -981600,
+     "capitalExpenditures": 0,
+     "adminCosts": 12566,
+     "debtPrincipal": 1500000,
+     "debtInterest": 350703,
+     "totalExpenditures": 2900971,
+     "taxIncrement": 1415596,
+     "debtProceeds": 1120000,
+     "totalRevenue": 2781345,
+     "futureProjectCosts": 25372157,
+     "futureProjectRevenue": 26652722,
+     "endingBalance": -1101226,
+     "surplus": 179339,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1101224,
+     "capitalExpenditures": 102568,
+     "adminCosts": 9320,
+     "debtPrincipal": 1462590,
+     "debtInterest": 342263,
+     "totalExpenditures": 3563292,
+     "taxIncrement": 1722304,
+     "debtProceeds": 0,
+     "totalRevenue": 1975190,
+     "futureProjectCosts": 21835626,
+     "futureProjectRevenue": 25629486,
+     "endingBalance": -2689326,
+     "surplus": 1104534,
+     "worksheetIncrement": 1722300,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 314057
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 687951
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 651929
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 68367
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2689326,
+     "capitalExpenditures": 2886605,
+     "adminCosts": 38470,
+     "debtPrincipal": 1636872,
+     "debtInterest": 326046,
+     "totalExpenditures": 4900235,
+     "taxIncrement": 2092988,
+     "debtProceeds": 840000,
+     "totalRevenue": 3243533,
+     "futureProjectCosts": 17383687,
+     "futureProjectRevenue": 22872239,
+     "endingBalance": -4346028,
+     "surplus": 1142524,
+     "worksheetIncrement": 2092992,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 338218
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 797333
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 874954
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 82483
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-009",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": true,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2008-09-09",
+   "terminationDate": "2028-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 29270600,
+     "baseValue": 11184400,
+     "increment": 18086200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 31241200,
+     "baseValue": 13594700,
+     "increment": 17646500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 36749600,
+     "baseValue": 13594700,
+     "increment": 23154900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 42505400,
+     "baseValue": 13594700,
+     "increment": 28910700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 44524900,
+     "baseValue": 13206300,
+     "increment": 31318600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 45251100,
+     "baseValue": 13206300,
+     "increment": 32044800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 50463600,
+     "baseValue": 13206300,
+     "increment": 37257300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 384779,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 70881,
+     "debtProceeds": 0,
+     "totalRevenue": 78293,
+     "futureProjectCosts": 18656560,
+     "futureProjectRevenue": 18215197,
+     "endingBalance": 462922,
+     "surplus": 21559,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 462921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 68886,
+     "debtProceeds": 0,
+     "totalRevenue": 78112,
+     "futureProjectCosts": 18845596,
+     "futureProjectRevenue": 19486041,
+     "endingBalance": 540883,
+     "surplus": 1181328,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 540885,
+     "capitalExpenditures": 1880000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1918949,
+     "taxIncrement": 201972,
+     "debtProceeds": 3418877,
+     "totalRevenue": 3631274,
+     "futureProjectCosts": 15611850,
+     "futureProjectRevenue": 16810298,
+     "endingBalance": 2253210,
+     "surplus": 3451658,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2253209,
+     "capitalExpenditures": 11744,
+     "adminCosts": 150,
+     "debtPrincipal": 370000,
+     "debtInterest": 73697,
+     "totalExpenditures": 464863,
+     "taxIncrement": 354113,
+     "debtProceeds": 0,
+     "totalRevenue": 388703,
+     "futureProjectCosts": 7106711,
+     "futureProjectRevenue": 8423476,
+     "endingBalance": 2177049,
+     "surplus": 3493814,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2177049,
+     "capitalExpenditures": 0,
+     "adminCosts": 332,
+     "debtPrincipal": 370000,
+     "debtInterest": 65803,
+     "totalExpenditures": 436285,
+     "taxIncrement": 334646,
+     "debtProceeds": 0,
+     "totalRevenue": 359007,
+     "futureProjectCosts": 3997959,
+     "futureProjectRevenue": 2461537,
+     "endingBalance": 2099771,
+     "surplus": 563349,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2099771,
+     "capitalExpenditures": 0,
+     "adminCosts": 6259,
+     "debtPrincipal": 365000,
+     "debtInterest": 54778,
+     "totalExpenditures": 438753,
+     "taxIncrement": 408174,
+     "debtProceeds": 1505000,
+     "totalRevenue": 1990063,
+     "futureProjectCosts": 5139007,
+     "futureProjectRevenue": 3116999,
+     "endingBalance": 3651081,
+     "surplus": 1629073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3651081,
+     "capitalExpenditures": 0,
+     "adminCosts": 9320,
+     "debtPrincipal": 600000,
+     "debtInterest": 128112,
+     "totalExpenditures": 1038144,
+     "taxIncrement": 483224,
+     "debtProceeds": 0,
+     "totalRevenue": 677963,
+     "futureProjectCosts": 3283304,
+     "futureProjectRevenue": 2682612,
+     "endingBalance": 3290900,
+     "surplus": 2690208,
+     "worksheetIncrement": 483223,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CHIPPEWA",
+       "amount": 60
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 193025
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 182918
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 19183
+      },
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 88038
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3290902,
+     "capitalExpenditures": 0,
+     "adminCosts": 9620,
+     "debtPrincipal": 340000,
+     "debtInterest": 34303,
+     "totalExpenditures": 3169234,
+     "taxIncrement": 526717,
+     "debtProceeds": 0,
+     "totalRevenue": 685621,
+     "futureProjectCosts": 47880,
+     "futureProjectRevenue": 2345241,
+     "endingBalance": 807289,
+     "surplus": 3104650,
+     "worksheetIncrement": 526718,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 85115
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 200655
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 220189
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 20758
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-010",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2014-10-14",
+   "terminationDate": "2041-10-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 41110800,
+     "baseValue": 9794200,
+     "increment": 31316600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 39756300,
+     "baseValue": 9794200,
+     "increment": 29962100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 47258400,
+     "baseValue": 9794200,
+     "increment": 37464200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 49463400,
+     "baseValue": 9794200,
+     "increment": 39669200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 52901200,
+     "baseValue": 9675100,
+     "increment": 43226100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 53857300,
+     "baseValue": 9675100,
+     "increment": 44182200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 57818800,
+     "baseValue": 9675100,
+     "increment": 48143700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2196445,
+     "capitalExpenditures": 2504316,
+     "adminCosts": 0,
+     "debtPrincipal": 340000,
+     "debtInterest": 182773,
+     "totalExpenditures": 4560786,
+     "taxIncrement": 703013,
+     "debtProceeds": 2461589,
+     "totalRevenue": 3210989,
+     "futureProjectCosts": 20012829,
+     "futureProjectRevenue": 20793355,
+     "endingBalance": 846648,
+     "surplus": 1627174,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 846649,
+     "capitalExpenditures": 880025,
+     "adminCosts": 0,
+     "debtPrincipal": 455000,
+     "debtInterest": 259961,
+     "totalExpenditures": 1605342,
+     "taxIncrement": 639101,
+     "debtProceeds": 0,
+     "totalRevenue": 653520,
+     "futureProjectCosts": 19248863,
+     "futureProjectRevenue": 19855712,
+     "endingBalance": -105173,
+     "surplus": 501676,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -105173,
+     "capitalExpenditures": 39980,
+     "adminCosts": 0,
+     "debtPrincipal": 405000,
+     "debtInterest": 245036,
+     "totalExpenditures": 690263,
+     "taxIncrement": 529675,
+     "debtProceeds": 0,
+     "totalRevenue": 536458,
+     "futureProjectCosts": 19283751,
+     "futureProjectRevenue": 18328338,
+     "endingBalance": -258978,
+     "surplus": -1214391,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -258979,
+     "capitalExpenditures": 0,
+     "adminCosts": 234,
+     "debtPrincipal": 410000,
+     "debtInterest": 232386,
+     "totalExpenditures": 642620,
+     "taxIncrement": 613154,
+     "debtProceeds": 0,
+     "totalRevenue": 620740,
+     "futureProjectCosts": 18424022,
+     "futureProjectRevenue": 17990450,
+     "endingBalance": -280859,
+     "surplus": -714431,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -280859,
+     "capitalExpenditures": 0,
+     "adminCosts": 88,
+     "debtPrincipal": 2127267,
+     "debtInterest": 219386,
+     "totalExpenditures": 2374826,
+     "taxIncrement": 568198,
+     "debtProceeds": 1730000,
+     "totalRevenue": 2304801,
+     "futureProjectCosts": 20899747,
+     "futureProjectRevenue": 22589054,
+     "endingBalance": -350884,
+     "surplus": 1338423,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -350884,
+     "capitalExpenditures": 0,
+     "adminCosts": 6311,
+     "debtPrincipal": 440000,
+     "debtInterest": 229398,
+     "totalExpenditures": 675859,
+     "taxIncrement": 660418,
+     "debtProceeds": 0,
+     "totalRevenue": 667083,
+     "futureProjectCosts": 19434236,
+     "futureProjectRevenue": 17006942,
+     "endingBalance": -359660,
+     "surplus": -2786954,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -359659,
+     "capitalExpenditures": 0,
+     "adminCosts": 9320,
+     "debtPrincipal": 455000,
+     "debtInterest": 216385,
+     "totalExpenditures": 681475,
+     "taxIncrement": 662474,
+     "debtProceeds": 0,
+     "totalRevenue": 669288,
+     "futureProjectCosts": 11648908,
+     "futureProjectRevenue": 13448140,
+     "endingBalance": -371846,
+     "surplus": 1427386,
+     "worksheetIncrement": 662473,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 120800
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 264616
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 250761
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 26297
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -371846,
+     "capitalExpenditures": 0,
+     "adminCosts": 9620,
+     "debtPrincipal": 2358519,
+     "debtInterest": 209993,
+     "totalExpenditures": 2603181,
+     "taxIncrement": 726978,
+     "debtProceeds": 1960000,
+     "totalRevenue": 2753521,
+     "futureProjectCosts": 10935743,
+     "futureProjectRevenue": 13969579,
+     "endingBalance": -221506,
+     "surplus": 2812330,
+     "worksheetIncrement": 726979,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 117476
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 276945
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 303907
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 28650
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-011",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2015-09-22",
+   "terminationDate": "2035-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 35408800,
+     "baseValue": 16625200,
+     "increment": 18783600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 34062300,
+     "baseValue": 16625200,
+     "increment": 17437100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 40623600,
+     "baseValue": 16625200,
+     "increment": 23998400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 50411200,
+     "baseValue": 16625200,
+     "increment": 33786000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 51903400,
+     "baseValue": 15657800,
+     "increment": 36245600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 56230800,
+     "baseValue": 15657800,
+     "increment": 40573000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 68713500,
+     "baseValue": 15657800,
+     "increment": 53055700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 455458,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 7305,
+     "totalExpenditures": 22455,
+     "taxIncrement": 338899,
+     "debtProceeds": 0,
+     "totalRevenue": 354502,
+     "futureProjectCosts": 2005547,
+     "futureProjectRevenue": 9367396,
+     "endingBalance": 787505,
+     "surplus": 8149354,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 787504,
+     "capitalExpenditures": 76672,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 5978,
+     "totalExpenditures": 92806,
+     "taxIncrement": 302341,
+     "debtProceeds": 0,
+     "totalRevenue": 322190,
+     "futureProjectCosts": 733656,
+     "futureProjectRevenue": 6802443,
+     "endingBalance": 1016888,
+     "surplus": 7085675,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1016887,
+     "capitalExpenditures": 297928,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 5578,
+     "totalExpenditures": 849808,
+     "taxIncrement": 252487,
+     "debtProceeds": 475088,
+     "totalRevenue": 737265,
+     "futureProjectCosts": 2507937,
+     "futureProjectRevenue": 8146672,
+     "endingBalance": 904344,
+     "surplus": 6543079,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 904345,
+     "capitalExpenditures": 874324,
+     "adminCosts": 186,
+     "debtPrincipal": 40000,
+     "debtInterest": 14113,
+     "totalExpenditures": 1015198,
+     "taxIncrement": 367768,
+     "debtProceeds": 0,
+     "totalRevenue": 374056,
+     "futureProjectCosts": 1264821,
+     "futureProjectRevenue": 8468432,
+     "endingBalance": 263203,
+     "surplus": 7466814,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 263203,
+     "capitalExpenditures": 5973764,
+     "adminCosts": 36,
+     "debtPrincipal": 40000,
+     "debtInterest": 13193,
+     "totalExpenditures": 6198888,
+     "taxIncrement": 330675,
+     "debtProceeds": 2932041,
+     "totalRevenue": 3268788,
+     "futureProjectCosts": 12138066,
+     "futureProjectRevenue": 18897191,
+     "endingBalance": -2666897,
+     "surplus": 4092228,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2666897,
+     "capitalExpenditures": 2978360,
+     "adminCosts": 47555,
+     "debtPrincipal": 245000,
+     "debtInterest": 129075,
+     "totalExpenditures": 3424911,
+     "taxIncrement": 423043,
+     "debtProceeds": 7460000,
+     "totalRevenue": 7893941,
+     "futureProjectCosts": 19183065,
+     "futureProjectRevenue": 17380932,
+     "endingBalance": 1802133,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1802133,
+     "capitalExpenditures": 38314,
+     "adminCosts": 55925,
+     "debtPrincipal": 586429,
+     "debtInterest": 351630,
+     "totalExpenditures": 1033808,
+     "taxIncrement": 564225,
+     "debtProceeds": 0,
+     "totalRevenue": 595950,
+     "futureProjectCosts": 9562910,
+     "futureProjectRevenue": 10604131,
+     "endingBalance": 1364275,
+     "surplus": 2405496,
+     "worksheetIncrement": 564224,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 102885
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 225372
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 213571
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 22397
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1364275,
+     "capitalExpenditures": 0,
+     "adminCosts": 67320,
+     "debtPrincipal": 452997,
+     "debtInterest": 464949,
+     "totalExpenditures": 987740,
+     "taxIncrement": 609580,
+     "debtProceeds": 0,
+     "totalRevenue": 691093,
+     "futureProjectCosts": 8443605,
+     "futureProjectRevenue": 14365434,
+     "endingBalance": 1067628,
+     "surplus": 6989457,
+     "worksheetIncrement": 609581,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 98506
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 232222
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 254829
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 24023
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-012",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2017-09-12",
+   "terminationDate": "2037-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 22281500,
+     "baseValue": 22281500,
+     "increment": 0
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 25050100,
+     "baseValue": 22281500,
+     "increment": 2768600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 33265200,
+     "baseValue": 22281500,
+     "increment": 10983700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 33839900,
+     "baseValue": 22281500,
+     "increment": 11558400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 35571600,
+     "baseValue": 21641500,
+     "increment": 13930100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 36213800,
+     "baseValue": 21641500,
+     "increment": 14572300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 38916000,
+     "baseValue": 21641500,
+     "increment": 17274500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 12577921,
+     "futureProjectRevenue": 19566101,
+     "endingBalance": -1150,
+     "surplus": 6987030,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 375542,
+     "debtProceeds": 0,
+     "totalRevenue": 379258,
+     "futureProjectCosts": 7962550,
+     "futureProjectRevenue": 18067099,
+     "endingBalance": 377958,
+     "surplus": 10482507,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 377958,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 183547,
+     "debtProceeds": 0,
+     "totalRevenue": 230210,
+     "futureProjectCosts": 8046479,
+     "futureProjectRevenue": 12645737,
+     "endingBalance": 608018,
+     "surplus": 5207276,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 608018,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 45691,
+     "futureProjectCosts": 8183138,
+     "futureProjectRevenue": 12042952,
+     "endingBalance": 653559,
+     "surplus": 4513373,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 653559,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 52503,
+     "debtProceeds": 0,
+     "totalRevenue": 104104,
+     "futureProjectCosts": 8059124,
+     "futureProjectRevenue": 8957188,
+     "endingBalance": 757513,
+     "surplus": 1655577,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 757513,
+     "capitalExpenditures": 0,
+     "adminCosts": 5925,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6075,
+     "taxIncrement": 193620,
+     "debtProceeds": 0,
+     "totalRevenue": 218262,
+     "futureProjectCosts": 8357551,
+     "futureProjectRevenue": 7405958,
+     "endingBalance": 969700,
+     "surplus": 18107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 969700,
+     "capitalExpenditures": 0,
+     "adminCosts": 9320,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9470,
+     "taxIncrement": 195360,
+     "debtProceeds": 0,
+     "totalRevenue": 224535,
+     "futureProjectCosts": 7448081,
+     "futureProjectRevenue": 7747826,
+     "endingBalance": 1184765,
+     "surplus": 1484510,
+     "worksheetIncrement": 193024,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 35623
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 78034
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 73948
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7755
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1184764,
+     "capitalExpenditures": 0,
+     "adminCosts": 9620,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9770,
+     "taxIncrement": 234277,
+     "debtProceeds": 0,
+     "totalRevenue": 281121,
+     "futureProjectCosts": 6383110,
+     "futureProjectRevenue": 4964205,
+     "endingBalance": 1456115,
+     "surplus": 37210,
+     "worksheetIncrement": 234277,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 37858
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 89249
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 97937
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 9233
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-013",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2019-07-23",
+   "terminationDate": "2039-07-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 7614100,
+     "baseValue": 3028900,
+     "increment": 4585200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 14423200,
+     "baseValue": 3028900,
+     "increment": 11394300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 16577200,
+     "baseValue": 3028900,
+     "increment": 13548300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 21170800,
+     "baseValue": 3028900,
+     "increment": 18141900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 27461500,
+     "baseValue": 2944200,
+     "increment": 24517300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 40444900,
+     "baseValue": 2944200,
+     "increment": 37500700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 64748300,
+     "baseValue": 2944200,
+     "increment": 61804100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 588293,
+     "taxIncrement": 0,
+     "debtProceeds": 3998439,
+     "totalRevenue": 3998937,
+     "futureProjectCosts": 29660148,
+     "futureProjectRevenue": 23605108,
+     "endingBalance": 3409644,
+     "surplus": -2645396,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 3409644,
+     "capitalExpenditures": 1215323,
+     "adminCosts": 150,
+     "debtPrincipal": 225000,
+     "debtInterest": 72636,
+     "totalExpenditures": 1585583,
+     "taxIncrement": 89775,
+     "debtProceeds": 1820000,
+     "totalRevenue": 1985691,
+     "futureProjectCosts": 22857886,
+     "futureProjectRevenue": 21055108,
+     "endingBalance": 3809752,
+     "surplus": 2006974,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3809752,
+     "capitalExpenditures": 169550,
+     "adminCosts": 36,
+     "debtPrincipal": 350000,
+     "debtInterest": 108121,
+     "totalExpenditures": 634864,
+     "taxIncrement": 216080,
+     "debtProceeds": 0,
+     "totalRevenue": 258664,
+     "futureProjectCosts": 18224936,
+     "futureProjectRevenue": 22473434,
+     "endingBalance": 3433552,
+     "surplus": 7682050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3433552,
+     "capitalExpenditures": 2704726,
+     "adminCosts": 12201,
+     "debtPrincipal": 300000,
+     "debtInterest": 99855,
+     "totalExpenditures": 3666890,
+     "taxIncrement": 238829,
+     "debtProceeds": 3445000,
+     "totalRevenue": 3855665,
+     "futureProjectCosts": 24658550,
+     "futureProjectRevenue": 22613495,
+     "endingBalance": 3622327,
+     "surplus": 1577272,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3622326,
+     "capitalExpenditures": 1289221,
+     "adminCosts": 9320,
+     "debtPrincipal": 439490,
+     "debtInterest": 294072,
+     "totalExpenditures": 3033912,
+     "taxIncrement": 302969,
+     "debtProceeds": 2065000,
+     "totalRevenue": 2603311,
+     "futureProjectCosts": 21945008,
+     "futureProjectRevenue": 24186182,
+     "endingBalance": 3191725,
+     "surplus": 5432899,
+     "worksheetIncrement": 302968,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 55246
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 121017
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 114680
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 12026
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3191727,
+     "capitalExpenditures": 919294,
+     "adminCosts": 38470,
+     "debtPrincipal": 561142,
+     "debtInterest": 333155,
+     "totalExpenditures": 3852853,
+     "taxIncrement": 412333,
+     "debtProceeds": 0,
+     "totalRevenue": 549402,
+     "futureProjectCosts": 15042814,
+     "futureProjectRevenue": 21105810,
+     "endingBalance": -111724,
+     "surplus": 5951272,
+     "worksheetIncrement": 412333,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 66631
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 157080
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 172372
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 16250
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-014",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2021-04-27",
+   "terminationDate": "2042-04-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 17017700,
+     "baseValue": 1935400,
+     "increment": 15082300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 18080300,
+     "baseValue": 1935400,
+     "increment": 16144900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 26149400,
+     "baseValue": 1281700,
+     "increment": 24867700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 39082900,
+     "baseValue": 1281700,
+     "increment": 37801200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 45541900,
+     "baseValue": 1281700,
+     "increment": 44260200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1054134,
+     "taxIncrement": 0,
+     "debtProceeds": 4551547,
+     "totalRevenue": 4566668,
+     "futureProjectCosts": 19383349,
+     "futureProjectRevenue": 16972415,
+     "endingBalance": 3511534,
+     "surplus": 1100600,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3511534,
+     "capitalExpenditures": 0,
+     "adminCosts": 6059,
+     "debtPrincipal": 215000,
+     "debtInterest": 186377,
+     "totalExpenditures": 1493736,
+     "taxIncrement": 265870,
+     "debtProceeds": 95000,
+     "totalRevenue": 686183,
+     "futureProjectCosts": 8708339,
+     "futureProjectRevenue": 9378942,
+     "endingBalance": 2703981,
+     "surplus": 3374584,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2703981,
+     "capitalExpenditures": 794049,
+     "adminCosts": 9325,
+     "debtPrincipal": 155000,
+     "debtInterest": 185365,
+     "totalExpenditures": 4331508,
+     "taxIncrement": 269619,
+     "debtProceeds": 2470000,
+     "totalRevenue": 3029416,
+     "futureProjectCosts": 12432127,
+     "futureProjectRevenue": 13170193,
+     "endingBalance": 1401889,
+     "surplus": 2139955,
+     "worksheetIncrement": 269619,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 49164
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 107696
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 102056
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 10703
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1401889,
+     "capitalExpenditures": 0,
+     "adminCosts": 67320,
+     "debtPrincipal": 160000,
+     "debtInterest": 284749,
+     "totalExpenditures": 512393,
+     "taxIncrement": 418226,
+     "debtProceeds": 0,
+     "totalRevenue": 608931,
+     "futureProjectCosts": 13310962,
+     "futureProjectRevenue": 14744786,
+     "endingBalance": 1498427,
+     "surplus": 2932251,
+     "worksheetIncrement": 418226,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 67583
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 159325
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 174836
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 16482
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-016",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2023-06-27",
+   "terminationDate": "2043-06-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 43320000,
+     "baseValue": 30243700,
+     "increment": 13076300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 78806200,
+     "baseValue": 30243700,
+     "increment": 48562500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 86064200,
+     "baseValue": 30243700,
+     "increment": 55820500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -84600,
+     "capitalExpenditures": 0,
+     "adminCosts": 55925,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56080,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 11424035,
+     "futureProjectRevenue": 16454931,
+     "endingBalance": -140680,
+     "surplus": 4890216,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -140680,
+     "capitalExpenditures": 0,
+     "adminCosts": 9620,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9770,
+     "taxIncrement": 219918,
+     "debtProceeds": 0,
+     "totalRevenue": 220636,
+     "futureProjectCosts": 9354780,
+     "futureProjectRevenue": 18241150,
+     "endingBalance": 70186,
+     "surplus": 8956556,
+     "worksheetIncrement": 219918,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 35538
+      },
+      {
+       "kind": "municipal",
+       "name": "EAU CLAIRE",
+       "amount": 83778
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAU CLAIRE AREA",
+       "amount": 91935
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8667
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18221-017",
+   "coMuniCode": "18221",
+   "municipality": "EAU CLAIRE",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2024-06-25",
+   "terminationDate": "2044-06-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 23461600,
+     "baseValue": 20498500,
+     "increment": 2963100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 65367200,
+     "baseValue": 20498500,
+     "increment": 44868700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 3354529,
+     "capitalExpenditures": 0,
+     "adminCosts": 67320,
+     "debtPrincipal": 0,
+     "debtInterest": 142009,
+     "totalExpenditures": 2210410,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 136662,
+     "futureProjectCosts": 33106057,
+     "futureProjectRevenue": 36368119,
+     "endingBalance": 1280781,
+     "surplus": 4542843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18127-001",
+   "coMuniCode": "18127",
+   "municipality": "FALL CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2000-09-29",
+   "terminationDate": "2026-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 1502900,
+     "baseValue": 72800,
+     "increment": 1430100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 25096,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 26905,
+     "debtInterest": 6184,
+     "totalExpenditures": 49998,
+     "taxIncrement": 31199,
+     "debtProceeds": 0,
+     "totalRevenue": 31253,
+     "futureProjectCosts": 199283,
+     "futureProjectRevenue": 180000,
+     "endingBalance": 6351,
+     "surplus": -12932,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 6351,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 27712,
+     "debtInterest": 5385,
+     "totalExpenditures": 33247,
+     "taxIncrement": 31616,
+     "debtProceeds": 0,
+     "totalRevenue": 31790,
+     "futureProjectCosts": 171195,
+     "futureProjectRevenue": 155000,
+     "endingBalance": 4894,
+     "surplus": -11301,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 4894,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 28531,
+     "debtInterest": 4558,
+     "totalExpenditures": 33816,
+     "taxIncrement": 31231,
+     "debtProceeds": 0,
+     "totalRevenue": 31241,
+     "futureProjectCosts": 134606,
+     "futureProjectRevenue": 124800,
+     "endingBalance": 2319,
+     "surplus": -7487,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2319,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 29399,
+     "debtInterest": 3717,
+     "totalExpenditures": 34233,
+     "taxIncrement": 30519,
+     "debtProceeds": 0,
+     "totalRevenue": 30535,
+     "futureProjectCosts": 102717,
+     "futureProjectRevenue": 90015,
+     "endingBalance": -1379,
+     "surplus": -14081,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1379,
+     "capitalExpenditures": 0,
+     "adminCosts": 11,
+     "debtPrincipal": 30281,
+     "debtInterest": 2808,
+     "totalExpenditures": 34123,
+     "taxIncrement": 29010,
+     "debtProceeds": 0,
+     "totalRevenue": 29010,
+     "futureProjectCosts": 74778,
+     "futureProjectRevenue": 90000,
+     "endingBalance": -6492,
+     "surplus": 8730,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -6492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 31190,
+     "debtInterest": 1899,
+     "totalExpenditures": 34906,
+     "taxIncrement": 26994,
+     "debtProceeds": 0,
+     "totalRevenue": 26994,
+     "futureProjectCosts": 37089,
+     "futureProjectRevenue": 70000,
+     "endingBalance": -14404,
+     "surplus": 18507,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -14404,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32123,
+     "debtInterest": 967,
+     "totalExpenditures": 35631,
+     "taxIncrement": 23396,
+     "debtProceeds": 0,
+     "totalRevenue": 23396,
+     "futureProjectCosts": 9000,
+     "futureProjectRevenue": 44000,
+     "endingBalance": -26639,
+     "surplus": 8361,
+     "worksheetIncrement": 23396,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 4747
+      },
+      {
+       "kind": "special",
+       "name": "FALL CREEK PUBLIC INLAND LAKE PRO & REHAB DIST",
+       "amount": 116
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL CREEK",
+       "amount": 6146
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 11439
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 948
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -26639,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1899,
+     "taxIncrement": 22007,
+     "debtProceeds": 0,
+     "totalRevenue": 22007,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 42000,
+     "endingBalance": -6531,
+     "surplus": 25469,
+     "worksheetIncrement": 22007,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 4229
+      },
+      {
+       "kind": "special",
+       "name": "FALL CREEK PUBLIC INLAND LAKE PRO & REHAB DIST",
+       "amount": 108
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL CREEK",
+       "amount": 5787
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 10935
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 948
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "18127-002",
+   "coMuniCode": "18127",
+   "municipality": "FALL CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "EAU CLAIRE",
+   "createdDate": "2013-09-23",
+   "terminationDate": "2033-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 7360600,
+     "baseValue": 1613300,
+     "increment": 5747300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 7555500,
+     "baseValue": 1613300,
+     "increment": 5942200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 8351100,
+     "baseValue": 1613300,
+     "increment": 6737800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 8762000,
+     "baseValue": 1613300,
+     "increment": 7148700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 9563900,
+     "baseValue": 1613300,
+     "increment": 7950600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 10732400,
+     "baseValue": 1613300,
+     "increment": 9119100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 10906600,
+     "baseValue": 1613300,
+     "increment": 9293300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 150770,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 37534,
+     "debtInterest": 41770,
+     "totalExpenditures": 82987,
+     "taxIncrement": 161089,
+     "debtProceeds": 0,
+     "totalRevenue": 162641,
+     "futureProjectCosts": 2771398,
+     "futureProjectRevenue": 2576000,
+     "endingBalance": 230424,
+     "surplus": 35026,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 230424,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 39223,
+     "debtInterest": 40081,
+     "totalExpenditures": 83167,
+     "taxIncrement": 117921,
+     "debtProceeds": 0,
+     "totalRevenue": 120968,
+     "futureProjectCosts": 2006795,
+     "futureProjectRevenue": 1755000,
+     "endingBalance": 268225,
+     "surplus": 16430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 268225,
+     "capitalExpenditures": 4279,
+     "adminCosts": 18,
+     "debtPrincipal": 40883,
+     "debtInterest": 38421,
+     "totalExpenditures": 87140,
+     "taxIncrement": 126266,
+     "debtProceeds": 0,
+     "totalRevenue": 128151,
+     "futureProjectCosts": 2250000,
+     "futureProjectRevenue": 1950000,
+     "endingBalance": 309236,
+     "surplus": 9236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 309236,
+     "capitalExpenditures": 0,
+     "adminCosts": 501,
+     "debtPrincipal": 42827,
+     "debtInterest": 36476,
+     "totalExpenditures": 123148,
+     "taxIncrement": 122652,
+     "debtProceeds": 0,
+     "totalRevenue": 124185,
+     "futureProjectCosts": 1930389,
+     "futureProjectRevenue": 1604200,
+     "endingBalance": 310273,
+     "surplus": -15916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 310273,
+     "capitalExpenditures": 18594,
+     "adminCosts": 2907,
+     "debtPrincipal": 44754,
+     "debtInterest": 34549,
+     "totalExpenditures": 128177,
+     "taxIncrement": 120539,
+     "debtProceeds": 0,
+     "totalRevenue": 122507,
+     "futureProjectCosts": 2043436,
+     "futureProjectRevenue": 1486800,
+     "endingBalance": 304603,
+     "surplus": -252033,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 304603,
+     "capitalExpenditures": 11166,
+     "adminCosts": 6280,
+     "debtPrincipal": 46769,
+     "debtInterest": 32535,
+     "totalExpenditures": 99554,
+     "taxIncrement": 127179,
+     "debtProceeds": 0,
+     "totalRevenue": 136368,
+     "futureProjectCosts": 1856483,
+     "futureProjectRevenue": 1288320,
+     "endingBalance": 341417,
+     "surplus": -226746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 341418,
+     "capitalExpenditures": 692044,
+     "adminCosts": 7446,
+     "debtPrincipal": 48790,
+     "debtInterest": 30513,
+     "totalExpenditures": 781475,
+     "taxIncrement": 116949,
+     "debtProceeds": 650000,
+     "totalRevenue": 782405,
+     "futureProjectCosts": 2405866,
+     "futureProjectRevenue": 1256000,
+     "endingBalance": 342348,
+     "surplus": -807518,
+     "worksheetIncrement": 116948,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 23730
+      },
+      {
+       "kind": "special",
+       "name": "FALL CREEK PUBLIC INLAND LAKE PRO & REHAB DIST",
+       "amount": 578
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL CREEK",
+       "amount": 30724
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 57178
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4739
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 342348,
+     "capitalExpenditures": 34642,
+     "adminCosts": 8452,
+     "debtPrincipal": 90352,
+     "debtInterest": 68614,
+     "totalExpenditures": 864300,
+     "taxIncrement": 122348,
+     "debtProceeds": 656765,
+     "totalRevenue": 815218,
+     "futureProjectCosts": 1749719,
+     "futureProjectRevenue": 1220400,
+     "endingBalance": 293266,
+     "surplus": -236053,
+     "worksheetIncrement": 122348,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "EAU CLAIRE",
+       "amount": 23510
+      },
+      {
+       "kind": "special",
+       "name": "FALL CREEK PUBLIC INLAND LAKE PRO & REHAB DIST",
+       "amount": 598
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL CREEK",
+       "amount": 32175
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL CREEK",
+       "amount": 60796
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5269
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

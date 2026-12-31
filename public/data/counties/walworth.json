@@ -1,0 +1,4535 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "WALWORTH",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [
+  {
+   "id": "64153-005",
+   "year": 2024,
+   "reason": "worksheet values differ from the values DOR certified"
+  },
+  {
+   "id": "64153-005",
+   "year": 2025,
+   "reason": "worksheet values differ from the values DOR certified"
+  }
+ ],
+ "districts": [
+  {
+   "id": "64115-001",
+   "coMuniCode": "64115",
+   "municipality": "BLOOMFIELD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2020-09-14",
+   "terminationDate": "2047-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 295000,
+     "baseValue": 202800,
+     "increment": 92200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 1183100,
+     "baseValue": 202800,
+     "increment": 980300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 1023300,
+     "baseValue": 202800,
+     "increment": 820500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 1319900,
+     "baseValue": 202800,
+     "increment": 1117100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 2278500,
+     "baseValue": 202800,
+     "increment": 2075700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 2925400,
+     "baseValue": 202800,
+     "increment": 2722600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 34253,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 17425,
+     "futureProjectCosts": 230425,
+     "futureProjectRevenue": 803564,
+     "endingBalance": 51528,
+     "surplus": 624667,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 51528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 7388,
+     "debtInterest": 7847,
+     "totalExpenditures": 18985,
+     "taxIncrement": 1652,
+     "debtProceeds": 0,
+     "totalRevenue": 1652,
+     "futureProjectCosts": 211440,
+     "futureProjectRevenue": 801912,
+     "endingBalance": 34195,
+     "surplus": 624667,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 34195,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9151,
+     "debtInterest": 6084,
+     "totalExpenditures": 24947,
+     "taxIncrement": 20062,
+     "debtProceeds": 0,
+     "totalRevenue": 65072,
+     "futureProjectCosts": 186493,
+     "futureProjectRevenue": 736840,
+     "endingBalance": 74320,
+     "surplus": 624667,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 74320,
+     "capitalExpenditures": 0,
+     "adminCosts": 65,
+     "debtPrincipal": 9502,
+     "debtInterest": 5733,
+     "totalExpenditures": 18950,
+     "taxIncrement": 11485,
+     "debtProceeds": 0,
+     "totalRevenue": 11485,
+     "futureProjectCosts": 167543,
+     "futureProjectRevenue": 725355,
+     "endingBalance": 66855,
+     "surplus": 624667,
+     "worksheetIncrement": 11485,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 2163
+      },
+      {
+       "kind": "municipal",
+       "name": "BLOOMFIELD",
+       "amount": 2947
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF LAKE GENEVA-GENOA CITY U HIGH",
+       "amount": 2322
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE GENEVA J 1",
+       "amount": 3568
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 485
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 66855,
+     "capitalExpenditures": 0,
+     "adminCosts": 7097,
+     "debtPrincipal": 9897,
+     "debtInterest": 5338,
+     "totalExpenditures": 35961,
+     "taxIncrement": 14483,
+     "debtProceeds": 0,
+     "totalRevenue": 16520,
+     "futureProjectCosts": 201581,
+     "futureProjectRevenue": 268645,
+     "endingBalance": 47414,
+     "surplus": 114478,
+     "worksheetIncrement": 14483,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 2711
+      },
+      {
+       "kind": "municipal",
+       "name": "BLOOMFIELD",
+       "amount": 3717
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF LAKE GENEVA-GENOA CITY U HIGH",
+       "amount": 2685
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LAKE GENEVA J 1",
+       "amount": 4743
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 627
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64206-005",
+   "coMuniCode": "64206",
+   "municipality": "BURLINGTON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2014-12-02",
+   "terminationDate": "2021-12-02",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 10563900,
+     "baseValue": 123900,
+     "increment": 10440000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 9172100,
+     "baseValue": 123900,
+     "increment": 9048200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -750340,
+     "capitalExpenditures": 0,
+     "adminCosts": 2261,
+     "debtPrincipal": 775000,
+     "debtInterest": 67141,
+     "totalExpenditures": 846052,
+     "taxIncrement": 378942,
+     "debtProceeds": 0,
+     "totalRevenue": 1648562,
+     "futureProjectCosts": 2620862,
+     "futureProjectRevenue": 2700000,
+     "endingBalance": 52170,
+     "surplus": 131308,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 52170,
+     "capitalExpenditures": 0,
+     "adminCosts": 3308,
+     "debtPrincipal": 795000,
+     "debtInterest": 57226,
+     "totalExpenditures": 858184,
+     "taxIncrement": 201700,
+     "debtProceeds": 0,
+     "totalRevenue": 856807,
+     "futureProjectCosts": 2632494,
+     "futureProjectRevenue": 2812494,
+     "endingBalance": 50793,
+     "surplus": 230793,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 51111,
+     "capitalExpenditures": 0,
+     "adminCosts": 4057,
+     "debtPrincipal": 815000,
+     "debtInterest": 44512,
+     "totalExpenditures": 866069,
+     "taxIncrement": 248243,
+     "debtProceeds": 0,
+     "totalRevenue": 911232,
+     "futureProjectCosts": 1768103,
+     "futureProjectRevenue": 1863402,
+     "endingBalance": 96274,
+     "surplus": 191573,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 96274,
+     "capitalExpenditures": 0,
+     "adminCosts": 4636,
+     "debtPrincipal": 840000,
+     "debtInterest": 27985,
+     "totalExpenditures": 875271,
+     "taxIncrement": 164749,
+     "debtProceeds": 0,
+     "totalRevenue": 870853,
+     "futureProjectCosts": 885155,
+     "futureProjectRevenue": 885155,
+     "endingBalance": 91856,
+     "surplus": 91856,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64116-003",
+   "coMuniCode": "64116",
+   "municipality": "DARIEN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2015-09-21",
+   "terminationDate": "2035-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 9088100,
+     "baseValue": 2174600,
+     "increment": 6913500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 9422100,
+     "baseValue": 2174600,
+     "increment": 7247500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 11052000,
+     "baseValue": 2174600,
+     "increment": 8877400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 11884700,
+     "baseValue": 2174600,
+     "increment": 9710100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 13352400,
+     "baseValue": 2174600,
+     "increment": 11177800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 13514800,
+     "baseValue": 2174600,
+     "increment": 11340200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 14941300,
+     "baseValue": 2174600,
+     "increment": 12766700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -15559,
+     "capitalExpenditures": 0,
+     "adminCosts": 2845,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2845,
+     "taxIncrement": 50056,
+     "debtProceeds": 0,
+     "totalRevenue": 50618,
+     "futureProjectCosts": 4728943,
+     "futureProjectRevenue": 6828733,
+     "endingBalance": 32214,
+     "surplus": 2132004,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 32214,
+     "capitalExpenditures": 0,
+     "adminCosts": 1778,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3205,
+     "taxIncrement": 108626,
+     "debtProceeds": 0,
+     "totalRevenue": 112040,
+     "futureProjectCosts": 4728943,
+     "futureProjectRevenue": 6828733,
+     "endingBalance": 141049,
+     "surplus": 2240839,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 141049,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1100,
+     "taxIncrement": 105160,
+     "debtProceeds": 0,
+     "totalRevenue": 106086,
+     "futureProjectCosts": 4728943,
+     "futureProjectRevenue": 6828733,
+     "endingBalance": 246035,
+     "surplus": 2345825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 246035,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7310,
+     "taxIncrement": 179338,
+     "debtProceeds": 0,
+     "totalRevenue": 179915,
+     "futureProjectCosts": 4728943,
+     "futureProjectRevenue": 6828733,
+     "endingBalance": 418640,
+     "surplus": 2518430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 418640,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 103697,
+     "taxIncrement": 171506,
+     "debtProceeds": 0,
+     "totalRevenue": 179963,
+     "futureProjectCosts": 4625246,
+     "futureProjectRevenue": 6657227,
+     "endingBalance": 494906,
+     "surplus": 2526887,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 494906,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3150,
+     "taxIncrement": 189015,
+     "debtProceeds": 0,
+     "totalRevenue": 219569,
+     "futureProjectCosts": 4647045,
+     "futureProjectRevenue": 4096336,
+     "endingBalance": 711325,
+     "surplus": 160616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 711323,
+     "capitalExpenditures": 0,
+     "adminCosts": 1250,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2900,
+     "taxIncrement": 181695,
+     "debtProceeds": 0,
+     "totalRevenue": 221227,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 929650,
+     "surplus": 929650,
+     "worksheetIncrement": 181695,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 24308
+      },
+      {
+       "kind": "municipal",
+       "name": "DARIEN",
+       "amount": 89936
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 61707
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 5744
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 929652,
+     "capitalExpenditures": 0,
+     "adminCosts": 736,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4422,
+     "taxIncrement": 204145,
+     "debtProceeds": 0,
+     "totalRevenue": 259598,
+     "futureProjectCosts": 1035434,
+     "futureProjectRevenue": 1035434,
+     "endingBalance": 1184828,
+     "surplus": 1184828,
+     "worksheetIncrement": 204121,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 25723
+      },
+      {
+       "kind": "municipal",
+       "name": "DARIEN",
+       "amount": 104230
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 67920
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 6272
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64116-004",
+   "coMuniCode": "64116",
+   "municipality": "DARIEN",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2022-07-18",
+   "terminationDate": "2042-07-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 50700,
+     "baseValue": 52500,
+     "increment": -1800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 53800,
+     "baseValue": 52500,
+     "increment": 1300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 57000,
+     "baseValue": 52500,
+     "increment": 4500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 57800,
+     "baseValue": 52500,
+     "increment": 5300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 18000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 300,
+     "futureProjectRevenue": 0,
+     "endingBalance": 17850,
+     "surplus": 17550,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 18150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 16500,
+     "surplus": 16500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 18150,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 17231,
+     "futureProjectRevenue": 247,
+     "endingBalance": 16500,
+     "surplus": -484,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64216-004",
+   "coMuniCode": "64216",
+   "municipality": "DELAVAN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2003-07-08",
+   "terminationDate": "2029-07-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 68695700,
+     "baseValue": 22997800,
+     "increment": 45697900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 73467500,
+     "baseValue": 22997800,
+     "increment": 50469700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 84034200,
+     "baseValue": 22997800,
+     "increment": 61036400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 103320000,
+     "baseValue": 22997800,
+     "increment": 80322200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 84212700,
+     "baseValue": 22997800,
+     "increment": 61214900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 142043300,
+     "baseValue": 22997800,
+     "increment": 119045500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 163321400,
+     "baseValue": 22997800,
+     "increment": 140323600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1330409,
+     "capitalExpenditures": 2004233,
+     "adminCosts": 78062,
+     "debtPrincipal": 630000,
+     "debtInterest": 191978,
+     "totalExpenditures": 3220747,
+     "taxIncrement": 550670,
+     "debtProceeds": 2713517,
+     "totalRevenue": 3354244,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1196912,
+     "surplus": -1196912,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1196912,
+     "capitalExpenditures": 157206,
+     "adminCosts": 74665,
+     "debtPrincipal": 335000,
+     "debtInterest": 194597,
+     "totalExpenditures": 1007400,
+     "taxIncrement": 474630,
+     "debtProceeds": 0,
+     "totalRevenue": 529388,
+     "futureProjectCosts": 11606150,
+     "futureProjectRevenue": 13281074,
+     "endingBalance": -1674924,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1674924,
+     "capitalExpenditures": 60082,
+     "adminCosts": 29302,
+     "debtPrincipal": 557652,
+     "debtInterest": 218386,
+     "totalExpenditures": 916565,
+     "taxIncrement": 1066836,
+     "debtProceeds": 0,
+     "totalRevenue": 1133911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1457578,
+     "surplus": -1457578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1457578,
+     "capitalExpenditures": 1300561,
+     "adminCosts": 17361,
+     "debtPrincipal": 675237,
+     "debtInterest": 193787,
+     "totalExpenditures": 2186946,
+     "taxIncrement": 1014019,
+     "debtProceeds": 0,
+     "totalRevenue": 1066646,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2577878,
+     "surplus": -2577878,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2577878,
+     "capitalExpenditures": 607,
+     "adminCosts": 26814,
+     "debtPrincipal": 692723,
+     "debtInterest": 163034,
+     "totalExpenditures": 883178,
+     "taxIncrement": 1030458,
+     "debtProceeds": 0,
+     "totalRevenue": 1198577,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2262479,
+     "surplus": -2262479,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2271706,
+     "capitalExpenditures": 0,
+     "adminCosts": 11040,
+     "debtPrincipal": 755320,
+     "debtInterest": 148732,
+     "totalExpenditures": 1119609,
+     "taxIncrement": 1115675,
+     "debtProceeds": 0,
+     "totalRevenue": 1277587,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2113728,
+     "surplus": -2113728,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1990302,
+     "capitalExpenditures": 0,
+     "adminCosts": 11018,
+     "debtPrincipal": 777992,
+     "debtInterest": 122833,
+     "totalExpenditures": 955494,
+     "taxIncrement": 1319825,
+     "debtProceeds": 0,
+     "totalRevenue": 1385167,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1560629,
+     "surplus": -1560629,
+     "worksheetIncrement": 1319825,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 201075
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 11934
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 548861
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 510442
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 47513
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1560629,
+     "capitalExpenditures": 0,
+     "adminCosts": 10590,
+     "debtPrincipal": 845869,
+     "debtInterest": 94424,
+     "totalExpenditures": 1003831,
+     "taxIncrement": 975383,
+     "debtProceeds": 0,
+     "totalRevenue": 1114032,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1450428,
+     "surplus": -1450428,
+     "worksheetIncrement": 975383,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 140857
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 8429
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 419835
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 371918
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 34344
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64216-005",
+   "coMuniCode": "64216",
+   "municipality": "DELAVAN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2012-09-11",
+   "terminationDate": "2039-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 26994500,
+     "baseValue": 21830800,
+     "increment": 5163700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 31180400,
+     "baseValue": 21830800,
+     "increment": 9349600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 35769900,
+     "baseValue": 21830800,
+     "increment": 13939100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 40898200,
+     "baseValue": 21830800,
+     "increment": 19067400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 38953600,
+     "baseValue": 21830800,
+     "increment": 17122800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 46369500,
+     "baseValue": 21830800,
+     "increment": 24538700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 47764400,
+     "baseValue": 21830800,
+     "increment": 25933600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -83522,
+     "capitalExpenditures": 5930,
+     "adminCosts": 800,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6730,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1869,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -88383,
+     "surplus": -88383,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -88383,
+     "capitalExpenditures": 42079,
+     "adminCosts": 7675,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 299754,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 253942,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -134195,
+     "surplus": -134195,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -134195,
+     "capitalExpenditures": 733124,
+     "adminCosts": 12096,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 857280,
+     "taxIncrement": 138837,
+     "debtProceeds": 0,
+     "totalRevenue": 396590,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -594885,
+     "surplus": -594885,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -594885,
+     "capitalExpenditures": 1494324,
+     "adminCosts": 38788,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1651000,
+     "taxIncrement": 114581,
+     "debtProceeds": 0,
+     "totalRevenue": 342409,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1903476,
+     "surplus": -1903476,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1903476,
+     "capitalExpenditures": 0,
+     "adminCosts": 23451,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 135511,
+     "taxIncrement": 190894,
+     "debtProceeds": 0,
+     "totalRevenue": 272124,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1766863,
+     "surplus": -1766863,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1766862,
+     "capitalExpenditures": 147262,
+     "adminCosts": 14093,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 569078,
+     "taxIncrement": 254791,
+     "debtProceeds": 0,
+     "totalRevenue": 328373,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2007567,
+     "surplus": -2007567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1712567,
+     "capitalExpenditures": 0,
+     "adminCosts": 51631,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 165698,
+     "taxIncrement": 313308,
+     "debtProceeds": 0,
+     "totalRevenue": 387465,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1490800,
+     "surplus": -1490800,
+     "worksheetIncrement": 313308,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 47732
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 2833
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 130292
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 121172
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 11279
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1490800,
+     "capitalExpenditures": 213486,
+     "adminCosts": 66668,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 395697,
+     "taxIncrement": 272830,
+     "debtProceeds": 0,
+     "totalRevenue": 362440,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1524057,
+     "surplus": -1524057,
+     "worksheetIncrement": 272830,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 39400
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 2358
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 117434
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 104031
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 9607
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64216-006",
+   "coMuniCode": "64216",
+   "municipality": "DELAVAN",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2022-09-22",
+   "terminationDate": "2042-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 5851900,
+     "baseValue": 4988800,
+     "increment": 863100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 26656300,
+     "baseValue": 4988800,
+     "increment": 21667500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 16020200,
+     "baseValue": 4988800,
+     "increment": 11031400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 19150500,
+     "baseValue": 4988800,
+     "increment": 14161700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -23235,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24942,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 85356,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 37179,
+     "surplus": 37179,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 37179,
+     "capitalExpenditures": 317631,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 26059,
+     "totalExpenditures": 345375,
+     "taxIncrement": 14182,
+     "debtProceeds": 1959999,
+     "totalRevenue": 2037588,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1729392,
+     "surplus": 1729392,
+     "worksheetIncrement": 14182,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 2161
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 128
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 5898
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 5485
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 510
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1729392,
+     "capitalExpenditures": 1746652,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 108687,
+     "totalExpenditures": 1964024,
+     "taxIncrement": 345244,
+     "debtProceeds": 0,
+     "totalRevenue": 410116,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 175484,
+     "surplus": 175484,
+     "worksheetIncrement": 345244,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 49857
+      },
+      {
+       "kind": "special",
+       "name": "LAKE COMUS PRO & REHAB DISTRICT",
+       "amount": 2984
+      },
+      {
+       "kind": "municipal",
+       "name": "DELAVAN",
+       "amount": 148604
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DELAVAN-DARIEN",
+       "amount": 131643
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 12156
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64121-003",
+   "coMuniCode": "64121",
+   "municipality": "EAST TROY",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "1998-12-21",
+   "terminationDate": "2031-12-21",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 38416300,
+     "baseValue": 196800,
+     "increment": 38219500
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 35894200,
+     "baseValue": 196800,
+     "increment": 35697400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 21130,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 503900,
+     "debtInterest": 63719,
+     "totalExpenditures": 583141,
+     "taxIncrement": 736051,
+     "debtProceeds": 0,
+     "totalRevenue": 762085,
+     "futureProjectCosts": 2685774,
+     "futureProjectRevenue": 3146948,
+     "endingBalance": 200074,
+     "surplus": 661248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 200074,
+     "capitalExpenditures": 0,
+     "adminCosts": 4130,
+     "debtPrincipal": 541900,
+     "debtInterest": 52339,
+     "totalExpenditures": 633299,
+     "taxIncrement": 765433,
+     "debtProceeds": 0,
+     "totalRevenue": 794768,
+     "futureProjectCosts": 2085354,
+     "futureProjectRevenue": 2210389,
+     "endingBalance": 361543,
+     "surplus": 486578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 361543,
+     "capitalExpenditures": 0,
+     "adminCosts": 4816,
+     "debtPrincipal": 579700,
+     "debtInterest": 40178,
+     "totalExpenditures": 662084,
+     "taxIncrement": 744967,
+     "debtProceeds": 0,
+     "totalRevenue": 777388,
+     "futureProjectCosts": 1414148,
+     "futureProjectRevenue": 1473637,
+     "endingBalance": 476847,
+     "surplus": 536336,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 476847,
+     "capitalExpenditures": 0,
+     "adminCosts": 3813,
+     "debtPrincipal": 613200,
+     "debtInterest": 27280,
+     "totalExpenditures": 672243,
+     "taxIncrement": 745699,
+     "debtProceeds": 0,
+     "totalRevenue": 797537,
+     "futureProjectCosts": 706461,
+     "futureProjectRevenue": 661974,
+     "endingBalance": 602141,
+     "surplus": 557654,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64121-004",
+   "coMuniCode": "64121",
+   "municipality": "EAST TROY",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2018-04-23",
+   "terminationDate": "2039-04-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2802100,
+     "baseValue": 1792100,
+     "increment": 1010000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 2610300,
+     "baseValue": 1792100,
+     "increment": 818200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 6518300,
+     "baseValue": 1792100,
+     "increment": 4726200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 24271800,
+     "baseValue": 1792100,
+     "increment": 22479700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 40529100,
+     "baseValue": 1792100,
+     "increment": 38737000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 44549800,
+     "baseValue": 1792100,
+     "increment": 42757700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 52435800,
+     "baseValue": 5590700,
+     "increment": 46845100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 250961,
+     "capitalExpenditures": 0,
+     "adminCosts": 6421,
+     "debtPrincipal": 0,
+     "debtInterest": 83726,
+     "totalExpenditures": 90147,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 22289,
+     "futureProjectCosts": 3986713,
+     "futureProjectRevenue": 5061899,
+     "endingBalance": 183103,
+     "surplus": 1258289,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 183103,
+     "capitalExpenditures": 186194,
+     "adminCosts": 36420,
+     "debtPrincipal": 0,
+     "debtInterest": 83726,
+     "totalExpenditures": 313951,
+     "taxIncrement": 17568,
+     "debtProceeds": 0,
+     "totalRevenue": 30942,
+     "futureProjectCosts": 3893754,
+     "futureProjectRevenue": 5042283,
+     "endingBalance": -99906,
+     "surplus": 1048623,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -99906,
+     "capitalExpenditures": 2090103,
+     "adminCosts": 121928,
+     "debtPrincipal": 85950,
+     "debtInterest": 83726,
+     "totalExpenditures": 2751955,
+     "taxIncrement": 19706,
+     "debtProceeds": 3250368,
+     "totalRevenue": 3277103,
+     "futureProjectCosts": 12223928,
+     "futureProjectRevenue": 19614503,
+     "endingBalance": 425242,
+     "surplus": 7815817,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 425242,
+     "capitalExpenditures": 268752,
+     "adminCosts": 5736,
+     "debtPrincipal": 43800,
+     "debtInterest": 167748,
+     "totalExpenditures": 621094,
+     "taxIncrement": 15173,
+     "debtProceeds": 0,
+     "totalRevenue": 32465,
+     "futureProjectCosts": 10404533,
+     "futureProjectRevenue": 11219757,
+     "endingBalance": -163387,
+     "surplus": 651837,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -163388,
+     "capitalExpenditures": 9925,
+     "adminCosts": 1669,
+     "debtPrincipal": 136191,
+     "debtInterest": 145611,
+     "totalExpenditures": 883522,
+     "taxIncrement": 76448,
+     "debtProceeds": 0,
+     "totalRevenue": 122125,
+     "futureProjectCosts": 6917392,
+     "futureProjectRevenue": 12137225,
+     "endingBalance": -924785,
+     "surplus": 4295048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -924785,
+     "capitalExpenditures": 95046,
+     "adminCosts": 2576,
+     "debtPrincipal": 195000,
+     "debtInterest": 142611,
+     "totalExpenditures": 553798,
+     "taxIncrement": 378917,
+     "debtProceeds": 0,
+     "totalRevenue": 393883,
+     "futureProjectCosts": 8880145,
+     "futureProjectRevenue": 10874393,
+     "endingBalance": -1084700,
+     "surplus": 909548,
+     "worksheetIncrement": 324700,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 65671
+      },
+      {
+       "kind": "municipal",
+       "name": "EAST TROY",
+       "amount": 119645
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAST TROY COMMUNITY",
+       "amount": 178083
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 15518
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1084700,
+     "capitalExpenditures": 2135319,
+     "adminCosts": 3086,
+     "debtPrincipal": 260759,
+     "debtInterest": 265278,
+     "totalExpenditures": 2779961,
+     "taxIncrement": 580297,
+     "debtProceeds": 3292061,
+     "totalRevenue": 3878644,
+     "futureProjectCosts": 11997335,
+     "futureProjectRevenue": 11724777,
+     "endingBalance": 13983,
+     "surplus": -258575,
+     "worksheetIncrement": 560192,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 92334
+      },
+      {
+       "kind": "municipal",
+       "name": "EAST TROY",
+       "amount": 186891
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EAST TROY COMMUNITY",
+       "amount": 278559
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 22513
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64121-005",
+   "coMuniCode": "64121",
+   "municipality": "EAST TROY",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 14919700,
+     "baseValue": 5847400,
+     "increment": 9072300
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "64221-004",
+   "coMuniCode": "64221",
+   "municipality": "ELKHORN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2017-07-10",
+   "terminationDate": "2037-07-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 14799300,
+     "baseValue": 3533700,
+     "increment": 11265600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 15935900,
+     "baseValue": 3533700,
+     "increment": 12402200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 16719400,
+     "baseValue": 3533700,
+     "increment": 13185700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 16371300,
+     "baseValue": 3533700,
+     "increment": 12837600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 20948800,
+     "baseValue": 4566000,
+     "increment": 16382800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 23592400,
+     "baseValue": 4566000,
+     "increment": 19026400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 25356500,
+     "baseValue": 4566000,
+     "increment": 20790500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 4096017,
+     "adminCosts": 838,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4468535,
+     "taxIncrement": 3084,
+     "debtProceeds": 6022120,
+     "totalRevenue": 6131441,
+     "futureProjectCosts": 1629604,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1662906,
+     "surplus": 33302,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1662906,
+     "capitalExpenditures": 1055606,
+     "adminCosts": 837,
+     "debtPrincipal": 0,
+     "debtInterest": 304846,
+     "totalExpenditures": 1399431,
+     "taxIncrement": 3084,
+     "debtProceeds": 0,
+     "totalRevenue": 26137,
+     "futureProjectCosts": 221048,
+     "futureProjectRevenue": 95244,
+     "endingBalance": 289612,
+     "surplus": 163808,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 289612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 211048,
+     "totalExpenditures": 218421,
+     "taxIncrement": 57422,
+     "debtProceeds": 0,
+     "totalRevenue": 96745,
+     "futureProjectCosts": 374548,
+     "futureProjectRevenue": 239949,
+     "endingBalance": 167936,
+     "surplus": 33337,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 167936,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 165000,
+     "debtInterest": 209548,
+     "totalExpenditures": 374999,
+     "taxIncrement": 239949,
+     "debtProceeds": 0,
+     "totalRevenue": 240067,
+     "futureProjectCosts": 414393,
+     "futureProjectRevenue": 241416,
+     "endingBalance": 33004,
+     "surplus": -139973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 33004,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 210000,
+     "debtInterest": 204393,
+     "totalExpenditures": 414543,
+     "taxIncrement": 241415,
+     "debtProceeds": 0,
+     "totalRevenue": 242613,
+     "futureProjectCosts": 7481611,
+     "futureProjectRevenue": 3882432,
+     "endingBalance": -138926,
+     "surplus": -3738105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -138926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 203224,
+     "totalExpenditures": 470878,
+     "taxIncrement": 242651,
+     "debtProceeds": 0,
+     "totalRevenue": 296997,
+     "futureProjectCosts": 20808813,
+     "futureProjectRevenue": 27021782,
+     "endingBalance": -312807,
+     "surplus": 5900162,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -312440,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 230000,
+     "debtInterest": 191545,
+     "totalExpenditures": 421765,
+     "taxIncrement": 213850,
+     "debtProceeds": 0,
+     "totalRevenue": 221734,
+     "futureProjectCosts": 18359135,
+     "futureProjectRevenue": 23617901,
+     "endingBalance": -512471,
+     "surplus": 4746295,
+     "worksheetIncrement": 213849,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 32137
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHORN",
+       "amount": 86702
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHORN AREA",
+       "amount": 87417
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 7594
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -512471,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 240000,
+     "debtInterest": 183598,
+     "totalExpenditures": 424148,
+     "taxIncrement": 259904,
+     "debtProceeds": 0,
+     "totalRevenue": 283179,
+     "futureProjectCosts": 17408166,
+     "futureProjectRevenue": 23375249,
+     "endingBalance": -653440,
+     "surplus": 5313643,
+     "worksheetIncrement": 259905,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 37697
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHORN",
+       "amount": 106560
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHORN AREA",
+       "amount": 106455
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 9192
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64221-005",
+   "coMuniCode": "64221",
+   "municipality": "ELKHORN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 114369500,
+     "baseValue": 110533100,
+     "increment": 3836400
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "64126-001",
+   "coMuniCode": "64126",
+   "municipality": "FONTANA-ON-GENEVA-LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2001-09-26",
+   "terminationDate": "2038-09-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 122561500,
+     "baseValue": 30220400,
+     "increment": 92341100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 143477200,
+     "baseValue": 30220400,
+     "increment": 113256800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 185365900,
+     "baseValue": 30220400,
+     "increment": 155145500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 209807600,
+     "baseValue": 30220400,
+     "increment": 179587200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 232800200,
+     "baseValue": 27480500,
+     "increment": 205319700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 207115100,
+     "baseValue": 27480500,
+     "increment": 179634600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 261366900,
+     "baseValue": 27480500,
+     "increment": 233886400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2571809,
+     "capitalExpenditures": 0,
+     "adminCosts": 10960,
+     "debtPrincipal": 955582,
+     "debtInterest": 347001,
+     "totalExpenditures": 1313543,
+     "taxIncrement": 738905,
+     "debtProceeds": 0,
+     "totalRevenue": 810254,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3075098,
+     "surplus": -3075098,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -3075098,
+     "capitalExpenditures": 1017904,
+     "adminCosts": 8829,
+     "debtPrincipal": 5993699,
+     "debtInterest": 190530,
+     "totalExpenditures": 7347036,
+     "taxIncrement": 823309,
+     "debtProceeds": 6727331,
+     "totalRevenue": 7617954,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2804180,
+     "surplus": -2804180,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2804180,
+     "capitalExpenditures": 40750,
+     "adminCosts": 4660,
+     "debtPrincipal": 895216,
+     "debtInterest": 398557,
+     "totalExpenditures": 1339183,
+     "taxIncrement": 1034521,
+     "debtProceeds": 0,
+     "totalRevenue": 1090334,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3053029,
+     "surplus": -3053029,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -3053029,
+     "capitalExpenditures": 0,
+     "adminCosts": 10826,
+     "debtPrincipal": 1059668,
+     "debtInterest": 256154,
+     "totalExpenditures": 1326648,
+     "taxIncrement": 1188587,
+     "debtProceeds": 0,
+     "totalRevenue": 1234000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3145677,
+     "surplus": -3145677,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -3145668,
+     "capitalExpenditures": 1346978,
+     "adminCosts": 39655,
+     "debtPrincipal": 1167204,
+     "debtInterest": 228601,
+     "totalExpenditures": 2782438,
+     "taxIncrement": 1396762,
+     "debtProceeds": 603865,
+     "totalRevenue": 2039020,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3889086,
+     "surplus": -3889086,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -3889086,
+     "capitalExpenditures": 283305,
+     "adminCosts": 11423,
+     "debtPrincipal": 1335415,
+     "debtInterest": 238489,
+     "totalExpenditures": 1967173,
+     "taxIncrement": 1700651,
+     "debtProceeds": 877964,
+     "totalRevenue": 2606704,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3249555,
+     "surplus": -3249555,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -3249555,
+     "capitalExpenditures": 197265,
+     "adminCosts": 12437,
+     "debtPrincipal": 1364736,
+     "debtInterest": 233368,
+     "totalExpenditures": 1812159,
+     "taxIncrement": 205319700,
+     "debtProceeds": 0,
+     "totalRevenue": 205548639,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 200486925,
+     "surplus": 200486925,
+     "worksheetIncrement": 1709205,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 54005076
+      },
+      {
+       "kind": "municipal",
+       "name": "FONTANA",
+       "amount": 53757159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FONTANA J 8",
+       "amount": 37987617
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 46808583
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 12761265
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3301759,
+     "capitalExpenditures": 0,
+     "adminCosts": 5884,
+     "debtPrincipal": 1426802,
+     "debtInterest": 187845,
+     "totalExpenditures": 1622859,
+     "taxIncrement": 1756595,
+     "debtProceeds": 0,
+     "totalRevenue": 1807720,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3116898,
+     "surplus": -3116898,
+     "worksheetIncrement": 1756595,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 472446
+      },
+      {
+       "kind": "municipal",
+       "name": "FONTANA",
+       "amount": 462180
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FONTANA J 8",
+       "amount": 342550
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 364227
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 115192
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64153-005",
+   "coMuniCode": "64153",
+   "municipality": "MUKWONAGO",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2018-02-28",
+   "terminationDate": "2039-02-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 34064900,
+     "baseValue": 315200,
+     "increment": 33749700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 40775000,
+     "baseValue": 315200,
+     "increment": 40459800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 54411200,
+     "baseValue": 315200,
+     "increment": 54096000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 69226500,
+     "baseValue": 315200,
+     "increment": 68911300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 79018700,
+     "baseValue": 315200,
+     "increment": 78703500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 80009400,
+     "baseValue": 315200,
+     "increment": 79694200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 81606200,
+     "baseValue": 315200,
+     "increment": 81291000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 2585257,
+     "capitalExpenditures": 1818558,
+     "adminCosts": 40958,
+     "debtPrincipal": 0,
+     "debtInterest": 465444,
+     "totalExpenditures": 2324960,
+     "taxIncrement": 0,
+     "debtProceeds": 1939078,
+     "totalRevenue": 3414357,
+     "futureProjectCosts": 20511751,
+     "futureProjectRevenue": 19755347,
+     "endingBalance": 3674654,
+     "surplus": 2918250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 3674654,
+     "capitalExpenditures": 7493,
+     "adminCosts": 32000,
+     "debtPrincipal": 66036,
+     "debtInterest": 505264,
+     "totalExpenditures": 633098,
+     "taxIncrement": 245776,
+     "debtProceeds": 0,
+     "totalRevenue": 263648,
+     "futureProjectCosts": 27153908,
+     "futureProjectRevenue": 25742433,
+     "endingBalance": 3305204,
+     "surplus": 1893729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 3305204,
+     "capitalExpenditures": 1770,
+     "adminCosts": 32263,
+     "debtPrincipal": 7766035,
+     "debtInterest": 455173,
+     "totalExpenditures": 8881613,
+     "taxIncrement": 685467,
+     "debtProceeds": 7165000,
+     "totalRevenue": 8689293,
+     "futureProjectCosts": 25820691,
+     "futureProjectRevenue": 25832946,
+     "endingBalance": 3112884,
+     "surplus": 3125139,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3112884,
+     "capitalExpenditures": 377924,
+     "adminCosts": 5001,
+     "debtPrincipal": 4666036,
+     "debtInterest": 403369,
+     "totalExpenditures": 5671230,
+     "taxIncrement": 425570,
+     "debtProceeds": 4320000,
+     "totalRevenue": 4948255,
+     "futureProjectCosts": 25210104,
+     "futureProjectRevenue": 25407191,
+     "endingBalance": 2389909,
+     "surplus": 2586996,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2389909,
+     "capitalExpenditures": 905659,
+     "adminCosts": 5000,
+     "debtPrincipal": 611035,
+     "debtInterest": 459803,
+     "totalExpenditures": 2057296,
+     "taxIncrement": 906641,
+     "debtProceeds": 2000000,
+     "totalRevenue": 3292356,
+     "futureProjectCosts": 23361609,
+     "futureProjectRevenue": 22233410,
+     "endingBalance": 3624969,
+     "surplus": 2496770,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3624971,
+     "capitalExpenditures": 261191,
+     "adminCosts": 5000,
+     "debtPrincipal": 800059,
+     "debtInterest": 526302,
+     "totalExpenditures": 1597677,
+     "taxIncrement": 622075,
+     "debtProceeds": 0,
+     "totalRevenue": 871474,
+     "futureProjectCosts": 16839449,
+     "futureProjectRevenue": 14898237,
+     "endingBalance": 2898768,
+     "surplus": 957556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2898765,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 815059,
+     "debtInterest": 479135,
+     "totalExpenditures": 1316849,
+     "taxIncrement": 675526,
+     "debtProceeds": 0,
+     "totalRevenue": 810314,
+     "futureProjectCosts": 15407853,
+     "futureProjectRevenue": 15289929,
+     "endingBalance": 2392230,
+     "surplus": 2274306,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64181-004",
+   "coMuniCode": "64181",
+   "municipality": "SHARON",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-09-27",
+   "terminationDate": "2027-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 949800,
+     "baseValue": 1067100,
+     "increment": -117300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 1108100,
+     "baseValue": 1067100,
+     "increment": 41000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 1317700,
+     "baseValue": 1067100,
+     "increment": 250600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 1317600,
+     "baseValue": 1067100,
+     "increment": 250500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 1317600,
+     "baseValue": 1067100,
+     "increment": 250500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 1317600,
+     "baseValue": 1067100,
+     "increment": 250500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 1317700,
+     "baseValue": 1067100,
+     "increment": 250600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -521326,
+     "capitalExpenditures": 0,
+     "adminCosts": 3400,
+     "debtPrincipal": 59500,
+     "debtInterest": 22663,
+     "totalExpenditures": 85563,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 8000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -598889,
+     "surplus": -598889,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -598888,
+     "capitalExpenditures": 0,
+     "adminCosts": 3400,
+     "debtPrincipal": 0,
+     "debtInterest": 21122,
+     "totalExpenditures": 24522,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 247216,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -376194,
+     "surplus": -376194,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3400,
+     "debtPrincipal": 55000,
+     "debtInterest": 0,
+     "totalExpenditures": 168050,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -168050,
+     "surplus": -168050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 92426,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 69246,
+     "debtInterest": 9911,
+     "totalExpenditures": 79157,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 204,
+     "futureProjectCosts": 451480,
+     "futureProjectRevenue": 482200,
+     "endingBalance": 13473,
+     "surplus": 44193,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 13473,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 69812,
+     "debtInterest": 10700,
+     "totalExpenditures": 80512,
+     "taxIncrement": 1101,
+     "debtProceeds": 0,
+     "totalRevenue": 1101,
+     "futureProjectCosts": 319275,
+     "futureProjectRevenue": 385213,
+     "endingBalance": -65938,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -65938,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 69381,
+     "debtInterest": 8780,
+     "totalExpenditures": 78161,
+     "taxIncrement": 6316,
+     "debtProceeds": 0,
+     "totalRevenue": 6316,
+     "futureProjectCosts": 249894,
+     "futureProjectRevenue": 387677,
+     "endingBalance": -137783,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -137783,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 61865,
+     "debtInterest": 6891,
+     "totalExpenditures": 778183,
+     "taxIncrement": 5955,
+     "debtProceeds": 0,
+     "totalRevenue": 5955,
+     "futureProjectCosts": 188028,
+     "futureProjectRevenue": 3000,
+     "endingBalance": -910011,
+     "surplus": -1095039,
+     "worksheetIncrement": 5955,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 627
+      },
+      {
+       "kind": "municipal",
+       "name": "SHARON",
+       "amount": 2449
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHARON J 11",
+       "amount": 2187
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 544
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 148
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -910011,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 61221,
+     "debtInterest": 5170,
+     "totalExpenditures": 223731,
+     "taxIncrement": 5585,
+     "debtProceeds": 0,
+     "totalRevenue": 33710,
+     "futureProjectCosts": 126808,
+     "futureProjectRevenue": 67420,
+     "endingBalance": -1100032,
+     "surplus": -1159420,
+     "worksheetIncrement": 5588,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 576
+      },
+      {
+       "kind": "municipal",
+       "name": "SHARON",
+       "amount": 2452
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHARON J 11",
+       "amount": 1973
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 444
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 140
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64181-005",
+   "coMuniCode": "64181",
+   "municipality": "SHARON",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-09-14",
+   "terminationDate": "2041-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 1455200,
+     "baseValue": 1317500,
+     "increment": 137700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 4724100,
+     "baseValue": 1317500,
+     "increment": 3406600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 10272300,
+     "baseValue": 1317500,
+     "increment": 8954800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 14586500,
+     "baseValue": 1317500,
+     "increment": 13269000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 15615400,
+     "baseValue": 1317500,
+     "increment": 14297900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 2130348,
+     "adminCosts": 44296,
+     "debtPrincipal": 0,
+     "debtInterest": 167906,
+     "totalExpenditures": 2342550,
+     "taxIncrement": 0,
+     "debtProceeds": 3656180,
+     "totalRevenue": 3691832,
+     "futureProjectCosts": 6994643,
+     "futureProjectRevenue": 5645361,
+     "endingBalance": 1349282,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1349282,
+     "capitalExpenditures": 2165633,
+     "adminCosts": 5499,
+     "debtPrincipal": 0,
+     "debtInterest": 70148,
+     "totalExpenditures": 2241280,
+     "taxIncrement": 3470,
+     "debtProceeds": 0,
+     "totalRevenue": 230446,
+     "futureProjectCosts": 4823511,
+     "futureProjectRevenue": 5485063,
+     "endingBalance": -661552,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -661552,
+     "capitalExpenditures": 19139,
+     "adminCosts": 488,
+     "debtPrincipal": 0,
+     "debtInterest": 70148,
+     "totalExpenditures": 91195,
+     "taxIncrement": 80985,
+     "debtProceeds": 0,
+     "totalRevenue": 81028,
+     "futureProjectCosts": 4803884,
+     "futureProjectRevenue": 5475603,
+     "endingBalance": -671719,
+     "surplus": 0,
+     "worksheetIncrement": 80985,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 8528
+      },
+      {
+       "kind": "municipal",
+       "name": "SHARON",
+       "amount": 33308
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHARON J 11",
+       "amount": 29743
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 7391
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 2015
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -671719,
+     "capitalExpenditures": 14687,
+     "adminCosts": 21148,
+     "debtPrincipal": 0,
+     "debtInterest": 70148,
+     "totalExpenditures": 106223,
+     "taxIncrement": 199759,
+     "debtProceeds": 0,
+     "totalRevenue": 200386,
+     "futureProjectCosts": 4767809,
+     "futureProjectRevenue": 5345365,
+     "endingBalance": -577556,
+     "surplus": 0,
+     "worksheetIncrement": 199757,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 20605
+      },
+      {
+       "kind": "municipal",
+       "name": "SHARON",
+       "amount": 87689
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHARON J 11",
+       "amount": 70555
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 15886
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 5024
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64191-001",
+   "coMuniCode": "64191",
+   "municipality": "WALWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2011-09-27",
+   "terminationDate": "2031-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 8309200,
+     "baseValue": 6963900,
+     "increment": 1345300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 8571800,
+     "baseValue": 6963900,
+     "increment": 1607900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 9572700,
+     "baseValue": 6963900,
+     "increment": 2608800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 10944700,
+     "baseValue": 6963900,
+     "increment": 3980800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 8719300,
+     "baseValue": 6963900,
+     "increment": 1755400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 10765900,
+     "baseValue": 6963900,
+     "increment": 3802000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 12736100,
+     "baseValue": 6963900,
+     "increment": 5772200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -12834,
+     "capitalExpenditures": 3084,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3984,
+     "taxIncrement": 23008,
+     "debtProceeds": 0,
+     "totalRevenue": 35788,
+     "futureProjectCosts": 3824241,
+     "futureProjectRevenue": 3805271,
+     "endingBalance": 18970,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 18970,
+     "capitalExpenditures": 0,
+     "adminCosts": 160,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 935,
+     "taxIncrement": 26093,
+     "debtProceeds": 0,
+     "totalRevenue": 39182,
+     "futureProjectCosts": 3766089,
+     "futureProjectRevenue": 3823306,
+     "endingBalance": 57217,
+     "surplus": 114434,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 57217,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1251,
+     "taxIncrement": 27542,
+     "debtProceeds": 0,
+     "totalRevenue": 43798,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 99764,
+     "surplus": 57217,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 99765,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1250,
+     "taxIncrement": 28640,
+     "debtProceeds": 0,
+     "totalRevenue": 45217,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 143732,
+     "surplus": 101185,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 101185,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1250,
+     "taxIncrement": 42714,
+     "debtProceeds": 0,
+     "totalRevenue": 42714,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 142649,
+     "surplus": 100102,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 142649,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 56606,
+     "debtProceeds": 0,
+     "totalRevenue": 72384,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 214883,
+     "surplus": 172336,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 156558,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 27705,
+     "debtProceeds": 0,
+     "totalRevenue": 27705,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 184113,
+     "surplus": 141566,
+     "worksheetIncrement": 56606,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 4877
+      },
+      {
+       "kind": "municipal",
+       "name": "WALWORTH",
+       "amount": 9609
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 4227
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WALWORTH J 1",
+       "amount": 7839
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 1153
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 184113,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 17045,
+     "debtProceeds": 0,
+     "totalRevenue": 45184,
+     "futureProjectCosts": 3874848,
+     "futureProjectRevenue": 3832301,
+     "endingBalance": 229147,
+     "surplus": 186600,
+     "worksheetIncrement": 27705,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 2485
+      },
+      {
+       "kind": "municipal",
+       "name": "WALWORTH",
+       "amount": 5896
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF BIGFOOT UNION HIGH",
+       "amount": 1916
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WALWORTH J 1",
+       "amount": 6142
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 606
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64291-004",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "1990-10-10",
+   "terminationDate": "2022-03-16",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1990,
+     "currentValue": 83337700,
+     "baseValue": 21477100,
+     "increment": 61860600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1990,
+     "currentValue": 86539700,
+     "baseValue": 21477100,
+     "increment": 65062600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -603953,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 1115000,
+     "debtInterest": 248658,
+     "totalExpenditures": 1439408,
+     "taxIncrement": 1829828,
+     "debtProceeds": 0,
+     "totalRevenue": 2093942,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 50581,
+     "surplus": 50581,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 50581,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 875000,
+     "debtInterest": 215295,
+     "totalExpenditures": 1165445,
+     "taxIncrement": 1819613,
+     "debtProceeds": 0,
+     "totalRevenue": 2096836,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 981972,
+     "surplus": 981972,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 981972,
+     "capitalExpenditures": 0,
+     "adminCosts": 75000,
+     "debtPrincipal": 1850000,
+     "debtInterest": 187717,
+     "totalExpenditures": 2147996,
+     "taxIncrement": 2028041,
+     "debtProceeds": 0,
+     "totalRevenue": 2260857,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1094833,
+     "surplus": 1094833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1094833,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2060000,
+     "debtInterest": 173795,
+     "totalExpenditures": 3308898,
+     "taxIncrement": 2028288,
+     "debtProceeds": 0,
+     "totalRevenue": 2214065,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64291-005",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 3950300,
+     "baseValue": 3313200,
+     "increment": 637100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -30253,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 11911,
+     "debtProceeds": 0,
+     "totalRevenue": 11911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18492,
+     "surplus": -18492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -18492,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10139,
+     "debtProceeds": 0,
+     "totalRevenue": 10285,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8357,
+     "surplus": -8357,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -8357,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12118,
+     "debtProceeds": 0,
+     "totalRevenue": 12565,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4058,
+     "surplus": 4058,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64291-006",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 5948400,
+     "baseValue": 2623100,
+     "increment": 3325300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 41261,
+     "capitalExpenditures": 0,
+     "adminCosts": 25000,
+     "debtPrincipal": 20000,
+     "debtInterest": 6588,
+     "totalExpenditures": 51738,
+     "taxIncrement": 70917,
+     "debtProceeds": 0,
+     "totalRevenue": 74142,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 63665,
+     "surplus": 63665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 63665,
+     "capitalExpenditures": 0,
+     "adminCosts": 25000,
+     "debtPrincipal": 20000,
+     "debtInterest": 5938,
+     "totalExpenditures": 51088,
+     "taxIncrement": 66651,
+     "debtProceeds": 0,
+     "totalRevenue": 70553,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 83130,
+     "surplus": 83130,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 83130,
+     "capitalExpenditures": 0,
+     "adminCosts": 25000,
+     "debtPrincipal": 125000,
+     "debtInterest": 5207,
+     "totalExpenditures": 155357,
+     "taxIncrement": 72202,
+     "debtProceeds": 0,
+     "totalRevenue": 76307,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4080,
+     "surplus": 4080,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64291-007",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 329700,
+     "baseValue": 646700,
+     "increment": -317000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1112,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1262,
+     "surplus": -1262,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1262,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1412,
+     "surplus": -1412,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1412,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1562,
+     "surplus": -1562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64291-009",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2007-08-07",
+   "terminationDate": "2027-08-07",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 66800,
+     "baseValue": 38700,
+     "increment": 28100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2523,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 562,
+     "debtProceeds": 0,
+     "totalRevenue": 562,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2935,
+     "surplus": 2935,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2935,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 551,
+     "debtProceeds": 0,
+     "totalRevenue": 558,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3343,
+     "surplus": 3343,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 3343,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 571,
+     "debtProceeds": 0,
+     "totalRevenue": 571,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3764,
+     "surplus": 3764,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "64291-010",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 46303000,
+     "baseValue": 46380200,
+     "increment": -77200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 59396200,
+     "baseValue": 46380200,
+     "increment": 13016000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 52366000,
+     "baseValue": 46380200,
+     "increment": 5985800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 60155800,
+     "baseValue": 45859100,
+     "increment": 14296700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 62906700,
+     "baseValue": 45859100,
+     "increment": 17047600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -18659,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 289,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 6656139,
+     "futureProjectRevenue": 6675088,
+     "endingBalance": -18948,
+     "surplus": 1,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -18948,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2024,
+     "taxIncrement": 4503,
+     "debtProceeds": 0,
+     "totalRevenue": 4503,
+     "futureProjectCosts": 2910416,
+     "futureProjectRevenue": 3124399,
+     "endingBalance": -16469,
+     "surplus": 197514,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -16469,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 83164,
+     "taxIncrement": 238133,
+     "debtProceeds": 0,
+     "totalRevenue": 238133,
+     "futureProjectCosts": 4506983,
+     "futureProjectRevenue": 4689697,
+     "endingBalance": 138500,
+     "surplus": 321214,
+     "worksheetIncrement": 238133,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 2643
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 87623
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 107031
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 553
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 32584
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 7699
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 138500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 122437,
+     "taxIncrement": 110160,
+     "debtProceeds": 0,
+     "totalRevenue": 110160,
+     "futureProjectCosts": 4622021,
+     "futureProjectRevenue": 6605950,
+     "endingBalance": 126223,
+     "surplus": 2110152,
+     "worksheetIncrement": 110160,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 2006
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 42327
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 48257
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 438
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 13774
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 3358
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64291-011",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 6010400,
+     "baseValue": 4603000,
+     "increment": 1407400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 8357800,
+     "baseValue": 4603000,
+     "increment": 3754800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 7365700,
+     "baseValue": 4603000,
+     "increment": 2762700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 9233900,
+     "baseValue": 4507000,
+     "increment": 4726900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 10205500,
+     "baseValue": 4507000,
+     "increment": 5698500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10709,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 289,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 535815,
+     "futureProjectRevenue": 546813,
+     "endingBalance": -10998,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10998,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13350,
+     "taxIncrement": 26784,
+     "debtProceeds": 0,
+     "totalRevenue": 26784,
+     "futureProjectCosts": 1274190,
+     "futureProjectRevenue": 1287572,
+     "endingBalance": 2436,
+     "surplus": 15818,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2436,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51477,
+     "taxIncrement": 64384,
+     "debtProceeds": 0,
+     "totalRevenue": 64384,
+     "futureProjectCosts": 5878592,
+     "futureProjectRevenue": 5935052,
+     "endingBalance": 15343,
+     "surplus": 71803,
+     "worksheetIncrement": 64384,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 9400
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 23751
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 29012
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 2221
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 15343,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35644,
+     "taxIncrement": 45387,
+     "debtProceeds": 0,
+     "totalRevenue": 45387,
+     "futureProjectCosts": 6487013,
+     "futureProjectRevenue": 7445034,
+     "endingBalance": 25086,
+     "surplus": 983107,
+     "worksheetIncrement": 45387,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 6357
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 17513
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 19967
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 1550
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64291-012",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2048-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 20492500,
+     "baseValue": 19817700,
+     "increment": 674800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 28214800,
+     "baseValue": 19817700,
+     "increment": 8397100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 21746900,
+     "baseValue": 19817700,
+     "increment": 1929200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 26708700,
+     "baseValue": 19007800,
+     "increment": 7700900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 27905800,
+     "baseValue": 19007800,
+     "increment": 8898000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10710,
+     "capitalExpenditures": 200000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 206656,
+     "taxIncrement": 0,
+     "debtProceeds": 205000,
+     "totalRevenue": 213668,
+     "futureProjectCosts": 566654,
+     "futureProjectRevenue": 574783,
+     "endingBalance": -3698,
+     "surplus": 4431,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -3698,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 5000,
+     "debtInterest": 11586,
+     "totalExpenditures": 53440,
+     "taxIncrement": 12842,
+     "debtProceeds": 0,
+     "totalRevenue": 12842,
+     "futureProjectCosts": 714750,
+     "futureProjectRevenue": 801006,
+     "endingBalance": -44296,
+     "surplus": 41960,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -44296,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 6600,
+     "totalExpenditures": 59905,
+     "taxIncrement": 143987,
+     "debtProceeds": 0,
+     "totalRevenue": 143987,
+     "futureProjectCosts": 1044800,
+     "futureProjectRevenue": 1972928,
+     "endingBalance": 39786,
+     "surplus": 967914,
+     "worksheetIncrement": 143987,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 21021
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 53117
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 64882
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 4967
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 39786,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 6200,
+     "totalExpenditures": 41350,
+     "taxIncrement": 31694,
+     "debtProceeds": 0,
+     "totalRevenue": 31694,
+     "futureProjectCosts": 1389511,
+     "futureProjectRevenue": 3708304,
+     "endingBalance": 30130,
+     "surplus": 2348923,
+     "worksheetIncrement": 31694,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 4439
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 12230
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 13943
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 1082
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64291-013",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 7883100,
+     "baseValue": 7583900,
+     "increment": 299200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 11319300,
+     "baseValue": 6178300,
+     "increment": 5141000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 7943000,
+     "baseValue": 6178300,
+     "increment": 1764700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 11208100,
+     "baseValue": 6156200,
+     "increment": 5051900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 11749100,
+     "baseValue": 6156200,
+     "increment": 5592900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10710,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 288,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 105249,
+     "futureProjectRevenue": 116247,
+     "endingBalance": -10998,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10998,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1850,
+     "taxIncrement": 5694,
+     "debtProceeds": 0,
+     "totalRevenue": 5694,
+     "futureProjectCosts": 1033902,
+     "futureProjectRevenue": 1057238,
+     "endingBalance": -7154,
+     "surplus": 16182,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -7154,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 81813,
+     "taxIncrement": 88154,
+     "debtProceeds": 0,
+     "totalRevenue": 88154,
+     "futureProjectCosts": 1151000,
+     "futureProjectRevenue": 1132882,
+     "endingBalance": -813,
+     "surplus": -18931,
+     "worksheetIncrement": 88154,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 12870
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 32520
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 39723
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 3041
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -813,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35050,
+     "taxIncrement": 28991,
+     "debtProceeds": 0,
+     "totalRevenue": 28991,
+     "futureProjectCosts": 1614982,
+     "futureProjectRevenue": 1621154,
+     "endingBalance": -6872,
+     "surplus": -700,
+     "worksheetIncrement": 28991,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 4061
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 11186
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 12754
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 990
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64291-014",
+   "coMuniCode": "64291",
+   "municipality": "WHITEWATER",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2021-08-03",
+   "terminationDate": "2041-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 15781300,
+     "baseValue": 16956300,
+     "increment": -1175000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 25908700,
+     "baseValue": 16956300,
+     "increment": 8952400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 21438600,
+     "baseValue": 16956300,
+     "increment": 4482300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 35264200,
+     "baseValue": 16586900,
+     "increment": 18677300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 41289700,
+     "baseValue": 16586900,
+     "increment": 24702800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10710,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 288,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1216795,
+     "futureProjectRevenue": 1227793,
+     "endingBalance": -10998,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10998,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49953,
+     "taxIncrement": 61563,
+     "debtProceeds": 0,
+     "totalRevenue": 61563,
+     "futureProjectCosts": 4190298,
+     "futureProjectRevenue": 4416988,
+     "endingBalance": 612,
+     "surplus": 227302,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119850,
+     "taxIncrement": 350164,
+     "debtProceeds": 0,
+     "totalRevenue": 350164,
+     "futureProjectCosts": 9026464,
+     "futureProjectRevenue": 9131600,
+     "endingBalance": 230926,
+     "surplus": 336062,
+     "worksheetIncrement": 350164,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 34779
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 126221
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 154177
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7280
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 22411
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 5296
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 230926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 551027,
+     "taxIncrement": 158134,
+     "debtProceeds": 0,
+     "totalRevenue": 158134,
+     "futureProjectCosts": 9452460,
+     "futureProjectRevenue": 12104721,
+     "endingBalance": -161967,
+     "surplus": 2490294,
+     "worksheetIncrement": 158134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 14335
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITEWATER",
+       "amount": 59734
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITEWATER",
+       "amount": 68104
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3132
+      },
+      {
+       "kind": "county",
+       "name": "WALWORTH",
+       "amount": 10314
+      },
+      {
+       "kind": "technical",
+       "name": "GATEWAY TECHNICAL COLLEGE KENO",
+       "amount": 2515
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "64192-001",
+   "coMuniCode": "64192",
+   "municipality": "WILLIAMS BAY",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "WALWORTH",
+   "createdDate": "2024-07-01",
+   "terminationDate": "2044-07-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 515000,
+     "baseValue": 716100,
+     "increment": -201100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 20118400,
+     "baseValue": 716100,
+     "increment": 19402300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 6659095,
+     "futureProjectRevenue": 6659095,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,2062 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "TAYLOR",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "60131-002",
+   "coMuniCode": "60131",
+   "municipality": "GILMAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1991-07-12",
+   "terminationDate": "2019-05-09",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -37726,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 589,
+     "totalExpenditures": 2015,
+     "taxIncrement": 85307,
+     "debtProceeds": 0,
+     "totalRevenue": 87397,
+     "futureProjectCosts": 140640,
+     "futureProjectRevenue": 92984,
+     "endingBalance": 47656,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60131-003",
+   "coMuniCode": "60131",
+   "municipality": "GILMAN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "2023-09-13",
+   "terminationDate": "2043-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 3490600,
+     "baseValue": 3128600,
+     "increment": 362000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 3002000,
+     "baseValue": 3128600,
+     "increment": -126600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 3071200,
+     "baseValue": 3128600,
+     "increment": -57400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -17144,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 103109,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 92232,
+     "futureProjectCosts": 2100000,
+     "futureProjectRevenue": 2128021,
+     "endingBalance": -28021,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -28021,
+     "capitalExpenditures": 27616,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28290,
+     "taxIncrement": 7380,
+     "debtProceeds": 0,
+     "totalRevenue": 7380,
+     "futureProjectCosts": 2100000,
+     "futureProjectRevenue": 2148931,
+     "endingBalance": -48931,
+     "surplus": 0,
+     "worksheetIncrement": 7381,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 2293
+      },
+      {
+       "kind": "municipal",
+       "name": "GILMAN",
+       "amount": 2089
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GILMAN",
+       "amount": 2758
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 240
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "60251-005",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1989-09-19",
+   "terminationDate": "2023-09-19",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1989,
+     "currentValue": 7788600,
+     "baseValue": 5187900,
+     "increment": 2600700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1989,
+     "currentValue": 7877200,
+     "baseValue": 5187900,
+     "increment": 2689300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1989,
+     "currentValue": 8497500,
+     "baseValue": 5187900,
+     "increment": 3309600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1989,
+     "currentValue": 9333300,
+     "baseValue": 5187900,
+     "increment": 4145400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -141479,
+     "capitalExpenditures": 0,
+     "adminCosts": 1379,
+     "debtPrincipal": 0,
+     "debtInterest": 6349,
+     "totalExpenditures": 45628,
+     "taxIncrement": 46366,
+     "debtProceeds": 0,
+     "totalRevenue": 46802,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -140305,
+     "surplus": -140305,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -140305,
+     "capitalExpenditures": 0,
+     "adminCosts": 1380,
+     "debtPrincipal": 0,
+     "debtInterest": 6349,
+     "totalExpenditures": 45629,
+     "taxIncrement": 41287,
+     "debtProceeds": 0,
+     "totalRevenue": 42558,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -143376,
+     "surplus": -143376,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -143376,
+     "capitalExpenditures": 0,
+     "adminCosts": 1882,
+     "debtPrincipal": 0,
+     "debtInterest": 6349,
+     "totalExpenditures": 8381,
+     "taxIncrement": 48513,
+     "debtProceeds": 0,
+     "totalRevenue": 50783,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -100974,
+     "surplus": -100974,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -100974,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4158,
+     "totalExpenditures": 5932,
+     "taxIncrement": 62083,
+     "debtProceeds": 0,
+     "totalRevenue": 65352,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -41554,
+     "surplus": -41554,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -41554,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 831,
+     "totalExpenditures": 2481,
+     "taxIncrement": 57032,
+     "debtProceeds": 0,
+     "totalRevenue": 59303,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 15268,
+     "surplus": 15268,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 15268,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2175,
+     "taxIncrement": 64025,
+     "debtProceeds": 0,
+     "totalRevenue": 66295,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 79388,
+     "surplus": 79388,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60251-006",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1996-09-17",
+   "terminationDate": "2022-10-18",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 4446600,
+     "baseValue": 1417600,
+     "increment": 3029000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 4628600,
+     "baseValue": 1417600,
+     "increment": 3211000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 4144800,
+     "baseValue": 1417600,
+     "increment": 2727200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -603941,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 0,
+     "debtInterest": 21362,
+     "totalExpenditures": 21767,
+     "taxIncrement": 80411,
+     "debtProceeds": 0,
+     "totalRevenue": 111469,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -514239,
+     "surplus": -514239,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -514239,
+     "capitalExpenditures": 0,
+     "adminCosts": 7,
+     "debtPrincipal": 0,
+     "debtInterest": 21362,
+     "totalExpenditures": 21769,
+     "taxIncrement": 63544,
+     "debtProceeds": 0,
+     "totalRevenue": 141057,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -394951,
+     "surplus": -394951,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -394941,
+     "capitalExpenditures": 0,
+     "adminCosts": 1883,
+     "debtPrincipal": 0,
+     "debtInterest": 21362,
+     "totalExpenditures": 23395,
+     "taxIncrement": 66068,
+     "debtProceeds": 0,
+     "totalRevenue": 151219,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -267117,
+     "surplus": -267117,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -267117,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 12552,
+     "totalExpenditures": 14327,
+     "taxIncrement": 72307,
+     "debtProceeds": 0,
+     "totalRevenue": 265095,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -16349,
+     "surplus": -16349,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -16349,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 52929,
+     "taxIncrement": 68096,
+     "debtProceeds": 0,
+     "totalRevenue": 138247,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 68969,
+     "surplus": 68969,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60251-007",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1997-09-16",
+   "terminationDate": "2030-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 2727000,
+     "baseValue": 1488900,
+     "increment": 1238100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 2956200,
+     "baseValue": 1488900,
+     "increment": 1467300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 3056100,
+     "baseValue": 1488900,
+     "increment": 1567200
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 3327600,
+     "baseValue": 1488900,
+     "increment": 1838700
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 3146200,
+     "baseValue": 1488900,
+     "increment": 1657300
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 3179300,
+     "baseValue": 1488900,
+     "increment": 1690400
+    },
+    {
+     "year": 2026,
+     "baseYear": 1997,
+     "currentValue": 3430900,
+     "baseValue": 1488900,
+     "increment": 1942000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -222963,
+     "capitalExpenditures": 0,
+     "adminCosts": 726,
+     "debtPrincipal": 0,
+     "debtInterest": 8654,
+     "totalExpenditures": 9780,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 80,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -232663,
+     "surplus": -232663,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -232663,
+     "capitalExpenditures": 0,
+     "adminCosts": 726,
+     "debtPrincipal": 0,
+     "debtInterest": 8654,
+     "totalExpenditures": 9780,
+     "taxIncrement": 11553,
+     "debtProceeds": 0,
+     "totalRevenue": 11635,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -230808,
+     "surplus": -230808,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -230808,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8654,
+     "totalExpenditures": 10686,
+     "taxIncrement": 28349,
+     "debtProceeds": 0,
+     "totalRevenue": 28431,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -213063,
+     "surplus": -213063,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -213063,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7160,
+     "totalExpenditures": 8935,
+     "taxIncrement": 29555,
+     "debtProceeds": 0,
+     "totalRevenue": 29637,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -192361,
+     "surplus": -192361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -192361,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7103,
+     "totalExpenditures": 8753,
+     "taxIncrement": 31117,
+     "debtProceeds": 0,
+     "totalRevenue": 31199,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -169915,
+     "surplus": -169915,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -169915,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5097,
+     "totalExpenditures": 7272,
+     "taxIncrement": 30318,
+     "debtProceeds": 0,
+     "totalRevenue": 30400,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -146787,
+     "surplus": -146787,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -146787,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 1233,
+     "totalExpenditures": 2283,
+     "taxIncrement": 33901,
+     "debtProceeds": 0,
+     "totalRevenue": 33983,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -115087,
+     "surplus": -115087,
+     "worksheetIncrement": 33901,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 11871
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 9190
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 10789
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2051
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -115087,
+     "capitalExpenditures": 0,
+     "adminCosts": 3274,
+     "debtPrincipal": 0,
+     "debtInterest": 3189,
+     "totalExpenditures": 6613,
+     "taxIncrement": 29797,
+     "debtProceeds": 0,
+     "totalRevenue": 34838,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -86862,
+     "surplus": -86862,
+     "worksheetIncrement": 29797,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 10500
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 7582
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 9928
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1787
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "60251-008",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1997-09-16",
+   "terminationDate": "2022-03-14",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 2309400,
+     "baseValue": 695900,
+     "increment": 1613500
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 2307800,
+     "baseValue": 695900,
+     "increment": 1611900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -546925,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 110000,
+     "debtInterest": 12590,
+     "totalExpenditures": 122995,
+     "taxIncrement": 37497,
+     "debtProceeds": 0,
+     "totalRevenue": 120423,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -549497,
+     "surplus": -549497,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -549497,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 0,
+     "debtInterest": 11333,
+     "totalExpenditures": 11738,
+     "taxIncrement": 27193,
+     "debtProceeds": 0,
+     "totalRevenue": 172797,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -388438,
+     "surplus": -388438,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -388438,
+     "capitalExpenditures": 0,
+     "adminCosts": 1883,
+     "debtPrincipal": 0,
+     "debtInterest": 11333,
+     "totalExpenditures": 13366,
+     "taxIncrement": 35166,
+     "debtProceeds": 0,
+     "totalRevenue": 142585,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -259219,
+     "surplus": -259219,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -259219,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9097,
+     "totalExpenditures": 10872,
+     "taxIncrement": 38517,
+     "debtProceeds": 0,
+     "totalRevenue": 177251,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -92840,
+     "surplus": -92840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60251-010",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1999-09-28",
+   "terminationDate": "2030-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 2844200,
+     "baseValue": 240200,
+     "increment": 2604000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 2883400,
+     "baseValue": 240200,
+     "increment": 2643200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 2665300,
+     "baseValue": 240200,
+     "increment": 2425100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 3265200,
+     "baseValue": 240200,
+     "increment": 3025000
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 3075000,
+     "baseValue": 240200,
+     "increment": 2834800
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 2576700,
+     "baseValue": 240200,
+     "increment": 2336500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 3875100,
+     "baseValue": 240200,
+     "increment": 3634900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -465600,
+     "capitalExpenditures": 20531,
+     "adminCosts": 1229,
+     "debtPrincipal": 10000,
+     "debtInterest": 13824,
+     "totalExpenditures": 45984,
+     "taxIncrement": 55662,
+     "debtProceeds": 0,
+     "totalRevenue": 56457,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -455127,
+     "surplus": -455127,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -455127,
+     "capitalExpenditures": 0,
+     "adminCosts": 1591,
+     "debtPrincipal": 10000,
+     "debtInterest": 14124,
+     "totalExpenditures": 26115,
+     "taxIncrement": 53726,
+     "debtProceeds": 0,
+     "totalRevenue": 55529,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -425713,
+     "surplus": -425713,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -425713,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 13954,
+     "totalExpenditures": 31068,
+     "taxIncrement": 56411,
+     "debtProceeds": 0,
+     "totalRevenue": 57235,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -399546,
+     "surplus": -399546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -399546,
+     "capitalExpenditures": 0,
+     "adminCosts": 36,
+     "debtPrincipal": 0,
+     "debtInterest": 12553,
+     "totalExpenditures": 15333,
+     "taxIncrement": 62162,
+     "debtProceeds": 0,
+     "totalRevenue": 62976,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -351903,
+     "surplus": -351903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -351903,
+     "capitalExpenditures": 0,
+     "adminCosts": 8,
+     "debtPrincipal": 0,
+     "debtInterest": 12974,
+     "totalExpenditures": 14760,
+     "taxIncrement": 56055,
+     "debtProceeds": 0,
+     "totalRevenue": 56879,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -309784,
+     "surplus": -309784,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -309784,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 9294,
+     "totalExpenditures": 11469,
+     "taxIncrement": 46914,
+     "debtProceeds": 0,
+     "totalRevenue": 47738,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -273515,
+     "surplus": -273515,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -273515,
+     "capitalExpenditures": 0,
+     "adminCosts": 899,
+     "debtPrincipal": 0,
+     "debtInterest": 2086,
+     "totalExpenditures": 3135,
+     "taxIncrement": 55774,
+     "debtProceeds": 0,
+     "totalRevenue": 56598,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -220052,
+     "surplus": -220052,
+     "worksheetIncrement": 55774,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 19530
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 15120
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 17750
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 3374
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -220052,
+     "capitalExpenditures": 0,
+     "adminCosts": 3273,
+     "debtPrincipal": 0,
+     "debtInterest": 6151,
+     "totalExpenditures": 9574,
+     "taxIncrement": 50968,
+     "debtProceeds": 0,
+     "totalRevenue": 55874,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -173752,
+     "surplus": -173752,
+     "worksheetIncrement": 50968,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 17961
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 12969
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 16982
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 3056
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "60251-011",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1999-09-28",
+   "terminationDate": "2023-11-07",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 4217600,
+     "baseValue": 1184000,
+     "increment": 3033600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 4208500,
+     "baseValue": 1184000,
+     "increment": 3024500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 3946600,
+     "baseValue": 1184000,
+     "increment": 2762600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 4517500,
+     "baseValue": 1184000,
+     "increment": 3333500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 8857,
+     "capitalExpenditures": 0,
+     "adminCosts": 1379,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76779,
+     "taxIncrement": 83957,
+     "debtProceeds": 0,
+     "totalRevenue": 86051,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 18129,
+     "surplus": 18129,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 18129,
+     "capitalExpenditures": 0,
+     "adminCosts": 1380,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76780,
+     "taxIncrement": 76187,
+     "debtProceeds": 0,
+     "totalRevenue": 87069,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 28418,
+     "surplus": 28418,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 28418,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 77033,
+     "taxIncrement": 75761,
+     "debtProceeds": 0,
+     "totalRevenue": 78637,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 30022,
+     "surplus": 30022,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 30022,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76774,
+     "taxIncrement": 72417,
+     "debtProceeds": 0,
+     "totalRevenue": 74532,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27780,
+     "surplus": 27780,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 27780,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 537,
+     "totalExpenditures": 122108,
+     "taxIncrement": 64141,
+     "debtProceeds": 0,
+     "totalRevenue": 67017,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27311,
+     "surplus": -27311,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -27311,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 819,
+     "totalExpenditures": 2994,
+     "taxIncrement": 53443,
+     "debtProceeds": 0,
+     "totalRevenue": 56319,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 26014,
+     "surplus": 26014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60251-012",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "2000-09-05",
+   "terminationDate": "2022-03-14",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 31309400,
+     "baseValue": 2687700,
+     "increment": 28621700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 31133400,
+     "baseValue": 2687700,
+     "increment": 28445700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1410331,
+     "capitalExpenditures": 451514,
+     "adminCosts": 1746,
+     "debtPrincipal": 220000,
+     "debtInterest": 55241,
+     "totalExpenditures": 728651,
+     "taxIncrement": 807493,
+     "debtProceeds": 0,
+     "totalRevenue": 1352678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -786304,
+     "surplus": -786304,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -786304,
+     "capitalExpenditures": 309983,
+     "adminCosts": 2722,
+     "debtPrincipal": 225000,
+     "debtInterest": 26838,
+     "totalExpenditures": 671943,
+     "taxIncrement": 748878,
+     "debtProceeds": 0,
+     "totalRevenue": 829094,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -629153,
+     "surplus": -629153,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -629153,
+     "capitalExpenditures": 138902,
+     "adminCosts": 0,
+     "debtPrincipal": 225000,
+     "debtInterest": 47862,
+     "totalExpenditures": 513796,
+     "taxIncrement": 620334,
+     "debtProceeds": 0,
+     "totalRevenue": 720456,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -422493,
+     "surplus": -422493,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -422493,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 240000,
+     "debtInterest": 37654,
+     "totalExpenditures": 504429,
+     "taxIncrement": 683245,
+     "debtProceeds": 0,
+     "totalRevenue": 822857,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -104065,
+     "surplus": -104065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60251-013",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "2005-06-07",
+   "terminationDate": "2030-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 16696700,
+     "baseValue": 3382000,
+     "increment": 13314700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 16874300,
+     "baseValue": 3382000,
+     "increment": 13492300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 16616800,
+     "baseValue": 3382000,
+     "increment": 13234800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 21981700,
+     "baseValue": 3382000,
+     "increment": 18599700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 21408400,
+     "baseValue": 3382000,
+     "increment": 18026400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 17380800,
+     "baseValue": 3382000,
+     "increment": 13998800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 23279700,
+     "baseValue": 3382000,
+     "increment": 19897700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -334033,
+     "capitalExpenditures": 92693,
+     "adminCosts": 1910,
+     "debtPrincipal": 1095000,
+     "debtInterest": 41251,
+     "totalExpenditures": 1266698,
+     "taxIncrement": 364438,
+     "debtProceeds": 953547,
+     "totalRevenue": 1361986,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -238745,
+     "surplus": -238745,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -238745,
+     "capitalExpenditures": 94417,
+     "adminCosts": 1657,
+     "debtPrincipal": 140000,
+     "debtInterest": 42151,
+     "totalExpenditures": 278625,
+     "taxIncrement": 333439,
+     "debtProceeds": 0,
+     "totalRevenue": 343305,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -174065,
+     "surplus": -174065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -174065,
+     "capitalExpenditures": 2687093,
+     "adminCosts": 0,
+     "debtPrincipal": 345000,
+     "debtInterest": 49180,
+     "totalExpenditures": 3132161,
+     "taxIncrement": 290733,
+     "debtProceeds": 2770000,
+     "totalRevenue": 3069466,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -236760,
+     "surplus": -236760,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -236760,
+     "capitalExpenditures": 1345,
+     "adminCosts": 6146,
+     "debtPrincipal": 280000,
+     "debtInterest": 48383,
+     "totalExpenditures": 337649,
+     "taxIncrement": 317843,
+     "debtProceeds": 0,
+     "totalRevenue": 347704,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -226705,
+     "surplus": -226705,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -226705,
+     "capitalExpenditures": 3479,
+     "adminCosts": 3079,
+     "debtPrincipal": 290000,
+     "debtInterest": 44475,
+     "totalExpenditures": 341183,
+     "taxIncrement": 286134,
+     "debtProceeds": 0,
+     "totalRevenue": 318207,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -249681,
+     "surplus": -249681,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -249681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 295000,
+     "debtInterest": 38542,
+     "totalExpenditures": 335716,
+     "taxIncrement": 256029,
+     "debtProceeds": 0,
+     "totalRevenue": 264762,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -320635,
+     "surplus": -320635,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -320635,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 300000,
+     "debtInterest": 30263,
+     "totalExpenditures": 331313,
+     "taxIncrement": 342934,
+     "debtProceeds": 0,
+     "totalRevenue": 351667,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -300281,
+     "surplus": -300281,
+     "worksheetIncrement": 342933,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 120080
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 92968
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 109138
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 20748
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -300281,
+     "capitalExpenditures": 0,
+     "adminCosts": 24466,
+     "debtPrincipal": 305000,
+     "debtInterest": 28756,
+     "totalExpenditures": 358372,
+     "taxIncrement": 324106,
+     "debtProceeds": 0,
+     "totalRevenue": 351921,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -306732,
+     "surplus": -306732,
+     "worksheetIncrement": 324106,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 114214
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 82466
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 107991
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 19435
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "60251-014",
+   "coMuniCode": "60251",
+   "municipality": "MEDFORD",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "2022-03-14",
+   "terminationDate": "2043-03-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 17572700,
+     "baseValue": 15039500,
+     "increment": 2533200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 25606400,
+     "baseValue": 15039500,
+     "increment": 10566900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 21780600,
+     "baseValue": 15039500,
+     "increment": 6741100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 29196900,
+     "baseValue": 16485800,
+     "increment": 12711100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -1947017,
+     "capitalExpenditures": 96246,
+     "adminCosts": 2817,
+     "debtPrincipal": 0,
+     "debtInterest": 58167,
+     "totalExpenditures": 157380,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 17325,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2087072,
+     "surplus": -2087072,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2087072,
+     "capitalExpenditures": 47638,
+     "adminCosts": 2418,
+     "debtPrincipal": 0,
+     "debtInterest": 5531,
+     "totalExpenditures": 55737,
+     "taxIncrement": 46706,
+     "debtProceeds": 0,
+     "totalRevenue": 142473,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2000336,
+     "surplus": -2000336,
+     "worksheetIncrement": 46706,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 16354
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 12662
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 14864
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2826
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2000336,
+     "capitalExpenditures": 551269,
+     "adminCosts": 20022,
+     "debtPrincipal": 0,
+     "debtInterest": 56471,
+     "totalExpenditures": 627912,
+     "taxIncrement": 189988,
+     "debtProceeds": 0,
+     "totalRevenue": 325377,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2302871,
+     "surplus": -2302871,
+     "worksheetIncrement": 189988,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 66951
+      },
+      {
+       "kind": "municipal",
+       "name": "MEDFORD",
+       "amount": 48341
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 63303
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 11393
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "60176-001",
+   "coMuniCode": "60176",
+   "municipality": "RIB LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "1995-03-14",
+   "terminationDate": "2022-03-14",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 2667900,
+     "baseValue": 796200,
+     "increment": 1871700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 2721500,
+     "baseValue": 796200,
+     "increment": 1925300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -96062,
+     "capitalExpenditures": 0,
+     "adminCosts": 697,
+     "debtPrincipal": 0,
+     "debtInterest": 527,
+     "totalExpenditures": 1224,
+     "taxIncrement": 28811,
+     "debtProceeds": 0,
+     "totalRevenue": 29669,
+     "futureProjectCosts": 7031,
+     "futureProjectRevenue": 103136,
+     "endingBalance": -67617,
+     "surplus": 28488,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -67617,
+     "capitalExpenditures": 0,
+     "adminCosts": 694,
+     "debtPrincipal": 0,
+     "debtInterest": 274,
+     "totalExpenditures": 968,
+     "taxIncrement": 24926,
+     "debtProceeds": 0,
+     "totalRevenue": 26034,
+     "futureProjectCosts": 5941,
+     "futureProjectRevenue": 81279,
+     "endingBalance": -42551,
+     "surplus": 32787,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -42551,
+     "capitalExpenditures": 0,
+     "adminCosts": 695,
+     "debtPrincipal": 0,
+     "debtInterest": 207,
+     "totalExpenditures": 902,
+     "taxIncrement": 25985,
+     "debtProceeds": 0,
+     "totalRevenue": 28992,
+     "futureProjectCosts": 5994,
+     "futureProjectRevenue": 91390,
+     "endingBalance": -14461,
+     "surplus": 70935,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -14461,
+     "capitalExpenditures": 0,
+     "adminCosts": 696,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 696,
+     "taxIncrement": 42688,
+     "debtProceeds": 0,
+     "totalRevenue": 47593,
+     "futureProjectCosts": 5046,
+     "futureProjectRevenue": 42758,
+     "endingBalance": 32436,
+     "surplus": 70148,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "60181-001",
+   "coMuniCode": "60181",
+   "municipality": "STETSONVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "TAYLOR",
+   "createdDate": "2012-12-11",
+   "terminationDate": "2032-12-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 1361300,
+     "baseValue": 1003000,
+     "increment": 358300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 1807800,
+     "baseValue": 1003000,
+     "increment": 804800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 2808400,
+     "baseValue": 1003000,
+     "increment": 1805400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 3315800,
+     "baseValue": 1003000,
+     "increment": 2312800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 3432900,
+     "baseValue": 1003000,
+     "increment": 2429900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 4319600,
+     "baseValue": 1003000,
+     "increment": 3316600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 4355600,
+     "baseValue": 1003000,
+     "increment": 3352600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -35864,
+     "capitalExpenditures": 0,
+     "adminCosts": 1025,
+     "debtPrincipal": 0,
+     "debtInterest": 11723,
+     "totalExpenditures": 18426,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 8619,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45671,
+     "surplus": -45671,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -45671,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 5000,
+     "debtInterest": 12106,
+     "totalExpenditures": 18257,
+     "taxIncrement": 1349,
+     "debtProceeds": 0,
+     "totalRevenue": 32678,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -31250,
+     "surplus": -31250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -31250,
+     "capitalExpenditures": 12010,
+     "adminCosts": 150,
+     "debtPrincipal": 20492,
+     "debtInterest": 11890,
+     "totalExpenditures": 45600,
+     "taxIncrement": 5104,
+     "debtProceeds": 0,
+     "totalRevenue": 47476,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -29374,
+     "surplus": -29374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -29375,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 32548,
+     "debtInterest": 11460,
+     "totalExpenditures": 45664,
+     "taxIncrement": 7346,
+     "debtProceeds": 0,
+     "totalRevenue": 122423,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 47384,
+     "surplus": 47384,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 47385,
+     "capitalExpenditures": 0,
+     "adminCosts": 153,
+     "debtPrincipal": 32698,
+     "debtInterest": 10634,
+     "totalExpenditures": 43485,
+     "taxIncrement": 14699,
+     "debtProceeds": 0,
+     "totalRevenue": 58031,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 61931,
+     "surplus": 61931,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 61932,
+     "capitalExpenditures": 0,
+     "adminCosts": 151,
+     "debtPrincipal": 33849,
+     "debtInterest": 9807,
+     "totalExpenditures": 43807,
+     "taxIncrement": 30364,
+     "debtProceeds": 0,
+     "totalRevenue": 74021,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 92146,
+     "surplus": 92146,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 92146,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 32237,
+     "debtInterest": 9032,
+     "totalExpenditures": 41419,
+     "taxIncrement": 36857,
+     "debtProceeds": 0,
+     "totalRevenue": 80814,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 131541,
+     "surplus": 131541,
+     "worksheetIncrement": 36857,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 14931
+      },
+      {
+       "kind": "municipal",
+       "name": "STETSONVILLE",
+       "amount": 5775
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 13571
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2580
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 131541,
+     "capitalExpenditures": 0,
+     "adminCosts": 592,
+     "debtPrincipal": 36097,
+     "debtInterest": 8134,
+     "totalExpenditures": 44973,
+     "taxIncrement": 38495,
+     "debtProceeds": 0,
+     "totalRevenue": 83449,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 170017,
+     "surplus": 170017,
+     "worksheetIncrement": 38495,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "TAYLOR",
+       "amount": 15395
+      },
+      {
+       "kind": "municipal",
+       "name": "STETSONVILLE",
+       "amount": 5923
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MEDFORD AREA",
+       "amount": 14557
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2620
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,5603 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "CALUMET",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "08201-006",
+   "coMuniCode": "08201",
+   "municipality": "APPLETON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2000-02-14",
+   "terminationDate": "2023-02-14",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 165211300,
+     "baseValue": 12141600,
+     "increment": 153069700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 137738300,
+     "baseValue": 12141600,
+     "increment": 125596700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 175068300,
+     "baseValue": 7136400,
+     "increment": 167931900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -5830912,
+     "capitalExpenditures": 39701,
+     "adminCosts": 0,
+     "debtPrincipal": 1100000,
+     "debtInterest": 344536,
+     "totalExpenditures": 2093488,
+     "taxIncrement": 2205849,
+     "debtProceeds": 0,
+     "totalRevenue": 2770964,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5153436,
+     "surplus": -5153436,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -5153436,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 559553,
+     "debtInterest": 260811,
+     "totalExpenditures": 1450268,
+     "taxIncrement": 2526866,
+     "debtProceeds": 0,
+     "totalRevenue": 3020231,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3583473,
+     "surplus": -3583473,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -3583473,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 186932,
+     "totalExpenditures": 726398,
+     "taxIncrement": 2516742,
+     "debtProceeds": 0,
+     "totalRevenue": 2660651,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1649220,
+     "surplus": -1649220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1649220,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 67905,
+     "totalExpenditures": 1398535,
+     "taxIncrement": 3262975,
+     "debtProceeds": 0,
+     "totalRevenue": 3692363,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 644608,
+     "surplus": 644608,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 644608,
+     "capitalExpenditures": 0,
+     "adminCosts": 7711,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1786021,
+     "taxIncrement": 2374196,
+     "debtProceeds": 0,
+     "totalRevenue": 2546295,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1404882,
+     "surplus": 1404882,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08201-013",
+   "coMuniCode": "08201",
+   "municipality": "APPLETON",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2023-07-19",
+   "terminationDate": "2043-07-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 100655600,
+     "baseValue": 70716500,
+     "increment": 29939100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 127267100,
+     "baseValue": 70716500,
+     "increment": 56550600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 137882200,
+     "baseValue": 70716500,
+     "increment": 67165700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 545556,
+     "capitalExpenditures": 3257766,
+     "adminCosts": 54715,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3329724,
+     "taxIncrement": 0,
+     "debtProceeds": 4721700,
+     "totalRevenue": 4757911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1973743,
+     "surplus": 1973743,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1973743,
+     "capitalExpenditures": 809172,
+     "adminCosts": 30041,
+     "debtPrincipal": 61779,
+     "debtInterest": 175834,
+     "totalExpenditures": 1078534,
+     "taxIncrement": 471165,
+     "debtProceeds": 0,
+     "totalRevenue": 565333,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1460542,
+     "surplus": 1460542,
+     "worksheetIncrement": 471166,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 97563
+      },
+      {
+       "kind": "municipal",
+       "name": "APPLETON",
+       "amount": 193823
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIMBERLY AREA",
+       "amount": 158367
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 21412
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08206-002",
+   "coMuniCode": "08206",
+   "municipality": "BRILLION",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2006-01-23",
+   "terminationDate": "2033-01-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 5743600,
+     "baseValue": 997500,
+     "increment": 4746100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 6374300,
+     "baseValue": 997500,
+     "increment": 5376800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 6298700,
+     "baseValue": 997500,
+     "increment": 5301200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 7573300,
+     "baseValue": 997500,
+     "increment": 6575800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 7301600,
+     "baseValue": 945900,
+     "increment": 6355700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 7799300,
+     "baseValue": 945900,
+     "increment": 6853400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 8269200,
+     "baseValue": 945900,
+     "increment": 7323300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 52264,
+     "capitalExpenditures": 80455,
+     "adminCosts": 1497,
+     "debtPrincipal": 64962,
+     "debtInterest": 20700,
+     "totalExpenditures": 169282,
+     "taxIncrement": 102061,
+     "debtProceeds": 0,
+     "totalRevenue": 102837,
+     "futureProjectCosts": 640844,
+     "futureProjectRevenue": 1767872,
+     "endingBalance": -14181,
+     "surplus": 1112847,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -14179,
+     "capitalExpenditures": 2000,
+     "adminCosts": 0,
+     "debtPrincipal": 66147,
+     "debtInterest": 18714,
+     "totalExpenditures": 87011,
+     "taxIncrement": 109818,
+     "debtProceeds": 0,
+     "totalRevenue": 110610,
+     "futureProjectCosts": 555983,
+     "futureProjectRevenue": 1327332,
+     "endingBalance": 9420,
+     "surplus": 780769,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 9421,
+     "capitalExpenditures": 798,
+     "adminCosts": 0,
+     "debtPrincipal": 72364,
+     "debtInterest": 16647,
+     "totalExpenditures": 89959,
+     "taxIncrement": 117161,
+     "debtProceeds": 0,
+     "totalRevenue": 185196,
+     "futureProjectCosts": 422297,
+     "futureProjectRevenue": 1405932,
+     "endingBalance": 104658,
+     "surplus": 1088293,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 104655,
+     "capitalExpenditures": 176102,
+     "adminCosts": 11835,
+     "debtPrincipal": 73656,
+     "debtInterest": 14299,
+     "totalExpenditures": 276042,
+     "taxIncrement": 110331,
+     "debtProceeds": 0,
+     "totalRevenue": 274023,
+     "futureProjectCosts": 348641,
+     "futureProjectRevenue": 1131909,
+     "endingBalance": 102636,
+     "surplus": 885904,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 102636,
+     "capitalExpenditures": 0,
+     "adminCosts": 12138,
+     "debtPrincipal": 80052,
+     "debtInterest": 11760,
+     "totalExpenditures": 104100,
+     "taxIncrement": 124493,
+     "debtProceeds": 0,
+     "totalRevenue": 125529,
+     "futureProjectCosts": 268557,
+     "futureProjectRevenue": 1006380,
+     "endingBalance": 124065,
+     "surplus": 861888,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 124065,
+     "capitalExpenditures": 0,
+     "adminCosts": 620,
+     "debtPrincipal": 81479,
+     "debtInterest": 9082,
+     "totalExpenditures": 91331,
+     "taxIncrement": 104607,
+     "debtProceeds": 0,
+     "totalRevenue": 105642,
+     "futureProjectCosts": 187078,
+     "futureProjectRevenue": 900738,
+     "endingBalance": 138376,
+     "surplus": 852036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 138376,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 87966,
+     "debtInterest": 6147,
+     "totalExpenditures": 94263,
+     "taxIncrement": 124351,
+     "debtProceeds": 0,
+     "totalRevenue": 128810,
+     "futureProjectCosts": 99112,
+     "futureProjectRevenue": 771928,
+     "endingBalance": 172923,
+     "surplus": 845739,
+     "worksheetIncrement": 124351,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 28298
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 44431
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 46768
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 4854
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 172923,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 89541,
+     "debtInterest": 2921,
+     "totalExpenditures": 92612,
+     "taxIncrement": 120930,
+     "debtProceeds": 0,
+     "totalRevenue": 137186,
+     "futureProjectCosts": 9573,
+     "futureProjectRevenue": 1162020,
+     "endingBalance": 217497,
+     "surplus": 1369944,
+     "worksheetIncrement": 120930,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 26211
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 41351
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 48823
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 4545
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08206-003",
+   "coMuniCode": "08206",
+   "municipality": "BRILLION",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2007-01-22",
+   "terminationDate": "2027-01-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 10392400,
+     "baseValue": 127200,
+     "increment": 10265200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 10910700,
+     "baseValue": 127200,
+     "increment": 10783500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 9998300,
+     "baseValue": 127200,
+     "increment": 9871100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 14593700,
+     "baseValue": 127200,
+     "increment": 14466500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 15203700,
+     "baseValue": 127200,
+     "increment": 15076500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 15481600,
+     "baseValue": 127200,
+     "increment": 15354400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 16412000,
+     "baseValue": 127200,
+     "increment": 16284800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 130397,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 122748,
+     "debtInterest": 46030,
+     "totalExpenditures": 168928,
+     "taxIncrement": 239054,
+     "debtProceeds": 0,
+     "totalRevenue": 239191,
+     "futureProjectCosts": 1225974,
+     "futureProjectRevenue": 5051252,
+     "endingBalance": 200660,
+     "surplus": 4025938,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 200659,
+     "capitalExpenditures": 9513,
+     "adminCosts": 0,
+     "debtPrincipal": 998251,
+     "debtInterest": 60765,
+     "totalExpenditures": 1068679,
+     "taxIncrement": 216763,
+     "debtProceeds": 871896,
+     "totalRevenue": 1088800,
+     "futureProjectCosts": 956210,
+     "futureProjectRevenue": 3588449,
+     "endingBalance": 220780,
+     "surplus": 2853019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 220780,
+     "capitalExpenditures": 0,
+     "adminCosts": 2780,
+     "debtPrincipal": 91599,
+     "debtInterest": 19711,
+     "totalExpenditures": 114240,
+     "taxIncrement": 249023,
+     "debtProceeds": 0,
+     "totalRevenue": 249164,
+     "futureProjectCosts": 780000,
+     "futureProjectRevenue": 1743161,
+     "endingBalance": 355704,
+     "surplus": 1318865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 355705,
+     "capitalExpenditures": 0,
+     "adminCosts": 21184,
+     "debtPrincipal": 95000,
+     "debtInterest": 15600,
+     "totalExpenditures": 131934,
+     "taxIncrement": 238632,
+     "debtProceeds": 0,
+     "totalRevenue": 238772,
+     "futureProjectCosts": 685000,
+     "futureProjectRevenue": 1504389,
+     "endingBalance": 462543,
+     "surplus": 1281932,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 462543,
+     "capitalExpenditures": 0,
+     "adminCosts": 5162,
+     "debtPrincipal": 105000,
+     "debtInterest": 13700,
+     "totalExpenditures": 124012,
+     "taxIncrement": 249678,
+     "debtProceeds": 0,
+     "totalRevenue": 249819,
+     "futureProjectCosts": 580000,
+     "futureProjectRevenue": 1254570,
+     "endingBalance": 588350,
+     "surplus": 1262920,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 588350,
+     "capitalExpenditures": 0,
+     "adminCosts": 217,
+     "debtPrincipal": 110000,
+     "debtInterest": 11600,
+     "totalExpenditures": 121967,
+     "taxIncrement": 194784,
+     "debtProceeds": 0,
+     "totalRevenue": 194925,
+     "futureProjectCosts": 470000,
+     "futureProjectRevenue": 1059645,
+     "endingBalance": 661308,
+     "surplus": 1250953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 661308,
+     "capitalExpenditures": 0,
+     "adminCosts": 340,
+     "debtPrincipal": 0,
+     "debtInterest": 9400,
+     "totalExpenditures": 193289,
+     "taxIncrement": 273566,
+     "debtProceeds": 0,
+     "totalRevenue": 298179,
+     "futureProjectCosts": 360000,
+     "futureProjectRevenue": 761466,
+     "endingBalance": 766198,
+     "surplus": 1167664,
+     "worksheetIncrement": 273566,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 62254
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 97746
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 102887
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 10679
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 766198,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 7200,
+     "totalExpenditures": 122200,
+     "taxIncrement": 286861,
+     "debtProceeds": 0,
+     "totalRevenue": 296487,
+     "futureProjectCosts": 252400,
+     "futureProjectRevenue": 603550,
+     "endingBalance": 940485,
+     "surplus": 1291635,
+     "worksheetIncrement": 286861,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 62175
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 98089
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 115814
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 10783
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08206-004",
+   "coMuniCode": "08206",
+   "municipality": "BRILLION",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2007-07-23",
+   "terminationDate": "2027-07-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 17970200,
+     "baseValue": 5412400,
+     "increment": 12557800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 19046300,
+     "baseValue": 5412400,
+     "increment": 13633900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 19207500,
+     "baseValue": 5412400,
+     "increment": 13795100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 21230400,
+     "baseValue": 5412400,
+     "increment": 15818000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 19414100,
+     "baseValue": 4829100,
+     "increment": 14585000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 20546600,
+     "baseValue": 4829100,
+     "increment": 15717500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 21500000,
+     "baseValue": 4829100,
+     "increment": 16670900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 29881,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 182546,
+     "debtInterest": 74125,
+     "totalExpenditures": 257635,
+     "taxIncrement": 304261,
+     "debtProceeds": 0,
+     "totalRevenue": 347763,
+     "futureProjectCosts": 2879878,
+     "futureProjectRevenue": 3664280,
+     "endingBalance": 120009,
+     "surplus": 904411,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 120009,
+     "capitalExpenditures": 0,
+     "adminCosts": 9929,
+     "debtPrincipal": 1135587,
+     "debtInterest": 62834,
+     "totalExpenditures": 1356100,
+     "taxIncrement": 308492,
+     "debtProceeds": 982595,
+     "totalRevenue": 1335642,
+     "futureProjectCosts": 1539416,
+     "futureProjectRevenue": 3297852,
+     "endingBalance": 99551,
+     "surplus": 1857987,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 99551,
+     "capitalExpenditures": 56707,
+     "adminCosts": 0,
+     "debtPrincipal": 223367,
+     "debtInterest": 40832,
+     "totalExpenditures": 321056,
+     "taxIncrement": 315561,
+     "debtProceeds": 0,
+     "totalRevenue": 390402,
+     "futureProjectCosts": 1153364,
+     "futureProjectRevenue": 2208927,
+     "endingBalance": 168897,
+     "surplus": 1224460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 169049,
+     "capitalExpenditures": 58016,
+     "adminCosts": 21626,
+     "debtPrincipal": 144737,
+     "debtInterest": 30457,
+     "totalExpenditures": 254986,
+     "taxIncrement": 291927,
+     "debtProceeds": 0,
+     "totalRevenue": 385622,
+     "futureProjectCosts": 1008627,
+     "futureProjectRevenue": 1823305,
+     "endingBalance": 299685,
+     "surplus": 1114363,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 299685,
+     "capitalExpenditures": 0,
+     "adminCosts": 54133,
+     "debtPrincipal": 146590,
+     "debtInterest": 26461,
+     "totalExpenditures": 227334,
+     "taxIncrement": 315675,
+     "debtProceeds": 0,
+     "totalRevenue": 390515,
+     "futureProjectCosts": 862070,
+     "futureProjectRevenue": 1432790,
+     "endingBalance": 462866,
+     "surplus": 1033586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 462866,
+     "capitalExpenditures": 0,
+     "adminCosts": 56797,
+     "debtPrincipal": 163566,
+     "debtInterest": 22385,
+     "totalExpenditures": 242898,
+     "taxIncrement": 272215,
+     "debtProceeds": 0,
+     "totalRevenue": 347055,
+     "futureProjectCosts": 698505,
+     "futureProjectRevenue": 1085735,
+     "endingBalance": 567023,
+     "surplus": 954253,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 567023,
+     "capitalExpenditures": 0,
+     "adminCosts": 52034,
+     "debtPrincipal": 170616,
+     "debtInterest": 17934,
+     "totalExpenditures": 240734,
+     "taxIncrement": 299124,
+     "debtProceeds": 0,
+     "totalRevenue": 363747,
+     "futureProjectCosts": 527889,
+     "futureProjectRevenue": 721988,
+     "endingBalance": 690036,
+     "surplus": 884135,
+     "worksheetIncrement": 299124,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 68070
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 106878
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 112499
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 11677
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 690036,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 182802,
+     "debtInterest": 13249,
+     "totalExpenditures": 196051,
+     "taxIncrement": 277509,
+     "debtProceeds": 0,
+     "totalRevenue": 350439,
+     "futureProjectCosts": 356465,
+     "futureProjectRevenue": 1115961,
+     "endingBalance": 844424,
+     "surplus": 1603920,
+     "worksheetIncrement": 277509,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 60149
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 94891
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 112038
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 10431
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08206-005E",
+   "coMuniCode": "08206",
+   "municipality": "BRILLION",
+   "muniType": "CITY",
+   "tidNumber": "005E",
+   "tidType": "10",
+   "tidTypeDesc": "ER post-17",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2018-09-24",
+   "terminationDate": "2045-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2277000,
+     "baseValue": 3101,
+     "increment": 2273899
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 3498200,
+     "baseValue": 314601,
+     "increment": 3183599
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 4953800,
+     "baseValue": 314601,
+     "increment": 4639199
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 4997600,
+     "baseValue": 314601,
+     "increment": 4682999
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 4083900,
+     "baseValue": 314601,
+     "increment": 3769299
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 14326000,
+     "baseValue": 314601,
+     "increment": 14011399
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 15851500,
+     "baseValue": 314601,
+     "increment": 15536899
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -10169,
+     "capitalExpenditures": 547963,
+     "adminCosts": 33485,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 634897,
+     "taxIncrement": 0,
+     "debtProceeds": 1540000,
+     "totalRevenue": 1560536,
+     "futureProjectCosts": 2490953,
+     "futureProjectRevenue": 13964090,
+     "endingBalance": 915470,
+     "surplus": 12388607,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 915470,
+     "capitalExpenditures": 1222236,
+     "adminCosts": 38562,
+     "debtPrincipal": 77655,
+     "debtInterest": 59435,
+     "totalExpenditures": 1398438,
+     "taxIncrement": 131876,
+     "debtProceeds": 0,
+     "totalRevenue": 601532,
+     "futureProjectCosts": 1804425,
+     "futureProjectRevenue": 5934420,
+     "endingBalance": 118564,
+     "surplus": 4248559,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 118566,
+     "capitalExpenditures": 7889,
+     "adminCosts": 15187,
+     "debtPrincipal": 84500,
+     "debtInterest": 56213,
+     "totalExpenditures": 163939,
+     "taxIncrement": 52933,
+     "debtProceeds": 0,
+     "totalRevenue": 152933,
+     "futureProjectCosts": 1719925,
+     "futureProjectRevenue": 5781487,
+     "endingBalance": 107560,
+     "surplus": 4169122,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 107560,
+     "capitalExpenditures": 56808,
+     "adminCosts": 23353,
+     "debtPrincipal": 88091,
+     "debtInterest": 52671,
+     "totalExpenditures": 221073,
+     "taxIncrement": 73712,
+     "debtProceeds": 0,
+     "totalRevenue": 283016,
+     "futureProjectCosts": 1631834,
+     "futureProjectRevenue": 5498471,
+     "endingBalance": 169503,
+     "surplus": 4036140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 169503,
+     "capitalExpenditures": 686389,
+     "adminCosts": 1059,
+     "debtPrincipal": 141835,
+     "debtInterest": 48878,
+     "totalExpenditures": 878311,
+     "taxIncrement": 91544,
+     "debtProceeds": 0,
+     "totalRevenue": 867465,
+     "futureProjectCosts": 1490000,
+     "futureProjectRevenue": 4631006,
+     "endingBalance": 158657,
+     "surplus": 3299663,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 158657,
+     "capitalExpenditures": 0,
+     "adminCosts": 10914,
+     "debtPrincipal": 75000,
+     "debtInterest": 42975,
+     "totalExpenditures": 266279,
+     "taxIncrement": 88557,
+     "debtProceeds": 0,
+     "totalRevenue": 94607,
+     "futureProjectCosts": 1415000,
+     "futureProjectRevenue": 4536399,
+     "endingBalance": -13015,
+     "surplus": 3108384,
+     "worksheetIncrement": 88557,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 20152
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 31642
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 33306
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3457
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -13015,
+     "capitalExpenditures": 0,
+     "adminCosts": 1200,
+     "debtPrincipal": 75000,
+     "debtInterest": 39975,
+     "totalExpenditures": 116175,
+     "taxIncrement": 71719,
+     "debtProceeds": 0,
+     "totalRevenue": 94583,
+     "futureProjectCosts": 6092628,
+     "futureProjectRevenue": 6078639,
+     "endingBalance": -34607,
+     "surplus": -48596,
+     "worksheetIncrement": 71719,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 15545
+      },
+      {
+       "kind": "municipal",
+       "name": "BRILLION",
+       "amount": 24523
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BRILLION",
+       "amount": 28955
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2696
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08211-004",
+   "coMuniCode": "08211",
+   "municipality": "CHILTON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2005-02-15",
+   "terminationDate": "2032-02-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 6307800,
+     "baseValue": 2156300,
+     "increment": 4151500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 5446000,
+     "baseValue": 2156300,
+     "increment": 3289700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 6768100,
+     "baseValue": 2156300,
+     "increment": 4611800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 7138700,
+     "baseValue": 2156300,
+     "increment": 4982400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 7275100,
+     "baseValue": 2023800,
+     "increment": 5251300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 7742200,
+     "baseValue": 2023800,
+     "increment": 5718400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 6798600,
+     "baseValue": 2023800,
+     "increment": 4774800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 546603,
+     "capitalExpenditures": 267773,
+     "adminCosts": 72164,
+     "debtPrincipal": 211563,
+     "debtInterest": 4216,
+     "totalExpenditures": 561892,
+     "taxIncrement": 52443,
+     "debtProceeds": 0,
+     "totalRevenue": 53787,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 38498,
+     "surplus": 38498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 38498,
+     "capitalExpenditures": 520227,
+     "adminCosts": 73465,
+     "debtPrincipal": 231520,
+     "debtInterest": 1447,
+     "totalExpenditures": 828719,
+     "taxIncrement": 53552,
+     "debtProceeds": 788000,
+     "totalRevenue": 848943,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 58722,
+     "surplus": 58722,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 58722,
+     "capitalExpenditures": 0,
+     "adminCosts": 59890,
+     "debtPrincipal": 788000,
+     "debtInterest": 53487,
+     "totalExpenditures": 908352,
+     "taxIncrement": 61929,
+     "debtProceeds": 733983,
+     "totalRevenue": 809696,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -39934,
+     "surplus": -39934,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -39934,
+     "capitalExpenditures": 0,
+     "adminCosts": 55852,
+     "debtPrincipal": 73067,
+     "debtInterest": 11824,
+     "totalExpenditures": 142813,
+     "taxIncrement": 92004,
+     "debtProceeds": 0,
+     "totalRevenue": 106051,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -76696,
+     "surplus": -76696,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -76696,
+     "capitalExpenditures": 0,
+     "adminCosts": 51026,
+     "debtPrincipal": 65064,
+     "debtInterest": 19827,
+     "totalExpenditures": 137742,
+     "taxIncrement": 64929,
+     "debtProceeds": 0,
+     "totalRevenue": 78514,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -135924,
+     "surplus": -135924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -135924,
+     "capitalExpenditures": 0,
+     "adminCosts": 44421,
+     "debtPrincipal": 67016,
+     "debtInterest": 17876,
+     "totalExpenditures": 131143,
+     "taxIncrement": 87573,
+     "debtProceeds": 0,
+     "totalRevenue": 101057,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -166010,
+     "surplus": -166010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -166010,
+     "capitalExpenditures": 0,
+     "adminCosts": 4046,
+     "debtPrincipal": 68983,
+     "debtInterest": 15909,
+     "totalExpenditures": 90918,
+     "taxIncrement": 91197,
+     "debtProceeds": 0,
+     "totalRevenue": 104611,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -152317,
+     "surplus": -152317,
+     "worksheetIncrement": 91197,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 21441
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 1977
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 23625
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 40476
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3678
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -152317,
+     "capitalExpenditures": 0,
+     "adminCosts": 4082,
+     "debtPrincipal": 71096,
+     "debtInterest": 13795,
+     "totalExpenditures": 90823,
+     "taxIncrement": 94732,
+     "debtProceeds": 0,
+     "totalRevenue": 109984,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -133156,
+     "surplus": -133156,
+     "worksheetIncrement": 94732,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 21656
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 2056
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 24463
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 42801
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3756
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08211-006",
+   "coMuniCode": "08211",
+   "municipality": "CHILTON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2017-09-19",
+   "terminationDate": "2037-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 7173000,
+     "baseValue": 815900,
+     "increment": 6357100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 8211700,
+     "baseValue": 815900,
+     "increment": 7395800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 10428900,
+     "baseValue": 996400,
+     "increment": 9432500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 13796100,
+     "baseValue": 996400,
+     "increment": 12799700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 21411500,
+     "baseValue": 996400,
+     "increment": 20415100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 30931200,
+     "baseValue": 996400,
+     "increment": 29934800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 33882600,
+     "baseValue": 996400,
+     "increment": 32886200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -181296,
+     "capitalExpenditures": 780288,
+     "adminCosts": 40821,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 957297,
+     "taxIncrement": 0,
+     "debtProceeds": 2180000,
+     "totalRevenue": 2228379,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1089786,
+     "surplus": 1089786,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1089786,
+     "capitalExpenditures": 337492,
+     "adminCosts": 47263,
+     "debtPrincipal": 0,
+     "debtInterest": 104251,
+     "totalExpenditures": 538829,
+     "taxIncrement": 33302,
+     "debtProceeds": 0,
+     "totalRevenue": 65768,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 616725,
+     "surplus": 616725,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 616725,
+     "capitalExpenditures": 575175,
+     "adminCosts": 33586,
+     "debtPrincipal": 0,
+     "debtInterest": 72593,
+     "totalExpenditures": 1090260,
+     "taxIncrement": 72625,
+     "debtProceeds": 930000,
+     "totalRevenue": 1133970,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 660435,
+     "surplus": 660435,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 660435,
+     "capitalExpenditures": 859324,
+     "adminCosts": 66801,
+     "debtPrincipal": 85000,
+     "debtInterest": 79138,
+     "totalExpenditures": 1471538,
+     "taxIncrement": 140884,
+     "debtProceeds": 3565000,
+     "totalRevenue": 4121551,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3310448,
+     "surplus": 3310448,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3310448,
+     "capitalExpenditures": 1037725,
+     "adminCosts": 85659,
+     "debtPrincipal": 135000,
+     "debtInterest": 135572,
+     "totalExpenditures": 1634226,
+     "taxIncrement": 145970,
+     "debtProceeds": 0,
+     "totalRevenue": 801835,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2478057,
+     "surplus": 2478057,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2478057,
+     "capitalExpenditures": 426542,
+     "adminCosts": 81863,
+     "debtPrincipal": 135000,
+     "debtInterest": 155363,
+     "totalExpenditures": 832779,
+     "taxIncrement": 179113,
+     "debtProceeds": 0,
+     "totalRevenue": 242412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1887690,
+     "surplus": 1887690,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1887690,
+     "capitalExpenditures": 60906,
+     "adminCosts": 92858,
+     "debtPrincipal": 245000,
+     "debtInterest": 152662,
+     "totalExpenditures": 754801,
+     "taxIncrement": 234283,
+     "debtProceeds": 0,
+     "totalRevenue": 426043,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1558932,
+     "surplus": 1558932,
+     "worksheetIncrement": 234284,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 55081
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 5078
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 60693
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 103982
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 9449
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1558932,
+     "capitalExpenditures": 0,
+     "adminCosts": 91407,
+     "debtPrincipal": 275000,
+     "debtInterest": 148263,
+     "totalExpenditures": 785544,
+     "taxIncrement": 368283,
+     "debtProceeds": 0,
+     "totalRevenue": 628780,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1402168,
+     "surplus": 1402168,
+     "worksheetIncrement": 368283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 84192
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 7994
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 95103
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 166393
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 14601
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08211-007",
+   "coMuniCode": "08211",
+   "municipality": "CHILTON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2017-09-19",
+   "terminationDate": "2037-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 67500,
+     "baseValue": 45800,
+     "increment": 21700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 404400,
+     "baseValue": 45800,
+     "increment": 358600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 502300,
+     "baseValue": 45800,
+     "increment": 456500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 730100,
+     "baseValue": 45800,
+     "increment": 684300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 755500,
+     "baseValue": 45800,
+     "increment": 709700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 803900,
+     "baseValue": 45800,
+     "increment": 758100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 556500,
+     "baseValue": 45800,
+     "increment": 510700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -31658,
+     "capitalExpenditures": 123454,
+     "adminCosts": 38547,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 232532,
+     "taxIncrement": 0,
+     "debtProceeds": 345000,
+     "totalRevenue": 359608,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 95418,
+     "surplus": 95418,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 95418,
+     "capitalExpenditures": 284639,
+     "adminCosts": 44090,
+     "debtPrincipal": 0,
+     "debtInterest": 16185,
+     "totalExpenditures": 380507,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -272428,
+     "surplus": -272428,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -272428,
+     "capitalExpenditures": 7839,
+     "adminCosts": 10631,
+     "debtPrincipal": 0,
+     "debtInterest": 11270,
+     "totalExpenditures": 37022,
+     "taxIncrement": 467,
+     "debtProceeds": 0,
+     "totalRevenue": 467,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -308983,
+     "surplus": -308983,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -308983,
+     "capitalExpenditures": 0,
+     "adminCosts": 11967,
+     "debtPrincipal": 0,
+     "debtInterest": 11270,
+     "totalExpenditures": 25507,
+     "taxIncrement": 481,
+     "debtProceeds": 0,
+     "totalRevenue": 481,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -334009,
+     "surplus": -334009,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -334009,
+     "capitalExpenditures": 0,
+     "adminCosts": 12736,
+     "debtPrincipal": 15000,
+     "debtInterest": 11045,
+     "totalExpenditures": 43313,
+     "taxIncrement": 7078,
+     "debtProceeds": 0,
+     "totalRevenue": 7078,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -370244,
+     "surplus": -370244,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -370244,
+     "capitalExpenditures": 0,
+     "adminCosts": 2482,
+     "debtPrincipal": 15000,
+     "debtInterest": 10595,
+     "totalExpenditures": 31310,
+     "taxIncrement": 8668,
+     "debtProceeds": 0,
+     "totalRevenue": 25723,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -375831,
+     "surplus": -375831,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -375831,
+     "capitalExpenditures": 0,
+     "adminCosts": 2384,
+     "debtPrincipal": 15000,
+     "debtInterest": 10145,
+     "totalExpenditures": 29853,
+     "taxIncrement": 12525,
+     "debtProceeds": 0,
+     "totalRevenue": 12525,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -393159,
+     "surplus": -393159,
+     "worksheetIncrement": 12525,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 2945
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 271
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 3245
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 5559
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 505
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -393159,
+     "capitalExpenditures": 0,
+     "adminCosts": 2357,
+     "debtPrincipal": 20000,
+     "debtInterest": 9620,
+     "totalExpenditures": 34430,
+     "taxIncrement": 12803,
+     "debtProceeds": 0,
+     "totalRevenue": 12803,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -414786,
+     "surplus": -414786,
+     "worksheetIncrement": 12803,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 2927
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 278
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 3306
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 5784
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 508
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08211-008",
+   "coMuniCode": "08211",
+   "municipality": "CHILTON",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2020-04-07",
+   "terminationDate": "2041-04-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 3251800,
+     "baseValue": 1826000,
+     "increment": 1425800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6307500,
+     "baseValue": 1826000,
+     "increment": 4481500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 6845400,
+     "baseValue": 1826000,
+     "increment": 5019400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 6085100,
+     "baseValue": 1404500,
+     "increment": 4680600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 6267600,
+     "baseValue": 1404500,
+     "increment": 4863100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 7297400,
+     "baseValue": 3409900,
+     "increment": 3887500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 670983,
+     "capitalExpenditures": 0,
+     "adminCosts": 23279,
+     "debtPrincipal": 0,
+     "debtInterest": 10132,
+     "totalExpenditures": 595141,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 367,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 76209,
+     "surplus": 76209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 76209,
+     "capitalExpenditures": 0,
+     "adminCosts": 12777,
+     "debtPrincipal": 0,
+     "debtInterest": 11258,
+     "totalExpenditures": 26110,
+     "taxIncrement": 28141,
+     "debtProceeds": 0,
+     "totalRevenue": 28225,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 78324,
+     "surplus": 78324,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 78324,
+     "capitalExpenditures": 0,
+     "adminCosts": 3921,
+     "debtPrincipal": 100000,
+     "debtInterest": 11258,
+     "totalExpenditures": 117292,
+     "taxIncrement": 85099,
+     "debtProceeds": 0,
+     "totalRevenue": 85192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 46224,
+     "surplus": 46224,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 46224,
+     "capitalExpenditures": 0,
+     "adminCosts": 4016,
+     "debtPrincipal": 110000,
+     "debtInterest": 10758,
+     "totalExpenditures": 126897,
+     "taxIncrement": 91874,
+     "debtProceeds": 0,
+     "totalRevenue": 91945,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11272,
+     "surplus": 11272,
+     "worksheetIncrement": 91874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 21600
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 1991
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 23801
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 40777
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3705
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 11272,
+     "capitalExpenditures": 0,
+     "adminCosts": 4257,
+     "debtPrincipal": 120000,
+     "debtInterest": 10098,
+     "totalExpenditures": 156028,
+     "taxIncrement": 84437,
+     "debtProceeds": 0,
+     "totalRevenue": 99550,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -45206,
+     "surplus": -45206,
+     "worksheetIncrement": 84437,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 19303
+      },
+      {
+       "kind": "special",
+       "name": "CHILTON LAKE DISTRICT",
+       "amount": 1833
+      },
+      {
+       "kind": "municipal",
+       "name": "CHILTON",
+       "amount": 21804
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHILTON",
+       "amount": 38149
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 3348
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08211-009",
+   "coMuniCode": "08211",
+   "municipality": "CHILTON",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2024-07-02",
+   "terminationDate": "2044-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 4664900,
+     "baseValue": 4225500,
+     "increment": 439400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 4772300,
+     "baseValue": 4225500,
+     "increment": 546800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -69187,
+     "capitalExpenditures": 0,
+     "adminCosts": 2733,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3123,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -72310,
+     "surplus": -72310,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-001",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2013-08-13",
+   "terminationDate": "2033-08-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 36126800,
+     "baseValue": 785100,
+     "increment": 35341700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 41771200,
+     "baseValue": 785100,
+     "increment": 40986100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 73547100,
+     "baseValue": 785100,
+     "increment": 72762000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 75567000,
+     "baseValue": 785100,
+     "increment": 74781900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 86491900,
+     "baseValue": 785100,
+     "increment": 85706800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 103404500,
+     "baseValue": 785100,
+     "increment": 102619400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 108342200,
+     "baseValue": 785100,
+     "increment": 107557100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 274870,
+     "capitalExpenditures": 205101,
+     "adminCosts": 2674,
+     "debtPrincipal": 44000,
+     "debtInterest": 56250,
+     "totalExpenditures": 630302,
+     "taxIncrement": 650696,
+     "debtProceeds": 0,
+     "totalRevenue": 650696,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 295264,
+     "surplus": -704736,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 274870,
+     "capitalExpenditures": 42820,
+     "adminCosts": 1852,
+     "debtPrincipal": 47600,
+     "debtInterest": 54600,
+     "totalExpenditures": 562358,
+     "taxIncrement": 767597,
+     "debtProceeds": 0,
+     "totalRevenue": 767597,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 480109,
+     "surplus": 480109,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 480109,
+     "capitalExpenditures": 0,
+     "adminCosts": 1852,
+     "debtPrincipal": 51200,
+     "debtInterest": 56250,
+     "totalExpenditures": 541339,
+     "taxIncrement": 767598,
+     "debtProceeds": 0,
+     "totalRevenue": 767598,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 706368,
+     "surplus": 706368,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 365457,
+     "capitalExpenditures": 0,
+     "adminCosts": 1852,
+     "debtPrincipal": 75000,
+     "debtInterest": 14762,
+     "totalExpenditures": 516939,
+     "taxIncrement": 589380,
+     "debtProceeds": 0,
+     "totalRevenue": 589380,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 437898,
+     "surplus": 437898,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 198866,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 491415,
+     "taxIncrement": 592618,
+     "debtProceeds": 0,
+     "totalRevenue": 592618,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 300069,
+     "surplus": 300069,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 449639,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 579535,
+     "taxIncrement": 947412,
+     "debtProceeds": 0,
+     "totalRevenue": 962354,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 832458,
+     "surplus": 832458,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 832458,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1071762,
+     "taxIncrement": 949174,
+     "debtProceeds": 0,
+     "totalRevenue": 949174,
+     "futureProjectCosts": 910688,
+     "futureProjectRevenue": 11674578,
+     "endingBalance": 709870,
+     "surplus": 11473760,
+     "worksheetIncrement": 949174,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 282094
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 188629
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIMBERLY AREA",
+       "amount": 423248
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 55203
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 709870,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85000,
+     "debtInterest": 16975,
+     "totalExpenditures": 556140,
+     "taxIncrement": 1036348,
+     "debtProceeds": 0,
+     "totalRevenue": 1044656,
+     "futureProjectCosts": 2787681,
+     "futureProjectRevenue": 10675754,
+     "endingBalance": 1198386,
+     "surplus": 9086459,
+     "worksheetIncrement": 1036348,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 309282
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 212409
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIMBERLY AREA",
+       "amount": 453360
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 61297
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-002",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2019-01-29",
+   "terminationDate": "2040-01-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 5232900,
+     "baseValue": 4708200,
+     "increment": 524700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 16101100,
+     "baseValue": 4708200,
+     "increment": 11392900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 14084100,
+     "baseValue": 4708200,
+     "increment": 9375900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 37222400,
+     "baseValue": 4708200,
+     "increment": 32514200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 45435800,
+     "baseValue": 4489300,
+     "increment": 40946500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 46239400,
+     "baseValue": 4489900,
+     "increment": 41749500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 47922900,
+     "baseValue": 4489900,
+     "increment": 43433000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 926,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1076,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 14221400,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1076,
+     "surplus": -14222476,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1300,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 175792,
+     "debtProceeds": 0,
+     "totalRevenue": 175792,
+     "futureProjectCosts": 14221400,
+     "futureProjectRevenue": 0,
+     "endingBalance": 175942,
+     "surplus": -14045458,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1300,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4245,
+     "taxIncrement": 3864,
+     "debtProceeds": 0,
+     "totalRevenue": 3864,
+     "futureProjectCosts": 14100000,
+     "futureProjectRevenue": 14165000,
+     "endingBalance": 919,
+     "surplus": 65919,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 182450,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 97054,
+     "taxIncrement": 126364,
+     "debtProceeds": 0,
+     "totalRevenue": 126364,
+     "futureProjectCosts": 4926328,
+     "futureProjectRevenue": 13194890,
+     "endingBalance": 211760,
+     "surplus": 8480322,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 211760,
+     "capitalExpenditures": 1928195,
+     "adminCosts": 1172,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2056791,
+     "taxIncrement": 428138,
+     "debtProceeds": 900000,
+     "totalRevenue": 1329138,
+     "futureProjectCosts": 20505245,
+     "futureProjectRevenue": 16887968,
+     "endingBalance": -515893,
+     "surplus": -4133170,
+     "worksheetIncrement": 428138,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 122651
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 82013
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 199472
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 24002
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -515893,
+     "capitalExpenditures": 383917,
+     "adminCosts": 2659,
+     "debtPrincipal": 86871,
+     "debtInterest": 95065,
+     "totalExpenditures": 706831,
+     "taxIncrement": 555994,
+     "debtProceeds": 1905000,
+     "totalRevenue": 2715309,
+     "futureProjectCosts": 3982962,
+     "futureProjectRevenue": 8338428,
+     "endingBalance": 1492585,
+     "surplus": 5848051,
+     "worksheetIncrement": 559544,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 146822
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 100835
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 279238
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 29099
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-003",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2020-07-14",
+   "terminationDate": "2040-07-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 1287700,
+     "baseValue": 193500,
+     "increment": 1094200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 10057200,
+     "baseValue": 193500,
+     "increment": 9863700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 10508500,
+     "baseValue": 193500,
+     "increment": 10315000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 193500,
+     "baseValue": 193500,
+     "increment": 0
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 12354500,
+     "baseValue": 193500,
+     "increment": 12161000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 25400600,
+     "baseValue": 193500,
+     "increment": 25207100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 2860,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 15735,
+     "debtProceeds": 0,
+     "totalRevenue": 15735,
+     "futureProjectCosts": 10905756,
+     "futureProjectRevenue": 0,
+     "endingBalance": 17445,
+     "surplus": -10888311,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2860,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18707,
+     "taxIncrement": 21929,
+     "debtProceeds": 0,
+     "totalRevenue": 21929,
+     "futureProjectCosts": 6431500,
+     "futureProjectRevenue": 6500356,
+     "endingBalance": 6082,
+     "surplus": 74938,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -4560,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39083,
+     "taxIncrement": 128432,
+     "debtProceeds": 0,
+     "totalRevenue": 128432,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 84789,
+     "surplus": 84789,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 84789,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 57756,
+     "taxIncrement": 130924,
+     "debtProceeds": 0,
+     "totalRevenue": 130924,
+     "futureProjectCosts": 1748672,
+     "futureProjectRevenue": 16722,
+     "endingBalance": 157957,
+     "surplus": -1573993,
+     "worksheetIncrement": 130924,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 38911
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 26018
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIMBERLY AREA",
+       "amount": 58381
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 7614
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 157957,
+     "capitalExpenditures": 12003,
+     "adminCosts": 1670,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 105026,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 651963,
+     "futureProjectRevenue": 2249137,
+     "endingBalance": 52931,
+     "surplus": 1650105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-004",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2020-09-08",
+   "terminationDate": "2040-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 439300,
+     "baseValue": 444400,
+     "increment": -5100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 18849600,
+     "baseValue": 444400,
+     "increment": 18405200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 42340600,
+     "baseValue": 444400,
+     "increment": 41896200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 83383200,
+     "baseValue": 423000,
+     "increment": 82960200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 113529800,
+     "baseValue": 423000,
+     "increment": 113106800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 105182400,
+     "baseValue": 423000,
+     "increment": 104759400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 2776,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2926,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 19735208,
+     "futureProjectRevenue": 0,
+     "endingBalance": -150,
+     "surplus": -19735358,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2926,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 19735200,
+     "futureProjectRevenue": 21663787,
+     "endingBalance": 1776,
+     "surplus": 1930363,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -3077,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 182500,
+     "taxIncrement": 268063,
+     "debtProceeds": 0,
+     "totalRevenue": 268063,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 82486,
+     "surplus": 82486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 82486,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 497244,
+     "taxIncrement": 568246,
+     "debtProceeds": 0,
+     "totalRevenue": 568246,
+     "futureProjectCosts": 14054368,
+     "futureProjectRevenue": 21573915,
+     "endingBalance": 153488,
+     "surplus": 7673035,
+     "worksheetIncrement": 568246,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 158042
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 105678
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF APPLETON AREA",
+       "amount": 273599
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 30927
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 153488,
+     "capitalExpenditures": 0,
+     "adminCosts": 1670,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 980689,
+     "taxIncrement": 1070341,
+     "debtProceeds": 0,
+     "totalRevenue": 1070341,
+     "futureProjectCosts": 12552716,
+     "futureProjectRevenue": 22656688,
+     "endingBalance": 243140,
+     "surplus": 10347112,
+     "worksheetIncrement": 1070341,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 299371
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 205602
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF APPLETON AREA",
+       "amount": 506035
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 59333
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-005",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2022-11-15",
+   "terminationDate": "2043-11-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 56700,
+     "increment": -56700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 240800,
+     "increment": -240800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 240800,
+     "increment": -240800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -596206,
+     "capitalExpenditures": 438348,
+     "adminCosts": 1015,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 535107,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 9469270,
+     "futureProjectRevenue": 10821601,
+     "endingBalance": -1131313,
+     "surplus": 221018,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1131313,
+     "capitalExpenditures": 1304729,
+     "adminCosts": 4887,
+     "debtPrincipal": 0,
+     "debtInterest": 32442,
+     "totalExpenditures": 2046419,
+     "taxIncrement": 0,
+     "debtProceeds": 1450000,
+     "totalRevenue": 1450000,
+     "futureProjectCosts": 1935329,
+     "futureProjectRevenue": 9112617,
+     "endingBalance": -1727732,
+     "surplus": 5449556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08131-006",
+   "coMuniCode": "08131",
+   "municipality": "HARRISON",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2023-03-28",
+   "terminationDate": "2044-03-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 933400,
+     "baseValue": 562600,
+     "increment": 370800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 1028800,
+     "baseValue": 562600,
+     "increment": 466200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 27849300,
+     "baseValue": 562600,
+     "increment": 27286700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -251000,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10569,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1257164,
+     "futureProjectRevenue": 1624471,
+     "endingBalance": -261569,
+     "surplus": 105738,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -261569,
+     "capitalExpenditures": 0,
+     "adminCosts": 1670,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2327,
+     "taxIncrement": 4484,
+     "debtProceeds": 0,
+     "totalRevenue": 4484,
+     "futureProjectCosts": 929411,
+     "futureProjectRevenue": 1384925,
+     "endingBalance": -259412,
+     "surplus": 196102,
+     "worksheetIncrement": 4484,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 1338
+      },
+      {
+       "kind": "municipal",
+       "name": "HARRISON",
+       "amount": 919
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIMBERLY AREA",
+       "amount": 1962
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 265
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08136-001",
+   "coMuniCode": "08136",
+   "municipality": "HILBERT",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "1996-09-17",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 6506400,
+     "baseValue": 1772900,
+     "increment": 4733500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -96641,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 13956,
+     "debtInterest": 2670,
+     "totalExpenditures": 16776,
+     "taxIncrement": 117874,
+     "debtProceeds": 0,
+     "totalRevenue": 117974,
+     "futureProjectCosts": 33352,
+     "futureProjectRevenue": 226000,
+     "endingBalance": 4557,
+     "surplus": 197205,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4557,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 14794,
+     "debtInterest": 1832,
+     "totalExpenditures": 16776,
+     "taxIncrement": 113243,
+     "debtProceeds": 0,
+     "totalRevenue": 114919,
+     "futureProjectCosts": 16800,
+     "futureProjectRevenue": 115000,
+     "endingBalance": 102700,
+     "surplus": 200900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 102700,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15746,
+     "debtInterest": 946,
+     "totalExpenditures": 51642,
+     "taxIncrement": 150908,
+     "debtProceeds": 0,
+     "totalRevenue": 154697,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 205755,
+     "surplus": 200755,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08136-002",
+   "coMuniCode": "08136",
+   "municipality": "HILBERT",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2007-07-30",
+   "terminationDate": "2027-07-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 21359000,
+     "baseValue": 2371700,
+     "increment": 18987300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 21267100,
+     "baseValue": 2371700,
+     "increment": 18895400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 20602600,
+     "baseValue": 2371700,
+     "increment": 18230900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 22745200,
+     "baseValue": 2371700,
+     "increment": 20373500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 23113000,
+     "baseValue": 2353300,
+     "increment": 20759700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 23588800,
+     "baseValue": 2353300,
+     "increment": 21235500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 25237700,
+     "baseValue": 2353300,
+     "increment": 22884400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -363370,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 274673,
+     "debtInterest": 43199,
+     "totalExpenditures": 318522,
+     "taxIncrement": 394400,
+     "debtProceeds": 0,
+     "totalRevenue": 396000,
+     "futureProjectCosts": 2900000,
+     "futureProjectRevenue": 3330000,
+     "endingBalance": -285892,
+     "surplus": 144108,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -285892,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 254066,
+     "debtInterest": 40806,
+     "totalExpenditures": 317582,
+     "taxIncrement": 371946,
+     "debtProceeds": 0,
+     "totalRevenue": 376515,
+     "futureProjectCosts": 2600000,
+     "futureProjectRevenue": 3000000,
+     "endingBalance": -226959,
+     "surplus": 173041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -226959,
+     "capitalExpenditures": 270722,
+     "adminCosts": 0,
+     "debtPrincipal": 325054,
+     "debtInterest": 38055,
+     "totalExpenditures": 634481,
+     "taxIncrement": 618876,
+     "debtProceeds": 0,
+     "totalRevenue": 621539,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 2350000,
+     "endingBalance": -239901,
+     "surplus": 110099,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -239901,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 334339,
+     "debtInterest": 34841,
+     "totalExpenditures": 369830,
+     "taxIncrement": 316391,
+     "debtProceeds": 0,
+     "totalRevenue": 322615,
+     "futureProjectCosts": 750000,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": -287116,
+     "surplus": 462884,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 383531,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 139200,
+     "taxIncrement": 396129,
+     "debtProceeds": 0,
+     "totalRevenue": 396129,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 640460,
+     "surplus": 640460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 640460,
+     "capitalExpenditures": 0,
+     "adminCosts": 3948,
+     "debtPrincipal": 190110,
+     "debtInterest": 27007,
+     "totalExpenditures": 1243726,
+     "taxIncrement": 347062,
+     "debtProceeds": 0,
+     "totalRevenue": 352388,
+     "futureProjectCosts": 1149122,
+     "futureProjectRevenue": 1400000,
+     "endingBalance": -250878,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -250878,
+     "capitalExpenditures": 0,
+     "adminCosts": 4151,
+     "debtPrincipal": 190456,
+     "debtInterest": 22482,
+     "totalExpenditures": 253731,
+     "taxIncrement": 352052,
+     "debtProceeds": 0,
+     "totalRevenue": 354715,
+     "futureProjectCosts": 790000,
+     "futureProjectRevenue": 1250000,
+     "endingBalance": -149894,
+     "surplus": 310106,
+     "worksheetIncrement": 352052,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 91781
+      },
+      {
+       "kind": "municipal",
+       "name": "HILBERT",
+       "amount": 94884
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HILBERT",
+       "amount": 150347
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 15040
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -149894,
+     "capitalExpenditures": 0,
+     "adminCosts": 3938,
+     "debtPrincipal": 195865,
+     "debtInterest": 17568,
+     "totalExpenditures": 295725,
+     "taxIncrement": 346239,
+     "debtProceeds": 0,
+     "totalRevenue": 422672,
+     "futureProjectCosts": 605869,
+     "futureProjectRevenue": 750000,
+     "endingBalance": -22947,
+     "surplus": 121184,
+     "worksheetIncrement": 346239,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 89796
+      },
+      {
+       "kind": "municipal",
+       "name": "HILBERT",
+       "amount": 88155
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HILBERT",
+       "amount": 153441
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 14847
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08241-005",
+   "coMuniCode": "08241",
+   "municipality": "KIEL",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2014-03-12",
+   "terminationDate": "2034-03-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 30527800,
+     "baseValue": 10935000,
+     "increment": 19592800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 31547700,
+     "baseValue": 10935000,
+     "increment": 20612700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 31682100,
+     "baseValue": 10935000,
+     "increment": 20747100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 34757300,
+     "baseValue": 10935000,
+     "increment": 23822300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 31450400,
+     "baseValue": 8445900,
+     "increment": 23004500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 31161500,
+     "baseValue": 8445900,
+     "increment": 22715600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 31498800,
+     "baseValue": 8445900,
+     "increment": 23052900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1945933,
+     "capitalExpenditures": 187718,
+     "adminCosts": 32793,
+     "debtPrincipal": 220000,
+     "debtInterest": 159800,
+     "totalExpenditures": 608320,
+     "taxIncrement": 278912,
+     "debtProceeds": 0,
+     "totalRevenue": 336327,
+     "futureProjectCosts": 14985727,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2217926,
+     "surplus": -17203653,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2217926,
+     "capitalExpenditures": 0,
+     "adminCosts": 24670,
+     "debtPrincipal": 295000,
+     "debtInterest": 164258,
+     "totalExpenditures": 501577,
+     "taxIncrement": 299782,
+     "debtProceeds": 0,
+     "totalRevenue": 344190,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2375313,
+     "surplus": -2375313,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2375313,
+     "capitalExpenditures": 0,
+     "adminCosts": 27899,
+     "debtPrincipal": 305000,
+     "debtInterest": 158543,
+     "totalExpenditures": 500786,
+     "taxIncrement": 392694,
+     "debtProceeds": 0,
+     "totalRevenue": 412375,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2463724,
+     "surplus": -2463724,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -2463724,
+     "capitalExpenditures": 0,
+     "adminCosts": 29042,
+     "debtPrincipal": 365000,
+     "debtInterest": 150824,
+     "totalExpenditures": 553771,
+     "taxIncrement": 380716,
+     "debtProceeds": 0,
+     "totalRevenue": 423014,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2594481,
+     "surplus": -2594481,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2594481,
+     "capitalExpenditures": 0,
+     "adminCosts": 32525,
+     "debtPrincipal": 375000,
+     "debtInterest": 142286,
+     "totalExpenditures": 558235,
+     "taxIncrement": 381035,
+     "debtProceeds": 0,
+     "totalRevenue": 414229,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2738487,
+     "surplus": -2738487,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2738487,
+     "capitalExpenditures": 0,
+     "adminCosts": 40447,
+     "debtPrincipal": 2685000,
+     "debtInterest": 137716,
+     "totalExpenditures": 2958908,
+     "taxIncrement": 330347,
+     "debtProceeds": 2230000,
+     "totalRevenue": 2733966,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2963429,
+     "surplus": -2963429,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2963429,
+     "capitalExpenditures": 0,
+     "adminCosts": 40898,
+     "debtPrincipal": 360000,
+     "debtInterest": 168072,
+     "totalExpenditures": 568970,
+     "taxIncrement": 371819,
+     "debtProceeds": 0,
+     "totalRevenue": 387168,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3145231,
+     "surplus": -3145231,
+     "worksheetIncrement": 371819,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 84069
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 103553
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 170528
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 13669
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3130352,
+     "capitalExpenditures": 0,
+     "adminCosts": 40898,
+     "debtPrincipal": 360000,
+     "debtInterest": 168072,
+     "totalExpenditures": 568970,
+     "taxIncrement": 371819,
+     "debtProceeds": 0,
+     "totalRevenue": 387168,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3312154,
+     "surplus": -3312154,
+     "worksheetIncrement": 308959,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 93272
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 111667
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 151805
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 15075
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08251-009",
+   "coMuniCode": "08251",
+   "municipality": "MENASHA",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2004-11-15",
+   "terminationDate": "2024-11-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 45790700,
+     "baseValue": 3458400,
+     "increment": 42332300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 42087900,
+     "baseValue": 3458400,
+     "increment": 38629500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 624027,
+     "capitalExpenditures": 47486,
+     "adminCosts": 11410,
+     "debtPrincipal": 375083,
+     "debtInterest": 102297,
+     "totalExpenditures": 598475,
+     "taxIncrement": 964791,
+     "debtProceeds": 0,
+     "totalRevenue": 984461,
+     "futureProjectCosts": 8952739,
+     "futureProjectRevenue": 8166709,
+     "endingBalance": 1010013,
+     "surplus": 223983,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1010013,
+     "capitalExpenditures": 1447036,
+     "adminCosts": 11785,
+     "debtPrincipal": 386893,
+     "debtInterest": 90592,
+     "totalExpenditures": 2006660,
+     "taxIncrement": 944542,
+     "debtProceeds": 0,
+     "totalRevenue": 1068197,
+     "futureProjectCosts": 4551173,
+     "futureProjectRevenue": 5387066,
+     "endingBalance": 71550,
+     "surplus": 907443,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 83784,
+     "capitalExpenditures": 181182,
+     "adminCosts": 12779,
+     "debtPrincipal": 398861,
+     "debtInterest": 78588,
+     "totalExpenditures": 671560,
+     "taxIncrement": 874617,
+     "debtProceeds": 1390000,
+     "totalRevenue": 2366983,
+     "futureProjectCosts": 3870062,
+     "futureProjectRevenue": 3350054,
+     "endingBalance": 1779207,
+     "surplus": 1259199,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1779207,
+     "capitalExpenditures": 0,
+     "adminCosts": 6391,
+     "debtPrincipal": 597081,
+     "debtInterest": 100913,
+     "totalExpenditures": 704535,
+     "taxIncrement": 998634,
+     "debtProceeds": 0,
+     "totalRevenue": 1003613,
+     "futureProjectCosts": 3008103,
+     "futureProjectRevenue": 1219478,
+     "endingBalance": 2078285,
+     "surplus": 289660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08251-012",
+   "coMuniCode": "08251",
+   "municipality": "MENASHA",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2011-05-16",
+   "terminationDate": "2031-05-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 71320800,
+     "baseValue": 21715600,
+     "increment": 49605200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 71649300,
+     "baseValue": 21715600,
+     "increment": 49933700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 87623000,
+     "baseValue": 21715600,
+     "increment": 65907400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 115452700,
+     "baseValue": 21715600,
+     "increment": 93737100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 129522700,
+     "baseValue": 21715600,
+     "increment": 107807100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 127117800,
+     "baseValue": 21715600,
+     "increment": 105402200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 135149000,
+     "baseValue": 21715600,
+     "increment": 113433400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1455920,
+     "capitalExpenditures": 219536,
+     "adminCosts": 35157,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 938868,
+     "taxIncrement": 590205,
+     "debtProceeds": 770912,
+     "totalRevenue": 1361483,
+     "futureProjectCosts": 7726011,
+     "futureProjectRevenue": 12719093,
+     "endingBalance": -1033305,
+     "surplus": 3959777,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1449329,
+     "capitalExpenditures": 538776,
+     "adminCosts": 35532,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1422751,
+     "taxIncrement": 877666,
+     "debtProceeds": 0,
+     "totalRevenue": 878453,
+     "futureProjectCosts": 7361346,
+     "futureProjectRevenue": 13264491,
+     "endingBalance": -1993627,
+     "surplus": 3909518,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -2029552,
+     "capitalExpenditures": 99916,
+     "adminCosts": 53417,
+     "debtPrincipal": 354888,
+     "debtInterest": 15602,
+     "totalExpenditures": 1581271,
+     "taxIncrement": 982596,
+     "debtProceeds": 675686,
+     "totalRevenue": 1661436,
+     "futureProjectCosts": 11639798,
+     "futureProjectRevenue": 18280456,
+     "endingBalance": -1949387,
+     "surplus": 4691271,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1949387,
+     "capitalExpenditures": 394881,
+     "adminCosts": 37500,
+     "debtPrincipal": 675000,
+     "debtInterest": 19088,
+     "totalExpenditures": 2162403,
+     "taxIncrement": 1170204,
+     "debtProceeds": 462767,
+     "totalRevenue": 1762666,
+     "futureProjectCosts": 4900574,
+     "futureProjectRevenue": 12549696,
+     "endingBalance": -2349124,
+     "surplus": 5299998,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -2349124,
+     "capitalExpenditures": 15318,
+     "adminCosts": 54790,
+     "debtPrincipal": 40000,
+     "debtInterest": 17102,
+     "totalExpenditures": 1180530,
+     "taxIncrement": 1119417,
+     "debtProceeds": 0,
+     "totalRevenue": 1163304,
+     "futureProjectCosts": 6158083,
+     "futureProjectRevenue": 13362961,
+     "endingBalance": -2366350,
+     "surplus": 4838528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2366350,
+     "capitalExpenditures": 210019,
+     "adminCosts": 54968,
+     "debtPrincipal": 40000,
+     "debtInterest": 12450,
+     "totalExpenditures": 1574904,
+     "taxIncrement": 1316758,
+     "debtProceeds": 0,
+     "totalRevenue": 1365089,
+     "futureProjectCosts": 4173829,
+     "futureProjectRevenue": 7073654,
+     "endingBalance": -2576165,
+     "surplus": 323660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2576165,
+     "capitalExpenditures": 26974,
+     "adminCosts": 54422,
+     "debtPrincipal": 45000,
+     "debtInterest": 10750,
+     "totalExpenditures": 1177350,
+     "taxIncrement": 1683873,
+     "debtProceeds": 0,
+     "totalRevenue": 1751195,
+     "futureProjectCosts": 5173051,
+     "futureProjectRevenue": 7497672,
+     "endingBalance": -2002320,
+     "surplus": 322301,
+     "worksheetIncrement": 1683873,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 319695
+      },
+      {
+       "kind": "municipal",
+       "name": "MENASHA",
+       "amount": 682842
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF APPLETON AREA",
+       "amount": 612140
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 69196
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2002320,
+     "capitalExpenditures": 23583,
+     "adminCosts": 58942,
+     "debtPrincipal": 0,
+     "debtInterest": 8950,
+     "totalExpenditures": 929746,
+     "taxIncrement": 1849189,
+     "debtProceeds": 0,
+     "totalRevenue": 1887375,
+     "futureProjectCosts": 4335239,
+     "futureProjectRevenue": 6939615,
+     "endingBalance": -1044691,
+     "surplus": 1559685,
+     "worksheetIncrement": 1849189,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 351312
+      },
+      {
+       "kind": "municipal",
+       "name": "MENASHA",
+       "amount": 763180
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF APPLETON AREA",
+       "amount": 657594
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 77103
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08261-001",
+   "coMuniCode": "08261",
+   "municipality": "NEW HOLSTEIN",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "1994-06-21",
+   "terminationDate": "2020-04-15",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 182350,
+     "debtInterest": 0,
+     "totalExpenditures": 273019,
+     "taxIncrement": 271393,
+     "debtProceeds": 0,
+     "totalRevenue": 273019,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5250,
+     "totalExpenditures": 261905,
+     "taxIncrement": 256989,
+     "debtProceeds": 0,
+     "totalRevenue": 261905,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08261-003",
+   "coMuniCode": "08261",
+   "municipality": "NEW HOLSTEIN",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2007-06-20",
+   "terminationDate": "2027-06-20",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -80810,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 466,
+     "totalExpenditures": 13366,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 88869,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5307,
+     "surplus": -5307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -5307,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 2700,
+     "totalExpenditures": 158250,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 163557,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08261-004",
+   "coMuniCode": "08261",
+   "municipality": "NEW HOLSTEIN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2017-11-27",
+   "terminationDate": "2038-11-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 13409600,
+     "baseValue": 9565200,
+     "increment": 3844400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 15045600,
+     "baseValue": 9565200,
+     "increment": 5480400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 17715700,
+     "baseValue": 9565200,
+     "increment": 8150500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 19264900,
+     "baseValue": 9565200,
+     "increment": 9699700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 20377600,
+     "baseValue": 9565200,
+     "increment": 10812400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 21873000,
+     "baseValue": 13229100,
+     "increment": 8643900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 21947900,
+     "baseValue": 13229100,
+     "increment": 8718800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -19806,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17322,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -37128,
+     "surplus": -37128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -37128,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2294,
+     "taxIncrement": 61363,
+     "debtProceeds": 0,
+     "totalRevenue": 71363,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 31941,
+     "surplus": 31941,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 31941,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 49165,
+     "totalExpenditures": 561238,
+     "taxIncrement": 87921,
+     "debtProceeds": 0,
+     "totalRevenue": 1180044,
+     "futureProjectCosts": 380844,
+     "futureProjectRevenue": 0,
+     "endingBalance": 650747,
+     "surplus": 269903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 650747,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 14143,
+     "totalExpenditures": 687710,
+     "taxIncrement": 116059,
+     "debtProceeds": 0,
+     "totalRevenue": 116059,
+     "futureProjectCosts": 375000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 79096,
+     "surplus": -295904,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 79096,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 13955,
+     "totalExpenditures": 156611,
+     "taxIncrement": 152309,
+     "debtProceeds": 0,
+     "totalRevenue": 152309,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 74794,
+     "surplus": -275206,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 74793,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 13853,
+     "totalExpenditures": 136227,
+     "taxIncrement": 191000,
+     "debtProceeds": 0,
+     "totalRevenue": 191000,
+     "futureProjectCosts": 448150,
+     "futureProjectRevenue": 0,
+     "endingBalance": 129566,
+     "surplus": -318584,
+     "worksheetIncrement": 173670,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 45906
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 68044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 70825
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6225
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 112236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 13328,
+     "totalExpenditures": 265112,
+     "taxIncrement": 177144,
+     "debtProceeds": 0,
+     "totalRevenue": 206398,
+     "futureProjectCosts": 1193502,
+     "futureProjectRevenue": 1885263,
+     "endingBalance": 53522,
+     "surplus": 745283,
+     "worksheetIncrement": 177144,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 44590
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 65877
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 60725
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 5952
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08261-005",
+   "coMuniCode": "08261",
+   "municipality": "NEW HOLSTEIN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2017-11-27",
+   "terminationDate": "2038-11-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 2548300,
+     "baseValue": 1286900,
+     "increment": 1261400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 2550000,
+     "baseValue": 1286900,
+     "increment": 1263100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 2616000,
+     "baseValue": 1286900,
+     "increment": 1329100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 2839100,
+     "baseValue": 1286900,
+     "increment": 1552200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 2305400,
+     "baseValue": 1286900,
+     "increment": 1018500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 2489700,
+     "baseValue": 1286900,
+     "increment": 1202800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 2614100,
+     "baseValue": 1286900,
+     "increment": 1327200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -12398,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12398,
+     "surplus": -12398,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -12398,
+     "capitalExpenditures": 0,
+     "adminCosts": 2168,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2168,
+     "taxIncrement": 3630,
+     "debtProceeds": 0,
+     "totalRevenue": 3630,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10936,
+     "surplus": -10936,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -10936,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 23276,
+     "taxIncrement": 28848,
+     "debtProceeds": 0,
+     "totalRevenue": 28848,
+     "futureProjectCosts": 95424,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5364,
+     "surplus": -100788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -5366,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21869,
+     "taxIncrement": 26749,
+     "debtProceeds": 0,
+     "totalRevenue": 26749,
+     "futureProjectCosts": 90000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -486,
+     "surplus": -90486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -486,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20466,
+     "taxIncrement": 24837,
+     "debtProceeds": 0,
+     "totalRevenue": 24837,
+     "futureProjectCosts": 80000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3885,
+     "surplus": -76115,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3885,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 25212,
+     "taxIncrement": 29006,
+     "debtProceeds": 0,
+     "totalRevenue": 29006,
+     "futureProjectCosts": 111246,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7679,
+     "surplus": -103567,
+     "worksheetIncrement": 27792,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 6971
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 10334
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 10756
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 945
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 6465,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13131,
+     "taxIncrement": 16687,
+     "debtProceeds": 0,
+     "totalRevenue": 26401,
+     "futureProjectCosts": 88520,
+     "futureProjectRevenue": 371638,
+     "endingBalance": 19735,
+     "surplus": 302853,
+     "worksheetIncrement": 16687,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 4200
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 6206
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 5720
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 561
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08261-006E",
+   "coMuniCode": "08261",
+   "municipality": "NEW HOLSTEIN",
+   "muniType": "CITY",
+   "tidNumber": "006E",
+   "tidType": "10",
+   "tidTypeDesc": "ER post-17",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2019-06-19",
+   "terminationDate": "2046-06-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 1067000,
+     "baseValue": 1,
+     "increment": 1066999
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 2583400,
+     "baseValue": 1,
+     "increment": 2583399
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 3125000,
+     "baseValue": 1,
+     "increment": 3124999
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 3289600,
+     "baseValue": 1,
+     "increment": 3289599
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 3021900,
+     "baseValue": 1,
+     "increment": 3021899
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 3244800,
+     "baseValue": 1,
+     "increment": 3244799
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 1991800,
+     "baseValue": 1,
+     "increment": 1991799
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -21451,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 418,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -21869,
+     "surplus": -21869,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -21869,
+     "capitalExpenditures": 0,
+     "adminCosts": 135965,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1046775,
+     "taxIncrement": 24402,
+     "debtProceeds": 910660,
+     "totalRevenue": 938066,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -130578,
+     "surplus": -130578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -130578,
+     "capitalExpenditures": 0,
+     "adminCosts": 47886,
+     "debtPrincipal": 0,
+     "debtInterest": 13348,
+     "totalExpenditures": 363681,
+     "taxIncrement": 54709,
+     "debtProceeds": 0,
+     "totalRevenue": 423631,
+     "futureProjectCosts": 2500000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -70628,
+     "surplus": -2570628,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -70628,
+     "capitalExpenditures": 0,
+     "adminCosts": 20633,
+     "debtPrincipal": 608363,
+     "debtInterest": 18773,
+     "totalExpenditures": 647919,
+     "taxIncrement": 58397,
+     "debtProceeds": 0,
+     "totalRevenue": 599666,
+     "futureProjectCosts": 2250000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -118881,
+     "surplus": -2368881,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -118881,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21627,
+     "taxIncrement": 58397,
+     "debtProceeds": 0,
+     "totalRevenue": 58397,
+     "futureProjectCosts": 1513031,
+     "futureProjectRevenue": 0,
+     "endingBalance": -82111,
+     "surplus": -1595142,
+     "worksheetIncrement": 58899,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 14036
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 20804
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 21654
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 1903
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -81609,
+     "capitalExpenditures": 0,
+     "adminCosts": 1365,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1515,
+     "taxIncrement": 49509,
+     "debtProceeds": 0,
+     "totalRevenue": 56200,
+     "futureProjectCosts": 110000,
+     "futureProjectRevenue": 1107947,
+     "endingBalance": -26924,
+     "surplus": 971023,
+     "worksheetIncrement": 49509,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 12462
+      },
+      {
+       "kind": "municipal",
+       "name": "NEW HOLSTEIN",
+       "amount": 18412
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NEW HOLSTEIN",
+       "amount": 16972
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 1663
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08179-001",
+   "coMuniCode": "08179",
+   "municipality": "SHERWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "1992-09-24",
+   "terminationDate": "2019-09-24",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1050,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 284116,
+     "taxIncrement": 252157,
+     "debtProceeds": 0,
+     "totalRevenue": 284116,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 267530,
+     "taxIncrement": 247859,
+     "debtProceeds": 0,
+     "totalRevenue": 267530,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 263354,
+     "endingBalance": 0,
+     "surplus": 258354,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "08179-002",
+   "coMuniCode": "08179",
+   "municipality": "SHERWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2013-09-23",
+   "terminationDate": "2033-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 4337700,
+     "baseValue": 2827500,
+     "increment": 1510200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 5740300,
+     "baseValue": 2827500,
+     "increment": 2912800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 5863200,
+     "baseValue": 2827500,
+     "increment": 3035700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 6454300,
+     "baseValue": 2827500,
+     "increment": 3626800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 6399300,
+     "baseValue": 2827500,
+     "increment": 3571800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 6677700,
+     "baseValue": 2827500,
+     "increment": 3850200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 6194900,
+     "baseValue": 2827500,
+     "increment": 3367400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1050,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41723,
+     "taxIncrement": 40428,
+     "debtProceeds": 0,
+     "totalRevenue": 41723,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34045,
+     "taxIncrement": 32705,
+     "debtProceeds": 0,
+     "totalRevenue": 34045,
+     "futureProjectCosts": 16942441,
+     "futureProjectRevenue": 16942441,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35958,
+     "taxIncrement": 34853,
+     "debtProceeds": 0,
+     "totalRevenue": 35958,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28549,
+     "taxIncrement": 27465,
+     "debtProceeds": 0,
+     "totalRevenue": 28549,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28549,
+     "taxIncrement": 27465,
+     "debtProceeds": 0,
+     "totalRevenue": 28549,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43773,
+     "taxIncrement": 42665,
+     "debtProceeds": 0,
+     "totalRevenue": 43773,
+     "futureProjectCosts": 540579,
+     "futureProjectRevenue": 540579,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49980,
+     "taxIncrement": 48360,
+     "debtProceeds": 0,
+     "totalRevenue": 49981,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1,
+     "surplus": 1,
+     "worksheetIncrement": 48360,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 13635
+      },
+      {
+       "kind": "municipal",
+       "name": "SHERWOOD",
+       "amount": 9798
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 22250
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2677
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 57232,
+     "taxIncrement": 48885,
+     "debtProceeds": 0,
+     "totalRevenue": 57232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 48885,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 12852
+      },
+      {
+       "kind": "municipal",
+       "name": "SHERWOOD",
+       "amount": 8965
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 24513
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 2555
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "08179-003",
+   "coMuniCode": "08179",
+   "municipality": "SHERWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CALUMET",
+   "createdDate": "2013-09-23",
+   "terminationDate": "2040-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 9776200,
+     "baseValue": 8668600,
+     "increment": 1107600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 13821200,
+     "baseValue": 8668600,
+     "increment": 5152600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 14545400,
+     "baseValue": 8668600,
+     "increment": 5876800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 17239500,
+     "baseValue": 8668600,
+     "increment": 8570900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 17135000,
+     "baseValue": 8668600,
+     "increment": 8466400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 16843300,
+     "baseValue": 8668600,
+     "increment": 8174700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 18986500,
+     "baseValue": 8668600,
+     "increment": 10317900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 513598,
+     "capitalExpenditures": 52789,
+     "adminCosts": 39576,
+     "debtPrincipal": 27591,
+     "debtInterest": 6415,
+     "totalExpenditures": 146868,
+     "taxIncrement": 4807,
+     "debtProceeds": 0,
+     "totalRevenue": 331279,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 698009,
+     "surplus": 698009,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 698009,
+     "capitalExpenditures": 54510,
+     "adminCosts": 37139,
+     "debtPrincipal": 27591,
+     "debtInterest": 5863,
+     "totalExpenditures": 126178,
+     "taxIncrement": 5290,
+     "debtProceeds": 0,
+     "totalRevenue": 308264,
+     "futureProjectCosts": 31344664,
+     "futureProjectRevenue": 31344664,
+     "endingBalance": 880095,
+     "surplus": 880095,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 613028,
+     "capitalExpenditures": 49943,
+     "adminCosts": 33960,
+     "debtPrincipal": 0,
+     "debtInterest": 5081,
+     "totalExpenditures": 333522,
+     "taxIncrement": 22087,
+     "debtProceeds": 0,
+     "totalRevenue": 322377,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 601883,
+     "surplus": 601883,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 744517,
+     "capitalExpenditures": 37443,
+     "adminCosts": 43131,
+     "debtPrincipal": 50583,
+     "debtInterest": 4070,
+     "totalExpenditures": 147165,
+     "taxIncrement": 20143,
+     "debtProceeds": 0,
+     "totalRevenue": 53182,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 650534,
+     "surplus": 650534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 650534,
+     "capitalExpenditures": 37433,
+     "adminCosts": 43131,
+     "debtPrincipal": 50583,
+     "debtInterest": 1857,
+     "totalExpenditures": 133154,
+     "taxIncrement": 20143,
+     "debtProceeds": 0,
+     "totalRevenue": 53367,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 570747,
+     "surplus": 570747,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 714532,
+     "capitalExpenditures": 158420,
+     "adminCosts": 52699,
+     "debtPrincipal": 50583,
+     "debtInterest": 716,
+     "totalExpenditures": 269718,
+     "taxIncrement": 82594,
+     "debtProceeds": 0,
+     "totalRevenue": 130251,
+     "futureProjectCosts": 14377277,
+     "futureProjectRevenue": 14377277,
+     "endingBalance": 575065,
+     "surplus": 575065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 725866,
+     "capitalExpenditures": 45116,
+     "adminCosts": 39662,
+     "debtPrincipal": 51503,
+     "debtInterest": 0,
+     "totalExpenditures": 179717,
+     "taxIncrement": 114284,
+     "debtProceeds": 0,
+     "totalRevenue": 419755,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 965904,
+     "surplus": 965904,
+     "worksheetIncrement": 114284,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 32221
+      },
+      {
+       "kind": "municipal",
+       "name": "SHERWOOD",
+       "amount": 23154
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 52582
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 6327
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 959197,
+     "capitalExpenditures": 0,
+     "adminCosts": 42201,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 81949,
+     "taxIncrement": 115875,
+     "debtProceeds": 0,
+     "totalRevenue": 203790,
+     "futureProjectCosts": 1081038,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1081038,
+     "surplus": 0,
+     "worksheetIncrement": 115875,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CALUMET",
+       "amount": 30464
+      },
+      {
+       "kind": "municipal",
+       "name": "SHERWOOD",
+       "amount": 21250
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KAUKAUNA AREA",
+       "amount": 58106
+      },
+      {
+       "kind": "technical",
+       "name": "FOX VALLEY TECHNICAL COLLEGE APPL",
+       "amount": 6055
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

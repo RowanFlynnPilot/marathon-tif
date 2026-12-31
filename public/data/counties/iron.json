@@ -1,0 +1,120 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "IRON",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "26236-003",
+   "coMuniCode": "26236",
+   "municipality": "HURLEY",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "IRON",
+   "createdDate": "1994-09-27",
+   "terminationDate": "2021-04-13",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 5840200,
+     "baseValue": 1178800,
+     "increment": 4661400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 259617,
+     "capitalExpenditures": 109150,
+     "adminCosts": 0,
+     "debtPrincipal": 295054,
+     "debtInterest": 11225,
+     "totalExpenditures": 415579,
+     "taxIncrement": 134715,
+     "debtProceeds": 131663,
+     "totalRevenue": 355854,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 199892,
+     "surplus": 199892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 199892,
+     "capitalExpenditures": 10940,
+     "adminCosts": 0,
+     "debtPrincipal": 38844,
+     "debtInterest": 4750,
+     "totalExpenditures": 54684,
+     "taxIncrement": 135519,
+     "debtProceeds": 0,
+     "totalRevenue": 175623,
+     "futureProjectCosts": 158357,
+     "futureProjectRevenue": 273817,
+     "endingBalance": 320831,
+     "surplus": 436291,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 320831,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18957,
+     "debtInterest": 4976,
+     "totalExpenditures": 24083,
+     "taxIncrement": 136909,
+     "debtProceeds": 0,
+     "totalRevenue": 136909,
+     "futureProjectCosts": 134418,
+     "futureProjectRevenue": 140751,
+     "endingBalance": 433657,
+     "surplus": 439990,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "26236-004",
+   "coMuniCode": "26236",
+   "municipality": "HURLEY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "IRON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 3973900,
+     "baseValue": 4141300,
+     "increment": -167400
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,3563 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "VERNON",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "62116-001",
+   "coMuniCode": "62116",
+   "municipality": "DE SOTO",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2001-09-19",
+   "terminationDate": "2024-12-31",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 713800,
+     "baseValue": 340200,
+     "increment": 373600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 737500,
+     "baseValue": 340200,
+     "increment": 397300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 850700,
+     "baseValue": 340200,
+     "increment": 510500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 956000,
+     "baseValue": 340200,
+     "increment": 615800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 957600,
+     "baseValue": 340200,
+     "increment": 617400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 15738,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11204,
+     "taxIncrement": 14066,
+     "debtProceeds": 0,
+     "totalRevenue": 14088,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 18622,
+     "surplus": 18622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 18622,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 11054,
+     "debtInterest": 0,
+     "totalExpenditures": 11204,
+     "taxIncrement": 14066,
+     "debtProceeds": 0,
+     "totalRevenue": 14088,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21506,
+     "surplus": 21506,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 16549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8955,
+     "debtInterest": 0,
+     "totalExpenditures": 9105,
+     "taxIncrement": 15294,
+     "debtProceeds": 0,
+     "totalRevenue": 15309,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22753,
+     "surplus": 22753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 22753,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13450,
+     "debtProceeds": 0,
+     "totalRevenue": 13465,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36068,
+     "surplus": 36068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 36068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13619,
+     "debtProceeds": 0,
+     "totalRevenue": 13658,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 49576,
+     "surplus": 49576,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 49576,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 693,
+     "taxIncrement": 15606,
+     "debtProceeds": 0,
+     "totalRevenue": 15716,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 64599,
+     "surplus": 64599,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 64599,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2493,
+     "taxIncrement": 15087,
+     "debtProceeds": 0,
+     "totalRevenue": 15176,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 77282,
+     "surplus": 77282,
+     "worksheetIncrement": 15087,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 2494
+      },
+      {
+       "kind": "municipal",
+       "name": "DE SOTO",
+       "amount": 2914
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DE SOTO AREA",
+       "amount": 6497
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 1129
+      },
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 2053
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62116-002",
+   "coMuniCode": "62116",
+   "municipality": "DE SOTO",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "VERNON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 2647000,
+     "baseValue": 2424300,
+     "increment": 222700
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "62236-002",
+   "coMuniCode": "62236",
+   "municipality": "HILLSBORO",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1993-08-02",
+   "terminationDate": "2021-07-20",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1993,
+     "currentValue": 14942900,
+     "baseValue": 483600,
+     "increment": 14459300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1993,
+     "currentValue": 16215400,
+     "baseValue": 483600,
+     "increment": 15731800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 143704,
+     "capitalExpenditures": 0,
+     "adminCosts": 13090,
+     "debtPrincipal": 105646,
+     "debtInterest": 28049,
+     "totalExpenditures": 197992,
+     "taxIncrement": 316106,
+     "debtProceeds": 0,
+     "totalRevenue": 322075,
+     "futureProjectCosts": 1284953,
+     "futureProjectRevenue": 1337493,
+     "endingBalance": 267787,
+     "surplus": 320327,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 267787,
+     "capitalExpenditures": 0,
+     "adminCosts": 13765,
+     "debtPrincipal": 108494,
+     "debtInterest": 10108,
+     "totalExpenditures": 182517,
+     "taxIncrement": 325956,
+     "debtProceeds": 0,
+     "totalRevenue": 334539,
+     "futureProjectCosts": 1101201,
+     "futureProjectRevenue": 1031331,
+     "endingBalance": 419809,
+     "surplus": 349939,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 419809,
+     "capitalExpenditures": 0,
+     "adminCosts": 19088,
+     "debtPrincipal": 104949,
+     "debtInterest": 7184,
+     "totalExpenditures": 306371,
+     "taxIncrement": 334195,
+     "debtProceeds": 0,
+     "totalRevenue": 343029,
+     "futureProjectCosts": 823921,
+     "futureProjectRevenue": 754936,
+     "endingBalance": 456467,
+     "surplus": 387482,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 456467,
+     "capitalExpenditures": 604178,
+     "adminCosts": 17508,
+     "debtPrincipal": 178977,
+     "debtInterest": 4498,
+     "totalExpenditures": 805311,
+     "taxIncrement": 369568,
+     "debtProceeds": 0,
+     "totalRevenue": 371967,
+     "futureProjectCosts": 400960,
+     "futureProjectRevenue": 377837,
+     "endingBalance": 23123,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62236-004",
+   "coMuniCode": "62236",
+   "municipality": "HILLSBORO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1998-08-31",
+   "terminationDate": "2028-08-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 12992900,
+     "baseValue": 2715800,
+     "increment": 10277100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 15624200,
+     "baseValue": 2715800,
+     "increment": 12908400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 16385600,
+     "baseValue": 2715800,
+     "increment": 13669800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 17774900,
+     "baseValue": 2715800,
+     "increment": 15059100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1998,
+     "currentValue": 15051200,
+     "baseValue": 987000,
+     "increment": 14064200
+    },
+    {
+     "year": 2025,
+     "baseYear": 1998,
+     "currentValue": 15743700,
+     "baseValue": 973700,
+     "increment": 14770000
+    },
+    {
+     "year": 2026,
+     "baseYear": 1998,
+     "currentValue": 6183700,
+     "baseValue": 973700,
+     "increment": 5210000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -669698,
+     "capitalExpenditures": 66341,
+     "adminCosts": 13338,
+     "debtPrincipal": 36990,
+     "debtInterest": 48603,
+     "totalExpenditures": 212556,
+     "taxIncrement": 160955,
+     "debtProceeds": 0,
+     "totalRevenue": 211218,
+     "futureProjectCosts": 1213896,
+     "futureProjectRevenue": 2742939,
+     "endingBalance": -671036,
+     "surplus": 858007,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -671036,
+     "capitalExpenditures": 150307,
+     "adminCosts": 16495,
+     "debtPrincipal": 37750,
+     "debtInterest": 38562,
+     "totalExpenditures": 296991,
+     "taxIncrement": 229071,
+     "debtProceeds": 0,
+     "totalRevenue": 305458,
+     "futureProjectCosts": 1430177,
+     "futureProjectRevenue": 2542216,
+     "endingBalance": -662569,
+     "surplus": 449470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -662569,
+     "capitalExpenditures": 896439,
+     "adminCosts": 19747,
+     "debtPrincipal": 28820,
+     "debtInterest": 40594,
+     "totalExpenditures": 1346585,
+     "taxIncrement": 238580,
+     "debtProceeds": 0,
+     "totalRevenue": 414164,
+     "futureProjectCosts": 923438,
+     "futureProjectRevenue": 2469920,
+     "endingBalance": -1594990,
+     "surplus": -48508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1594990,
+     "capitalExpenditures": 80066,
+     "adminCosts": 13417,
+     "debtPrincipal": 0,
+     "debtInterest": 43790,
+     "totalExpenditures": 166606,
+     "taxIncrement": 262674,
+     "debtProceeds": 0,
+     "totalRevenue": 262940,
+     "futureProjectCosts": 674699,
+     "futureProjectRevenue": 2468279,
+     "endingBalance": -1498656,
+     "surplus": 294924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1498656,
+     "capitalExpenditures": 93750,
+     "adminCosts": 13674,
+     "debtPrincipal": 0,
+     "debtInterest": 47950,
+     "totalExpenditures": 210111,
+     "taxIncrement": 307885,
+     "debtProceeds": 0,
+     "totalRevenue": 708474,
+     "futureProjectCosts": 348125,
+     "futureProjectRevenue": 1878239,
+     "endingBalance": -1000293,
+     "surplus": 529821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1000293,
+     "capitalExpenditures": 152530,
+     "adminCosts": 22748,
+     "debtPrincipal": 0,
+     "debtInterest": 47950,
+     "totalExpenditures": 277143,
+     "taxIncrement": 267749,
+     "debtProceeds": 0,
+     "totalRevenue": 454370,
+     "futureProjectCosts": 245823,
+     "futureProjectRevenue": 1747502,
+     "endingBalance": -823066,
+     "surplus": 678613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -823066,
+     "capitalExpenditures": 0,
+     "adminCosts": 27759,
+     "debtPrincipal": 0,
+     "debtInterest": 43745,
+     "totalExpenditures": 95602,
+     "taxIncrement": 290680,
+     "debtProceeds": 0,
+     "totalRevenue": 291302,
+     "futureProjectCosts": 177028,
+     "futureProjectRevenue": 1403793,
+     "endingBalance": -627366,
+     "surplus": 599399,
+     "worksheetIncrement": 290680,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 50207
+      },
+      {
+       "kind": "municipal",
+       "name": "HILLSBORO",
+       "amount": 104464
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HILLSBORO",
+       "amount": 120627
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 15382
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -627366,
+     "capitalExpenditures": 0,
+     "adminCosts": 32817,
+     "debtPrincipal": 0,
+     "debtInterest": 32690,
+     "totalExpenditures": 76607,
+     "taxIncrement": 262195,
+     "debtProceeds": 0,
+     "totalRevenue": 281131,
+     "futureProjectCosts": 112280,
+     "futureProjectRevenue": 1139507,
+     "endingBalance": -422842,
+     "surplus": 604385,
+     "worksheetIncrement": 262195,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 49889
+      },
+      {
+       "kind": "municipal",
+       "name": "HILLSBORO",
+       "amount": 95460
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HILLSBORO",
+       "amount": 103303
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 13543
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62236-005",
+   "coMuniCode": "62236",
+   "municipality": "HILLSBORO",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2024-09-16",
+   "terminationDate": "2044-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 3021000,
+     "baseValue": 2420800,
+     "increment": 600200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 3415000,
+     "baseValue": 2420800,
+     "increment": 994200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -31219,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1873,
+     "totalExpenditures": 42148,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10802,
+     "futureProjectCosts": 4753221,
+     "futureProjectRevenue": 5101669,
+     "endingBalance": -62565,
+     "surplus": 285883,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62146-001",
+   "coMuniCode": "62146",
+   "municipality": "LA FARGE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2003-04-14",
+   "terminationDate": "2029-04-14",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 11005900,
+     "baseValue": 118300,
+     "increment": 10887600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 11370600,
+     "baseValue": 118300,
+     "increment": 11252300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 12142300,
+     "baseValue": 118300,
+     "increment": 12024000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 12621400,
+     "baseValue": 118300,
+     "increment": 12503100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 13007200,
+     "baseValue": 118300,
+     "increment": 12888900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 15380800,
+     "baseValue": 118300,
+     "increment": 15262500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1075453,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 24233,
+     "totalExpenditures": 125903,
+     "taxIncrement": 246272,
+     "debtProceeds": 0,
+     "totalRevenue": 299175,
+     "futureProjectCosts": 5532371,
+     "futureProjectRevenue": 4388924,
+     "endingBalance": 1248725,
+     "surplus": 105278,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1248725,
+     "capitalExpenditures": 800000,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 22533,
+     "totalExpenditures": 1360162,
+     "taxIncrement": 229866,
+     "debtProceeds": 800000,
+     "totalRevenue": 1095400,
+     "futureProjectCosts": 1420024,
+     "futureProjectRevenue": 1654723,
+     "endingBalance": 983963,
+     "surplus": 1218662,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 983963,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 19733,
+     "totalExpenditures": 302670,
+     "taxIncrement": 236389,
+     "debtProceeds": 0,
+     "totalRevenue": 308279,
+     "futureProjectCosts": 5231291,
+     "futureProjectRevenue": 4796884,
+     "endingBalance": 989572,
+     "surplus": 555165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 989572,
+     "capitalExpenditures": 818067,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 17283,
+     "totalExpenditures": 1096778,
+     "taxIncrement": 259879,
+     "debtProceeds": 1000000,
+     "totalRevenue": 1854406,
+     "futureProjectCosts": 4948214,
+     "futureProjectRevenue": 4709730,
+     "endingBalance": 1747200,
+     "surplus": 1508716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1747200,
+     "capitalExpenditures": 103341,
+     "adminCosts": 0,
+     "debtPrincipal": 635000,
+     "debtInterest": 18649,
+     "totalExpenditures": 890038,
+     "taxIncrement": 244065,
+     "debtProceeds": 509000,
+     "totalRevenue": 1013220,
+     "futureProjectCosts": 6055767,
+     "futureProjectRevenue": 4252221,
+     "endingBalance": 1870382,
+     "surplus": 66836,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1870382,
+     "capitalExpenditures": 1134136,
+     "adminCosts": 0,
+     "debtPrincipal": 126000,
+     "debtInterest": 20910,
+     "totalExpenditures": 1395943,
+     "taxIncrement": 238677,
+     "debtProceeds": 0,
+     "totalRevenue": 313057,
+     "futureProjectCosts": 4776770,
+     "futureProjectRevenue": 4854099,
+     "endingBalance": 787496,
+     "surplus": 864825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 787496,
+     "capitalExpenditures": 622017,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 18220,
+     "totalExpenditures": 770152,
+     "taxIncrement": 214499,
+     "debtProceeds": 0,
+     "totalRevenue": 325265,
+     "futureProjectCosts": 1512358,
+     "futureProjectRevenue": 2430219,
+     "endingBalance": 342609,
+     "surplus": 1260470,
+     "worksheetIncrement": 214499,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 41685
+      },
+      {
+       "kind": "municipal",
+       "name": "LA FARGE",
+       "amount": 59109
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA FARGE",
+       "amount": 100933
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12772
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 342609,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1258000,
+     "debtInterest": 15791,
+     "totalExpenditures": 1276866,
+     "taxIncrement": 204204,
+     "debtProceeds": 0,
+     "totalRevenue": 1292987,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 293034,
+     "endingBalance": 358730,
+     "surplus": 651764,
+     "worksheetIncrement": 204204,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 45720
+      },
+      {
+       "kind": "municipal",
+       "name": "LA FARGE",
+       "amount": 54290
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA FARGE",
+       "amount": 91783
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12411
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62165-001",
+   "coMuniCode": "62165",
+   "municipality": "ONTARIO",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1998-06-08",
+   "terminationDate": "2025-06-08",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 3377900,
+     "baseValue": 486500,
+     "increment": 2891400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1998,
+     "currentValue": 3680900,
+     "baseValue": 486500,
+     "increment": 3194400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1998,
+     "currentValue": 3852700,
+     "baseValue": 486500,
+     "increment": 3366200
+    },
+    {
+     "year": 2023,
+     "baseYear": 1998,
+     "currentValue": 4110000,
+     "baseValue": 486500,
+     "increment": 3623500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1998,
+     "currentValue": 4743700,
+     "baseValue": 486500,
+     "increment": 4257200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 112013,
+     "capitalExpenditures": 68442,
+     "adminCosts": 0,
+     "debtPrincipal": 129903,
+     "debtInterest": 4670,
+     "totalExpenditures": 204500,
+     "taxIncrement": 47493,
+     "debtProceeds": 167015,
+     "totalRevenue": 222018,
+     "futureProjectCosts": 268535,
+     "futureProjectRevenue": 422000,
+     "endingBalance": 129531,
+     "surplus": 282996,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 129531,
+     "capitalExpenditures": 90210,
+     "adminCosts": 155,
+     "debtPrincipal": 183717,
+     "debtInterest": 7869,
+     "totalExpenditures": 284351,
+     "taxIncrement": 50670,
+     "debtProceeds": 231348,
+     "totalRevenue": 282708,
+     "futureProjectCosts": 392635,
+     "futureProjectRevenue": 274500,
+     "endingBalance": 127888,
+     "surplus": 9753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 127888,
+     "capitalExpenditures": 240231,
+     "adminCosts": 0,
+     "debtPrincipal": 220357,
+     "debtInterest": 8140,
+     "totalExpenditures": 470508,
+     "taxIncrement": 38587,
+     "debtProceeds": 323235,
+     "totalRevenue": 368469,
+     "futureProjectCosts": 339000,
+     "futureProjectRevenue": 345620,
+     "endingBalance": 25849,
+     "surplus": 32469,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 25849,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 62225,
+     "debtInterest": 9775,
+     "totalExpenditures": 73767,
+     "taxIncrement": 69124,
+     "debtProceeds": 0,
+     "totalRevenue": 69324,
+     "futureProjectCosts": 275000,
+     "futureProjectRevenue": 292476,
+     "endingBalance": 21406,
+     "surplus": 38882,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 21406,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 64483,
+     "debtInterest": 7517,
+     "totalExpenditures": 72450,
+     "taxIncrement": 73119,
+     "debtProceeds": 0,
+     "totalRevenue": 73269,
+     "futureProjectCosts": 194000,
+     "futureProjectRevenue": 219869,
+     "endingBalance": 22225,
+     "surplus": 48094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 22225,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 66822,
+     "debtInterest": 5178,
+     "totalExpenditures": 72150,
+     "taxIncrement": 73119,
+     "debtProceeds": 0,
+     "totalRevenue": 73249,
+     "futureProjectCosts": 121850,
+     "futureProjectRevenue": 146620,
+     "endingBalance": 23324,
+     "surplus": 48094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 23338,
+     "capitalExpenditures": 0,
+     "adminCosts": 315,
+     "debtPrincipal": 70261,
+     "debtInterest": 2739,
+     "totalExpenditures": 73465,
+     "taxIncrement": 72462,
+     "debtProceeds": 0,
+     "totalRevenue": 79848,
+     "futureProjectCosts": 41703,
+     "futureProjectRevenue": 85522,
+     "endingBalance": 29721,
+     "surplus": 73540,
+     "worksheetIncrement": 72462,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 12081
+      },
+      {
+       "kind": "municipal",
+       "name": "ONTARIO",
+       "amount": 24718
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORWALK-ONTARIO-WILTON",
+       "amount": 31962
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3701
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62165-002",
+   "coMuniCode": "62165",
+   "municipality": "ONTARIO",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2020-08-10",
+   "terminationDate": "2040-08-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 882300,
+     "baseValue": 668000,
+     "increment": 214300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 934000,
+     "baseValue": 668000,
+     "increment": 266000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 924700,
+     "baseValue": 668000,
+     "increment": 256700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 2135400,
+     "baseValue": 668000,
+     "increment": 1467400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 3970900,
+     "baseValue": 668000,
+     "increment": 3302900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 5151200,
+     "baseValue": 668000,
+     "increment": 4483200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -51205,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 72315,
+     "debtInterest": 3650,
+     "totalExpenditures": 169778,
+     "taxIncrement": 0,
+     "debtProceeds": 114205,
+     "totalRevenue": 114205,
+     "futureProjectCosts": 2519976,
+     "futureProjectRevenue": 3223152,
+     "endingBalance": -106778,
+     "surplus": 596398,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -106778,
+     "capitalExpenditures": 82060,
+     "adminCosts": 654,
+     "debtPrincipal": 74282,
+     "debtInterest": 8910,
+     "totalExpenditures": 250811,
+     "taxIncrement": 4905,
+     "debtProceeds": 263867,
+     "totalRevenue": 306547,
+     "futureProjectCosts": 4058000,
+     "futureProjectRevenue": 4792000,
+     "endingBalance": -51042,
+     "surplus": 682958,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -51042,
+     "capitalExpenditures": 654391,
+     "adminCosts": 0,
+     "debtPrincipal": 488124,
+     "debtInterest": 19954,
+     "totalExpenditures": 1274326,
+     "taxIncrement": 5778,
+     "debtProceeds": 694328,
+     "totalRevenue": 1286603,
+     "futureProjectCosts": 4575716,
+     "futureProjectRevenue": 4920000,
+     "endingBalance": -38765,
+     "surplus": 305519,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -66367,
+     "capitalExpenditures": 3348804,
+     "adminCosts": 90,
+     "debtPrincipal": 0,
+     "debtInterest": 57433,
+     "totalExpenditures": 3408577,
+     "taxIncrement": 5133,
+     "debtProceeds": 15672,
+     "totalRevenue": 1899536,
+     "futureProjectCosts": 1434935,
+     "futureProjectRevenue": 3200000,
+     "endingBalance": -1575408,
+     "surplus": 189657,
+     "worksheetIncrement": 5133,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 856
+      },
+      {
+       "kind": "municipal",
+       "name": "ONTARIO",
+       "amount": 1751
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORWALK-ONTARIO-WILTON",
+       "amount": 2264
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 262
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -715349,
+     "capitalExpenditures": 165615,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 49163,
+     "totalExpenditures": 214778,
+     "taxIncrement": 29478,
+     "debtProceeds": 0,
+     "totalRevenue": 30956,
+     "futureProjectCosts": 708107,
+     "futureProjectRevenue": 708107,
+     "endingBalance": -899171,
+     "surplus": -899171,
+     "worksheetIncrement": 29478,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 5205
+      },
+      {
+       "kind": "municipal",
+       "name": "ONTARIO",
+       "amount": 9671
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORWALK-ONTARIO-WILTON",
+       "amount": 13189
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 1413
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62186-004",
+   "coMuniCode": "62186",
+   "municipality": "VIOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2007-09-27",
+   "terminationDate": "2030-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 4145900,
+     "baseValue": 319500,
+     "increment": 3826400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 5603500,
+     "baseValue": 319500,
+     "increment": 5284000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 7809700,
+     "baseValue": 319500,
+     "increment": 7490200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 9922600,
+     "baseValue": 319500,
+     "increment": 9603100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 7779500,
+     "baseValue": 319500,
+     "increment": 7460000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 6940000,
+     "baseValue": 319500,
+     "increment": 6620500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 7064400,
+     "baseValue": 319500,
+     "increment": 6744900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -179528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6974,
+     "totalExpenditures": 111380,
+     "taxIncrement": 13966,
+     "debtProceeds": 0,
+     "totalRevenue": 80291,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 313466,
+     "endingBalance": -210617,
+     "surplus": 92849,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -210617,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7414,
+     "totalExpenditures": 18949,
+     "taxIncrement": 24576,
+     "debtProceeds": 0,
+     "totalRevenue": 30722,
+     "futureProjectCosts": 700000,
+     "futureProjectRevenue": 915293,
+     "endingBalance": -198844,
+     "surplus": 16449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -198844,
+     "capitalExpenditures": 37024,
+     "adminCosts": 151,
+     "debtPrincipal": 0,
+     "debtInterest": 7954,
+     "totalExpenditures": 50741,
+     "taxIncrement": 58850,
+     "debtProceeds": 0,
+     "totalRevenue": 59946,
+     "futureProjectCosts": 316511,
+     "futureProjectRevenue": 562581,
+     "endingBalance": -189639,
+     "surplus": 56431,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -189639,
+     "capitalExpenditures": 6923,
+     "adminCosts": 40,
+     "debtPrincipal": 0,
+     "debtInterest": 7564,
+     "totalExpenditures": 15050,
+     "taxIncrement": 69323,
+     "debtProceeds": 0,
+     "totalRevenue": 70419,
+     "futureProjectCosts": 526056,
+     "futureProjectRevenue": 660326,
+     "endingBalance": -134270,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -134270,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5371,
+     "totalExpenditures": 5521,
+     "taxIncrement": 93236,
+     "debtProceeds": 0,
+     "totalRevenue": 94332,
+     "futureProjectCosts": 501118,
+     "futureProjectRevenue": 546577,
+     "endingBalance": -45459,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -45459,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1818,
+     "totalExpenditures": 70776,
+     "taxIncrement": 115139,
+     "debtProceeds": 0,
+     "totalRevenue": 116235,
+     "futureProjectCosts": 643568,
+     "futureProjectRevenue": 643568,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 128714,
+     "taxIncrement": 127618,
+     "debtProceeds": 0,
+     "totalRevenue": 128714,
+     "futureProjectCosts": 514855,
+     "futureProjectRevenue": 514855,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 127618,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 32017
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 31277
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 55430
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 8894
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 137776,
+     "taxIncrement": 100156,
+     "debtProceeds": 0,
+     "totalRevenue": 137776,
+     "futureProjectCosts": 275896,
+     "futureProjectRevenue": 275896,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 100155,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 26462
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 20027
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 47342
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 6325
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62186-005",
+   "coMuniCode": "62186",
+   "municipality": "VIOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2019-07-18",
+   "terminationDate": "2039-07-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 1247800,
+     "baseValue": 1059900,
+     "increment": 187900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 1475800,
+     "baseValue": 1059900,
+     "increment": 415900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 1558400,
+     "baseValue": 1059900,
+     "increment": 498500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 5753600,
+     "baseValue": 1059900,
+     "increment": 4693700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 6771600,
+     "baseValue": 1059900,
+     "increment": 5711700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 8148400,
+     "baseValue": 1059900,
+     "increment": 7088500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 9137600,
+     "baseValue": 1059900,
+     "increment": 8077700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4265829,
+     "futureProjectRevenue": 5138756,
+     "endingBalance": -150,
+     "surplus": 872777,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -150,
+     "capitalExpenditures": 1025572,
+     "adminCosts": 173,
+     "debtPrincipal": 0,
+     "debtInterest": 12936,
+     "totalExpenditures": 1329111,
+     "taxIncrement": 3404,
+     "debtProceeds": 0,
+     "totalRevenue": 597041,
+     "futureProjectCosts": 5527776,
+     "futureProjectRevenue": 7168044,
+     "endingBalance": -732220,
+     "surplus": 908048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -732220,
+     "capitalExpenditures": 4878698,
+     "adminCosts": 132607,
+     "debtPrincipal": 0,
+     "debtInterest": 13191,
+     "totalExpenditures": 5190658,
+     "taxIncrement": 7338,
+     "debtProceeds": 2183266,
+     "totalRevenue": 5127238,
+     "futureProjectCosts": 4747748,
+     "futureProjectRevenue": 5520600,
+     "endingBalance": -795640,
+     "surplus": -22788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -795640,
+     "capitalExpenditures": 292217,
+     "adminCosts": 0,
+     "debtPrincipal": 1199686,
+     "debtInterest": 99762,
+     "totalExpenditures": 1608942,
+     "taxIncrement": 7663,
+     "debtProceeds": 1378992,
+     "totalRevenue": 1702781,
+     "futureProjectCosts": 5745842,
+     "futureProjectRevenue": 5181193,
+     "endingBalance": -701801,
+     "surplus": -1266450,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -701801,
+     "capitalExpenditures": 1291632,
+     "adminCosts": 536,
+     "debtPrincipal": 1292273,
+     "debtInterest": 136718,
+     "totalExpenditures": 3122472,
+     "taxIncrement": 62376,
+     "debtProceeds": 12960,
+     "totalRevenue": 1743680,
+     "futureProjectCosts": 4599825,
+     "futureProjectRevenue": 4989055,
+     "endingBalance": -2080593,
+     "surplus": -1691363,
+     "worksheetIncrement": 62376,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 15649
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 15288
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 27092
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 4347
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1292987,
+     "capitalExpenditures": 832829,
+     "adminCosts": 0,
+     "debtPrincipal": 56956,
+     "debtInterest": 132749,
+     "totalExpenditures": 1117779,
+     "taxIncrement": 76683,
+     "debtProceeds": 41276,
+     "totalRevenue": 1609518,
+     "futureProjectCosts": 2384485,
+     "futureProjectRevenue": 3203838,
+     "endingBalance": -801248,
+     "surplus": 18105,
+     "worksheetIncrement": 76683,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 20261
+      },
+      {
+       "kind": "municipal",
+       "name": "VIOLA",
+       "amount": 15333
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KICKAPOO AREA (VIOLA)",
+       "amount": 36247
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 4842
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62286-002",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1993-12-14",
+   "terminationDate": "2021-12-08",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 1851900,
+     "baseValue": 355500,
+     "increment": 1496400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 1401700,
+     "baseValue": 355500,
+     "increment": 1046200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -45018,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2775,
+     "totalExpenditures": 3179,
+     "taxIncrement": 38102,
+     "debtProceeds": 0,
+     "totalRevenue": 38148,
+     "futureProjectCosts": 125536,
+     "futureProjectRevenue": 125316,
+     "endingBalance": -10049,
+     "surplus": -10269,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -10049,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2775,
+     "totalExpenditures": 4001,
+     "taxIncrement": 41622,
+     "debtProceeds": 0,
+     "totalRevenue": 41974,
+     "futureProjectCosts": 89046,
+     "futureProjectRevenue": 87581,
+     "endingBalance": 27924,
+     "surplus": 26459,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 27924,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2775,
+     "totalExpenditures": 3451,
+     "taxIncrement": 43745,
+     "debtProceeds": 0,
+     "totalRevenue": 43793,
+     "futureProjectCosts": 84978,
+     "futureProjectRevenue": 73831,
+     "endingBalance": 68266,
+     "surplus": 57119,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 68266,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 1156,
+     "totalExpenditures": 99346,
+     "taxIncrement": 34533,
+     "debtProceeds": 0,
+     "totalRevenue": 34581,
+     "futureProjectCosts": 24594,
+     "futureProjectRevenue": 23526,
+     "endingBalance": 3501,
+     "surplus": 2433,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62286-003",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1995-09-12",
+   "terminationDate": "2025-03-11",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 14533500,
+     "baseValue": 3810600,
+     "increment": 10722900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 18061300,
+     "baseValue": 3810600,
+     "increment": 14250700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 20378400,
+     "baseValue": 3810600,
+     "increment": 16567800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 19786400,
+     "baseValue": 3810600,
+     "increment": 15975800
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 21982200,
+     "baseValue": 3744800,
+     "increment": 18237400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 101181,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30110,
+     "debtInterest": 2771,
+     "totalExpenditures": 368872,
+     "taxIncrement": 336882,
+     "debtProceeds": 0,
+     "totalRevenue": 338762,
+     "futureProjectCosts": 1789852,
+     "futureProjectRevenue": 1751264,
+     "endingBalance": 71071,
+     "surplus": 32483,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 71071,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1416,
+     "totalExpenditures": 319922,
+     "taxIncrement": 347862,
+     "debtProceeds": 0,
+     "totalRevenue": 352477,
+     "futureProjectCosts": 1465551,
+     "futureProjectRevenue": 1520379,
+     "endingBalance": 103626,
+     "surplus": 158454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 103626,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 371165,
+     "taxIncrement": 370414,
+     "debtProceeds": 0,
+     "totalRevenue": 380089,
+     "futureProjectCosts": 964262,
+     "futureProjectRevenue": 786537,
+     "endingBalance": 112550,
+     "surplus": -65175,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 112550,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 286687,
+     "taxIncrement": 247442,
+     "debtProceeds": 0,
+     "totalRevenue": 262176,
+     "futureProjectCosts": 1045849,
+     "futureProjectRevenue": 961560,
+     "endingBalance": 88039,
+     "surplus": 3750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 88039,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 413209,
+     "taxIncrement": 320495,
+     "debtProceeds": 0,
+     "totalRevenue": 330170,
+     "futureProjectCosts": 687616,
+     "futureProjectRevenue": 699452,
+     "endingBalance": 5000,
+     "surplus": 16836,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 5000,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 337246,
+     "taxIncrement": 340052,
+     "debtProceeds": 0,
+     "totalRevenue": 349727,
+     "futureProjectCosts": 313901,
+     "futureProjectRevenue": 318575,
+     "endingBalance": 17481,
+     "surplus": 22155,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 17481,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14227,
+     "taxIncrement": 308901,
+     "debtProceeds": 0,
+     "totalRevenue": 318576,
+     "futureProjectCosts": 313902,
+     "futureProjectRevenue": 352516,
+     "endingBalance": 321830,
+     "surplus": 360444,
+     "worksheetIncrement": 308902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 53263
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 122097
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 117222
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 16319
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "62286-004",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "1999-04-27",
+   "terminationDate": "2029-04-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 3130300,
+     "baseValue": 293000,
+     "increment": 2837300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 3714700,
+     "baseValue": 293000,
+     "increment": 3421700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 4043700,
+     "baseValue": 293000,
+     "increment": 3750700
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 3946900,
+     "baseValue": 293000,
+     "increment": 3653900
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 4213600,
+     "baseValue": 288800,
+     "increment": 3924800
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 4224800,
+     "baseValue": 288800,
+     "increment": 3936000
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 5706600,
+     "baseValue": 288800,
+     "increment": 5417800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -84869,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 31807,
+     "debtInterest": 6056,
+     "totalExpenditures": 122027,
+     "taxIncrement": 83131,
+     "debtProceeds": 0,
+     "totalRevenue": 83435,
+     "futureProjectCosts": 347408,
+     "futureProjectRevenue": 961378,
+     "endingBalance": -123461,
+     "surplus": 490509,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -123461,
+     "capitalExpenditures": 1080542,
+     "adminCosts": 0,
+     "debtPrincipal": 32489,
+     "debtInterest": 5377,
+     "totalExpenditures": 1185713,
+     "taxIncrement": 84933,
+     "debtProceeds": 0,
+     "totalRevenue": 230423,
+     "futureProjectCosts": 250559,
+     "futureProjectRevenue": 1291027,
+     "endingBalance": -1078751,
+     "surplus": -38283,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1078751,
+     "capitalExpenditures": 2091,
+     "adminCosts": 0,
+     "debtPrincipal": 33408,
+     "debtInterest": 4458,
+     "totalExpenditures": 40701,
+     "taxIncrement": 88025,
+     "debtProceeds": 0,
+     "totalRevenue": 88336,
+     "futureProjectCosts": 210753,
+     "futureProjectRevenue": 1201740,
+     "endingBalance": -1031116,
+     "surplus": -40129,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1031116,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 34020,
+     "debtInterest": 27919,
+     "totalExpenditures": 64489,
+     "taxIncrement": 65472,
+     "debtProceeds": 0,
+     "totalRevenue": 175534,
+     "futureProjectCosts": 176468,
+     "futureProjectRevenue": 1121943,
+     "endingBalance": -920071,
+     "surplus": 25404,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -920071,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 34801,
+     "debtInterest": 25485,
+     "totalExpenditures": 62229,
+     "taxIncrement": 76952,
+     "debtProceeds": 0,
+     "totalRevenue": 114951,
+     "futureProjectCosts": 254895,
+     "futureProjectRevenue": 854029,
+     "endingBalance": -867349,
+     "surplus": -268215,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -867349,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 35620,
+     "debtInterest": 24012,
+     "totalExpenditures": 61361,
+     "taxIncrement": 76982,
+     "debtProceeds": 0,
+     "totalRevenue": 127293,
+     "futureProjectCosts": 194278,
+     "futureProjectRevenue": 670995,
+     "endingBalance": -801417,
+     "surplus": -324700,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -801417,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 60786,
+     "debtInterest": 20620,
+     "totalExpenditures": 83153,
+     "taxIncrement": 70650,
+     "debtProceeds": 0,
+     "totalRevenue": 112961,
+     "futureProjectCosts": 113543,
+     "futureProjectRevenue": 589133,
+     "endingBalance": -771609,
+     "surplus": -296019,
+     "worksheetIncrement": 70650,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 12182
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 27926
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 26810
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3732
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -771609,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 24002,
+     "debtInterest": 19227,
+     "totalExpenditures": 46008,
+     "taxIncrement": 74368,
+     "debtProceeds": 0,
+     "totalRevenue": 117043,
+     "futureProjectCosts": 72050,
+     "futureProjectRevenue": 424184,
+     "endingBalance": -700574,
+     "surplus": -348440,
+     "worksheetIncrement": 74368,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 13922
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 28790
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 27877
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 3779
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62286-005",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2006-04-25",
+   "terminationDate": "2029-04-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 4089400,
+     "baseValue": 279600,
+     "increment": 3809800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 3146700,
+     "baseValue": 279600,
+     "increment": 2867100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -109936,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1029,
+     "taxIncrement": 45182,
+     "debtProceeds": 0,
+     "totalRevenue": 45184,
+     "futureProjectCosts": 286976,
+     "futureProjectRevenue": 353103,
+     "endingBalance": -65781,
+     "surplus": 346,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -65781,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3935,
+     "taxIncrement": 44091,
+     "debtProceeds": 0,
+     "totalRevenue": 44454,
+     "futureProjectCosts": 419624,
+     "futureProjectRevenue": 493378,
+     "endingBalance": -25262,
+     "surplus": 48492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -25262,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 744,
+     "taxIncrement": 46603,
+     "debtProceeds": 0,
+     "totalRevenue": 49341,
+     "futureProjectCosts": 614753,
+     "futureProjectRevenue": 837270,
+     "endingBalance": 23335,
+     "surplus": 245852,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 23335,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 123662,
+     "taxIncrement": 87914,
+     "debtProceeds": 0,
+     "totalRevenue": 93028,
+     "futureProjectCosts": 518565,
+     "futureProjectRevenue": 556770,
+     "endingBalance": -7299,
+     "surplus": 30906,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -7299,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 52185,
+     "taxIncrement": 64483,
+     "debtProceeds": 0,
+     "totalRevenue": 67221,
+     "futureProjectCosts": 417779,
+     "futureProjectRevenue": 431084,
+     "endingBalance": 7737,
+     "surplus": 21042,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 7737,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 64742,
+     "taxIncrement": 58847,
+     "debtProceeds": 0,
+     "totalRevenue": 61585,
+     "futureProjectCosts": 334553,
+     "futureProjectRevenue": 349050,
+     "endingBalance": 4580,
+     "surplus": 19077,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 4580,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55750,
+     "taxIncrement": 55437,
+     "debtProceeds": 0,
+     "totalRevenue": 58175,
+     "futureProjectCosts": 280299,
+     "futureProjectRevenue": 271624,
+     "endingBalance": 7005,
+     "surplus": -1670,
+     "worksheetIncrement": 55437,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 9559
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 21912
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 21037
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2929
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 7005,
+     "capitalExpenditures": 0,
+     "adminCosts": 2000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56524,
+     "taxIncrement": 54327,
+     "debtProceeds": 0,
+     "totalRevenue": 57065,
+     "futureProjectCosts": 206878,
+     "futureProjectRevenue": 208748,
+     "endingBalance": 7546,
+     "surplus": 9416,
+     "worksheetIncrement": 54326,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 10170
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 21031
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 20365
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2761
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62286-006",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2015-08-11",
+   "terminationDate": "2042-08-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 20135300,
+     "baseValue": 13024300,
+     "increment": 7111000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 21833900,
+     "baseValue": 13024300,
+     "increment": 8809600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 25827000,
+     "baseValue": 13024300,
+     "increment": 12802700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 25063800,
+     "baseValue": 13024300,
+     "increment": 12039500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 29950700,
+     "baseValue": 11722200,
+     "increment": 18228500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 30069500,
+     "baseValue": 11722200,
+     "increment": 18347300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 32154900,
+     "baseValue": 11722200,
+     "increment": 20432700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -40076,
+     "capitalExpenditures": 56,
+     "adminCosts": 0,
+     "debtPrincipal": 45850,
+     "debtInterest": 34441,
+     "totalExpenditures": 81376,
+     "taxIncrement": 40079,
+     "debtProceeds": 0,
+     "totalRevenue": 44735,
+     "futureProjectCosts": 932400,
+     "futureProjectRevenue": 4820625,
+     "endingBalance": -76717,
+     "surplus": 3811508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -76717,
+     "capitalExpenditures": 12275,
+     "adminCosts": 0,
+     "debtPrincipal": 55296,
+     "debtInterest": 24992,
+     "totalExpenditures": 117924,
+     "taxIncrement": 151494,
+     "debtProceeds": 0,
+     "totalRevenue": 156582,
+     "futureProjectCosts": 1353554,
+     "futureProjectRevenue": 5320008,
+     "endingBalance": -38059,
+     "surplus": 3928395,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -38059,
+     "capitalExpenditures": 46676,
+     "adminCosts": 0,
+     "debtPrincipal": 57254,
+     "debtInterest": 23035,
+     "totalExpenditures": 190929,
+     "taxIncrement": 174748,
+     "debtProceeds": 0,
+     "totalRevenue": 184817,
+     "futureProjectCosts": 2024217,
+     "futureProjectRevenue": 4850886,
+     "endingBalance": -44171,
+     "surplus": 2782498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -44171,
+     "capitalExpenditures": 456565,
+     "adminCosts": 14739,
+     "debtPrincipal": 606808,
+     "debtInterest": 51917,
+     "totalExpenditures": 1178963,
+     "taxIncrement": 164094,
+     "debtProceeds": 525000,
+     "totalRevenue": 818681,
+     "futureProjectCosts": 2349746,
+     "futureProjectRevenue": 5368349,
+     "endingBalance": -404453,
+     "surplus": 2614150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 117446,
+     "capitalExpenditures": 145349,
+     "adminCosts": 1000,
+     "debtPrincipal": 80644,
+     "debtInterest": 23243,
+     "totalExpenditures": 302710,
+     "taxIncrement": 198124,
+     "debtProceeds": 0,
+     "totalRevenue": 613897,
+     "futureProjectCosts": 2169381,
+     "futureProjectRevenue": 6049300,
+     "endingBalance": 428633,
+     "surplus": 4308552,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -139905,
+     "capitalExpenditures": 105662,
+     "adminCosts": 1000,
+     "debtPrincipal": 85856,
+     "debtInterest": 22641,
+     "totalExpenditures": 277378,
+     "taxIncrement": 262774,
+     "debtProceeds": 0,
+     "totalRevenue": 586598,
+     "futureProjectCosts": 2411064,
+     "futureProjectRevenue": 4857181,
+     "endingBalance": 169315,
+     "surplus": 2615432,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 169315,
+     "capitalExpenditures": 696257,
+     "adminCosts": 1000,
+     "debtPrincipal": 96135,
+     "debtInterest": 22412,
+     "totalExpenditures": 885522,
+     "taxIncrement": 232791,
+     "debtProceeds": 469688,
+     "totalRevenue": 1085701,
+     "futureProjectCosts": 3723238,
+     "futureProjectRevenue": 6982766,
+     "endingBalance": 369494,
+     "surplus": 3629022,
+     "worksheetIncrement": 232791,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 40140
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 92014
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 88339
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12298
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 369494,
+     "capitalExpenditures": 1066481,
+     "adminCosts": 2000,
+     "debtPrincipal": 94495,
+     "debtInterest": 49167,
+     "totalExpenditures": 1542525,
+     "taxIncrement": 345398,
+     "debtProceeds": 919897,
+     "totalRevenue": 2222708,
+     "futureProjectCosts": 4626777,
+     "futureProjectRevenue": 6189711,
+     "endingBalance": 1049677,
+     "surplus": 2612611,
+     "worksheetIncrement": 345398,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 64661
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 133711
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 129474
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 17552
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62286-007",
+   "coMuniCode": "62286",
+   "municipality": "VIROQUA",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2019-09-10",
+   "terminationDate": "2039-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 7202900,
+     "baseValue": 5761300,
+     "increment": 1441600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 8056000,
+     "baseValue": 5761300,
+     "increment": 2294700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 13914900,
+     "baseValue": 5761300,
+     "increment": 8153600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 14495100,
+     "baseValue": 5761300,
+     "increment": 8733800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 21906900,
+     "baseValue": 9170900,
+     "increment": 12736000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 22028800,
+     "baseValue": 9170900,
+     "increment": 12857900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 32839400,
+     "baseValue": 9170900,
+     "increment": 23668500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 28043,
+     "capitalExpenditures": 464342,
+     "adminCosts": 0,
+     "debtPrincipal": 1007871,
+     "debtInterest": 2000,
+     "totalExpenditures": 1477243,
+     "taxIncrement": 0,
+     "debtProceeds": 1906513,
+     "totalRevenue": 2427435,
+     "futureProjectCosts": 1145887,
+     "futureProjectRevenue": 888757,
+     "endingBalance": 978235,
+     "surplus": 721105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 978235,
+     "capitalExpenditures": 4000,
+     "adminCosts": 1000,
+     "debtPrincipal": 800444,
+     "debtInterest": 12975,
+     "totalExpenditures": 830273,
+     "taxIncrement": 33266,
+     "debtProceeds": 0,
+     "totalRevenue": 270236,
+     "futureProjectCosts": 1104707,
+     "futureProjectRevenue": 980586,
+     "endingBalance": 418198,
+     "surplus": 294077,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 753198,
+     "capitalExpenditures": 73426,
+     "adminCosts": 1000,
+     "debtPrincipal": 87900,
+     "debtInterest": 5365,
+     "totalExpenditures": 168929,
+     "taxIncrement": 51610,
+     "debtProceeds": 0,
+     "totalRevenue": 51610,
+     "futureProjectCosts": 1006443,
+     "futureProjectRevenue": 3012270,
+     "endingBalance": 635879,
+     "surplus": 2641706,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 631815,
+     "capitalExpenditures": 17382,
+     "adminCosts": 1000,
+     "debtPrincipal": 102900,
+     "debtInterest": 5365,
+     "totalExpenditures": 128476,
+     "taxIncrement": 167351,
+     "debtProceeds": 0,
+     "totalRevenue": 167351,
+     "futureProjectCosts": 1957182,
+     "futureProjectRevenue": 2870934,
+     "endingBalance": 670690,
+     "surplus": 1584442,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 670690,
+     "capitalExpenditures": 638233,
+     "adminCosts": 1000,
+     "debtPrincipal": 102900,
+     "debtInterest": 5065,
+     "totalExpenditures": 807212,
+     "taxIncrement": 168873,
+     "debtProceeds": 580000,
+     "totalRevenue": 748873,
+     "futureProjectCosts": 2462496,
+     "futureProjectRevenue": 3871104,
+     "endingBalance": 612351,
+     "surplus": 2020959,
+     "worksheetIncrement": 168873,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 29118
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 66750
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 64084
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 8921
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 612351,
+     "capitalExpenditures": 1860114,
+     "adminCosts": 2000,
+     "debtPrincipal": 682900,
+     "debtInterest": 36557,
+     "totalExpenditures": 2668178,
+     "taxIncrement": 241325,
+     "debtProceeds": 767951,
+     "totalRevenue": 2448846,
+     "futureProjectCosts": 2391389,
+     "futureProjectRevenue": 3335561,
+     "endingBalance": 393019,
+     "surplus": 1337191,
+     "worksheetIncrement": 241325,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 45178
+      },
+      {
+       "kind": "municipal",
+       "name": "VIROQUA",
+       "amount": 93422
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VIROQUA AREA",
+       "amount": 90461
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12264
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62291-002",
+   "coMuniCode": "62291",
+   "municipality": "WESTBY",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2007-07-03",
+   "terminationDate": "2034-07-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 13282200,
+     "baseValue": 6226700,
+     "increment": 7055500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 15303300,
+     "baseValue": 6226700,
+     "increment": 9076600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 15953100,
+     "baseValue": 6226700,
+     "increment": 9726400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 11838100,
+     "baseValue": 6226700,
+     "increment": 5611400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 34187000,
+     "baseValue": 6023900,
+     "increment": 28163100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 32895200,
+     "baseValue": 6023900,
+     "increment": 26871300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 35108600,
+     "baseValue": 6023900,
+     "increment": 29084700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 111447,
+     "capitalExpenditures": 22436,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24796,
+     "taxIncrement": 109200,
+     "debtProceeds": 0,
+     "totalRevenue": 111280,
+     "futureProjectCosts": 1930575,
+     "futureProjectRevenue": 1838144,
+     "endingBalance": 197931,
+     "surplus": 105500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 197931,
+     "capitalExpenditures": 189721,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 202433,
+     "taxIncrement": 106042,
+     "debtProceeds": 0,
+     "totalRevenue": 111800,
+     "futureProjectCosts": 1764575,
+     "futureProjectRevenue": 1732102,
+     "endingBalance": 107298,
+     "surplus": 74825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 107298,
+     "capitalExpenditures": 42561,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 44168,
+     "taxIncrement": 137567,
+     "debtProceeds": 0,
+     "totalRevenue": 162750,
+     "futureProjectCosts": 1705750,
+     "futureProjectRevenue": 2537529,
+     "endingBalance": 225880,
+     "surplus": 1057659,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 225880,
+     "capitalExpenditures": 205497,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 206456,
+     "taxIncrement": 157189,
+     "debtProceeds": 0,
+     "totalRevenue": 181825,
+     "futureProjectCosts": 3105164,
+     "futureProjectRevenue": 2903915,
+     "endingBalance": 201249,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 201249,
+     "capitalExpenditures": 126531,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 130382,
+     "taxIncrement": 195666,
+     "debtProceeds": 0,
+     "totalRevenue": 210533,
+     "futureProjectCosts": 3008402,
+     "futureProjectRevenue": 2727002,
+     "endingBalance": 281400,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 281400,
+     "capitalExpenditures": 717074,
+     "adminCosts": 0,
+     "debtPrincipal": 2161713,
+     "debtInterest": 29654,
+     "totalExpenditures": 2913393,
+     "taxIncrement": 195904,
+     "debtProceeds": 2866671,
+     "totalRevenue": 3094317,
+     "futureProjectCosts": 2957260,
+     "futureProjectRevenue": 2324305,
+     "endingBalance": 462324,
+     "surplus": -170631,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 462323,
+     "capitalExpenditures": 591466,
+     "adminCosts": 0,
+     "debtPrincipal": 93618,
+     "debtInterest": 6761,
+     "totalExpenditures": 708447,
+     "taxIncrement": 92705,
+     "debtProceeds": 616619,
+     "totalRevenue": 724313,
+     "futureProjectCosts": 3513705,
+     "futureProjectRevenue": 3026181,
+     "endingBalance": 478189,
+     "surplus": -9335,
+     "worksheetIncrement": 93736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 18502
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTBY",
+       "amount": 21519
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTBY AREA",
+       "amount": 47015
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 5669
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 478189,
+     "capitalExpenditures": 111250,
+     "adminCosts": 47,
+     "debtPrincipal": 0,
+     "debtInterest": 84967,
+     "totalExpenditures": 211401,
+     "taxIncrement": 473832,
+     "debtProceeds": 10938,
+     "totalRevenue": 513029,
+     "futureProjectCosts": 4085883,
+     "futureProjectRevenue": 3306066,
+     "endingBalance": 779817,
+     "surplus": 0,
+     "worksheetIncrement": 473826,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 99902
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTBY",
+       "amount": 124295
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTBY AREA",
+       "amount": 222516
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 27119
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "62291-003",
+   "coMuniCode": "62291",
+   "municipality": "WESTBY",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2007-12-04",
+   "terminationDate": "2033-12-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 15832300,
+     "baseValue": 6591700,
+     "increment": 9240600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 17689100,
+     "baseValue": 6591700,
+     "increment": 11097400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 18230900,
+     "baseValue": 6591700,
+     "increment": 11639200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 15584800,
+     "baseValue": 6591700,
+     "increment": 8993100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 24975200,
+     "baseValue": 6533200,
+     "increment": 18442000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 26154900,
+     "baseValue": 6533200,
+     "increment": 19621700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 27665300,
+     "baseValue": 6533200,
+     "increment": 21132100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 80715,
+     "capitalExpenditures": 852053,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 881211,
+     "taxIncrement": 135095,
+     "debtProceeds": 850000,
+     "totalRevenue": 985341,
+     "futureProjectCosts": 5131399,
+     "futureProjectRevenue": 3533445,
+     "endingBalance": 184845,
+     "surplus": -1413109,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 184845,
+     "capitalExpenditures": 5162,
+     "adminCosts": 0,
+     "debtPrincipal": 73540,
+     "debtInterest": 27625,
+     "totalExpenditures": 166309,
+     "taxIncrement": 152913,
+     "debtProceeds": 0,
+     "totalRevenue": 165456,
+     "futureProjectCosts": 6450966,
+     "futureProjectRevenue": 6208821,
+     "endingBalance": 183992,
+     "surplus": -58153,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 183992,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75369,
+     "debtInterest": 61291,
+     "totalExpenditures": 281326,
+     "taxIncrement": 159361,
+     "debtProceeds": 950000,
+     "totalRevenue": 1109874,
+     "futureProjectCosts": 6632259,
+     "futureProjectRevenue": 6388077,
+     "endingBalance": 1012540,
+     "surplus": 768358,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1012540,
+     "capitalExpenditures": 2445702,
+     "adminCosts": 0,
+     "debtPrincipal": 731091,
+     "debtInterest": 35458,
+     "totalExpenditures": 3403313,
+     "taxIncrement": 205834,
+     "debtProceeds": 730582,
+     "totalRevenue": 2989140,
+     "futureProjectCosts": 3711747,
+     "futureProjectRevenue": 3113380,
+     "endingBalance": 598367,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 598367,
+     "capitalExpenditures": 2261007,
+     "adminCosts": 0,
+     "debtPrincipal": 147239,
+     "debtInterest": 33654,
+     "totalExpenditures": 2475757,
+     "taxIncrement": 239147,
+     "debtProceeds": 514659,
+     "totalRevenue": 2255733,
+     "futureProjectCosts": 3170729,
+     "futureProjectRevenue": 2792386,
+     "endingBalance": 378343,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 378343,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 167901,
+     "debtInterest": 32806,
+     "totalExpenditures": 208873,
+     "taxIncrement": 234465,
+     "debtProceeds": 0,
+     "totalRevenue": 541015,
+     "futureProjectCosts": 2377598,
+     "futureProjectRevenue": 1667113,
+     "endingBalance": 710485,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 710485,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 175107,
+     "debtInterest": 30449,
+     "totalExpenditures": 249755,
+     "taxIncrement": 151256,
+     "debtProceeds": 0,
+     "totalRevenue": 194596,
+     "futureProjectCosts": 3942179,
+     "futureProjectRevenue": 3286853,
+     "endingBalance": 655326,
+     "surplus": 0,
+     "worksheetIncrement": 150225,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 30189
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTBY",
+       "amount": 35110
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTBY AREA",
+       "amount": 76708
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 9249
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 655326,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 177393,
+     "debtInterest": 27306,
+     "totalExpenditures": 213683,
+     "taxIncrement": 310269,
+     "debtProceeds": 0,
+     "totalRevenue": 325941,
+     "futureProjectCosts": 3502387,
+     "futureProjectRevenue": 2734803,
+     "endingBalance": 767584,
+     "surplus": 0,
+     "worksheetIncrement": 310275,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 65417
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTBY",
+       "amount": 81389
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WESTBY AREA",
+       "amount": 145705
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 17758
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

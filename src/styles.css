@@ -67,6 +67,25 @@ body {
 }
 .masthead__dek em { color: var(--ink); font-style: normal; font-weight: 600; }
 
+/* ---- county picker ---- */
+
+.picker { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; }
+.picker__label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+.picker select {
+  font: 600 13px var(--body);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+
 /* ---- county ledger ---- */
 
 .ledger {
@@ -145,6 +164,46 @@ body {
   cursor: pointer;
 }
 .controls__closed input { accent-color: var(--teal); }
+
+/* ---- statewide ranking ---- */
+
+.ranking { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ranking th, .ranking td {
+  padding: 7px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+}
+.ranking thead th {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  vertical-align: bottom;
+}
+.ranking .ranking__num { text-align: right; white-space: nowrap; }
+.ranking td.ranking__num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.ranking__barcol { width: 34%; }
+.ranking__barcol svg { display: block; }
+.ranking__barcol rect { fill: var(--teal); }
+.ranking__county {
+  font: 600 14px var(--body);
+  color: var(--teal-deep);
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 
 /* ---- scorecard rows ---- */
 
@@ -327,6 +386,41 @@ body {
 .key--incr { color: var(--teal-deep); }
 .key--debt { color: var(--brick); }
 
+/* taxes by jurisdiction: dark and light fills alternate so neighbors separate
+   by lightness, not hue; brick stays reserved for Short and debt */
+.split { margin: 0; }
+.split__title {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 0 0 8px;
+}
+.split__bar { display: block; height: auto; }
+.split__bar text { font: 600 12px var(--mono); fill: var(--ink); }
+.split--school { --seg: var(--teal-deep); }
+.split--municipal { --seg: rgba(58, 134, 124, 0.45); }
+.split--county { --seg: var(--ink); }
+.split--technical { --seg: rgba(92, 107, 103, 0.45); }
+.split--special { --seg: var(--ink-soft); }
+.split__bar rect { fill: var(--seg); }
+.split__bar .split--school text, .split__bar .split--county text, .split__bar .split--special text { fill: var(--paper); }
+.split__list { list-style: none; margin: 10px 0 0; padding: 0; max-width: 460px; font-size: 13.5px; }
+.split__list li { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; }
+.split__swatch { flex: none; width: 11px; height: 11px; border-radius: 2px; background: var(--seg); }
+.split__fig { margin-left: auto; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.split__total { border-top: 1px solid var(--rule); margin-top: 3px; font-weight: 600; }
+.split figcaption { font-size: 12px; color: var(--ink-soft); margin-top: 6px; }
+
+.deal__agreement + .deal__agreement { border-top: 1px solid var(--rule); margin-top: 12px; padding-top: 12px; }
+.deal__terms { margin: 0; max-width: 640px; font-size: 13.5px; }
+.deal__terms > div { display: grid; grid-template-columns: 200px 1fr; gap: 12px; padding: 3px 0; }
+.deal__terms dt { color: var(--ink-soft); }
+.deal__terms dd { margin: 0; overflow-wrap: anywhere; }
+.deal__terms a { color: var(--teal-deep); }
+.deal__status { margin: 6px 0 0; font-size: 12px; color: var(--ink-soft); }
+
 .detail__figures {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -375,7 +469,7 @@ body {
 
 /* ---- a11y & responsive ---- */
 
-button:focus-visible, input:focus-visible {
+button:focus-visible, input:focus-visible, select:focus-visible {
   outline: 2px solid var(--teal-deep);
   outline-offset: 2px;
 }
@@ -388,8 +482,14 @@ button:focus-visible, input:focus-visible {
   .cell--name { grid-column: 1 / -1; }
   .cell--balance { grid-column: 1 / -1; }
   .detail__figures { grid-template-columns: repeat(2, 1fr); }
+  .deal__terms > div { grid-template-columns: 1fr; gap: 0; }
   /* 16px stops iOS auto-zooming the page when the input gains focus */
   .controls__filter { font-size: 16px; width: 100%; }
+  .picker select { font-size: 16px; }
+  .ranking__barcol { display: none; }
+  .ranking th, .ranking td { padding: 9px 4px; }
+  .ranking thead th { letter-spacing: 0.04em; }
+  .ranking thead .ranking__num { white-space: normal; }
   /* roomier thumb targets */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 8px 14px; }
   .controls__closed { padding: 6px 0; }

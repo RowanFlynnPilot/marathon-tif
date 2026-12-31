@@ -1,12 +1,14 @@
 # marathon-tif
 
 TIF scorecard for Wausau Pilot & Review: is tax increment financing in Marathon
-County paying off? District-by-district performance from Wisconsin DOR public
+County paying off? Marathon is the default; every Wisconsin county with a
+district is included. District-by-district performance from Wisconsin DOR public
 data. Zero scraping risk — one direct Excel download and one public JSON API.
 
 ## Pipeline
 
-`fetch_tif_data.py` → `public/data/districts.json` → React 18/Vite widget →
+`fetch_tif_data.py` → `public/data/index.json` + `public/data/counties/<county>.json`
+(statewide, 71 counties) → React 18/Vite widget →
 GitHub Pages → WordPress iframe. Data cron
 (`.github/workflows/update-data.yml`) fires daily at 09:00 UTC but a `gate`
 job does real work only on Mondays — or on any day while a failure issue is
@@ -33,7 +35,9 @@ the underlying problem stands.
 
 ## Widget
 
-Single page, no router: `src/App.jsx` (load, county-ledger toplines, sort
+Single page, no router. `?county=<slug>` picks the county (none = Marathon, the
+published embed) and `?county=statewide` shows the ranking, `src/Statewide.jsx`,
+from `index.json` alone. `src/App.jsx` (load, county-ledger toplines, sort
 state) → `src/District.jsx` (row + drilldown) → `src/scorecard.js` (all
 derivations — raw facts stay in the JSON, display logic lives here only).
 Hand-rolled SVG charts, zero chart dependencies. WPR design system: teal
@@ -55,8 +59,8 @@ filed arithmetic, `sec4Surplus`): **Ahead** (surplus ≥ 0), **Short**
 Columns: County, CoMun, TVC, Municipality, TID, Base Yr, Current Value,
 Base Value, Increment. Code cells arrive Excel-armored as `="37291"` — strip.
 Header row located by scanning for `County` in column A. Parallel files exist
-per school district (`tifsch`), tech college (`tifvtc`), special district
-(`tifspl`) — not currently ingested.
+per school district (`tifsch`) and special district (`tifspl`), both used by
+source C, and tech college (`tifvtc`), not ingested.
 
 **B. PE-300 TID Annual Reports (DOR Vault public REST API, 2018+)**
 - Index: `GET https://ww2.revenue.wi.gov/VaultPublic/rest/tidar/comun/comuninformationget/{year}`
@@ -65,6 +69,15 @@ per school district (`tifsch`), tech college (`tifvtc`), special district
 Undocumented but public — it is exactly what the DOR "TID Annual Report" page
 (`ww2.revenue.wi.gov/VaultPublic/publish/tidar/report.html`) calls from the
 browser. Filings for report year N post March–July of year N+1.
+
+**C. Tax Increment Worksheets, Form PC-202 (PDF, statewide, levy years 2023+)**
+`https://www.revenue.wi.gov/SLFReportscotvc/TIW-{year}.pdf`, posted each June
+for the prior levy year; one worksheet per municipality with a positive
+increment. Rows per overlying jurisdiction, columns A–F: apportioned levy,
+value less TID increment, rate, value with increment, total levy, tax
+increment. `{year}tifsch.xlsx` / `{year}tifspl.xlsx` (source A's folder) give
+each TID's increment by school / special district. All in `jurisdictions.py`,
+which fetches each levy year with a filing (3 requests per year).
 
 ## Data gotchas (all learned from live filings — do not "simplify" away)
 
@@ -84,7 +97,7 @@ browser. Filings for report year N post March–July of year N+1.
   name + type + TID number against the statewide index, raising unless the
   match is a single `auth`. Spanning detection: the same (municipality, type,
   TID, base year) certified under 2+ counties. District identity keeps the
-  Marathon co-muni code; `values` are the **Marathon portion only** (that is
+  county's own co-muni code; `values` are **that county's portion only** (that is
   the editorial question); `financials` are whole-district. Flags:
   `crossCounty`, `filesUnderCounty`. Currently 6 flagged: Unity 1,
   Abbotsford 5 & 6, Colby 2 & 4, Marshfield 14.
@@ -116,11 +129,110 @@ browser. Filings for report year N post March–July of year N+1.
   (a 200 with unexpected contents) rather than a connect timeout, that is a
   different problem — read the traceback, don't assume the block.
 
-## Contract: public/data/districts.json
+- **Levy year + 1 = report year:** the 2024 levy is collected and reported in
+  2025, so report year N splits on certification and worksheet year N − 1.
+- **Filed taxes and worksheet taxes can differ.** Jurisdiction amounts are the
+  worksheet's *shares* applied to the filed `taxIncrement`, so they sum to it by
+  construction; the sum check cannot catch a bad rate. What does: each
+  worksheet's own arithmetic, and `check_ties` (worksheet value = DOR-certified
+  value, raises if off by more than $101). `worksheetIncrement` keeps the unscaled
+  figure. 57 of 77 filings agree within $2; the largest gap is Athens TID 1
+  (filed $189,754, worksheet $136,534 in 2025), unexplained. Edgar's three TIDs
+  sum to its 2025 worksheet total; the village divided it differently.
+- **A town that becomes a village gets its districts renumbered.** Rib Mountain
+  37068-001A became 37168-001 after 2023, and Lisbon (Waukesha) 67010-001A
+  became 67149-001 after 2022: same creation date, one continuous fund balance.
+  `RENUMBERED` in `jurisdictions.py` joins each pair into one district under the
+  current id. Unlisted, the old id would wrongly show as Closed. Links to an old
+  id open nothing.
+- **Certification-by-jurisdiction files:** names are cut at 40 characters;
+  `Net Adjustment`, when present, replaces the increment (a split TID with one
+  piece negative); 2023's header says `TID #` where later ones say `TID`.
+- **Worksheet ties hold statewide with three exceptions**, named in `UNTIED`:
+  Mukwonago in Walworth (64153, levies 2023 and 2024) and Paddock Lake (30171,
+  levy 2024). Their taxes are not split; any other mismatch stops the run.
+  Certified values are rounded to $100, hence the $101 tolerance.
+- **Some filings report taxes for a levy with no positive certified increment**
+  (10 through report year 2025, usually a new district's first). Not split, and
+  listed in `unsplit`. A district certified at nothing at all, though created
+  before the levy year, still raises: that is what a renumbering looks like.
+- **The index does not show amendments.** Its filed date stays at the original
+  filing's. Of the 10,697 filings for 2018-2025, 394 were amended later than
+  their index date (3 in Marathon), none of them after December 31 of the year
+  they were due. So the first run of January re-requests the report year just
+  closed, once (about 1,400 requests, 25 minutes; `is_current` in `filings.py`).
+  Until then, an amendment made after a filing was stored is not seen. To
+  re-request one sooner, delete its line from `data/filings/{year}.json`.
+- **Filed figures can be plain mistakes, and are shown as filed.** Fontana
+  (64126-001) reported $205,319,700 in 2024 taxes against a $1.7M worksheet,
+  Oconto Falls (42266-003) $305,500 (its certified increment), and Ripon and
+  Lannon more than their whole increment in 2022. They feed "collected since
+  2018"; check a county's largest numbers before quoting them.
+- **56 districts, all new in 2026, have no filing yet.** They count as active
+  but not in the base for "short". Iron's only active district is one of them;
+  Marquette has no active district.
+
+- **No map, on purpose (decided 2026-12-31).** The only usable TID boundaries in
+  the county are Wausau's six active districts
+  (`gis.ci.wausau.wi.us/server/rest/services/DevelopmentDistrict/MapServer/1`),
+  and none of the nine Short districts is in Wausau. Weston has only a 2018 copy
+  with two TID 1 outlines; no countywide layer was found.
+
+## Filing store: data/filings/{report year}.json
+
+Every PE-300 ever fetched, one per line: dates and nonzero dollar boxes only.
+DOR's responses also carry preparers' names, emails and IP addresses; never
+commit those. The fetcher requests only what is missing, at one request per
+second, saves every 100, and resumes where it stopped.
+
+## Contract: public/data/agreements.json (entered by hand)
+
+Development agreements, from reporting only: never invent or infer an entry.
+`{}` until there is one. Keyed by district id, each a list because a district
+can have several agreements. The widget shows "The deal" (`src/Deal.jsx`) only
+where an entry exists, and links every term to `sourceUrl`.
+
+```
+{ "<district id>": [{
+    developer, agreementDate,
+    publicCommitment: {amount, type},
+    guarantees: {minAssessedValue, jobs, completionDate},
+    shortfallClause,
+    enforcementActions: [{date, action, sourceUrl}],
+    sourceUrl, recordsRequest }] }
+```
+
+Every key is required. `null` = not established yet (row left out); `"none"` =
+the document was read and has no such term ("None in the agreement"; not for
+developer or agreementDate). Dates are YYYY-MM-DD, amounts whole dollars, links
+https. Terms without a `sourceUrl` are rejected. `recordsRequest` is `not filed |
+filed | partly fulfilled | fulfilled | denied`. `validate_data.py` checks all of
+it, and `deploy.yml` runs that before every build. The file is public: an entry
+shows readers that a records request exists.
+
+## Contract: public/data/index.json
+
+```
+{ generated, valueYear, reportYears: [min,max],
+  statewide: {activeCount, reportedCount, shortCount, increment,
+              taxCollected, taxYear},
+  counties: [{county, slug, ...the same totals}] }
+```
+
+`taxYear` is null where no active district has filed. A cross-county district
+is listed in every county it crosses, with that county's portion of its value,
+and counts once in `statewide`.
+
+## Contract: public/data/counties/<slug>.json
+
+`unsplit` lists filings whose taxes could not be divided by jurisdiction, and
+the widget shows the reason. Values start in 2019 for Marathon and 2020
+elsewhere (`values_2019.json` holds only Marathon).
 
 ```
 {
   generated, county, valueYears: [min,max], reportYears: [min,max],
+  unsplit: [{id, year, reason}],
   districts: [{
     id ("<coMuniCode>-<tidNumber>"), coMuniCode, municipality, muniType,
     tidNumber, tidType, tidTypeDesc, crossCounty, filesUnderCounty,
@@ -131,10 +243,18 @@ browser. Filings for report year N post March–July of year N+1.
                   debtPrincipal, debtInterest, totalExpenditures,
                   taxIncrement, debtProceeds, totalRevenue,
                   futureProjectCosts, futureProjectRevenue,
-                  endingBalance, surplus}]
+                  endingBalance, surplus,
+                  worksheetIncrement, jurisdictions: [{kind, name, amount}]}]
   }]
 }
 ```
+
+`jurisdictions` splits that year's `taxIncrement`; amounts are whole dollars
+and sum to it exactly. `kind` is `county | municipal | school | technical |
+special`; `name` is DOR's own spelling; jurisdictions levying nothing are
+omitted. For cross-county districts it covers every county portion, like the
+rest of `financials`. Both it and `worksheetIncrement` are `null` before report
+year 2024 and where no taxes were reported.
 
 `taxIncrement` is actual dollars collected on the increment that year — the
 amount diverted from general distribution to schools/county/NTC. No mill-rate
@@ -149,5 +269,7 @@ Raw facts in JSON; derived metrics belong in the widget.
 ## Environment
 
 Windows/PowerShell 5.1 locally (`;` not `&&`), Python 3.14, deps:
-`requests`, `openpyxl`. Full ingest is ~320 HTTP GETs (~2 min at the 0.2s
-politeness pause); incremental years add ~45/year.
+`requests`, `openpyxl`, `pymupdf`. A refresh is 23
+requests (measured 2026-12-31) plus any new filings (some 1,400 each spring, and the same again for
+the January re-check), at one per second. The
+full pull from an empty `data/filings/` is 10,700 requests and three hours.

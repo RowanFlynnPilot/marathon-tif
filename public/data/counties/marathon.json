@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:09:39+00:00",
+ "generated": "2026-12-31T21:17:54+00:00",
  "county": "MARATHON",
  "valueYears": [
   2019,
@@ -9,6 +9,7 @@
   2018,
   2026
  ],
+ "unsplit": [],
  "districts": [
   {
    "id": "37201-005",
@@ -96,7 +97,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 96626,
-     "surplus": 96626
+     "surplus": 96626,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -112,7 +115,9 @@
      "futureProjectCosts": 32305,
      "futureProjectRevenue": 395302,
      "endingBalance": 119422,
-     "surplus": 482419
+     "surplus": 482419,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -128,7 +133,9 @@
      "futureProjectCosts": 18400,
      "futureProjectRevenue": 32624,
      "endingBalance": 154918,
-     "surplus": 169142
+     "surplus": 169142,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -144,7 +151,9 @@
      "futureProjectCosts": 17050,
      "futureProjectRevenue": 45118,
      "endingBalance": 173620,
-     "surplus": 201688
+     "surplus": 201688,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -160,7 +169,9 @@
      "futureProjectCosts": 15700,
      "futureProjectRevenue": 501289,
      "endingBalance": 189482,
-     "surplus": 675071
+     "surplus": 675071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -176,7 +187,9 @@
      "futureProjectCosts": 834405,
      "futureProjectRevenue": 468898,
      "endingBalance": 272021,
-     "surplus": -93486
+     "surplus": -93486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -192,7 +205,35 @@
      "futureProjectCosts": 449444,
      "futureProjectRevenue": 774520,
      "endingBalance": -24419,
-     "surplus": 300657
+     "surplus": 300657,
+     "worksheetIncrement": 78108,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 6456
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 24749
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 32665
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4085
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 10153
+      }
+     ]
     },
     {
      "year": 2025,
@@ -208,7 +249,35 @@
      "futureProjectCosts": 355770,
      "futureProjectRevenue": 583274,
      "endingBalance": 57869,
-     "surplus": 285373
+     "surplus": 285373,
+     "worksheetIncrement": 154864,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 14173
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 48588
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 66120
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7995
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 17988
+      }
+     ]
     }
    ],
    "status": "active"
@@ -299,7 +368,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 998602,
-     "surplus": 998602
+     "surplus": 998602,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -315,7 +386,9 @@
      "futureProjectCosts": 4110882,
      "futureProjectRevenue": 7620365,
      "endingBalance": 73421,
-     "surplus": 3582904
+     "surplus": 3582904,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -331,7 +404,9 @@
      "futureProjectCosts": 3921922,
      "futureProjectRevenue": 14873392,
      "endingBalance": -174949,
-     "surplus": 10776521
+     "surplus": 10776521,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -347,7 +422,9 @@
      "futureProjectCosts": 3435620,
      "futureProjectRevenue": 14844107,
      "endingBalance": -149872,
-     "surplus": 11258615
+     "surplus": 11258615,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -363,7 +440,9 @@
      "futureProjectCosts": 3038735,
      "futureProjectRevenue": 14365632,
      "endingBalance": -432109,
-     "surplus": 10894788
+     "surplus": 10894788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -379,7 +458,9 @@
      "futureProjectCosts": 2650518,
      "futureProjectRevenue": 13466875,
      "endingBalance": -1118343,
-     "surplus": 9698014
+     "surplus": 9698014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -395,7 +476,35 @@
      "futureProjectCosts": 2257680,
      "futureProjectRevenue": 13304596,
      "endingBalance": -1010859,
-     "surplus": 10036057
+     "surplus": 10036057,
+     "worksheetIncrement": 953906,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 173317
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 287747
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 379778
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 47498
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 65567
+      }
+     ]
     },
     {
      "year": 2025,
@@ -411,7 +520,35 @@
      "futureProjectCosts": 1913923,
      "futureProjectRevenue": 15347642,
      "endingBalance": -1273619,
-     "surplus": 12160100
+     "surplus": 12160100,
+     "worksheetIncrement": 1015465,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 164455
+      },
+      {
+       "kind": "municipal",
+       "name": "ABBOTSFORD",
+       "amount": 307218
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ABBOTSFORD",
+       "amount": 418070
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 50549
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 75173
+      }
+     ]
     }
    ],
    "status": "active"
@@ -502,7 +639,9 @@
      "futureProjectCosts": 1494532,
      "futureProjectRevenue": 2265000,
      "endingBalance": -1164886,
-     "surplus": -394418
+     "surplus": -394418,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -518,7 +657,9 @@
      "futureProjectCosts": 1077712,
      "futureProjectRevenue": 2097000,
      "endingBalance": -1194486,
-     "surplus": -175198
+     "surplus": -175198,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -534,7 +675,9 @@
      "futureProjectCosts": 923550,
      "futureProjectRevenue": 1999611,
      "endingBalance": -1199638,
-     "surplus": -123577
+     "surplus": -123577,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -550,7 +693,9 @@
      "futureProjectCosts": 771028,
      "futureProjectRevenue": 1788012,
      "endingBalance": -1174260,
-     "surplus": -157276
+     "surplus": -157276,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -566,7 +711,9 @@
      "futureProjectCosts": 621562,
      "futureProjectRevenue": 1650125,
      "endingBalance": -1174854,
-     "surplus": -146291
+     "surplus": -146291,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -582,7 +729,9 @@
      "futureProjectCosts": 472136,
      "futureProjectRevenue": 1572885,
      "endingBalance": -1166815,
-     "surplus": -66066
+     "surplus": -66066,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -598,7 +747,30 @@
      "futureProjectCosts": 353836,
      "futureProjectRevenue": 1697043,
      "endingBalance": -1093861,
-     "surplus": 249346
+     "surplus": 249346,
+     "worksheetIncrement": 134737,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 36272
+      },
+      {
+       "kind": "municipal",
+       "name": "ATHENS",
+       "amount": 47885
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ATHENS",
+       "amount": 85977
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10092
+      }
+     ]
     },
     {
      "year": 2025,
@@ -614,7 +786,30 @@
      "futureProjectCosts": 235701,
      "futureProjectRevenue": 1584432,
      "endingBalance": -1010423,
-     "surplus": 338308
+     "surplus": 338308,
+     "worksheetIncrement": 136534,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 38098
+      },
+      {
+       "kind": "municipal",
+       "name": "ATHENS",
+       "amount": 51513
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ATHENS",
+       "amount": 89005
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 11138
+      }
+     ]
     }
    ],
    "status": "active"
@@ -705,7 +900,9 @@
      "futureProjectCosts": 847654,
      "futureProjectRevenue": 738000,
      "endingBalance": -329778,
-     "surplus": -439432
+     "surplus": -439432,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -721,7 +918,9 @@
      "futureProjectCosts": 847526,
      "futureProjectRevenue": 826000,
      "endingBalance": -334169,
-     "surplus": -355695
+     "surplus": -355695,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -737,7 +936,9 @@
      "futureProjectCosts": 774269,
      "futureProjectRevenue": 840735,
      "endingBalance": -329534,
-     "surplus": -263068
+     "surplus": -263068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -753,7 +954,9 @@
      "futureProjectCosts": 1051269,
      "futureProjectRevenue": 1705000,
      "endingBalance": -595990,
-     "surplus": 57741
+     "surplus": 57741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -769,7 +972,9 @@
      "futureProjectCosts": 1292000,
      "futureProjectRevenue": 1362320,
      "endingBalance": -623,
-     "surplus": 69697
+     "surplus": 69697,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -785,7 +990,9 @@
      "futureProjectCosts": 1342241,
      "futureProjectRevenue": 1397508,
      "endingBalance": 381,
-     "surplus": 55648
+     "surplus": 55648,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -801,7 +1008,30 @@
      "futureProjectCosts": 1138058,
      "futureProjectRevenue": 1360000,
      "endingBalance": 44816,
-     "surplus": 266758
+     "surplus": 266758,
+     "worksheetIncrement": 247508,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 49813
+      },
+      {
+       "kind": "municipal",
+       "name": "ATHENS",
+       "amount": 65762
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ATHENS",
+       "amount": 118074
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 13859
+      }
+     ]
     },
     {
      "year": 2025,
@@ -817,7 +1047,30 @@
      "futureProjectCosts": 949007,
      "futureProjectRevenue": 1580518,
      "endingBalance": 103186,
-     "surplus": 734697
+     "surplus": 734697,
+     "worksheetIncrement": 272225,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 54807
+      },
+      {
+       "kind": "municipal",
+       "name": "ATHENS",
+       "amount": 74106
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ATHENS",
+       "amount": 128042
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 16023
+      }
+     ]
     }
    ],
    "status": "active"
@@ -851,7 +1104,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 7754,
-     "surplus": 7754
+     "surplus": 7754,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -900,7 +1155,9 @@
      "futureProjectCosts": 810622,
      "futureProjectRevenue": 1527007,
      "endingBalance": -520369,
-     "surplus": 196016
+     "surplus": 196016,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -916,7 +1173,9 @@
      "futureProjectCosts": 336572,
      "futureProjectRevenue": 1075432,
      "endingBalance": -475295,
-     "surplus": 263565
+     "surplus": 263565,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -932,7 +1191,9 @@
      "futureProjectCosts": 297284,
      "futureProjectRevenue": 566481,
      "endingBalance": -269197,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -1002,7 +1263,9 @@
      "futureProjectCosts": 1409474,
      "futureProjectRevenue": 11820,
      "endingBalance": -343610,
-     "surplus": -1741264
+     "surplus": -1741264,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -1018,7 +1281,9 @@
      "futureProjectCosts": 1487590,
      "futureProjectRevenue": 25341,
      "endingBalance": -550881,
-     "surplus": -2013130
+     "surplus": -2013130,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1034,7 +1299,30 @@
      "futureProjectCosts": 1971153,
      "futureProjectRevenue": 2101014,
      "endingBalance": -545033,
-     "surplus": -415172
+     "surplus": -415172,
+     "worksheetIncrement": 697,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 142
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 267
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 246
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 42
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1050,7 +1338,30 @@
      "futureProjectCosts": 1733655,
      "futureProjectRevenue": 1922734,
      "endingBalance": -535367,
-     "surplus": -346288
+     "surplus": -346288,
+     "worksheetIncrement": 5026,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 996
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 1828
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 1887
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 315
+      }
+     ]
     }
    ],
    "status": "active"
@@ -1113,7 +1424,9 @@
      "futureProjectCosts": 18150,
      "futureProjectRevenue": 603378,
      "endingBalance": -120590,
-     "surplus": 464638
+     "surplus": 464638,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1129,7 +1442,35 @@
      "futureProjectCosts": 17850,
      "futureProjectRevenue": 837490,
      "endingBalance": -103518,
-     "surplus": 716122
+     "surplus": 716122,
+     "worksheetIncrement": 30169,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 8712
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 9992
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 9221
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1593
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 651
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1145,7 +1486,35 @@
      "futureProjectCosts": 17700,
      "futureProjectRevenue": 588523,
      "endingBalance": -85195,
-     "surplus": 485628
+     "surplus": 485628,
+     "worksheetIncrement": 44078,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 9811
+      },
+      {
+       "kind": "municipal",
+       "name": "COLBY",
+       "amount": 14300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 14768
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2463
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 2736
+      }
+     ]
     }
    ],
    "status": "active"
@@ -1229,7 +1598,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 90616,
-     "surplus": 90616
+     "surplus": 90616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -1245,7 +1616,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -89128,
-     "surplus": -89128
+     "surplus": -89128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -1261,7 +1634,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -86833,
-     "surplus": -86833
+     "surplus": -86833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -1277,7 +1652,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -92220,
-     "surplus": -92220
+     "surplus": -92220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -1293,7 +1670,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -99860,
-     "surplus": -99860
+     "surplus": -99860,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -1309,7 +1688,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -92703,
-     "surplus": -92703
+     "surplus": -92703,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1325,7 +1706,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -78900,
-     "surplus": -78900
+     "surplus": -78900,
+     "worksheetIncrement": 21792,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 5635
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 5744
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 8770
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1568
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1341,7 +1745,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -67471,
-     "surplus": -67471
+     "surplus": -67471,
+     "worksheetIncrement": 22076,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 4649
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 5255
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 6407
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1359
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -1425,7 +1852,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -505566,
-     "surplus": -505566
+     "surplus": -505566,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -1441,7 +1870,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -492128,
-     "surplus": -492128
+     "surplus": -492128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -1457,7 +1888,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -466812,
-     "surplus": -466812
+     "surplus": -466812,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -1473,7 +1906,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -390302,
-     "surplus": -390302
+     "surplus": -390302,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -1489,7 +1924,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -334451,
-     "surplus": -334451
+     "surplus": -334451,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -1505,7 +1942,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -259709,
-     "surplus": -259709
+     "surplus": -259709,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1521,7 +1960,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -163379,
-     "surplus": -163379
+     "surplus": -163379,
+     "worksheetIncrement": 124296,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 32140
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 32765
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 50024
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 8942
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1537,7 +1999,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -30724,
-     "surplus": -30724
+     "surplus": -30724,
+     "worksheetIncrement": 144750,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 41914
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 47386
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 57770
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 12254
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -1628,7 +2113,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -458817,
-     "surplus": -458817
+     "surplus": -458817,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -1644,7 +2131,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -414022,
-     "surplus": -414022
+     "surplus": -414022,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -1660,7 +2149,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -346998,
-     "surplus": -346998
+     "surplus": -346998,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -1676,7 +2167,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -315539,
-     "surplus": -315539
+     "surplus": -315539,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -1692,7 +2185,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -274523,
-     "surplus": -274523
+     "surplus": -274523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -1708,7 +2203,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -215111,
-     "surplus": -215111
+     "surplus": -215111,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1724,7 +2221,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -168560,
-     "surplus": -168560
+     "surplus": -168560,
+     "worksheetIncrement": 55117,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 15277
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 15574
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 23777
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4250
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1740,7 +2260,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -103696,
-     "surplus": -103696
+     "surplus": -103696,
+     "worksheetIncrement": 68313,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 15296
+      },
+      {
+       "kind": "municipal",
+       "name": "EDGAR",
+       "amount": 17293
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF EDGAR",
+       "amount": 21083
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4472
+      }
+     ]
     }
    ],
    "status": "active"
@@ -1831,7 +2374,9 @@
      "futureProjectCosts": 1489247,
      "futureProjectRevenue": 0,
      "endingBalance": 50538,
-     "surplus": -1438709
+     "surplus": -1438709,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -1847,7 +2392,9 @@
      "futureProjectCosts": 2044100,
      "futureProjectRevenue": 0,
      "endingBalance": 15218,
-     "surplus": -2028882
+     "surplus": -2028882,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -1863,7 +2410,9 @@
      "futureProjectCosts": 800000,
      "futureProjectRevenue": 2553134,
      "endingBalance": 27042,
-     "surplus": 1780176
+     "surplus": 1780176,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -1879,7 +2428,9 @@
      "futureProjectCosts": 1254396,
      "futureProjectRevenue": 2394821,
      "endingBalance": 61733,
-     "surplus": 1202158
+     "surplus": 1202158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -1895,7 +2446,9 @@
      "futureProjectCosts": 2832018,
      "futureProjectRevenue": 2530000,
      "endingBalance": 685852,
-     "surplus": 383834
+     "surplus": 383834,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -1911,7 +2464,9 @@
      "futureProjectCosts": 2390009,
      "futureProjectRevenue": 2300000,
      "endingBalance": 516050,
-     "surplus": 426041
+     "surplus": 426041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -1927,7 +2482,30 @@
      "futureProjectCosts": 1870500,
      "futureProjectRevenue": 2250000,
      "endingBalance": 280997,
-     "surplus": 660497
+     "surplus": 660497,
+     "worksheetIncrement": 264684,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 70496
+      },
+      {
+       "kind": "municipal",
+       "name": "HATLEY",
+       "amount": 44208
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 130366
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 19614
+      }
+     ]
     },
     {
      "year": 2025,
@@ -1943,7 +2521,30 @@
      "futureProjectCosts": 1446775,
      "futureProjectRevenue": 2250000,
      "endingBalance": 233589,
-     "surplus": 1036814
+     "surplus": 1036814,
+     "worksheetIncrement": 303078,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 79875
+      },
+      {
+       "kind": "municipal",
+       "name": "HATLEY",
+       "amount": 54823
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 145737
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 23352
+      }
+     ]
     }
    ],
    "status": "active"
@@ -2034,7 +2635,9 @@
      "futureProjectCosts": 9095151,
      "futureProjectRevenue": 8840000,
      "endingBalance": 486723,
-     "surplus": 231572
+     "surplus": 231572,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -2050,7 +2653,9 @@
      "futureProjectCosts": 8983322,
      "futureProjectRevenue": 8500000,
      "endingBalance": 494858,
-     "surplus": 11536
+     "surplus": 11536,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -2066,7 +2671,9 @@
      "futureProjectCosts": 8546739,
      "futureProjectRevenue": 7153000,
      "endingBalance": 528032,
-     "surplus": -865707
+     "surplus": -865707,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -2082,7 +2689,9 @@
      "futureProjectCosts": 5378075,
      "futureProjectRevenue": 8399531,
      "endingBalance": -2408043,
-     "surplus": 613413
+     "surplus": 613413,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -2098,7 +2707,9 @@
      "futureProjectCosts": 5358386,
      "futureProjectRevenue": 5500830,
      "endingBalance": -2431582,
-     "surplus": -2289138
+     "surplus": -2289138,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -2114,7 +2725,9 @@
      "futureProjectCosts": 4466806,
      "futureProjectRevenue": 5250792,
      "endingBalance": -2549252,
-     "surplus": -1765266
+     "surplus": -1765266,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -2130,7 +2743,30 @@
      "futureProjectCosts": 4098314,
      "futureProjectRevenue": 6057212,
      "endingBalance": -2614312,
-     "surplus": -655414
+     "surplus": -655414,
+     "worksheetIncrement": 252278,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 64820
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 49553
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 119870
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 18035
+      }
+     ]
     },
     {
      "year": 2025,
@@ -2146,7 +2782,30 @@
      "futureProjectCosts": 4098314,
      "futureProjectRevenue": 6057212,
      "endingBalance": -2674581,
-     "surplus": -715683
+     "surplus": -715683,
+     "worksheetIncrement": 260609,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 66336
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 53844
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 121035
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 19394
+      }
+     ]
     }
    ],
    "status": "active"
@@ -2237,7 +2896,9 @@
      "futureProjectCosts": 4438623,
      "futureProjectRevenue": 3810000,
      "endingBalance": 1995633,
-     "surplus": 1367010
+     "surplus": 1367010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -2253,7 +2914,9 @@
      "futureProjectCosts": 4260849,
      "futureProjectRevenue": 3175000,
      "endingBalance": 2169919,
-     "surplus": 1084070
+     "surplus": 1084070,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -2269,7 +2932,9 @@
      "futureProjectCosts": 4029162,
      "futureProjectRevenue": 2580000,
      "endingBalance": 1574063,
-     "surplus": 124901
+     "surplus": 124901,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -2285,7 +2950,9 @@
      "futureProjectCosts": 1528595,
      "futureProjectRevenue": 11902280,
      "endingBalance": -200956,
-     "surplus": 10172729
+     "surplus": 10172729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -2301,7 +2968,9 @@
      "futureProjectCosts": 3713108,
      "futureProjectRevenue": 1960510,
      "endingBalance": 87933,
-     "surplus": -1664665
+     "surplus": -1664665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -2317,7 +2986,9 @@
      "futureProjectCosts": 8482302,
      "futureProjectRevenue": 10782804,
      "endingBalance": 1101459,
-     "surplus": 3401961
+     "surplus": 3401961,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -2333,7 +3004,30 @@
      "futureProjectCosts": 14228418,
      "futureProjectRevenue": 9732250,
      "endingBalance": 7808025,
-     "surplus": 3311857
+     "surplus": 3311857,
+     "worksheetIncrement": 844012,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 239866
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 183369
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 354039
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 66738
+      }
+     ]
     },
     {
      "year": 2025,
@@ -2349,7 +3043,30 @@
      "futureProjectCosts": 14228418,
      "futureProjectRevenue": 9732250,
      "endingBalance": 5965638,
-     "surplus": 1469470
+     "surplus": 1469470,
+     "worksheetIncrement": 880339,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 237895
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 193096
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 379796
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 69552
+      }
+     ]
     }
    ],
    "status": "active"
@@ -2433,7 +3150,9 @@
      "futureProjectCosts": 7800,
      "futureProjectRevenue": 67800,
      "endingBalance": 47414,
-     "surplus": 107414
+     "surplus": 107414,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -2449,7 +3168,9 @@
      "futureProjectCosts": 10000,
      "futureProjectRevenue": 56500,
      "endingBalance": 46824,
-     "surplus": 93324
+     "surplus": 93324,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -2465,7 +3186,9 @@
      "futureProjectCosts": 6000,
      "futureProjectRevenue": 39000,
      "endingBalance": 60014,
-     "surplus": 93014
+     "surplus": 93014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -2481,7 +3204,9 @@
      "futureProjectCosts": 16068,
      "futureProjectRevenue": 197483,
      "endingBalance": 73969,
-     "surplus": 255384
+     "surplus": 255384,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -2497,7 +3222,9 @@
      "futureProjectCosts": 1476,
      "futureProjectRevenue": 26783,
      "endingBalance": 86546,
-     "surplus": 111853
+     "surplus": 111853,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -2513,7 +3240,9 @@
      "futureProjectCosts": 46966,
      "futureProjectRevenue": 147304,
      "endingBalance": 100332,
-     "surplus": 200670
+     "surplus": 200670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -2529,7 +3258,30 @@
      "futureProjectCosts": 80000,
      "futureProjectRevenue": 377680,
      "endingBalance": 132761,
-     "surplus": 430441
+     "surplus": 430441,
+     "worksheetIncrement": 34131,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 9700
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 7415
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 14317
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2699
+      }
+     ]
     },
     {
      "year": 2025,
@@ -2545,7 +3297,30 @@
      "futureProjectCosts": 80000,
      "futureProjectRevenue": 40000,
      "endingBalance": 169436,
-     "surplus": 129436
+     "surplus": 129436,
+     "worksheetIncrement": 35660,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 9637
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 7822
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 15384
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2817
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -2636,7 +3411,9 @@
      "futureProjectCosts": 2040580,
      "futureProjectRevenue": 1344000,
      "endingBalance": 52862,
-     "surplus": -643718
+     "surplus": -643718,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -2652,7 +3429,9 @@
      "futureProjectCosts": 1964869,
      "futureProjectRevenue": 1260000,
      "endingBalance": 87924,
-     "surplus": -616945
+     "surplus": -616945,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -2668,7 +3447,9 @@
      "futureProjectCosts": 1847549,
      "futureProjectRevenue": 1313000,
      "endingBalance": 105442,
-     "surplus": -429107
+     "surplus": -429107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -2684,7 +3465,9 @@
      "futureProjectCosts": 1812266,
      "futureProjectRevenue": 1610115,
      "endingBalance": 214777,
-     "surplus": 12626
+     "surplus": 12626,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -2700,7 +3483,9 @@
      "futureProjectCosts": 1840326,
      "futureProjectRevenue": 1969348,
      "endingBalance": 139051,
-     "surplus": 268073
+     "surplus": 268073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -2716,7 +3501,9 @@
      "futureProjectCosts": 1448945,
      "futureProjectRevenue": 1805235,
      "endingBalance": 134240,
-     "surplus": 490530
+     "surplus": 490530,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -2732,7 +3519,30 @@
      "futureProjectCosts": 1280250,
      "futureProjectRevenue": 1441874,
      "endingBalance": 88213,
-     "surplus": 249837
+     "surplus": 249837,
+     "worksheetIncrement": 129409,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 36778
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 28115
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 54283
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10233
+      }
+     ]
     },
     {
      "year": 2025,
@@ -2748,7 +3558,30 @@
      "futureProjectCosts": 1280250,
      "futureProjectRevenue": 1441874,
      "endingBalance": 50582,
-     "surplus": 212206
+     "surplus": 212206,
+     "worksheetIncrement": 134585,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 36369
+      },
+      {
+       "kind": "municipal",
+       "name": "KRONENWETTER",
+       "amount": 29520
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 58063
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10633
+      }
+     ]
     }
    ],
    "status": "active"
@@ -2839,7 +3672,9 @@
      "futureProjectCosts": 1488000,
      "futureProjectRevenue": 1371324,
      "endingBalance": 225959,
-     "surplus": 109283
+     "surplus": 109283,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -2855,7 +3690,9 @@
      "futureProjectCosts": 1313810,
      "futureProjectRevenue": 995699,
      "endingBalance": 162037,
-     "surplus": -156074
+     "surplus": -156074,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -2871,7 +3708,9 @@
      "futureProjectCosts": 1052928,
      "futureProjectRevenue": 828000,
      "endingBalance": 85026,
-     "surplus": -139902
+     "surplus": -139902,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -2887,7 +3726,9 @@
      "futureProjectCosts": 853977,
      "futureProjectRevenue": 664803,
      "endingBalance": 43565,
-     "surplus": -145609
+     "surplus": -145609,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -2903,7 +3744,9 @@
      "futureProjectCosts": 591212,
      "futureProjectRevenue": 443202,
      "endingBalance": -7720,
-     "surplus": -155730
+     "surplus": -155730,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -2919,7 +3762,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 740290,
-     "surplus": 740290
+     "surplus": 740290,
+     "worksheetIncrement": 211776,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 45958
+      },
+      {
+       "kind": "municipal",
+       "name": "MAINE",
+       "amount": 51827
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 101204
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 12787
+      }
+     ]
     },
     {
      "year": 2025,
@@ -2935,7 +3801,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 857357,
-     "surplus": 857357
+     "surplus": 857357,
+     "worksheetIncrement": 374299,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 84492
+      },
+      {
+       "kind": "municipal",
+       "name": "MAINE",
+       "amount": 100689
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 164416
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 24702
+      }
+     ]
     }
    ],
    "status": "active"
@@ -3026,7 +3915,9 @@
      "futureProjectCosts": 5259224,
      "futureProjectRevenue": 6013144,
      "endingBalance": -357339,
-     "surplus": 396581
+     "surplus": 396581,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -3042,7 +3933,9 @@
      "futureProjectCosts": 4758224,
      "futureProjectRevenue": 5494275,
      "endingBalance": -311679,
-     "surplus": 424372
+     "surplus": 424372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -3058,7 +3951,9 @@
      "futureProjectCosts": 4254573,
      "futureProjectRevenue": 5899520,
      "endingBalance": 161723,
-     "surplus": 1806670
+     "surplus": 1806670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -3074,7 +3969,9 @@
      "futureProjectCosts": 7022268,
      "futureProjectRevenue": 12021427,
      "endingBalance": 306501,
-     "surplus": 5305660
+     "surplus": 5305660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -3090,7 +3987,9 @@
      "futureProjectCosts": 8037420,
      "futureProjectRevenue": 9914500,
      "endingBalance": 170078,
-     "surplus": 2047158
+     "surplus": 2047158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -3106,7 +4005,9 @@
      "futureProjectCosts": 11345091,
      "futureProjectRevenue": 11565090,
      "endingBalance": -179671,
-     "surplus": 40328
+     "surplus": 40328,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -3122,7 +4023,30 @@
      "futureProjectCosts": 11112053,
      "futureProjectRevenue": 11144315,
      "endingBalance": 188535,
-     "surplus": 220797
+     "surplus": 220797,
+     "worksheetIncrement": 730724,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 153295
+      },
+      {
+       "kind": "municipal",
+       "name": "MARATHON",
+       "amount": 212574
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARATHON CITY",
+       "amount": 322203
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 42652
+      }
+     ]
     },
     {
      "year": 2025,
@@ -3138,7 +4062,30 @@
      "futureProjectCosts": 10057384,
      "futureProjectRevenue": 9220240,
      "endingBalance": 576424,
-     "surplus": -260720
+     "surplus": -260720,
+     "worksheetIncrement": 823863,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 168363
+      },
+      {
+       "kind": "municipal",
+       "name": "MARATHON CITY",
+       "amount": 239057
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARATHON CITY",
+       "amount": 361577
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 49223
+      }
+     ]
     }
    ],
    "status": "active"
@@ -3229,7 +4176,9 @@
      "futureProjectCosts": 3163358,
      "futureProjectRevenue": 4125981,
      "endingBalance": 465073,
-     "surplus": 1427696
+     "surplus": 1427696,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -3245,7 +4194,9 @@
      "futureProjectCosts": 1925525,
      "futureProjectRevenue": 2951489,
      "endingBalance": 314433,
-     "surplus": 1340397
+     "surplus": 1340397,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -3261,7 +4212,9 @@
      "futureProjectCosts": 2584079,
      "futureProjectRevenue": 4512129,
      "endingBalance": 121311,
-     "surplus": 2049361
+     "surplus": 2049361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -3277,7 +4230,9 @@
      "futureProjectCosts": 2496198,
      "futureProjectRevenue": 3632625,
      "endingBalance": 55551,
-     "surplus": 1191978
+     "surplus": 1191978,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -3293,7 +4248,9 @@
      "futureProjectCosts": 2500000,
      "futureProjectRevenue": 2750000,
      "endingBalance": 22733,
-     "surplus": 272733
+     "surplus": 272733,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -3309,7 +4266,9 @@
      "futureProjectCosts": 2468452,
      "futureProjectRevenue": 2039013,
      "endingBalance": 4536,
-     "surplus": -424903
+     "surplus": -424903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -3325,7 +4284,30 @@
      "futureProjectCosts": 1745908,
      "futureProjectRevenue": 1716900,
      "endingBalance": -301358,
-     "surplus": -330366
+     "surplus": -330366,
+     "worksheetIncrement": 122859,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 25774
+      },
+      {
+       "kind": "municipal",
+       "name": "MARATHON",
+       "amount": 35741
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARATHON CITY",
+       "amount": 54173
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7171
+      }
+     ]
     },
     {
      "year": 2025,
@@ -3341,7 +4323,30 @@
      "futureProjectCosts": 1324838,
      "futureProjectRevenue": 1799108,
      "endingBalance": -352950,
-     "surplus": 121320
+     "surplus": 121320,
+     "worksheetIncrement": 89465,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 19570
+      },
+      {
+       "kind": "municipal",
+       "name": "MARATHON CITY",
+       "amount": 27787
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARATHON CITY",
+       "amount": 42029
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 5722
+      }
+     ]
     }
    ],
    "status": "active"
@@ -3397,7 +4402,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -35261,
-     "surplus": -35261
+     "surplus": -35261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2025,
@@ -3413,7 +4420,35 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 32534,
-     "surplus": 32534
+     "surplus": 32534,
+     "worksheetIncrement": 70736,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 12104
+      },
+      {
+       "kind": "municipal",
+       "name": "MARSHFIELD",
+       "amount": 29681
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MARSHFIELD",
+       "amount": 25002
+      },
+      {
+       "kind": "technical",
+       "name": "MID-STATE TECHNICAL COLLEGE WRAP",
+       "amount": 2585
+      },
+      {
+       "kind": "county",
+       "name": "WOOD",
+       "amount": 1364
+      }
+     ]
     }
    ],
    "status": "active"
@@ -3497,7 +4532,9 @@
      "futureProjectCosts": 3013146,
      "futureProjectRevenue": 2553320,
      "endingBalance": 573909,
-     "surplus": 114083
+     "surplus": 114083,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -3513,7 +4550,9 @@
      "futureProjectCosts": 1883461,
      "futureProjectRevenue": 1883461,
      "endingBalance": 848606,
-     "surplus": 848606
+     "surplus": 848606,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -3529,7 +4568,9 @@
      "futureProjectCosts": 1883461,
      "futureProjectRevenue": 1883461,
      "endingBalance": 964586,
-     "surplus": 964586
+     "surplus": 964586,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -3545,7 +4586,9 @@
      "futureProjectCosts": 1653756,
      "futureProjectRevenue": 1653756,
      "endingBalance": 791133,
-     "surplus": 791133
+     "surplus": 791133,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -3561,7 +4604,9 @@
      "futureProjectCosts": 319009,
      "futureProjectRevenue": 478251,
      "endingBalance": 580881,
-     "surplus": 740123
+     "surplus": 740123,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -3577,7 +4622,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 475000,
      "endingBalance": 1629520,
-     "surplus": 2104520
+     "surplus": 2104520,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -3593,7 +4640,30 @@
      "futureProjectCosts": 513858,
      "futureProjectRevenue": 490930,
      "endingBalance": 807698,
-     "surplus": 784770
+     "surplus": 784770,
+     "worksheetIncrement": 466080,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 116318
+      },
+      {
+       "kind": "municipal",
+       "name": "MOSINEE",
+       "amount": 145713
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 171684
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 32363
+      }
+     ]
     },
     {
      "year": 2025,
@@ -3609,7 +4679,30 @@
      "futureProjectCosts": 279059,
      "futureProjectRevenue": 599227,
      "endingBalance": 858744,
-     "surplus": 1178912
+     "surplus": 1178912,
+     "worksheetIncrement": 490957,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 117044
+      },
+      {
+       "kind": "municipal",
+       "name": "MOSINEE",
+       "amount": 152808
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 186859
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 34219
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -3700,7 +4793,9 @@
      "futureProjectCosts": 1585287,
      "futureProjectRevenue": 1995625,
      "endingBalance": -361043,
-     "surplus": 49295
+     "surplus": 49295,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -3716,7 +4811,9 @@
      "futureProjectCosts": 748190,
      "futureProjectRevenue": 1260000,
      "endingBalance": -511810,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -3732,7 +4829,9 @@
      "futureProjectCosts": 748190,
      "futureProjectRevenue": 1260000,
      "endingBalance": -1177133,
-     "surplus": -665323
+     "surplus": -665323,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -3748,7 +4847,9 @@
      "futureProjectCosts": 748190,
      "futureProjectRevenue": 2042899,
      "endingBalance": -485303,
-     "surplus": 809406
+     "surplus": 809406,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -3764,7 +4865,9 @@
      "futureProjectCosts": 1036825,
      "futureProjectRevenue": 135454,
      "endingBalance": 13374,
-     "surplus": -887997
+     "surplus": -887997,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -3780,7 +4883,9 @@
      "futureProjectCosts": 1500000,
      "futureProjectRevenue": 3500000,
      "endingBalance": -1883560,
-     "surplus": 116440
+     "surplus": 116440,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -3796,7 +4901,30 @@
      "futureProjectCosts": 120000,
      "futureProjectRevenue": 208799,
      "endingBalance": -798474,
-     "surplus": -709675
+     "surplus": -709675,
+     "worksheetIncrement": 198701,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 49590
+      },
+      {
+       "kind": "municipal",
+       "name": "MOSINEE",
+       "amount": 62122
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 73194
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 13797
+      }
+     ]
     },
     {
      "year": 2025,
@@ -3812,7 +4940,30 @@
      "futureProjectCosts": 202716,
      "futureProjectRevenue": 287266,
      "endingBalance": -463914,
-     "surplus": -379364
+     "surplus": -379364,
+     "worksheetIncrement": 208772,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 49780
+      },
+      {
+       "kind": "municipal",
+       "name": "MOSINEE",
+       "amount": 64991
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MOSINEE",
+       "amount": 79474
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 14554
+      }
+     ]
     }
    ],
    "status": "active"
@@ -3831,6 +4982,27 @@
    "terminationDate": "2040-09-29",
    "lastReportYear": 2026,
    "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 24768500,
+     "baseValue": 20078900,
+     "increment": 4689600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 27436500,
+     "baseValue": 20078900,
+     "increment": 7357600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 29876900,
+     "baseValue": 20078900,
+     "increment": 9798000
+    },
     {
      "year": 2024,
      "baseYear": 2020,
@@ -3855,78 +5027,6 @@
    ],
    "financials": [
     {
-     "year": 2024,
-     "beginningBalance": 85776,
-     "capitalExpenditures": 933425,
-     "adminCosts": 47339,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 1033350,
-     "taxIncrement": 165301,
-     "debtProceeds": 2793581,
-     "totalRevenue": 2992095,
-     "futureProjectCosts": 16721577,
-     "futureProjectRevenue": 15345824,
-     "endingBalance": 2044521,
-     "surplus": 668768
-    },
-    {
-     "year": 2025,
-     "beginningBalance": 2044521,
-     "capitalExpenditures": 2965505,
-     "adminCosts": 103995,
-     "debtPrincipal": 320000,
-     "debtInterest": 107548,
-     "totalExpenditures": 3549548,
-     "taxIncrement": 181858,
-     "debtProceeds": 0,
-     "totalRevenue": 452708,
-     "futureProjectCosts": 3038090,
-     "futureProjectRevenue": 4989822,
-     "endingBalance": -1052319,
-     "surplus": 899413
-    }
-   ],
-   "status": "active"
-  },
-  {
-   "id": "37068-001A",
-   "coMuniCode": "37068",
-   "municipality": "RIB MOUNTAIN",
-   "muniType": "TOWN",
-   "tidNumber": "001A",
-   "tidType": "6",
-   "tidTypeDesc": "Mixed-Use",
-   "crossCounty": false,
-   "filesUnderCounty": "MARATHON",
-   "createdDate": "2020-09-29",
-   "terminationDate": "2040-09-29",
-   "lastReportYear": 2023,
-   "values": [
-    {
-     "year": 2021,
-     "baseYear": 2020,
-     "currentValue": 24768500,
-     "baseValue": 20078900,
-     "increment": 4689600
-    },
-    {
-     "year": 2022,
-     "baseYear": 2020,
-     "currentValue": 27436500,
-     "baseValue": 20078900,
-     "increment": 7357600
-    },
-    {
-     "year": 2023,
-     "baseYear": 2020,
-     "currentValue": 29876900,
-     "baseValue": 20078900,
-     "increment": 9798000
-    }
-   ],
-   "financials": [
-    {
      "year": 2021,
      "beginningBalance": 443618,
      "capitalExpenditures": 19390,
@@ -3940,7 +5040,9 @@
      "futureProjectCosts": 18319112,
      "futureProjectRevenue": 18615323,
      "endingBalance": -9423,
-     "surplus": 286788
+     "surplus": 286788,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -3956,7 +5058,9 @@
      "futureProjectCosts": 17838226,
      "futureProjectRevenue": 18474323,
      "endingBalance": 32671,
-     "surplus": 668768
+     "surplus": 668768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -3972,10 +5076,90 @@
      "futureProjectCosts": 17754927,
      "futureProjectRevenue": 18337919,
      "endingBalance": 85776,
-     "surplus": 668768
+     "surplus": 668768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 85776,
+     "capitalExpenditures": 933425,
+     "adminCosts": 47339,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1033350,
+     "taxIncrement": 165301,
+     "debtProceeds": 2793581,
+     "totalRevenue": 2992095,
+     "futureProjectCosts": 16721577,
+     "futureProjectRevenue": 15345824,
+     "endingBalance": 2044521,
+     "surplus": 668768,
+     "worksheetIncrement": 165301,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 39282
+      },
+      {
+       "kind": "municipal",
+       "name": "RIB MOUNTAIN",
+       "amount": 28585
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 86504
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10930
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2044521,
+     "capitalExpenditures": 2965505,
+     "adminCosts": 103995,
+     "debtPrincipal": 320000,
+     "debtInterest": 107548,
+     "totalExpenditures": 3549548,
+     "taxIncrement": 181858,
+     "debtProceeds": 0,
+     "totalRevenue": 452708,
+     "futureProjectCosts": 3038090,
+     "futureProjectRevenue": 4989822,
+     "endingBalance": -1052319,
+     "surplus": 899413,
+     "worksheetIncrement": 181858,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 45777
+      },
+      {
+       "kind": "municipal",
+       "name": "RIB MOUNTAIN",
+       "amount": 33617
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 89080
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 13384
+      }
+     ]
     }
    ],
-   "status": "terminated"
+   "status": "active"
   },
   {
    "id": "37176-002",
@@ -4063,7 +5247,9 @@
      "futureProjectCosts": 24817700,
      "futureProjectRevenue": 30563706,
      "endingBalance": -76943,
-     "surplus": 5669063
+     "surplus": 5669063,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -4079,7 +5265,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -210858,
-     "surplus": -210858
+     "surplus": -210858,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -4095,7 +5283,9 @@
      "futureProjectCosts": 2849720,
      "futureProjectRevenue": 8161915,
      "endingBalance": 1366,
-     "surplus": 5313561
+     "surplus": 5313561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -4111,7 +5301,9 @@
      "futureProjectCosts": 2849720,
      "futureProjectRevenue": 8161915,
      "endingBalance": 212271,
-     "surplus": 5524466
+     "surplus": 5524466,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -4127,7 +5319,9 @@
      "futureProjectCosts": 4964313,
      "futureProjectRevenue": 10865336,
      "endingBalance": 33700,
-     "surplus": 5934723
+     "surplus": 5934723,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -4143,7 +5337,9 @@
      "futureProjectCosts": 8115425,
      "futureProjectRevenue": 13781541,
      "endingBalance": 369815,
-     "surplus": 6035931
+     "surplus": 6035931,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -4159,7 +5355,30 @@
      "futureProjectCosts": 6803801,
      "futureProjectRevenue": 9192366,
      "endingBalance": 753703,
-     "surplus": 3142268
+     "surplus": 3142268,
+     "worksheetIncrement": 572976,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 125308
+      },
+      {
+       "kind": "municipal",
+       "name": "ROTHSCHILD",
+       "amount": 178575
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 233901
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 35192
+      }
+     ]
     },
     {
      "year": 2025,
@@ -4175,7 +5394,30 @@
      "futureProjectCosts": 6300321,
      "futureProjectRevenue": 12177366,
      "endingBalance": 886328,
-     "surplus": 6763373
+     "surplus": 6763373,
+     "worksheetIncrement": 543666,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 115838
+      },
+      {
+       "kind": "municipal",
+       "name": "ROTHSCHILD",
+       "amount": 180284
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 213356
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 34188
+      }
+     ]
     }
    ],
    "status": "active"
@@ -4224,7 +5466,9 @@
      "futureProjectCosts": 3155078,
      "futureProjectRevenue": 3465079,
      "endingBalance": -14600,
-     "surplus": 295401
+     "surplus": 295401,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "active"
@@ -4315,7 +5559,9 @@
      "futureProjectCosts": 943104,
      "futureProjectRevenue": 4865807,
      "endingBalance": 29093,
-     "surplus": 3951796
+     "surplus": 3951796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -4331,7 +5577,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 26199,
-     "surplus": 26199
+     "surplus": 26199,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -4347,7 +5595,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 27065,
-     "surplus": 27065
+     "surplus": 27065,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -4363,7 +5613,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 26926,
-     "surplus": 26926
+     "surplus": 26926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -4379,7 +5631,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 25558,
-     "surplus": 25558
+     "surplus": 25558,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -4395,7 +5649,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 27207,
-     "surplus": 27207
+     "surplus": 27207,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -4411,7 +5667,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 27707,
-     "surplus": 27707
+     "surplus": 27707,
+     "worksheetIncrement": 348235,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 74037
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 116683
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 136915
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 20600
+      }
+     ]
     },
     {
      "year": 2025,
@@ -4427,7 +5706,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 26041,
-     "surplus": 26041
+     "surplus": 26041,
+     "worksheetIncrement": 350922,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 75951
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 114189
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 138577
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 22205
+      }
+     ]
     }
    ],
    "status": "active"
@@ -4497,7 +5799,9 @@
      "futureProjectCosts": 1694809,
      "futureProjectRevenue": 3357116,
      "endingBalance": 27812,
-     "surplus": 1690119
+     "surplus": 1690119,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -4513,7 +5817,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 25061,
-     "surplus": 25061
+     "surplus": 25061,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -4529,7 +5835,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 25385,
-     "surplus": 25385
+     "surplus": 25385,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -4545,7 +5853,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 22510,
-     "surplus": 22510
+     "surplus": 22510,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -4561,7 +5871,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 25134,
-     "surplus": 25134
+     "surplus": 25134,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -4577,7 +5889,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 26486,
-     "surplus": 26486
+     "surplus": 26486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -4668,7 +5982,9 @@
      "futureProjectCosts": 7350064,
      "futureProjectRevenue": 18318102,
      "endingBalance": 56946,
-     "surplus": 11024984
+     "surplus": 11024984,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -4684,7 +6000,9 @@
      "futureProjectCosts": 16568987,
      "futureProjectRevenue": 16192218,
      "endingBalance": 376769,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -4700,7 +6018,9 @@
      "futureProjectCosts": 16039164,
      "futureProjectRevenue": 16044480,
      "endingBalance": -5268,
-     "surplus": 48
+     "surplus": 48,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -4716,7 +6036,9 @@
      "futureProjectCosts": 5593031,
      "futureProjectRevenue": 16756203,
      "endingBalance": -474674,
-     "surplus": 10688498
+     "surplus": 10688498,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -4732,7 +6054,9 @@
      "futureProjectCosts": 5426320,
      "futureProjectRevenue": 16580824,
      "endingBalance": -590055,
-     "surplus": 10564449
+     "surplus": 10564449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -4748,7 +6072,9 @@
      "futureProjectCosts": 4874244,
      "futureProjectRevenue": 16254385,
      "endingBalance": -815692,
-     "surplus": 10564449
+     "surplus": 10564449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -4764,7 +6090,30 @@
      "futureProjectCosts": 4278371,
      "futureProjectRevenue": 15197207,
      "endingBalance": -354387,
-     "surplus": 10564449
+     "surplus": 10564449,
+     "worksheetIncrement": 507619,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 107924
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 170087
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 199580
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 30028
+      }
+     ]
     },
     {
      "year": 2025,
@@ -4780,7 +6129,30 @@
      "futureProjectCosts": 3602585,
      "futureProjectRevenue": 13716702,
      "endingBalance": 219632,
-     "surplus": 10333749
+     "surplus": 10333749,
+     "worksheetIncrement": 605551,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 131061
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 197045
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 239128
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 38317
+      }
+     ]
     }
    ],
    "status": "active"
@@ -4850,7 +6222,9 @@
      "futureProjectCosts": 2119000,
      "futureProjectRevenue": 2555768,
      "endingBalance": -12465,
-     "surplus": 424303
+     "surplus": 424303,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -4866,7 +6240,9 @@
      "futureProjectCosts": 2099527,
      "futureProjectRevenue": 2554374,
      "endingBalance": -30544,
-     "surplus": 424303
+     "surplus": 424303,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -4882,7 +6258,30 @@
      "futureProjectCosts": 2098420,
      "futureProjectRevenue": 2551774,
      "endingBalance": -29051,
-     "surplus": 424303
+     "surplus": 424303,
+     "worksheetIncrement": 2459,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 523
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 824
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 967
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 145
+      }
+     ]
     },
     {
      "year": 2025,
@@ -4898,7 +6297,30 @@
      "futureProjectCosts": 2096896,
      "futureProjectRevenue": 2544879,
      "endingBalance": -23680,
-     "surplus": 424303
+     "surplus": 424303,
+     "worksheetIncrement": 6531,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 1414
+      },
+      {
+       "kind": "municipal",
+       "name": "SCHOFIELD",
+       "amount": 2125
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 2579
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 413
+      }
+     ]
     }
    ],
    "status": "active"
@@ -4961,7 +6383,9 @@
      "futureProjectCosts": 687948,
      "futureProjectRevenue": 456728,
      "endingBalance": -129498,
-     "surplus": -360718
+     "surplus": -360718,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -4977,7 +6401,9 @@
      "futureProjectCosts": 367393,
      "futureProjectRevenue": 354357,
      "endingBalance": -180100,
-     "surplus": -193136
+     "surplus": -193136,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -4993,7 +6419,9 @@
      "futureProjectCosts": 355334,
      "futureProjectRevenue": 246968,
      "endingBalance": -9679,
-     "surplus": -118045
+     "surplus": -118045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5009,7 +6437,9 @@
      "futureProjectCosts": 189468,
      "futureProjectRevenue": 107470,
      "endingBalance": -80953,
-     "surplus": -162951
+     "surplus": -162951,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5025,7 +6455,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -162952,
-     "surplus": -162952
+     "surplus": -162952,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -5116,7 +6548,9 @@
      "futureProjectCosts": 1062554,
      "futureProjectRevenue": 581807,
      "endingBalance": -169180,
-     "surplus": -649927
+     "surplus": -649927,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -5132,7 +6566,9 @@
      "futureProjectCosts": 3761342,
      "futureProjectRevenue": 3630774,
      "endingBalance": -521407,
-     "surplus": -651975
+     "surplus": -651975,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -5148,7 +6584,9 @@
      "futureProjectCosts": 2184003,
      "futureProjectRevenue": 2700924,
      "endingBalance": -516921,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5164,7 +6602,9 @@
      "futureProjectCosts": 2000000,
      "futureProjectRevenue": 2130411,
      "endingBalance": -130411,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5180,7 +6620,9 @@
      "futureProjectCosts": 2000000,
      "futureProjectRevenue": 4000000,
      "endingBalance": -63926,
-     "surplus": 1936074
+     "surplus": 1936074,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -5196,7 +6638,9 @@
      "futureProjectCosts": 3279905,
      "futureProjectRevenue": 0,
      "endingBalance": -959191,
-     "surplus": -4239096
+     "surplus": -4239096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -5212,7 +6656,30 @@
      "futureProjectCosts": 3981000,
      "futureProjectRevenue": 0,
      "endingBalance": -1038631,
-     "surplus": -5019631
+     "surplus": -5019631,
+     "worksheetIncrement": 81547,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 17482
+      },
+      {
+       "kind": "municipal",
+       "name": "SPENCER",
+       "amount": 23799
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPENCER",
+       "amount": 35356
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4910
+      }
+     ]
     },
     {
      "year": 2025,
@@ -5228,7 +6695,30 @@
      "futureProjectCosts": 3981000,
      "futureProjectRevenue": 0,
      "endingBalance": -1238870,
-     "surplus": -5219870
+     "surplus": -5219870,
+     "worksheetIncrement": 131715,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 25705
+      },
+      {
+       "kind": "municipal",
+       "name": "SPENCER",
+       "amount": 35131
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPENCER",
+       "amount": 63293
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 7586
+      }
+     ]
     }
    ],
    "status": "active"
@@ -5319,7 +6809,9 @@
      "futureProjectCosts": 1000000,
      "futureProjectRevenue": 1018233,
      "endingBalance": -18233,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -5335,7 +6827,9 @@
      "futureProjectCosts": 1000000,
      "futureProjectRevenue": 1016030,
      "endingBalance": -16030,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -5351,7 +6845,9 @@
      "futureProjectCosts": 1500000,
      "futureProjectRevenue": 1500000,
      "endingBalance": 3203,
-     "surplus": 3203
+     "surplus": 3203,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5367,7 +6863,9 @@
      "futureProjectCosts": 800000,
      "futureProjectRevenue": 800000,
      "endingBalance": 386,
-     "surplus": 386
+     "surplus": 386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5383,7 +6881,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 800000,
      "endingBalance": 385,
-     "surplus": 800385
+     "surplus": 800385,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -5399,7 +6899,9 @@
      "futureProjectCosts": 562792,
      "futureProjectRevenue": 0,
      "endingBalance": -343724,
-     "surplus": -906516
+     "surplus": -906516,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -5415,7 +6917,30 @@
      "futureProjectCosts": 460810,
      "futureProjectRevenue": 0,
      "endingBalance": -390717,
-     "surplus": -851527
+     "surplus": -851527,
+     "worksheetIncrement": 40925,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 8774
+      },
+      {
+       "kind": "municipal",
+       "name": "SPENCER",
+       "amount": 11944
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPENCER",
+       "amount": 17743
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2464
+      }
+     ]
     },
     {
      "year": 2025,
@@ -5431,7 +6956,30 @@
      "futureProjectCosts": 461121,
      "futureProjectRevenue": 0,
      "endingBalance": -431109,
-     "surplus": -892230
+     "surplus": -892230,
+     "worksheetIncrement": 46622,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 9099
+      },
+      {
+       "kind": "municipal",
+       "name": "SPENCER",
+       "amount": 12435
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPENCER",
+       "amount": 22403
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2685
+      }
+     ]
     }
    ],
    "status": "active"
@@ -5522,7 +7070,9 @@
      "futureProjectCosts": 1014722,
      "futureProjectRevenue": 1000000,
      "endingBalance": -267099,
-     "surplus": -281821
+     "surplus": -281821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -5538,7 +7088,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -326217,
-     "surplus": -326217
+     "surplus": -326217,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -5554,7 +7106,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -461460,
-     "surplus": -461460
+     "surplus": -461460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5570,7 +7124,9 @@
      "futureProjectCosts": 10305500,
      "futureProjectRevenue": 10305500,
      "endingBalance": -475715,
-     "surplus": -475715
+     "surplus": -475715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5586,7 +7142,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -464927,
-     "surplus": -464927
+     "surplus": -464927,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -5602,7 +7160,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -852446,
-     "surplus": -852446
+     "surplus": -852446,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -5618,7 +7178,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -790424,
-     "surplus": -790424
+     "surplus": -790424,
+     "worksheetIncrement": 174040,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 37382
+      },
+      {
+       "kind": "municipal",
+       "name": "STRATFORD",
+       "amount": 53374
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STRATFORD",
+       "amount": 72914
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10401
+      }
+     ]
     },
     {
      "year": 2025,
@@ -5634,7 +7217,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -729232,
-     "surplus": -729232
+     "surplus": -729232,
+     "worksheetIncrement": 175672,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 36602
+      },
+      {
+       "kind": "municipal",
+       "name": "STRATFORD",
+       "amount": 55925
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STRATFORD",
+       "amount": 72754
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10701
+      }
+     ]
     }
    ],
    "status": "active"
@@ -5725,7 +7331,9 @@
      "futureProjectCosts": 2128069,
      "futureProjectRevenue": 2755000,
      "endingBalance": -418535,
-     "surplus": 208396
+     "surplus": 208396,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -5741,7 +7349,9 @@
      "futureProjectCosts": 3061026,
      "futureProjectRevenue": 3602688,
      "endingBalance": -586051,
-     "surplus": -44389
+     "surplus": -44389,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -5757,7 +7367,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -438125,
-     "surplus": -438125
+     "surplus": -438125,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5773,7 +7385,9 @@
      "futureProjectCosts": 9168500,
      "futureProjectRevenue": 9168500,
      "endingBalance": -597704,
-     "surplus": -597704
+     "surplus": -597704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5789,7 +7403,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -714333,
-     "surplus": -714333
+     "surplus": -714333,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -5805,7 +7421,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -763805,
-     "surplus": -763805
+     "surplus": -763805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -5821,7 +7439,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -748194,
-     "surplus": -748194
+     "surplus": -748194,
+     "worksheetIncrement": 466161,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 100102
+      },
+      {
+       "kind": "municipal",
+       "name": "STRATFORD",
+       "amount": 142925
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STRATFORD",
+       "amount": 195251
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 27852
+      }
+     ]
     },
     {
      "year": 2025,
@@ -5837,7 +7478,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -608191,
-     "surplus": -608191
+     "surplus": -608191,
+     "worksheetIncrement": 515821,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 110076
+      },
+      {
+       "kind": "municipal",
+       "name": "STRATFORD",
+       "amount": 168189
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STRATFORD",
+       "amount": 218802
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 32182
+      }
+     ]
     }
    ],
    "status": "active"
@@ -5921,7 +7585,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": -332,
-     "surplus": -332
+     "surplus": -332,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -5937,7 +7603,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 6670,
-     "surplus": 6670
+     "surplus": 6670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -5953,7 +7621,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 26846,
-     "surplus": 26846
+     "surplus": 26846,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -5969,7 +7639,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 2613,
-     "surplus": 2613
+     "surplus": 2613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -5985,7 +7657,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 2613,
-     "surplus": 2613
+     "surplus": 2613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -6001,7 +7675,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -6017,7 +7693,35 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 6800,
-     "surplus": 6800
+     "surplus": 6800,
+     "worksheetIncrement": 27745,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CLARK",
+       "amount": 1510
+      },
+      {
+       "kind": "municipal",
+       "name": "UNITY",
+       "amount": 649
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLBY",
+       "amount": 1551
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 268
+      },
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 122
+      }
+     ]
     },
     {
      "year": 2025,
@@ -6033,7 +7737,9 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 6800,
-     "surplus": 6800
+     "surplus": 6800,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -6124,7 +7830,9 @@
      "futureProjectCosts": 35630244,
      "futureProjectRevenue": 37751830,
      "endingBalance": 3009160,
-     "surplus": 5130746
+     "surplus": 5130746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6140,7 +7848,9 @@
      "futureProjectCosts": 30262567,
      "futureProjectRevenue": 38119198,
      "endingBalance": -603535,
-     "surplus": 7253096
+     "surplus": 7253096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -6156,7 +7866,9 @@
      "futureProjectCosts": 22069768,
      "futureProjectRevenue": 25280258,
      "endingBalance": -2263060,
-     "surplus": 947430
+     "surplus": 947430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -6172,7 +7884,9 @@
      "futureProjectCosts": 19213774,
      "futureProjectRevenue": 23039226,
      "endingBalance": -1505668,
-     "surplus": 2319784
+     "surplus": 2319784,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -6188,7 +7902,9 @@
      "futureProjectCosts": 36030941,
      "futureProjectRevenue": 39940000,
      "endingBalance": -1100089,
-     "surplus": 2808970
+     "surplus": 2808970,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -6204,7 +7920,9 @@
      "futureProjectCosts": 22256930,
      "futureProjectRevenue": 23527927,
      "endingBalance": 552564,
-     "surplus": 1823561
+     "surplus": 1823561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -6220,7 +7938,30 @@
      "futureProjectCosts": 32949693,
      "futureProjectRevenue": 33082337,
      "endingBalance": 554085,
-     "surplus": 686729
+     "surplus": 686729,
+     "worksheetIncrement": 3618197,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 630356
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 1424330
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 1388126
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 175385
+      }
+     ]
     },
     {
      "year": 2025,
@@ -6236,7 +7977,30 @@
      "futureProjectCosts": 23164038,
      "futureProjectRevenue": 22018924,
      "endingBalance": 1821443,
-     "surplus": 676329
+     "surplus": 676329,
+     "worksheetIncrement": 2710841,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 488377
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 1129332
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 950349
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 142783
+      }
+     ]
     }
    ],
    "status": "active"
@@ -6278,7 +8042,9 @@
      "futureProjectCosts": 2171892,
      "futureProjectRevenue": 2171892,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6294,7 +8060,9 @@
      "futureProjectCosts": 1227509,
      "futureProjectRevenue": 1227509,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     }
    ],
    "status": "terminated"
@@ -6371,7 +8139,9 @@
      "futureProjectCosts": 25929501,
      "futureProjectRevenue": 23364723,
      "endingBalance": 2947243,
-     "surplus": 382465
+     "surplus": 382465,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6387,7 +8157,9 @@
      "futureProjectCosts": 20994967,
      "futureProjectRevenue": 23763718,
      "endingBalance": -716721,
-     "surplus": 2052030
+     "surplus": 2052030,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -6403,7 +8175,9 @@
      "futureProjectCosts": 14757516,
      "futureProjectRevenue": 15618814,
      "endingBalance": -3263,
-     "surplus": 858035
+     "surplus": 858035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -6419,7 +8193,9 @@
      "futureProjectCosts": 10889098,
      "futureProjectRevenue": 14166195,
      "endingBalance": -1003254,
-     "surplus": 2273843
+     "surplus": 2273843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -6435,7 +8211,9 @@
      "futureProjectCosts": 8002950,
      "futureProjectRevenue": 12542453,
      "endingBalance": -71318,
-     "surplus": 4468185
+     "surplus": 4468185,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -6451,7 +8229,9 @@
      "futureProjectCosts": 9372369,
      "futureProjectRevenue": 8362064,
      "endingBalance": 1010305,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -6467,7 +8247,30 @@
      "futureProjectCosts": 5607577,
      "futureProjectRevenue": 4379262,
      "endingBalance": 1938152,
-     "surplus": 709837
+     "surplus": 709837,
+     "worksheetIncrement": 4087251,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 712074
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 1608977
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 1568079
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 198122
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -6551,7 +8354,9 @@
      "futureProjectCosts": 1280437,
      "futureProjectRevenue": 3680652,
      "endingBalance": -1692079,
-     "surplus": 708136
+     "surplus": 708136,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6567,7 +8372,9 @@
      "futureProjectCosts": 3621100,
      "futureProjectRevenue": 6284999,
      "endingBalance": -1468947,
-     "surplus": 1194952
+     "surplus": 1194952,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -6583,7 +8390,9 @@
      "futureProjectCosts": 5345046,
      "futureProjectRevenue": 7169377,
      "endingBalance": -1824331,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -6599,7 +8408,9 @@
      "futureProjectCosts": 5962399,
      "futureProjectRevenue": 7148837,
      "endingBalance": -1186438,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -6615,7 +8426,9 @@
      "futureProjectCosts": 7526736,
      "futureProjectRevenue": 7526736,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -6631,7 +8444,9 @@
      "futureProjectCosts": 4325966,
      "futureProjectRevenue": 4325966,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -6647,7 +8462,30 @@
      "futureProjectCosts": 3780008,
      "futureProjectRevenue": 3780008,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": 2136717,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 372255
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 841135
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 819754
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 103573
+      }
+     ]
     },
     {
      "year": 2025,
@@ -6663,7 +8501,30 @@
      "futureProjectCosts": 0,
      "futureProjectRevenue": 0,
      "endingBalance": 0,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": 1728175,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 311343
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 719955
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 605852
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 91025
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -6754,7 +8615,9 @@
      "futureProjectCosts": 8004963,
      "futureProjectRevenue": 10690660,
      "endingBalance": 255587,
-     "surplus": 2941284
+     "surplus": 2941284,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6770,7 +8633,9 @@
      "futureProjectCosts": 8707259,
      "futureProjectRevenue": 8429488,
      "endingBalance": 1707065,
-     "surplus": 1429294
+     "surplus": 1429294,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -6786,7 +8651,9 @@
      "futureProjectCosts": 7958225,
      "futureProjectRevenue": 10559762,
      "endingBalance": 63209,
-     "surplus": 2664746
+     "surplus": 2664746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -6802,7 +8669,9 @@
      "futureProjectCosts": 6819371,
      "futureProjectRevenue": 12408972,
      "endingBalance": -766839,
-     "surplus": 4822762
+     "surplus": 4822762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -6818,7 +8687,9 @@
      "futureProjectCosts": 18599306,
      "futureProjectRevenue": 20161513,
      "endingBalance": -787955,
-     "surplus": 774252
+     "surplus": 774252,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -6834,7 +8705,9 @@
      "futureProjectCosts": 14443834,
      "futureProjectRevenue": 14776668,
      "endingBalance": -66237,
-     "surplus": 266597
+     "surplus": 266597,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -6850,7 +8723,30 @@
      "futureProjectCosts": 17090564,
      "futureProjectRevenue": 17922362,
      "endingBalance": -38947,
-     "surplus": 792851
+     "surplus": 792851,
+     "worksheetIncrement": 1144443,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 199383
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 450519
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 439067
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 55475
+      }
+     ]
     },
     {
      "year": 2025,
@@ -6866,7 +8762,30 @@
      "futureProjectCosts": 8921780,
      "futureProjectRevenue": 11140256,
      "endingBalance": -422228,
-     "surplus": 1796248
+     "surplus": 1796248,
+     "worksheetIncrement": 1499068,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 270068
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 624509
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 525534
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 78957
+      }
+     ]
     }
    ],
    "status": "active"
@@ -6957,7 +8876,9 @@
      "futureProjectCosts": 355103,
      "futureProjectRevenue": 539902,
      "endingBalance": -140955,
-     "surplus": 43844
+     "surplus": 43844,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -6973,7 +8894,9 @@
      "futureProjectCosts": 281460,
      "futureProjectRevenue": 505876,
      "endingBalance": -167025,
-     "surplus": 57391
+     "surplus": 57391,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -6989,7 +8912,9 @@
      "futureProjectCosts": 211790,
      "futureProjectRevenue": 426839,
      "endingBalance": -207365,
-     "surplus": 7684
+     "surplus": 7684,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -7005,7 +8930,9 @@
      "futureProjectCosts": 138515,
      "futureProjectRevenue": 407858,
      "endingBalance": -224964,
-     "surplus": 44379
+     "surplus": 44379,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -7021,7 +8948,9 @@
      "futureProjectCosts": 73785,
      "futureProjectRevenue": 361250,
      "endingBalance": -249112,
-     "surplus": 38353
+     "surplus": 38353,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -7037,7 +8966,9 @@
      "futureProjectCosts": 30100,
      "futureProjectRevenue": 338109,
      "endingBalance": -294991,
-     "surplus": 13018
+     "surplus": 13018,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -7053,7 +8984,30 @@
      "futureProjectCosts": 47800,
      "futureProjectRevenue": 340858,
      "endingBalance": -272190,
-     "surplus": 20868
+     "surplus": 20868,
+     "worksheetIncrement": 23325,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 4064
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 9182
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 8949
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1130
+      }
+     ]
     },
     {
      "year": 2025,
@@ -7069,7 +9023,30 @@
      "futureProjectCosts": 44650,
      "futureProjectRevenue": 302945,
      "endingBalance": -247994,
-     "surplus": 10301
+     "surplus": 10301,
+     "worksheetIncrement": 19867,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 3579
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 8277
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 6965
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1046
+      }
+     ]
     }
    ],
    "status": "active"
@@ -7160,7 +9137,9 @@
      "futureProjectCosts": 2305174,
      "futureProjectRevenue": 2602423,
      "endingBalance": -270929,
-     "surplus": 26320
+     "surplus": 26320,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -7176,7 +9155,9 @@
      "futureProjectCosts": 2278201,
      "futureProjectRevenue": 2884424,
      "endingBalance": -132247,
-     "surplus": 473976
+     "surplus": 473976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -7192,7 +9173,9 @@
      "futureProjectCosts": 4756018,
      "futureProjectRevenue": 4788122,
      "endingBalance": 48838,
-     "surplus": 80942
+     "surplus": 80942,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -7208,7 +9191,9 @@
      "futureProjectCosts": 4331608,
      "futureProjectRevenue": 4475283,
      "endingBalance": 73073,
-     "surplus": 216748
+     "surplus": 216748,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -7224,7 +9209,9 @@
      "futureProjectCosts": 4443295,
      "futureProjectRevenue": 4576203,
      "endingBalance": 98804,
-     "surplus": 231712
+     "surplus": 231712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -7240,7 +9227,9 @@
      "futureProjectCosts": 9608016,
      "futureProjectRevenue": 10919578,
      "endingBalance": -803506,
-     "surplus": 508056
+     "surplus": 508056,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -7256,7 +9245,30 @@
      "futureProjectCosts": 4699478,
      "futureProjectRevenue": 5308506,
      "endingBalance": -598540,
-     "surplus": 10488
+     "surplus": 10488,
+     "worksheetIncrement": 723863,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 126110
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 284954
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 277711
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 35088
+      }
+     ]
     },
     {
      "year": 2025,
@@ -7272,7 +9284,30 @@
      "futureProjectCosts": 4064445,
      "futureProjectRevenue": 5029284,
      "endingBalance": -436389,
-     "surplus": 528450
+     "surplus": 528450,
+     "worksheetIncrement": 704891,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 126991
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 293656
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 247116
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 37128
+      }
+     ]
     }
    ],
    "status": "active"
@@ -7363,7 +9398,9 @@
      "futureProjectCosts": 34876219,
      "futureProjectRevenue": 31705251,
      "endingBalance": 4159943,
-     "surplus": 988975
+     "surplus": 988975,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -7379,7 +9416,9 @@
      "futureProjectCosts": 29637406,
      "futureProjectRevenue": 31914152,
      "endingBalance": -530515,
-     "surplus": 1746231
+     "surplus": 1746231,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -7395,7 +9434,9 @@
      "futureProjectCosts": 17801904,
      "futureProjectRevenue": 18803624,
      "endingBalance": -72856,
-     "surplus": 928864
+     "surplus": 928864,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -7411,7 +9452,9 @@
      "futureProjectCosts": 16697629,
      "futureProjectRevenue": 17399817,
      "endingBalance": 222532,
-     "surplus": 924720
+     "surplus": 924720,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -7427,7 +9470,9 @@
      "futureProjectCosts": 22703732,
      "futureProjectRevenue": 24325661,
      "endingBalance": 230060,
-     "surplus": 1851989
+     "surplus": 1851989,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -7443,7 +9488,9 @@
      "futureProjectCosts": 16284253,
      "futureProjectRevenue": 16801804,
      "endingBalance": 703049,
-     "surplus": 1220600
+     "surplus": 1220600,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -7459,7 +9506,30 @@
      "futureProjectCosts": 14754718,
      "futureProjectRevenue": 14184780,
      "endingBalance": 1021830,
-     "surplus": 451892
+     "surplus": 451892,
+     "worksheetIncrement": 1801802,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 313907
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 709293
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 691264
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 87339
+      }
+     ]
     },
     {
      "year": 2025,
@@ -7475,7 +9545,30 @@
      "futureProjectCosts": 14447571,
      "futureProjectRevenue": 14053065,
      "endingBalance": 509164,
-     "surplus": 114658
+     "surplus": 114658,
+     "worksheetIncrement": 1416728,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 255233
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 590206
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 496668
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 74621
+      }
+     ]
     }
    ],
    "status": "active"
@@ -7566,7 +9659,9 @@
      "futureProjectCosts": 10157748,
      "futureProjectRevenue": 3948000,
      "endingBalance": 3649929,
-     "surplus": -2559819
+     "surplus": -2559819,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -7582,7 +9677,9 @@
      "futureProjectCosts": 7078174,
      "futureProjectRevenue": 7873410,
      "endingBalance": -795236,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -7598,7 +9695,9 @@
      "futureProjectCosts": 10731971,
      "futureProjectRevenue": 12151844,
      "endingBalance": -1058940,
-     "surplus": 360933
+     "surplus": 360933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -7614,7 +9713,9 @@
      "futureProjectCosts": 11865309,
      "futureProjectRevenue": 17043000,
      "endingBalance": -1100336,
-     "surplus": 4077355
+     "surplus": 4077355,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -7630,7 +9731,9 @@
      "futureProjectCosts": 47978125,
      "futureProjectRevenue": 54125936,
      "endingBalance": -1487773,
-     "surplus": 4660038
+     "surplus": 4660038,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -7646,7 +9749,9 @@
      "futureProjectCosts": 10690251,
      "futureProjectRevenue": 12960021,
      "endingBalance": -2269770,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -7662,7 +9767,30 @@
      "futureProjectCosts": 8422193,
      "futureProjectRevenue": 10280193,
      "endingBalance": -1851016,
-     "surplus": 6984
+     "surplus": 6984,
+     "worksheetIncrement": 454658,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 79210
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 178979
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 174430
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 22039
+      }
+     ]
     },
     {
      "year": 2025,
@@ -7678,7 +9806,30 @@
      "futureProjectCosts": 15779524,
      "futureProjectRevenue": 16979763,
      "endingBalance": -690539,
-     "surplus": 509700
+     "surplus": 509700,
+     "worksheetIncrement": 375601,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 67667
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUSAU",
+       "amount": 156475
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUSAU",
+       "amount": 131676
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 19783
+      }
+     ]
     }
    ],
    "status": "active"
@@ -7762,7 +9913,9 @@
      "futureProjectCosts": 66959612,
      "futureProjectRevenue": 64004677,
      "endingBalance": 2954935,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -7778,7 +9931,9 @@
      "futureProjectCosts": 64532856,
      "futureProjectRevenue": 59003989,
      "endingBalance": 5528867,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -7794,7 +9949,9 @@
      "futureProjectCosts": 82694748,
      "futureProjectRevenue": 77193796,
      "endingBalance": 5500952,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -7810,7 +9967,9 @@
      "futureProjectCosts": 28462462,
      "futureProjectRevenue": 18000000,
      "endingBalance": 10462462,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -7826,7 +9985,9 @@
      "futureProjectCosts": 72361642,
      "futureProjectRevenue": 58809195,
      "endingBalance": 13552447,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -7842,7 +10003,9 @@
      "futureProjectCosts": 34791330,
      "futureProjectRevenue": 24000000,
      "endingBalance": 10791330,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -7858,7 +10021,30 @@
      "futureProjectCosts": 21873567,
      "futureProjectRevenue": 12000000,
      "endingBalance": 9873567,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": 6536901,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 1418047
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTON",
+       "amount": 2073666
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 2646942
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 398246
+      }
+     ]
     },
     {
      "year": 2025,
@@ -7874,7 +10060,30 @@
      "futureProjectCosts": 11000000,
      "futureProjectRevenue": 4619476,
      "endingBalance": 7731561,
-     "surplus": 1351037
+     "surplus": 1351037,
+     "worksheetIncrement": 6725513,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 1411498
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTON",
+       "amount": 2282090
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 2599763
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 416578
+      }
+     ]
     }
    ],
    "status": "terminated"
@@ -7965,7 +10174,9 @@
      "futureProjectCosts": 3633590,
      "futureProjectRevenue": 3161330,
      "endingBalance": 472260,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2019,
@@ -7981,7 +10192,9 @@
      "futureProjectCosts": 3341819,
      "futureProjectRevenue": 2993585,
      "endingBalance": 348234,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2020,
@@ -7997,7 +10210,9 @@
      "futureProjectCosts": 3498815,
      "futureProjectRevenue": 3079760,
      "endingBalance": 419055,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2021,
@@ -8013,7 +10228,9 @@
      "futureProjectCosts": 2448287,
      "futureProjectRevenue": 1650000,
      "endingBalance": 798287,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2022,
@@ -8029,7 +10246,9 @@
      "futureProjectCosts": 4232592,
      "futureProjectRevenue": 3000000,
      "endingBalance": 1232592,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2023,
@@ -8045,7 +10264,9 @@
      "futureProjectCosts": 3502097,
      "futureProjectRevenue": 1740000,
      "endingBalance": 1762097,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
     },
     {
      "year": 2024,
@@ -8061,7 +10282,30 @@
      "futureProjectCosts": 6635012,
      "futureProjectRevenue": 5183952,
      "endingBalance": 1794547,
-     "surplus": 343487
+     "surplus": 343487,
+     "worksheetIncrement": 736489,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 159766
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTON",
+       "amount": 233633
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 298221
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 44869
+      }
+     ]
     },
     {
      "year": 2025,
@@ -8077,7 +10321,30 @@
      "futureProjectCosts": 100000,
      "futureProjectRevenue": 941358,
      "endingBalance": -841358,
-     "surplus": 0
+     "surplus": 0,
+     "worksheetIncrement": 758471,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MARATHON",
+       "amount": 159551
+      },
+      {
+       "kind": "municipal",
+       "name": "WESTON",
+       "amount": 257961
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF D C EVEREST AREA (ROTHSCHILD)",
+       "amount": 293870
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 47089
+      }
+     ]
     }
    ],
    "status": "active"

@@ -1,0 +1,4782 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "PIERCE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [
+  {
+   "id": "47121-011",
+   "year": 2024,
+   "reason": "DOR certified no increment for the 2023 levy"
+  }
+ ],
+ "districts": [
+  {
+   "id": "47121-004",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "1996-06-03",
+   "terminationDate": "2033-06-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 728200,
+     "baseValue": 54600,
+     "increment": 673600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 789700,
+     "baseValue": 54600,
+     "increment": 735100
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 921100,
+     "baseValue": 54600,
+     "increment": 866500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 596700,
+     "baseValue": 54600,
+     "increment": 542100
+    },
+    {
+     "year": 2024,
+     "baseYear": 1996,
+     "currentValue": 842400,
+     "baseValue": 54600,
+     "increment": 787800
+    },
+    {
+     "year": 2025,
+     "baseYear": 1996,
+     "currentValue": 905700,
+     "baseValue": 54600,
+     "increment": 851100
+    },
+    {
+     "year": 2026,
+     "baseYear": 1996,
+     "currentValue": 910800,
+     "baseValue": 54600,
+     "increment": 856200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 4,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14145,
+     "taxIncrement": 14145,
+     "debtProceeds": 0,
+     "totalRevenue": 14145,
+     "futureProjectCosts": 198517,
+     "futureProjectRevenue": 198517,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14249,
+     "taxIncrement": 14177,
+     "debtProceeds": 0,
+     "totalRevenue": 14249,
+     "futureProjectCosts": 174160,
+     "futureProjectRevenue": 184340,
+     "endingBalance": 0,
+     "surplus": 10180,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14021,
+     "taxIncrement": 14021,
+     "debtProceeds": 0,
+     "totalRevenue": 14021,
+     "futureProjectCosts": 168252,
+     "futureProjectRevenue": 168252,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1535,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14311,
+     "taxIncrement": 14311,
+     "debtProceeds": 0,
+     "totalRevenue": 14311,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2035,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14311,
+     "taxIncrement": 14311,
+     "debtProceeds": 0,
+     "totalRevenue": 14311,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2341,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11538,
+     "taxIncrement": 11538,
+     "debtProceeds": 0,
+     "totalRevenue": 11538,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3225,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7468,
+     "taxIncrement": 7468,
+     "debtProceeds": 0,
+     "totalRevenue": 7468,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 8643,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 1757
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 2282
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 3118
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 311
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12901,
+     "taxIncrement": 12901,
+     "debtProceeds": 0,
+     "totalRevenue": 12901,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 12901,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 2833
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 3701
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 5845
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 522
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-007",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "007",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2006-03-06",
+   "terminationDate": "2036-03-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 8446600,
+     "baseValue": 223300,
+     "increment": 8223300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 9116800,
+     "baseValue": 223300,
+     "increment": 8893500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 9113400,
+     "baseValue": 223300,
+     "increment": 8890100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 12691400,
+     "baseValue": 223300,
+     "increment": 12468100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 13731500,
+     "baseValue": 223300,
+     "increment": 13508200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 13886000,
+     "baseValue": 217600,
+     "increment": 13668400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 13593500,
+     "baseValue": 217600,
+     "increment": 13375900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1444503,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 201967,
+     "debtInterest": 67186,
+     "totalExpenditures": 270758,
+     "taxIncrement": 139827,
+     "debtProceeds": 0,
+     "totalRevenue": 426469,
+     "futureProjectCosts": 2290950,
+     "futureProjectRevenue": 3580385,
+     "endingBalance": -1288792,
+     "surplus": 643,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1288792,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 575344,
+     "debtInterest": 62127,
+     "totalExpenditures": 640805,
+     "taxIncrement": 159405,
+     "debtProceeds": 368377,
+     "totalRevenue": 612514,
+     "futureProjectCosts": 1980769,
+     "futureProjectRevenue": 3408614,
+     "endingBalance": -1317083,
+     "surplus": 110762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1317083,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 217185,
+     "debtInterest": 49015,
+     "totalExpenditures": 268062,
+     "taxIncrement": 176173,
+     "debtProceeds": 0,
+     "totalRevenue": 262981,
+     "futureProjectCosts": 1710995,
+     "futureProjectRevenue": 3167998,
+     "endingBalance": -1322164,
+     "surplus": 134839,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -993228,
+     "capitalExpenditures": 4369,
+     "adminCosts": 0,
+     "debtPrincipal": 486192,
+     "debtInterest": 36609,
+     "totalExpenditures": 527170,
+     "taxIncrement": 173139,
+     "debtProceeds": 271000,
+     "totalRevenue": 511928,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1008470,
+     "surplus": -1008470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1024367,
+     "capitalExpenditures": 0,
+     "adminCosts": 2693,
+     "debtPrincipal": 223000,
+     "debtInterest": 23149,
+     "totalExpenditures": 248842,
+     "taxIncrement": 173139,
+     "debtProceeds": 0,
+     "totalRevenue": 255166,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1018043,
+     "surplus": -1018043,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1034960,
+     "capitalExpenditures": 0,
+     "adminCosts": 1982,
+     "debtPrincipal": 228000,
+     "debtInterest": 37754,
+     "totalExpenditures": 267736,
+     "taxIncrement": 114162,
+     "debtProceeds": 0,
+     "totalRevenue": 172281,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1130415,
+     "surplus": -1130415,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1130354,
+     "capitalExpenditures": 0,
+     "adminCosts": 9408,
+     "debtPrincipal": 239000,
+     "debtInterest": 33014,
+     "totalExpenditures": 281422,
+     "taxIncrement": 158846,
+     "debtProceeds": 0,
+     "totalRevenue": 259105,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1152671,
+     "surplus": -1152671,
+     "worksheetIncrement": 198789,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 37373
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 48549
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 66320
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 6604
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1152671,
+     "capitalExpenditures": 0,
+     "adminCosts": 1859,
+     "debtPrincipal": 238744,
+     "debtInterest": 26777,
+     "totalExpenditures": 267380,
+     "taxIncrement": 221204,
+     "debtProceeds": 0,
+     "totalRevenue": 414398,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1005653,
+     "surplus": -1005653,
+     "worksheetIncrement": 221204,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 48574
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 63463
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 100214
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 8953
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-008",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "008",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2010-08-02",
+   "terminationDate": "2036-03-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 7887200,
+     "baseValue": 3773700,
+     "increment": 4113500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 8021200,
+     "baseValue": 3773700,
+     "increment": 4247500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 7888300,
+     "baseValue": 3773700,
+     "increment": 4114600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 8810100,
+     "baseValue": 3773700,
+     "increment": 5036400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 8650900,
+     "baseValue": 3773700,
+     "increment": 4877200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 8802600,
+     "baseValue": 3773700,
+     "increment": 5028900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 9157900,
+     "baseValue": 3773700,
+     "increment": 5384200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 129673,
+     "capitalExpenditures": 0,
+     "adminCosts": 85,
+     "debtPrincipal": 51898,
+     "debtInterest": 24884,
+     "totalExpenditures": 229874,
+     "taxIncrement": 97033,
+     "debtProceeds": 0,
+     "totalRevenue": 100201,
+     "futureProjectCosts": 1470948,
+     "futureProjectRevenue": 1470948,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 37,
+     "debtPrincipal": 52794,
+     "debtInterest": 23253,
+     "totalExpenditures": 105603,
+     "taxIncrement": 101867,
+     "debtProceeds": 0,
+     "totalRevenue": 105603,
+     "futureProjectCosts": 1252032,
+     "futureProjectRevenue": 1252032,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 53034,
+     "debtInterest": 22273,
+     "totalExpenditures": 108366,
+     "taxIncrement": 100557,
+     "debtProceeds": 0,
+     "totalRevenue": 108366,
+     "futureProjectCosts": 1192031,
+     "futureProjectRevenue": 1192031,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 3957,
+     "adminCosts": 0,
+     "debtPrincipal": 490376,
+     "debtInterest": 16139,
+     "totalExpenditures": 523590,
+     "taxIncrement": 82690,
+     "debtProceeds": 429918,
+     "totalRevenue": 523590,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2508,
+     "debtPrincipal": 57577,
+     "debtInterest": 8744,
+     "totalExpenditures": 91184,
+     "taxIncrement": 82690,
+     "debtProceeds": 0,
+     "totalRevenue": 91184,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2507,
+     "debtPrincipal": 65050,
+     "debtInterest": 8272,
+     "totalExpenditures": 106624,
+     "taxIncrement": 98815,
+     "debtProceeds": 0,
+     "totalRevenue": 106624,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3783,
+     "debtPrincipal": 64761,
+     "debtInterest": 7092,
+     "totalExpenditures": 118076,
+     "taxIncrement": 110267,
+     "debtProceeds": 0,
+     "totalRevenue": 118076,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 80300,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 25943
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 33701
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 46038
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4585
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 16776,
+     "adminCosts": 1859,
+     "debtPrincipal": 66708,
+     "debtInterest": 22541,
+     "totalExpenditures": 107884,
+     "taxIncrement": 79867,
+     "debtProceeds": 405000,
+     "totalRevenue": 511117,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 403233,
+     "surplus": 403233,
+     "worksheetIncrement": 79867,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 17538
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 22914
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 36183
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3232
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-009",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2011-09-12",
+   "terminationDate": "2036-03-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 3683400,
+     "baseValue": 510400,
+     "increment": 3173000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 3993900,
+     "baseValue": 510400,
+     "increment": 3483500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 3135600,
+     "baseValue": 510400,
+     "increment": 2625200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 5984800,
+     "baseValue": 510400,
+     "increment": 5474400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 4645200,
+     "baseValue": 510400,
+     "increment": 4134800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 4990100,
+     "baseValue": 510400,
+     "increment": 4479700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 5038000,
+     "baseValue": 510400,
+     "increment": 4527600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 80355,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 15385,
+     "debtInterest": 8788,
+     "totalExpenditures": 146713,
+     "taxIncrement": 65784,
+     "debtProceeds": 0,
+     "totalRevenue": 66358,
+     "futureProjectCosts": 937916,
+     "futureProjectRevenue": 937916,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 15385,
+     "debtInterest": 8513,
+     "totalExpenditures": 67341,
+     "taxIncrement": 66419,
+     "debtProceeds": 0,
+     "totalRevenue": 67341,
+     "futureProjectCosts": 799463,
+     "futureProjectRevenue": 799463,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15385,
+     "debtInterest": 8085,
+     "totalExpenditures": 66318,
+     "taxIncrement": 65730,
+     "debtProceeds": 0,
+     "totalRevenue": 66318,
+     "futureProjectCosts": 729501,
+     "futureProjectRevenue": 729501,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 3925,
+     "adminCosts": 0,
+     "debtPrincipal": 209150,
+     "debtInterest": 5704,
+     "totalExpenditures": 259487,
+     "taxIncrement": 67817,
+     "debtProceeds": 191082,
+     "totalRevenue": 259487,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2225,
+     "debtPrincipal": 17360,
+     "debtInterest": 2611,
+     "totalExpenditures": 68405,
+     "taxIncrement": 67817,
+     "debtProceeds": 0,
+     "totalRevenue": 68405,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 2342,
+     "debtPrincipal": 18154,
+     "debtInterest": 2573,
+     "totalExpenditures": 39867,
+     "taxIncrement": 39279,
+     "debtProceeds": 0,
+     "totalRevenue": 39867,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3225,
+     "debtPrincipal": 17718,
+     "debtInterest": 2304,
+     "totalExpenditures": 75494,
+     "taxIncrement": 74906,
+     "debtProceeds": 0,
+     "totalRevenue": 75494,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 87283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 17624
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 22894
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 31274
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3114
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 2104,
+     "totalExpenditures": 74139,
+     "taxIncrement": 67710,
+     "debtProceeds": 0,
+     "totalRevenue": 74139,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 67710,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 14868
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 19426
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 30675
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2741
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-010",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2012-04-02",
+   "terminationDate": "2039-04-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 1707800,
+     "baseValue": 827300,
+     "increment": 880500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 1800300,
+     "baseValue": 827300,
+     "increment": 973000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 1460300,
+     "baseValue": 827300,
+     "increment": 633000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 1760800,
+     "baseValue": 827300,
+     "increment": 933500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 1648700,
+     "baseValue": 827300,
+     "increment": 821400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 1772800,
+     "baseValue": 827300,
+     "increment": 945500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 1782500,
+     "baseValue": 827300,
+     "increment": 955200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -151737,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 15000,
+     "debtInterest": 10975,
+     "totalExpenditures": 52385,
+     "taxIncrement": 20178,
+     "debtProceeds": 0,
+     "totalRevenue": 20843,
+     "futureProjectCosts": 420048,
+     "futureProjectRevenue": 373063,
+     "endingBalance": -183279,
+     "surplus": -230264,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -183279,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 15000,
+     "debtInterest": 11102,
+     "totalExpenditures": 27720,
+     "taxIncrement": 17098,
+     "debtProceeds": 0,
+     "totalRevenue": 17882,
+     "futureProjectCosts": 391992,
+     "futureProjectRevenue": 357672,
+     "endingBalance": -193117,
+     "surplus": -227437,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -193117,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 10801,
+     "totalExpenditures": 27414,
+     "taxIncrement": 17261,
+     "debtProceeds": 0,
+     "totalRevenue": 17947,
+     "futureProjectCosts": 364301,
+     "futureProjectRevenue": 340993,
+     "endingBalance": -202584,
+     "surplus": -225892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -202583,
+     "capitalExpenditures": 3925,
+     "adminCosts": 0,
+     "debtPrincipal": 209150,
+     "debtInterest": 5739,
+     "totalExpenditures": 218814,
+     "taxIncrement": 18942,
+     "debtProceeds": 199000,
+     "totalRevenue": 218623,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -202774,
+     "surplus": -202774,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -206507,
+     "capitalExpenditures": 0,
+     "adminCosts": 2374,
+     "debtPrincipal": 17000,
+     "debtInterest": 2700,
+     "totalExpenditures": 22074,
+     "taxIncrement": 18942,
+     "debtProceeds": 0,
+     "totalRevenue": 19623,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -208958,
+     "surplus": -208958,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -211665,
+     "capitalExpenditures": 0,
+     "adminCosts": 2492,
+     "debtPrincipal": 17000,
+     "debtInterest": 5913,
+     "totalExpenditures": 25405,
+     "taxIncrement": 18293,
+     "debtProceeds": 0,
+     "totalRevenue": 18974,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -218096,
+     "surplus": -218096,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -218096,
+     "capitalExpenditures": 0,
+     "adminCosts": 3224,
+     "debtPrincipal": 21000,
+     "debtInterest": 5662,
+     "totalExpenditures": 29886,
+     "taxIncrement": 22038,
+     "debtProceeds": 0,
+     "totalRevenue": 22719,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -225263,
+     "surplus": -225263,
+     "worksheetIncrement": 14884,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 5185
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 6736
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 9201
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 916
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -225263,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 20521,
+     "debtInterest": 5418,
+     "totalExpenditures": 27664,
+     "taxIncrement": 13451,
+     "debtProceeds": 0,
+     "totalRevenue": 16156,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -236771,
+     "surplus": -236771,
+     "worksheetIncrement": 13451,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 2954
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 3859
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 6094
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 544
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-011",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2013-09-09",
+   "terminationDate": "2040-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 1619000,
+     "baseValue": 1308200,
+     "increment": 310800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 1498400,
+     "baseValue": 1308200,
+     "increment": 190200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 1184200,
+     "baseValue": 1308200,
+     "increment": -124000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 1308200,
+     "baseValue": 1308200,
+     "increment": 0
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 1343700,
+     "baseValue": 1308200,
+     "increment": 35500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 1450700,
+     "baseValue": 1308200,
+     "increment": 142500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 1458700,
+     "baseValue": 1308200,
+     "increment": 150500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -7049,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 0,
+     "debtInterest": 88,
+     "totalExpenditures": 1348,
+     "taxIncrement": 3360,
+     "debtProceeds": 0,
+     "totalRevenue": 3728,
+     "futureProjectCosts": 7671,
+     "futureProjectRevenue": 12340,
+     "endingBalance": -4669,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -4669,
+     "capitalExpenditures": 0,
+     "adminCosts": 5,
+     "debtPrincipal": 0,
+     "debtInterest": 58,
+     "totalExpenditures": 1288,
+     "taxIncrement": 5800,
+     "debtProceeds": 0,
+     "totalRevenue": 6194,
+     "futureProjectCosts": 3200,
+     "futureProjectRevenue": 7152,
+     "endingBalance": 237,
+     "surplus": 4189,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 237,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1225,
+     "taxIncrement": 6521,
+     "debtProceeds": 0,
+     "totalRevenue": 7013,
+     "futureProjectCosts": 3675,
+     "futureProjectRevenue": 21038,
+     "endingBalance": 6025,
+     "surplus": 23388,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 6025,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 3703,
+     "debtProceeds": 0,
+     "totalRevenue": 4270,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10295,
+     "surplus": 10295,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 11562,
+     "capitalExpenditures": 0,
+     "adminCosts": 2035,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2035,
+     "taxIncrement": 3703,
+     "debtProceeds": 0,
+     "totalRevenue": 4080,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 13607,
+     "surplus": 13607,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 13607,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 14834,
+     "debtProceeds": 0,
+     "totalRevenue": 15326,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 28933,
+     "surplus": 28933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 26590,
+     "capitalExpenditures": 0,
+     "adminCosts": 3224,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3224,
+     "taxIncrement": 16373,
+     "debtProceeds": 0,
+     "totalRevenue": 16865,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 40231,
+     "surplus": 40231,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 40231,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1725,
+     "taxIncrement": 581,
+     "debtProceeds": 0,
+     "totalRevenue": 1073,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39579,
+     "surplus": 39579,
+     "worksheetIncrement": 581,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 128
+      },
+      {
+       "kind": "municipal",
+       "name": "ELLSWORTH",
+       "amount": 167
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELLSWORTH COMMUNITY",
+       "amount": 263
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 23
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-012",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2022-08-01",
+   "terminationDate": "2049-08-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 0,
+     "baseValue": 24200,
+     "increment": -24200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 0,
+     "baseValue": 24200,
+     "increment": -24200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 0,
+     "baseValue": 24200,
+     "increment": -24200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 3529400,
+     "baseValue": 24200,
+     "increment": 3505200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -9000,
+     "capitalExpenditures": 337593,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 337593,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -346593,
+     "surplus": -346593,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -346593,
+     "capitalExpenditures": 246929,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 246929,
+     "taxIncrement": 0,
+     "debtProceeds": 506470,
+     "totalRevenue": 656470,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 62948,
+     "surplus": 62948,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 62948,
+     "capitalExpenditures": 0,
+     "adminCosts": 3949,
+     "debtPrincipal": 506470,
+     "debtInterest": 44080,
+     "totalExpenditures": 575897,
+     "taxIncrement": 0,
+     "debtProceeds": 525000,
+     "totalRevenue": 584125,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 71176,
+     "surplus": 71176,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47121-013",
+   "coMuniCode": "47121",
+   "municipality": "ELLSWORTH",
+   "muniType": "VILLAGE",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2024-07-01",
+   "terminationDate": "2044-07-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 2631400,
+     "baseValue": 2042500,
+     "increment": 588900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 9657000,
+     "baseValue": 2042500,
+     "increment": 7614500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -14700,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -14850,
+     "surplus": -14850,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47122-003",
+   "coMuniCode": "47122",
+   "municipality": "ELMWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2002-05-20",
+   "terminationDate": "2025-05-20",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 2341300,
+     "baseValue": 752300,
+     "increment": 1589000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 4458000,
+     "baseValue": 752300,
+     "increment": 3705700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 4730600,
+     "baseValue": 752300,
+     "increment": 3978300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 5562600,
+     "baseValue": 752300,
+     "increment": 4810300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 93089,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 247921,
+     "debtInterest": 11964,
+     "totalExpenditures": 263985,
+     "taxIncrement": 35624,
+     "debtProceeds": 223535,
+     "totalRevenue": 270020,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 99124,
+     "surplus": 99124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 99123,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32300,
+     "debtInterest": 4512,
+     "totalExpenditures": 37362,
+     "taxIncrement": 34775,
+     "debtProceeds": 0,
+     "totalRevenue": 42479,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 104240,
+     "surplus": 104240,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 104239,
+     "capitalExpenditures": 0,
+     "adminCosts": 2620,
+     "debtPrincipal": 32900,
+     "debtInterest": 3774,
+     "totalExpenditures": 39294,
+     "taxIncrement": 38814,
+     "debtProceeds": 0,
+     "totalRevenue": 47858,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 112803,
+     "surplus": 112803,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 112803,
+     "capitalExpenditures": 2619,
+     "adminCosts": 0,
+     "debtPrincipal": 131900,
+     "debtInterest": 4734,
+     "totalExpenditures": 139253,
+     "taxIncrement": 34519,
+     "debtProceeds": 89107,
+     "totalRevenue": 131754,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 105304,
+     "surplus": 105304,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 105303,
+     "capitalExpenditures": 0,
+     "adminCosts": 4208,
+     "debtPrincipal": 7666,
+     "debtInterest": 1094,
+     "totalExpenditures": 12968,
+     "taxIncrement": 77824,
+     "debtProceeds": 0,
+     "totalRevenue": 78063,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 170398,
+     "surplus": 170398,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 170397,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 7590,
+     "debtInterest": 1051,
+     "totalExpenditures": 8791,
+     "taxIncrement": 79534,
+     "debtProceeds": 0,
+     "totalRevenue": 81424,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 243030,
+     "surplus": 243030,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "47122-004",
+   "coMuniCode": "47122",
+   "municipality": "ELMWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2006-05-08",
+   "terminationDate": "2026-05-08",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 3980600,
+     "baseValue": 3547400,
+     "increment": 433200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 5960200,
+     "baseValue": 3547400,
+     "increment": 2412800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 6043700,
+     "baseValue": 3547400,
+     "increment": 2496300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 6647300,
+     "baseValue": 3547400,
+     "increment": 3099900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 25933,
+     "capitalExpenditures": 0,
+     "adminCosts": 2050,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2050,
+     "taxIncrement": 16122,
+     "debtProceeds": 0,
+     "totalRevenue": 16125,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 40008,
+     "surplus": 40008,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 40007,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 549,
+     "taxIncrement": 15204,
+     "debtProceeds": 0,
+     "totalRevenue": 15207,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54665,
+     "surplus": 54665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 54664,
+     "capitalExpenditures": 0,
+     "adminCosts": 2369,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2369,
+     "taxIncrement": 19095,
+     "debtProceeds": 0,
+     "totalRevenue": 19098,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 71393,
+     "surplus": 71393,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 71393,
+     "capitalExpenditures": 0,
+     "adminCosts": 2367,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2367,
+     "taxIncrement": 9411,
+     "debtProceeds": 0,
+     "totalRevenue": 9414,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 78440,
+     "surplus": 78440,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 78439,
+     "capitalExpenditures": 0,
+     "adminCosts": 4206,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4206,
+     "taxIncrement": 50672,
+     "debtProceeds": 0,
+     "totalRevenue": 50675,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 124908,
+     "surplus": 124908,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 124907,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 49906,
+     "debtProceeds": 0,
+     "totalRevenue": 49911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 174668,
+     "surplus": 174668,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "47122-005",
+   "coMuniCode": "47122",
+   "municipality": "ELMWOOD",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2007-09-26",
+   "terminationDate": "2027-09-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 1956800,
+     "baseValue": 373300,
+     "increment": 1583500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 2993500,
+     "baseValue": 373300,
+     "increment": 2620200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 3035800,
+     "baseValue": 373300,
+     "increment": 2662500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 3381800,
+     "baseValue": 373300,
+     "increment": 3008500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 2415100,
+     "baseValue": 373300,
+     "increment": 2041800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 3870100,
+     "baseValue": 373300,
+     "increment": 3496800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 3998500,
+     "baseValue": 373300,
+     "increment": 3625200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 23232,
+     "capitalExpenditures": 0,
+     "adminCosts": 1950,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 45751,
+     "taxIncrement": 43773,
+     "debtProceeds": 0,
+     "totalRevenue": 43776,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21257,
+     "surplus": 21257,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 23626,
+     "capitalExpenditures": 0,
+     "adminCosts": 2369,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 46062,
+     "taxIncrement": 46059,
+     "debtProceeds": 0,
+     "totalRevenue": 46062,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 23626,
+     "surplus": 23626,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 23626,
+     "capitalExpenditures": 0,
+     "adminCosts": 2588,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41953,
+     "taxIncrement": 41865,
+     "debtProceeds": 0,
+     "totalRevenue": 41868,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 23541,
+     "surplus": 23541,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 23541,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35910,
+     "taxIncrement": 34399,
+     "debtProceeds": 0,
+     "totalRevenue": 34402,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22033,
+     "surplus": 22033,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 22033,
+     "capitalExpenditures": 0,
+     "adminCosts": 14206,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58048,
+     "taxIncrement": 55027,
+     "debtProceeds": 0,
+     "totalRevenue": 55030,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 19015,
+     "surplus": 19015,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 29014,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49414,
+     "taxIncrement": 53229,
+     "debtProceeds": 0,
+     "totalRevenue": 53229,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32829,
+     "surplus": 32829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 32829,
+     "capitalExpenditures": 0,
+     "adminCosts": 2400,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51664,
+     "taxIncrement": 52595,
+     "debtProceeds": 0,
+     "totalRevenue": 52595,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 33760,
+     "surplus": 33760,
+     "worksheetIncrement": 52595,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 11288
+      },
+      {
+       "kind": "municipal",
+       "name": "ELMWOOD",
+       "amount": 13387
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELMWOOD",
+       "amount": 25926
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1994
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 33760,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 30534,
+     "debtProceeds": 0,
+     "totalRevenue": 30534,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 51192,
+     "endingBalance": 64294,
+     "surplus": 110486,
+     "worksheetIncrement": 30534,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 7340
+      },
+      {
+       "kind": "municipal",
+       "name": "ELMWOOD",
+       "amount": 7548
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELMWOOD",
+       "amount": 14293
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1353
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47271-003",
+   "coMuniCode": "47271",
+   "municipality": "PRESCOTT",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2000-02-14",
+   "terminationDate": "2021-03-09",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 16371400,
+     "baseValue": 3044400,
+     "increment": 13327000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 438208,
+     "capitalExpenditures": 4434,
+     "adminCosts": 0,
+     "debtPrincipal": 185000,
+     "debtInterest": 15605,
+     "totalExpenditures": 206189,
+     "taxIncrement": 285564,
+     "debtProceeds": 0,
+     "totalRevenue": 306443,
+     "futureProjectCosts": 619665,
+     "futureProjectRevenue": 81203,
+     "endingBalance": 538462,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 538462,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 195000,
+     "debtInterest": 12012,
+     "totalExpenditures": 460962,
+     "taxIncrement": 313809,
+     "debtProceeds": 0,
+     "totalRevenue": 341364,
+     "futureProjectCosts": 426800,
+     "futureProjectRevenue": 7936,
+     "endingBalance": 418864,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 418863,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 8112,
+     "totalExpenditures": 458262,
+     "taxIncrement": 294626,
+     "debtProceeds": 0,
+     "totalRevenue": 321624,
+     "futureProjectCosts": 625500,
+     "futureProjectRevenue": 343275,
+     "endingBalance": 282225,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "47271-004",
+   "coMuniCode": "47271",
+   "municipality": "PRESCOTT",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2003-03-03",
+   "terminationDate": "2030-03-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 26945800,
+     "baseValue": 9581300,
+     "increment": 17364500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 27065300,
+     "baseValue": 9581300,
+     "increment": 17484000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 31718000,
+     "baseValue": 9581300,
+     "increment": 22136700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 35811600,
+     "baseValue": 9581300,
+     "increment": 26230300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 48621100,
+     "baseValue": 8340700,
+     "increment": 40280400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 43109400,
+     "baseValue": 8340700,
+     "increment": 34768700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 46776500,
+     "baseValue": 8340700,
+     "increment": 38435800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -508138,
+     "capitalExpenditures": 26178,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 8170,
+     "totalExpenditures": 104980,
+     "taxIncrement": 334608,
+     "debtProceeds": 0,
+     "totalRevenue": 344666,
+     "futureProjectCosts": 912236,
+     "futureProjectRevenue": 1180688,
+     "endingBalance": -268452,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -268450,
+     "capitalExpenditures": 69871,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 96021,
+     "totalExpenditures": 236042,
+     "taxIncrement": 399987,
+     "debtProceeds": 0,
+     "totalRevenue": 669241,
+     "futureProjectCosts": 1617000,
+     "futureProjectRevenue": 1452251,
+     "endingBalance": 164749,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 164749,
+     "capitalExpenditures": 72801,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 5348,
+     "totalExpenditures": 154049,
+     "taxIncrement": 352969,
+     "debtProceeds": 0,
+     "totalRevenue": 617013,
+     "futureProjectCosts": 1531750,
+     "futureProjectRevenue": 904037,
+     "endingBalance": 627713,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 627713,
+     "capitalExpenditures": 444209,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 3850,
+     "totalExpenditures": 528261,
+     "taxIncrement": 403820,
+     "debtProceeds": 0,
+     "totalRevenue": 528986,
+     "futureProjectCosts": 848000,
+     "futureProjectRevenue": 219562,
+     "endingBalance": 628438,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 628438,
+     "capitalExpenditures": 1278104,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 2350,
+     "totalExpenditures": 1355654,
+     "taxIncrement": 390845,
+     "debtProceeds": 0,
+     "totalRevenue": 416889,
+     "futureProjectCosts": 465750,
+     "futureProjectRevenue": 776077,
+     "endingBalance": -310327,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -310327,
+     "capitalExpenditures": 357807,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 783,
+     "totalExpenditures": 436760,
+     "taxIncrement": 428405,
+     "debtProceeds": 0,
+     "totalRevenue": 1042449,
+     "futureProjectCosts": 3109699,
+     "futureProjectRevenue": 2814337,
+     "endingBalance": 295362,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 295362,
+     "capitalExpenditures": 353381,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 354181,
+     "taxIncrement": 444222,
+     "debtProceeds": 0,
+     "totalRevenue": 456986,
+     "futureProjectCosts": 3620895,
+     "futureProjectRevenue": 3222728,
+     "endingBalance": 398167,
+     "surplus": 0,
+     "worksheetIncrement": 444222,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 98395
+      },
+      {
+       "kind": "municipal",
+       "name": "PRESCOTT",
+       "amount": 126458
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRESCOTT",
+       "amount": 201981
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 17388
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 398167,
+     "capitalExpenditures": 424552,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 33938,
+     "totalExpenditures": 2104878,
+     "taxIncrement": 667029,
+     "debtProceeds": 1684939,
+     "totalRevenue": 2371249,
+     "futureProjectCosts": 3615894,
+     "futureProjectRevenue": 2951356,
+     "endingBalance": 664538,
+     "surplus": 0,
+     "worksheetIncrement": 667029,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 144846
+      },
+      {
+       "kind": "municipal",
+       "name": "PRESCOTT",
+       "amount": 182637
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRESCOTT",
+       "amount": 312849
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 26697
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47271-005",
+   "coMuniCode": "47271",
+   "municipality": "PRESCOTT",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2006-06-26",
+   "terminationDate": "2029-06-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 44676000,
+     "baseValue": 2725800,
+     "increment": 41950200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 45998000,
+     "baseValue": 2725800,
+     "increment": 43272200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 55112300,
+     "baseValue": 2725800,
+     "increment": 52386500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 66527500,
+     "baseValue": 2725800,
+     "increment": 63801700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 30640900,
+     "baseValue": 2568600,
+     "increment": 28072300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 47545400,
+     "baseValue": 2568600,
+     "increment": 44976800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 48041100,
+     "baseValue": 2568600,
+     "increment": 45472500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -770487,
+     "capitalExpenditures": 306976,
+     "adminCosts": 0,
+     "debtPrincipal": 531000,
+     "debtInterest": 100056,
+     "totalExpenditures": 968682,
+     "taxIncrement": 1389001,
+     "debtProceeds": 0,
+     "totalRevenue": 1666132,
+     "futureProjectCosts": 5610290,
+     "futureProjectRevenue": 5683327,
+     "endingBalance": -73037,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -73037,
+     "capitalExpenditures": 29402,
+     "adminCosts": 0,
+     "debtPrincipal": 539000,
+     "debtInterest": 88720,
+     "totalExpenditures": 661802,
+     "taxIncrement": 824490,
+     "debtProceeds": 0,
+     "totalRevenue": 884075,
+     "futureProjectCosts": 4864049,
+     "futureProjectRevenue": 4714813,
+     "endingBalance": 149236,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 149236,
+     "capitalExpenditures": 782582,
+     "adminCosts": 0,
+     "debtPrincipal": 554000,
+     "debtInterest": 76138,
+     "totalExpenditures": 1705752,
+     "taxIncrement": 964587,
+     "debtProceeds": 720000,
+     "totalRevenue": 1779363,
+     "futureProjectCosts": 2971039,
+     "futureProjectRevenue": 2748192,
+     "endingBalance": 222847,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 222847,
+     "capitalExpenditures": 3775642,
+     "adminCosts": 0,
+     "debtPrincipal": 5011000,
+     "debtInterest": 135599,
+     "totalExpenditures": 9162794,
+     "taxIncrement": 975572,
+     "debtProceeds": 8180000,
+     "totalRevenue": 9255063,
+     "futureProjectCosts": 6337077,
+     "futureProjectRevenue": 5855961,
+     "endingBalance": 315116,
+     "surplus": -166000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 315116,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 691000,
+     "debtInterest": 100004,
+     "totalExpenditures": 930179,
+     "taxIncrement": 967325,
+     "debtProceeds": 0,
+     "totalRevenue": 1039453,
+     "futureProjectCosts": 5569042,
+     "futureProjectRevenue": 5144652,
+     "endingBalance": 424390,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 424390,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1141000,
+     "debtInterest": 78437,
+     "totalExpenditures": 1364252,
+     "taxIncrement": 1013820,
+     "debtProceeds": 0,
+     "totalRevenue": 1085973,
+     "futureProjectCosts": 4299127,
+     "futureProjectRevenue": 4153016,
+     "endingBalance": 146111,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 146111,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 660000,
+     "debtInterest": 68997,
+     "totalExpenditures": 1022243,
+     "taxIncrement": 1080511,
+     "debtProceeds": 0,
+     "totalRevenue": 1159421,
+     "futureProjectCosts": 3594717,
+     "futureProjectRevenue": 3311428,
+     "endingBalance": 283289,
+     "surplus": 0,
+     "worksheetIncrement": 1080510,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 239331
+      },
+      {
+       "kind": "municipal",
+       "name": "PRESCOTT",
+       "amount": 307592
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRESCOTT",
+       "amount": 491293
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 42295
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 428243,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 670000,
+     "debtInterest": 59962,
+     "totalExpenditures": 882678,
+     "taxIncrement": 464867,
+     "debtProceeds": 0,
+     "totalRevenue": 588561,
+     "futureProjectCosts": 2889683,
+     "futureProjectRevenue": 2755557,
+     "endingBalance": 134126,
+     "surplus": 0,
+     "worksheetIncrement": 464867,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 100946
+      },
+      {
+       "kind": "municipal",
+       "name": "PRESCOTT",
+       "amount": 127284
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRESCOTT",
+       "amount": 218031
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 18606
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47271-006",
+   "coMuniCode": "47271",
+   "municipality": "PRESCOTT",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2024-09-30",
+   "terminationDate": "2044-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 41138000,
+     "baseValue": 40153200,
+     "increment": 984800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 44465600,
+     "baseValue": 40153200,
+     "increment": 4312400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 555000,
+     "futureProjectRevenue": 555150,
+     "endingBalance": -150,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-006",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2005-05-10",
+   "terminationDate": "2032-05-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 10680800,
+     "baseValue": 974600,
+     "increment": 9706200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 10261600,
+     "baseValue": 974600,
+     "increment": 9287000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 2878200,
+     "baseValue": 974600,
+     "increment": 1903600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 8064300,
+     "baseValue": 974600,
+     "increment": 7089700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 7919700,
+     "baseValue": 973400,
+     "increment": 6946300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 8506300,
+     "baseValue": 973400,
+     "increment": 7532900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 11574300,
+     "baseValue": 973400,
+     "increment": 10600900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -917045,
+     "capitalExpenditures": 0,
+     "adminCosts": 16392,
+     "debtPrincipal": 120000,
+     "debtInterest": 41793,
+     "totalExpenditures": 178185,
+     "taxIncrement": 178658,
+     "debtProceeds": 0,
+     "totalRevenue": 178759,
+     "futureProjectCosts": 646502,
+     "futureProjectRevenue": 1366950,
+     "endingBalance": -916471,
+     "surplus": -196023,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -916471,
+     "capitalExpenditures": 0,
+     "adminCosts": 13595,
+     "debtPrincipal": 130000,
+     "debtInterest": 39381,
+     "totalExpenditures": 182976,
+     "taxIncrement": 185663,
+     "debtProceeds": 0,
+     "totalRevenue": 186094,
+     "futureProjectCosts": 646502,
+     "futureProjectRevenue": 1503645,
+     "endingBalance": -913353,
+     "surplus": -56210,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -913353,
+     "capitalExpenditures": 0,
+     "adminCosts": 13928,
+     "debtPrincipal": 130000,
+     "debtInterest": 36456,
+     "totalExpenditures": 180384,
+     "taxIncrement": 186163,
+     "debtProceeds": 0,
+     "totalRevenue": 186730,
+     "futureProjectCosts": 883052,
+     "futureProjectRevenue": 1640340,
+     "endingBalance": -907007,
+     "surplus": -149719,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -907007,
+     "capitalExpenditures": 0,
+     "adminCosts": 6353,
+     "debtPrincipal": 130000,
+     "debtInterest": 33603,
+     "totalExpenditures": 170606,
+     "taxIncrement": 197665,
+     "debtProceeds": 0,
+     "totalRevenue": 198193,
+     "futureProjectCosts": 1149919,
+     "futureProjectRevenue": 2174315,
+     "endingBalance": -879420,
+     "surplus": 144976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -879420,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 30220,
+     "totalExpenditures": 172272,
+     "taxIncrement": 180160,
+     "debtProceeds": 0,
+     "totalRevenue": 226355,
+     "futureProjectCosts": 1707593,
+     "futureProjectRevenue": 1615885,
+     "endingBalance": -825337,
+     "surplus": -917045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -825337,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 26474,
+     "totalExpenditures": 188749,
+     "taxIncrement": 33122,
+     "debtProceeds": 0,
+     "totalRevenue": 83729,
+     "futureProjectCosts": 989765,
+     "futureProjectRevenue": 1048534,
+     "endingBalance": -930357,
+     "surplus": -871588,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -930357,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 22450,
+     "totalExpenditures": 187044,
+     "taxIncrement": 111624,
+     "debtProceeds": 0,
+     "totalRevenue": 157548,
+     "futureProjectCosts": 1151324,
+     "futureProjectRevenue": 1190736,
+     "endingBalance": -959853,
+     "surplus": -920441,
+     "worksheetIncrement": 111624,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 26594
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 33506
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 46824
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4700
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -959852,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 145000,
+     "debtInterest": 17602,
+     "totalExpenditures": 163302,
+     "taxIncrement": 111327,
+     "debtProceeds": 0,
+     "totalRevenue": 160138,
+     "futureProjectCosts": 1511336,
+     "futureProjectRevenue": 1543996,
+     "endingBalance": -963016,
+     "surplus": -930356,
+     "worksheetIncrement": 111326,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 24979
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 33089
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 48655
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 4604
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-007",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2009-01-13",
+   "terminationDate": "2029-01-13",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -853717,
+     "capitalExpenditures": 15076,
+     "adminCosts": 32991,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 48067,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 901784,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "47276-008",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2010-05-11",
+   "terminationDate": "2037-05-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 5171900,
+     "baseValue": 1326500,
+     "increment": 3845400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 4954000,
+     "baseValue": 1326500,
+     "increment": 3627500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 5572500,
+     "baseValue": 1326500,
+     "increment": 4246000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 6878900,
+     "baseValue": 1326500,
+     "increment": 5552400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 8982200,
+     "baseValue": 1326500,
+     "increment": 7655700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 13550800,
+     "baseValue": 1326500,
+     "increment": 12224300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 7010300,
+     "baseValue": 1326500,
+     "increment": 5683800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -115999,
+     "capitalExpenditures": 0,
+     "adminCosts": 6918,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69047,
+     "taxIncrement": 66889,
+     "debtProceeds": 0,
+     "totalRevenue": 66889,
+     "futureProjectCosts": 2504893,
+     "futureProjectRevenue": 2787683,
+     "endingBalance": -118157,
+     "surplus": 164633,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -118157,
+     "capitalExpenditures": 0,
+     "adminCosts": 5231,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69371,
+     "taxIncrement": 69974,
+     "debtProceeds": 0,
+     "totalRevenue": 70097,
+     "futureProjectCosts": 2358752,
+     "futureProjectRevenue": 2654150,
+     "endingBalance": -117431,
+     "surplus": 177967,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -117431,
+     "capitalExpenditures": 0,
+     "adminCosts": 5360,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58930,
+     "taxIncrement": 71357,
+     "debtProceeds": 0,
+     "totalRevenue": 71478,
+     "futureProjectCosts": 2229750,
+     "futureProjectRevenue": 2519344,
+     "endingBalance": -104883,
+     "surplus": 184711,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -104883,
+     "capitalExpenditures": 0,
+     "adminCosts": 2409,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3059,
+     "taxIncrement": 78364,
+     "debtProceeds": 0,
+     "totalRevenue": 78403,
+     "futureProjectCosts": 787872,
+     "futureProjectRevenue": 2367827,
+     "endingBalance": -29539,
+     "surplus": 1550416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -29662,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24166,
+     "taxIncrement": 70359,
+     "debtProceeds": 0,
+     "totalRevenue": 72749,
+     "futureProjectCosts": 16000,
+     "futureProjectRevenue": 2546000,
+     "endingBalance": 18921,
+     "surplus": 2548921,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 18921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 215795,
+     "taxIncrement": 73878,
+     "debtProceeds": 0,
+     "totalRevenue": 77858,
+     "futureProjectCosts": 1124112,
+     "futureProjectRevenue": 2327873,
+     "endingBalance": -119016,
+     "surplus": 1084745,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -119016,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 141330,
+     "taxIncrement": 87420,
+     "debtProceeds": 0,
+     "totalRevenue": 126053,
+     "futureProjectCosts": 2496707,
+     "futureProjectRevenue": 2681179,
+     "endingBalance": -134293,
+     "surplus": 50179,
+     "worksheetIncrement": 87420,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 20828
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 26240
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 36671
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3681
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -134293,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 139400,
+     "taxIncrement": 122696,
+     "debtProceeds": 0,
+     "totalRevenue": 136962,
+     "futureProjectCosts": 2978540,
+     "futureProjectRevenue": 3472495,
+     "endingBalance": -136731,
+     "surplus": 357224,
+     "worksheetIncrement": 122696,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 27530
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 36468
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 53624
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5074
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-009",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2011-10-11",
+   "terminationDate": "2038-10-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 8690000,
+     "baseValue": 4712300,
+     "increment": 3977700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 9048800,
+     "baseValue": 4712300,
+     "increment": 4336500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 7595000,
+     "baseValue": 4712300,
+     "increment": 2882700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 9965100,
+     "baseValue": 4712300,
+     "increment": 5252800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 9123400,
+     "baseValue": 4212300,
+     "increment": 4911100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 10074800,
+     "baseValue": 4212300,
+     "increment": 5862500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 6639200,
+     "baseValue": 4212300,
+     "increment": 2426900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -498394,
+     "capitalExpenditures": 0,
+     "adminCosts": 8491,
+     "debtPrincipal": 35000,
+     "debtInterest": 3103,
+     "totalExpenditures": 116594,
+     "taxIncrement": 67793,
+     "debtProceeds": 152000,
+     "totalRevenue": 236362,
+     "futureProjectCosts": 2841103,
+     "futureProjectRevenue": 2778169,
+     "endingBalance": -378626,
+     "surplus": -441560,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -378626,
+     "capitalExpenditures": 0,
+     "adminCosts": 6569,
+     "debtPrincipal": 70400,
+     "debtInterest": 7210,
+     "totalExpenditures": 154179,
+     "taxIncrement": 62375,
+     "debtProceeds": 0,
+     "totalRevenue": 151096,
+     "futureProjectCosts": 2614103,
+     "futureProjectRevenue": 2639400,
+     "endingBalance": -381709,
+     "surplus": -356412,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -381709,
+     "capitalExpenditures": 0,
+     "adminCosts": 6739,
+     "debtPrincipal": 69928,
+     "debtInterest": 5239,
+     "totalExpenditures": 151906,
+     "taxIncrement": 64645,
+     "debtProceeds": 0,
+     "totalRevenue": 152649,
+     "futureProjectCosts": 2476103,
+     "futureProjectRevenue": 2353860,
+     "endingBalance": -380966,
+     "surplus": -503209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -380965,
+     "capitalExpenditures": 0,
+     "adminCosts": 5353,
+     "debtPrincipal": 69928,
+     "debtInterest": 3258,
+     "totalExpenditures": 149189,
+     "taxIncrement": 81093,
+     "debtProceeds": 0,
+     "totalRevenue": 167955,
+     "futureProjectCosts": 207236,
+     "futureProjectRevenue": 1378581,
+     "endingBalance": -362199,
+     "surplus": 809146,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -362199,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 29928,
+     "debtInterest": 1768,
+     "totalExpenditures": 120534,
+     "taxIncrement": 84106,
+     "debtProceeds": 0,
+     "totalRevenue": 153527,
+     "futureProjectCosts": 1343032,
+     "futureProjectRevenue": 1241458,
+     "endingBalance": -329206,
+     "surplus": -430780,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -329206,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 31816,
+     "debtInterest": 757,
+     "totalExpenditures": 108361,
+     "taxIncrement": 50157,
+     "debtProceeds": 0,
+     "totalRevenue": 89796,
+     "futureProjectCosts": 1236622,
+     "futureProjectRevenue": 1252007,
+     "endingBalance": -347771,
+     "surplus": -332386,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -347771,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5926,
+     "totalExpenditures": 76862,
+     "taxIncrement": 82703,
+     "debtProceeds": 0,
+     "totalRevenue": 121237,
+     "futureProjectCosts": 2496707,
+     "futureProjectRevenue": 2681179,
+     "endingBalance": -303396,
+     "surplus": -118924,
+     "worksheetIncrement": 82703,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 19704
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 24825
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 34692
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3482
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -303396,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7619,
+     "totalExpenditures": 23695,
+     "taxIncrement": 78709,
+     "debtProceeds": 0,
+     "totalRevenue": 138713,
+     "futureProjectCosts": 594314,
+     "futureProjectRevenue": 1837126,
+     "endingBalance": -188378,
+     "surplus": 1054434,
+     "worksheetIncrement": 78709,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 17660
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 23394
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 34400
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 3255
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-014",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2018-09-25",
+   "terminationDate": "2045-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 1674100,
+     "baseValue": 73100,
+     "increment": 1601000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 4898200,
+     "baseValue": 73100,
+     "increment": 4825100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 23262700,
+     "baseValue": 73100,
+     "increment": 23189600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 4218300,
+     "baseValue": 73100,
+     "increment": 4145200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 9409300,
+     "baseValue": 73100,
+     "increment": 9336200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 10064300,
+     "baseValue": 73100,
+     "increment": 9991200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 10490500,
+     "baseValue": 73100,
+     "increment": 10417400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -10500,
+     "capitalExpenditures": 0,
+     "adminCosts": 26699,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26699,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 452393,
+     "futureProjectCosts": 4690362,
+     "futureProjectRevenue": 5112115,
+     "endingBalance": 415194,
+     "surplus": 836947,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 415694,
+     "capitalExpenditures": 707936,
+     "adminCosts": 1298,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 709234,
+     "taxIncrement": 31086,
+     "debtProceeds": 0,
+     "totalRevenue": 34806,
+     "futureProjectCosts": 4680362,
+     "futureProjectRevenue": 5112115,
+     "endingBalance": -258734,
+     "surplus": 173019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -258734,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 21990,
+     "taxIncrement": 32749,
+     "debtProceeds": 0,
+     "totalRevenue": 32796,
+     "futureProjectCosts": 4504361,
+     "futureProjectRevenue": 4975792,
+     "endingBalance": -247928,
+     "surplus": 223503,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -247928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200231,
+     "taxIncrement": 93613,
+     "debtProceeds": 0,
+     "totalRevenue": 93615,
+     "futureProjectCosts": 4434756,
+     "futureProjectRevenue": 10393993,
+     "endingBalance": -354544,
+     "surplus": 5604693,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -354544,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 177553,
+     "taxIncrement": 403486,
+     "debtProceeds": 0,
+     "totalRevenue": 477519,
+     "futureProjectCosts": 4519033,
+     "futureProjectRevenue": 4453716,
+     "endingBalance": -54578,
+     "surplus": -119895,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -54578,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 545943,
+     "taxIncrement": 65264,
+     "debtProceeds": 0,
+     "totalRevenue": 125000,
+     "futureProjectCosts": 2186053,
+     "futureProjectRevenue": 2342371,
+     "endingBalance": -475521,
+     "surplus": -319203,
+     "worksheetIncrement": 65264,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 15549
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 19590
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 27377
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 2748
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -475521,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 187797,
+     "taxIncrement": 149629,
+     "debtProceeds": 0,
+     "totalRevenue": 229383,
+     "futureProjectCosts": 3663319,
+     "futureProjectRevenue": 5913409,
+     "endingBalance": -433935,
+     "surplus": 1816155,
+     "worksheetIncrement": 149629,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 33573
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 44473
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 65395
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 6188
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-015",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2020-03-24",
+   "terminationDate": "2048-03-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 189000,
+     "baseValue": 245200,
+     "increment": -56200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6696600,
+     "baseValue": 245200,
+     "increment": 6451400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 2815400,
+     "baseValue": 245200,
+     "increment": 2570200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 2453800,
+     "baseValue": 245200,
+     "increment": 2208600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 2822100,
+     "baseValue": 245200,
+     "increment": 2576900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 3862400,
+     "baseValue": 245200,
+     "increment": 3617200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -10902,
+     "capitalExpenditures": 14610,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15313,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 960,
+     "futureProjectCosts": 1707050,
+     "futureProjectRevenue": 1934006,
+     "endingBalance": -25255,
+     "surplus": 201701,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -25254,
+     "capitalExpenditures": 13787,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14535,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 8980,
+     "futureProjectCosts": 3167880,
+     "futureProjectRevenue": 5878158,
+     "endingBalance": -30809,
+     "surplus": 2679469,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -30809,
+     "capitalExpenditures": 76133,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 172368,
+     "taxIncrement": 112251,
+     "debtProceeds": 0,
+     "totalRevenue": 212569,
+     "futureProjectCosts": 2917667,
+     "futureProjectRevenue": 4114238,
+     "endingBalance": 9392,
+     "surplus": 1205963,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 9392,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 96104,
+     "taxIncrement": 40467,
+     "debtProceeds": 0,
+     "totalRevenue": 133102,
+     "futureProjectCosts": 2610271,
+     "futureProjectRevenue": 3756140,
+     "endingBalance": 46390,
+     "surplus": 1192259,
+     "worksheetIncrement": 40467,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 9641
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 12147
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 16975
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1704
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 46390,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 11782,
+     "totalExpenditures": 122326,
+     "taxIncrement": 35397,
+     "debtProceeds": 0,
+     "totalRevenue": 134340,
+     "futureProjectCosts": 3129723,
+     "futureProjectRevenue": 2975931,
+     "endingBalance": 58404,
+     "surplus": -95388,
+     "worksheetIncrement": 35397,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 7942
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 10521
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 15470
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1464
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47276-018",
+   "coMuniCode": "47276",
+   "municipality": "RIVER FALLS",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2021-08-24",
+   "terminationDate": "2048-08-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 580400,
+     "baseValue": 538400,
+     "increment": 42000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 9039600,
+     "baseValue": 538400,
+     "increment": 8501200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 8463100,
+     "baseValue": 538400,
+     "increment": 7924700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 13913900,
+     "baseValue": 538400,
+     "increment": 13375500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 12698400,
+     "baseValue": 538400,
+     "increment": 12160000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -521717,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 802,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 7283218,
+     "futureProjectRevenue": 9911908,
+     "endingBalance": -522519,
+     "surplus": 2106171,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -522519,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 935,
+     "taxIncrement": 731,
+     "debtProceeds": 0,
+     "totalRevenue": 731,
+     "futureProjectCosts": 7281718,
+     "futureProjectRevenue": 13409822,
+     "endingBalance": -522723,
+     "surplus": 5605381,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -522723,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 116091,
+     "taxIncrement": 133847,
+     "debtProceeds": 0,
+     "totalRevenue": 138075,
+     "futureProjectCosts": 10549600,
+     "futureProjectRevenue": 13499301,
+     "endingBalance": -500739,
+     "surplus": 2448962,
+     "worksheetIncrement": 133848,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 31889
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 40176
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 56146
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5636
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -500739,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 285950,
+     "taxIncrement": 127007,
+     "debtProceeds": 0,
+     "totalRevenue": 277587,
+     "futureProjectCosts": 4826259,
+     "futureProjectRevenue": 7876802,
+     "endingBalance": -509102,
+     "surplus": 2541441,
+     "worksheetIncrement": 127007,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 28497
+      },
+      {
+       "kind": "municipal",
+       "name": "RIVER FALLS",
+       "amount": 37750
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIVER FALLS",
+       "amount": 55508
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 5252
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47181-002",
+   "coMuniCode": "47181",
+   "municipality": "SPRING VALLEY",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "1995-07-05",
+   "terminationDate": "2026-06-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 7968400,
+     "baseValue": 83300,
+     "increment": 7885100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 8819800,
+     "baseValue": 83300,
+     "increment": 8736500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 9906300,
+     "baseValue": 83300,
+     "increment": 9823000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 11332100,
+     "baseValue": 83300,
+     "increment": 11248800
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 11980200,
+     "baseValue": 83300,
+     "increment": 11896900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 14612100,
+     "baseValue": 83300,
+     "increment": 14528800
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 15877900,
+     "baseValue": 83300,
+     "increment": 15794600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 124650,
+     "debtInterest": 22067,
+     "totalExpenditures": 165174,
+     "taxIncrement": 154856,
+     "debtProceeds": 0,
+     "totalRevenue": 165174,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 129376,
+     "debtInterest": 17341,
+     "totalExpenditures": 154934,
+     "taxIncrement": 154744,
+     "debtProceeds": 0,
+     "totalRevenue": 154934,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 154580,
+     "taxIncrement": 154559,
+     "debtProceeds": 0,
+     "totalRevenue": 154580,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 2398,
+     "adminCosts": 523,
+     "debtPrincipal": 139410,
+     "debtInterest": 7308,
+     "totalExpenditures": 176692,
+     "taxIncrement": 174589,
+     "debtProceeds": 0,
+     "totalRevenue": 189397,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 12705,
+     "surplus": 12705,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 12705,
+     "capitalExpenditures": 0,
+     "adminCosts": 1733,
+     "debtPrincipal": 85666,
+     "debtInterest": 1983,
+     "totalExpenditures": 95945,
+     "taxIncrement": 196169,
+     "debtProceeds": 0,
+     "totalRevenue": 216618,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 133378,
+     "surplus": 133378,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 133378,
+     "capitalExpenditures": 0,
+     "adminCosts": 3403,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 269339,
+     "taxIncrement": 181297,
+     "debtProceeds": 0,
+     "totalRevenue": 205322,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 69361,
+     "surplus": 69361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 69361,
+     "capitalExpenditures": 2505,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 167583,
+     "taxIncrement": 179690,
+     "debtProceeds": 0,
+     "totalRevenue": 229963,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 131741,
+     "surplus": 131741,
+     "worksheetIncrement": 179690,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 42203
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING VALLEY",
+       "amount": 51968
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPRING VALLEY",
+       "amount": 78062
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7457
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 131742,
+     "capitalExpenditures": 0,
+     "adminCosts": 3481,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 327671,
+     "taxIncrement": 195029,
+     "debtProceeds": 0,
+     "totalRevenue": 195929,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 195029,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 42772
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING VALLEY",
+       "amount": 56919
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPRING VALLEY",
+       "amount": 87453
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 7885
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "47181-003",
+   "coMuniCode": "47181",
+   "municipality": "SPRING VALLEY",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "PIERCE",
+   "createdDate": "2007-09-05",
+   "terminationDate": "2034-09-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 3516000,
+     "baseValue": 2502700,
+     "increment": 1013300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 3892500,
+     "baseValue": 2502700,
+     "increment": 1389800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 4289000,
+     "baseValue": 2502700,
+     "increment": 1786300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 4636600,
+     "baseValue": 2502700,
+     "increment": 2133900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 4150500,
+     "baseValue": 2402900,
+     "increment": 1747600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 7475700,
+     "baseValue": 2402900,
+     "increment": 5072800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 6710000,
+     "baseValue": 2402900,
+     "increment": 4307100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -25286,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 7184,
+     "debtInterest": 4717,
+     "totalExpenditures": 29221,
+     "taxIncrement": 4355,
+     "debtProceeds": 0,
+     "totalRevenue": 20288,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -34219,
+     "surplus": -34219,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -34219,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 7579,
+     "debtInterest": 4208,
+     "totalExpenditures": 21971,
+     "taxIncrement": 26099,
+     "debtProceeds": 0,
+     "totalRevenue": 36475,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19715,
+     "surplus": -19715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -19715,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 7989,
+     "debtInterest": 3864,
+     "totalExpenditures": 24396,
+     "taxIncrement": 15193,
+     "debtProceeds": 0,
+     "totalRevenue": 25332,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18779,
+     "surplus": -18779,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -18779,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8435,
+     "debtInterest": 3489,
+     "totalExpenditures": 32119,
+     "taxIncrement": 22427,
+     "debtProceeds": 0,
+     "totalRevenue": 50898,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 4124,
+     "debtPrincipal": 1551,
+     "debtInterest": 10447,
+     "totalExpenditures": 32086,
+     "taxIncrement": 31206,
+     "debtProceeds": 0,
+     "totalRevenue": 32086,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 288093,
+     "adminCosts": 0,
+     "debtPrincipal": 8899,
+     "debtInterest": 3176,
+     "totalExpenditures": 300168,
+     "taxIncrement": 32968,
+     "debtProceeds": 0,
+     "totalRevenue": 300168,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 696574,
+     "adminCosts": 3313,
+     "debtPrincipal": 10450,
+     "debtInterest": 0,
+     "totalExpenditures": 710487,
+     "taxIncrement": 34087,
+     "debtProceeds": 515000,
+     "totalRevenue": 710487,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 34087,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 8006
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING VALLEY",
+       "amount": 9858
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPRING VALLEY",
+       "amount": 14808
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1415
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 3589,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3589,
+     "taxIncrement": 28649,
+     "debtProceeds": 0,
+     "totalRevenue": 354617,
+     "futureProjectCosts": 578528,
+     "futureProjectRevenue": 227500,
+     "endingBalance": 351028,
+     "surplus": 0,
+     "worksheetIncrement": 28649,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "PIERCE",
+       "amount": 6283
+      },
+      {
+       "kind": "municipal",
+       "name": "SPRING VALLEY",
+       "amount": 8361
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SPRING VALLEY",
+       "amount": 12847
+      },
+      {
+       "kind": "technical",
+       "name": "CHIPPEWA VALLEY TECHNICAL COLLEGE EAUC",
+       "amount": 1158
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

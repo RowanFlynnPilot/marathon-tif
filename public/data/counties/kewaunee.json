@@ -1,0 +1,1403 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "KEWAUNEE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "31201-001",
+   "coMuniCode": "31201",
+   "municipality": "ALGOMA",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "6D",
+   "tidTypeDesc": "Mixed-Use D",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2005-03-07",
+   "terminationDate": "2035-03-07",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 8542900,
+     "baseValue": 7899200,
+     "increment": 643700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 8817600,
+     "baseValue": 7899200,
+     "increment": 918400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 9600100,
+     "baseValue": 7899200,
+     "increment": 1700900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 12217900,
+     "baseValue": 7899200,
+     "increment": 4318700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 14142500,
+     "baseValue": 7032200,
+     "increment": 7110300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 12602500,
+     "baseValue": 7032200,
+     "increment": 5570300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -162406,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 4831,
+     "totalExpenditures": 30694,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 25,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -193075,
+     "surplus": -193075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -193074,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 4394,
+     "totalExpenditures": 30494,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 26,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -223542,
+     "surplus": -223542,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -223542,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 3956,
+     "totalExpenditures": 30056,
+     "taxIncrement": 3523,
+     "debtProceeds": 0,
+     "totalRevenue": 3549,
+     "futureProjectCosts": 148544,
+     "futureProjectRevenue": 398593,
+     "endingBalance": -250049,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -250049,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 4469,
+     "totalExpenditures": 29619,
+     "taxIncrement": 17029,
+     "debtProceeds": 0,
+     "totalRevenue": 70582,
+     "futureProjectCosts": 119400,
+     "futureProjectRevenue": 396690,
+     "endingBalance": -209086,
+     "surplus": 68204,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -209087,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 2925,
+     "totalExpenditures": 28550,
+     "taxIncrement": 23698,
+     "debtProceeds": 0,
+     "totalRevenue": 112197,
+     "futureProjectCosts": 90850,
+     "futureProjectRevenue": 274479,
+     "endingBalance": -125440,
+     "surplus": 58189,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -125440,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 2175,
+     "totalExpenditures": 27800,
+     "taxIncrement": 39085,
+     "debtProceeds": 0,
+     "totalRevenue": 117296,
+     "futureProjectCosts": 63050,
+     "futureProjectRevenue": 206378,
+     "endingBalance": -35944,
+     "surplus": 107384,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -35944,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 1350,
+     "totalExpenditures": 32077,
+     "taxIncrement": 84637,
+     "debtProceeds": 0,
+     "totalRevenue": 175549,
+     "futureProjectCosts": 31176,
+     "futureProjectRevenue": 84026,
+     "endingBalance": 107528,
+     "surplus": 160378,
+     "worksheetIncrement": 84637,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 21100
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 31754
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 29189
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2594
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 107528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 450,
+     "totalExpenditures": 61183,
+     "taxIncrement": 130866,
+     "debtProceeds": 0,
+     "totalRevenue": 134840,
+     "futureProjectCosts": 1900,
+     "futureProjectRevenue": 98742,
+     "endingBalance": 181185,
+     "surplus": 278027,
+     "worksheetIncrement": 130866,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 31423
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 49329
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 46110
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4004
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "31201-002",
+   "coMuniCode": "31201",
+   "municipality": "ALGOMA",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2006-05-08",
+   "terminationDate": "2035-03-07",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 7109900,
+     "baseValue": 1910700,
+     "increment": 5199200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 7326300,
+     "baseValue": 1910700,
+     "increment": 5415600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 7485500,
+     "baseValue": 1910700,
+     "increment": 5574800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 9031700,
+     "baseValue": 1910700,
+     "increment": 7121000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 10765700,
+     "baseValue": 1782700,
+     "increment": 8983000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 8599200,
+     "baseValue": 1782700,
+     "increment": 6816500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -207856,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 10900,
+     "totalExpenditures": 51763,
+     "taxIncrement": 87944,
+     "debtProceeds": 0,
+     "totalRevenue": 88207,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -171412,
+     "surplus": -171412,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -171411,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 10050,
+     "totalExpenditures": 51150,
+     "taxIncrement": 105081,
+     "debtProceeds": 0,
+     "totalRevenue": 105689,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -116872,
+     "surplus": -116872,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -116871,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 9050,
+     "totalExpenditures": 50150,
+     "taxIncrement": 128592,
+     "debtProceeds": 0,
+     "totalRevenue": 129823,
+     "futureProjectCosts": 620315,
+     "futureProjectRevenue": 693546,
+     "endingBalance": -37198,
+     "surplus": 36033,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -37198,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 8525,
+     "totalExpenditures": 102202,
+     "taxIncrement": 137546,
+     "debtProceeds": 0,
+     "totalRevenue": 139400,
+     "futureProjectCosts": 532092,
+     "futureProjectRevenue": 720542,
+     "endingBalance": 0,
+     "surplus": 188450,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 6875,
+     "totalExpenditures": 140973,
+     "taxIncrement": 139742,
+     "debtProceeds": 0,
+     "totalRevenue": 140973,
+     "futureProjectCosts": 365087,
+     "futureProjectRevenue": 522799,
+     "endingBalance": 0,
+     "surplus": 157712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 5525,
+     "totalExpenditures": 129335,
+     "taxIncrement": 128104,
+     "debtProceeds": 0,
+     "totalRevenue": 129335,
+     "futureProjectCosts": 240995,
+     "futureProjectRevenue": 392707,
+     "endingBalance": 0,
+     "surplus": 151712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 4175,
+     "totalExpenditures": 140787,
+     "taxIncrement": 139556,
+     "debtProceeds": 0,
+     "totalRevenue": 140787,
+     "futureProjectCosts": 104953,
+     "futureProjectRevenue": 282462,
+     "endingBalance": 0,
+     "surplus": 177509,
+     "worksheetIncrement": 139556,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 34792
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 52358
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 48129
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4277
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 2625,
+     "totalExpenditures": 83516,
+     "taxIncrement": 165334,
+     "debtProceeds": 0,
+     "totalRevenue": 169239,
+     "futureProjectCosts": 53250,
+     "futureProjectRevenue": 119875,
+     "endingBalance": 85723,
+     "surplus": 152348,
+     "worksheetIncrement": 165334,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 39699
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 62322
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 58255
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 5058
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "31201-003",
+   "coMuniCode": "31201",
+   "municipality": "ALGOMA",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2018-12-03",
+   "terminationDate": "2046-12-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 2078100,
+     "baseValue": 517700,
+     "increment": 1560400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 2587200,
+     "baseValue": 517700,
+     "increment": 2069500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 3432500,
+     "baseValue": 517700,
+     "increment": 2914800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 5775900,
+     "baseValue": 517700,
+     "increment": 5258200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 6150200,
+     "baseValue": 517700,
+     "increment": 5632500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 6204500,
+     "baseValue": 517700,
+     "increment": 5686800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 6437300,
+     "baseValue": 517700,
+     "increment": 5919600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -50842,
+     "capitalExpenditures": 20476,
+     "adminCosts": 0,
+     "debtPrincipal": 36049,
+     "debtInterest": 25753,
+     "totalExpenditures": 158261,
+     "taxIncrement": 0,
+     "debtProceeds": 151666,
+     "totalRevenue": 151666,
+     "futureProjectCosts": 2479281,
+     "futureProjectRevenue": 2614448,
+     "endingBalance": -57437,
+     "surplus": 77730,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -57436,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41830,
+     "debtInterest": 29850,
+     "totalExpenditures": 185580,
+     "taxIncrement": 41281,
+     "debtProceeds": 151667,
+     "totalRevenue": 192948,
+     "futureProjectCosts": 2228795,
+     "futureProjectRevenue": 2387976,
+     "endingBalance": -50068,
+     "surplus": 109113,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -50068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 47321,
+     "debtInterest": 33788,
+     "totalExpenditures": 233125,
+     "taxIncrement": 53401,
+     "debtProceeds": 0,
+     "totalRevenue": 53401,
+     "futureProjectCosts": 3650262,
+     "futureProjectRevenue": 3894585,
+     "endingBalance": -229792,
+     "surplus": 14531,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -229792,
+     "capitalExpenditures": 559316,
+     "adminCosts": 0,
+     "debtPrincipal": 44955,
+     "debtInterest": 32098,
+     "totalExpenditures": 640495,
+     "taxIncrement": 66979,
+     "debtProceeds": 0,
+     "totalRevenue": 66979,
+     "futureProjectCosts": 2872451,
+     "futureProjectRevenue": 3756920,
+     "endingBalance": -803308,
+     "surplus": 81161,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -803308,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 854151,
+     "debtInterest": 26651,
+     "totalExpenditures": 883620,
+     "taxIncrement": 103049,
+     "debtProceeds": 1413467,
+     "totalRevenue": 1516516,
+     "futureProjectCosts": 2873322,
+     "futureProjectRevenue": 3059882,
+     "endingBalance": -170412,
+     "surplus": 16148,
+     "worksheetIncrement": 103049,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 25690
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 38662
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 35539
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3158
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -170412,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 132210,
+     "debtInterest": 83352,
+     "totalExpenditures": 217352,
+     "taxIncrement": 103667,
+     "debtProceeds": 0,
+     "totalRevenue": 103667,
+     "futureProjectCosts": 2509642,
+     "futureProjectRevenue": 2962382,
+     "endingBalance": -284097,
+     "surplus": 168643,
+     "worksheetIncrement": 103667,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 24892
+      },
+      {
+       "kind": "municipal",
+       "name": "ALGOMA",
+       "amount": 39076
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ALGOMA",
+       "amount": 36527
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3172
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "31201-004",
+   "coMuniCode": "31201",
+   "municipality": "ALGOMA",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2023-11-06",
+   "terminationDate": "2051-11-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 598500,
+     "baseValue": 417400,
+     "increment": 181100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 10051400,
+     "baseValue": 417400,
+     "increment": 9634000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 91522,
+     "capitalExpenditures": 84732,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 86522,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 4872,
+     "futureProjectCosts": 1671000,
+     "futureProjectRevenue": 1746620,
+     "endingBalance": 9872,
+     "surplus": 85492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "31201-005",
+   "coMuniCode": "31201",
+   "municipality": "ALGOMA",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 6371900,
+     "baseValue": 6219500,
+     "increment": 152400
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "31241-002",
+   "coMuniCode": "31241",
+   "municipality": "KEWAUNEE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "1994-07-21",
+   "terminationDate": "2024-07-21",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 7354200,
+     "baseValue": 399000,
+     "increment": 6955200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 7514600,
+     "baseValue": 399000,
+     "increment": 7115600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 8299500,
+     "baseValue": 399000,
+     "increment": 7900500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 12514900,
+     "baseValue": 399000,
+     "increment": 12115900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 92320,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 180000,
+     "debtInterest": 14681,
+     "totalExpenditures": 195024,
+     "taxIncrement": 132363,
+     "debtProceeds": 0,
+     "totalRevenue": 197056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 94352,
+     "surplus": 94352,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 94352,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 220000,
+     "debtInterest": 11647,
+     "totalExpenditures": 232734,
+     "taxIncrement": 153407,
+     "debtProceeds": 0,
+     "totalRevenue": 260184,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 121802,
+     "surplus": 121802,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 121802,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 235000,
+     "debtInterest": 7506,
+     "totalExpenditures": 244956,
+     "taxIncrement": 182718,
+     "debtProceeds": 0,
+     "totalRevenue": 245319,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 122165,
+     "surplus": 122165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 122165,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 245000,
+     "debtInterest": 0,
+     "totalExpenditures": 249177,
+     "taxIncrement": 190717,
+     "debtProceeds": 0,
+     "totalRevenue": 196571,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 69559,
+     "surplus": 69559,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 69559,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 231526,
+     "taxIncrement": 188936,
+     "debtProceeds": 0,
+     "totalRevenue": 189321,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27354,
+     "surplus": 27354,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 27354,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6914,
+     "taxIncrement": 175924,
+     "debtProceeds": 0,
+     "totalRevenue": 176073,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 196513,
+     "surplus": 196513,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "31241-003",
+   "coMuniCode": "31241",
+   "municipality": "KEWAUNEE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2020-07-13",
+   "terminationDate": "2040-07-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 5406600,
+     "baseValue": 5692100,
+     "increment": -285500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 5842700,
+     "baseValue": 5692100,
+     "increment": 150600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 7630600,
+     "baseValue": 5692100,
+     "increment": 1938500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 8010000,
+     "baseValue": 9076500,
+     "increment": -1066500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 8506000,
+     "baseValue": 9076500,
+     "increment": -570500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 17519200,
+     "baseValue": 9076500,
+     "increment": 8442700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -12555,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -17205,
+     "surplus": -17205,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -17205,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3226,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20431,
+     "surplus": -20431,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -20431,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15209,
+     "taxIncrement": 3353,
+     "debtProceeds": 0,
+     "totalRevenue": 3353,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -32287,
+     "surplus": -32287,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -32287,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 38862,
+     "debtProceeds": 0,
+     "totalRevenue": 38862,
+     "futureProjectCosts": 11363060,
+     "futureProjectRevenue": 11356485,
+     "endingBalance": 6575,
+     "surplus": 0,
+     "worksheetIncrement": 38862,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 9471
+      },
+      {
+       "kind": "municipal",
+       "name": "KEWAUNEE",
+       "amount": 13038
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KEWAUNEE",
+       "amount": 15189
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1164
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 6575,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2005,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2323,
+     "futureProjectCosts": 11361055,
+     "futureProjectRevenue": 11354162,
+     "endingBalance": 6893,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "31146-001",
+   "coMuniCode": "31146",
+   "municipality": "LUXEMBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "1995-09-05",
+   "terminationDate": "2022-09-05",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 39113300,
+     "baseValue": 4720200,
+     "increment": 34393100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 47149200,
+     "baseValue": 4720200,
+     "increment": 42429000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 53463200,
+     "baseValue": 4720200,
+     "increment": 48743000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -364406,
+     "capitalExpenditures": 297330,
+     "adminCosts": 24,
+     "debtPrincipal": 478019,
+     "debtInterest": 50782,
+     "totalExpenditures": 826305,
+     "taxIncrement": 583308,
+     "debtProceeds": 297330,
+     "totalRevenue": 884149,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -306562,
+     "surplus": -306562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -306562,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 444183,
+     "debtInterest": 59655,
+     "totalExpenditures": 503988,
+     "taxIncrement": 596473,
+     "debtProceeds": 0,
+     "totalRevenue": 604967,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -205583,
+     "surplus": -205583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -205583,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 433158,
+     "debtInterest": 46208,
+     "totalExpenditures": 479540,
+     "taxIncrement": 641276,
+     "debtProceeds": 0,
+     "totalRevenue": 656431,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28692,
+     "surplus": -28692,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -28692,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 362311,
+     "debtInterest": 37689,
+     "totalExpenditures": 400150,
+     "taxIncrement": 691016,
+     "debtProceeds": 0,
+     "totalRevenue": 712833,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 283991,
+     "surplus": 283991,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 283989,
+     "capitalExpenditures": 0,
+     "adminCosts": 7285,
+     "debtPrincipal": 526039,
+     "debtInterest": 45161,
+     "totalExpenditures": 2140784,
+     "taxIncrement": 1826525,
+     "debtProceeds": 0,
+     "totalRevenue": 1856795,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "31146-002",
+   "coMuniCode": "31146",
+   "municipality": "LUXEMBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "KEWAUNEE",
+   "createdDate": "2022-08-16",
+   "terminationDate": "2042-08-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 13960200,
+     "baseValue": 11785700,
+     "increment": 2174500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 25933000,
+     "baseValue": 11785700,
+     "increment": 14147300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 27005000,
+     "baseValue": 11678900,
+     "increment": 15326100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 36529400,
+     "baseValue": 11678900,
+     "increment": 24850500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -15256,
+     "capitalExpenditures": 0,
+     "adminCosts": 8472,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8472,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3000000,
+     "futureProjectRevenue": 3781197,
+     "endingBalance": -23728,
+     "surplus": 757469,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -23728,
+     "capitalExpenditures": 0,
+     "adminCosts": 6609,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6759,
+     "taxIncrement": 34124,
+     "debtProceeds": 0,
+     "totalRevenue": 34124,
+     "futureProjectCosts": 3000000,
+     "futureProjectRevenue": 3781197,
+     "endingBalance": 3637,
+     "surplus": 784834,
+     "worksheetIncrement": 34124,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 10902
+      },
+      {
+       "kind": "municipal",
+       "name": "LUXEMBURG",
+       "amount": 7432
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUXEMBURG-CASCO",
+       "amount": 14484
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1306
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3637,
+     "capitalExpenditures": 274839,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 274989,
+     "taxIncrement": 211089,
+     "debtProceeds": 0,
+     "totalRevenue": 213307,
+     "futureProjectCosts": 2344524,
+     "futureProjectRevenue": 2375528,
+     "endingBalance": -58045,
+     "surplus": -27041,
+     "worksheetIncrement": 211089,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "KEWAUNEE",
+       "amount": 64168
+      },
+      {
+       "kind": "municipal",
+       "name": "LUXEMBURG",
+       "amount": 46898
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUXEMBURG-CASCO",
+       "amount": 92057
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 7966
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

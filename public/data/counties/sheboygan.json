@@ -1,0 +1,7416 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "SHEBOYGAN",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "59111-001",
+   "coMuniCode": "59111",
+   "municipality": "CASCADE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2011-07-12",
+   "terminationDate": "2031-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 1237500,
+     "baseValue": 577000,
+     "increment": 660500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 1229700,
+     "baseValue": 577000,
+     "increment": 652700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 1246900,
+     "baseValue": 577000,
+     "increment": 669900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 1450400,
+     "baseValue": 577000,
+     "increment": 873400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 1639300,
+     "baseValue": 577000,
+     "increment": 1062300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 1666500,
+     "baseValue": 577000,
+     "increment": 1089500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 1734800,
+     "baseValue": 577000,
+     "increment": 1157800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -170440,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5113,
+     "totalExpenditures": 5263,
+     "taxIncrement": 11870,
+     "debtProceeds": 0,
+     "totalRevenue": 11870,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -163833,
+     "surplus": -163833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -163834,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 4915,
+     "totalExpenditures": 6565,
+     "taxIncrement": 11364,
+     "debtProceeds": 0,
+     "totalRevenue": 11364,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -159035,
+     "surplus": -159035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -159035,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 4771,
+     "totalExpenditures": 5671,
+     "taxIncrement": 12034,
+     "debtProceeds": 0,
+     "totalRevenue": 12034,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -152672,
+     "surplus": -152672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -152672,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 4580,
+     "totalExpenditures": 5480,
+     "taxIncrement": 11828,
+     "debtProceeds": 0,
+     "totalRevenue": 11828,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -146324,
+     "surplus": -146324,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -146324,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 4390,
+     "totalExpenditures": 5290,
+     "taxIncrement": 11083,
+     "debtProceeds": 0,
+     "totalRevenue": 11083,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -140531,
+     "surplus": -140531,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -140531,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 4216,
+     "totalExpenditures": 5116,
+     "taxIncrement": 9793,
+     "debtProceeds": 0,
+     "totalRevenue": 9793,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -135854,
+     "surplus": -135854,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -135853,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4076,
+     "totalExpenditures": 4226,
+     "taxIncrement": 11711,
+     "debtProceeds": 0,
+     "totalRevenue": 11711,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -128368,
+     "surplus": -128368,
+     "worksheetIncrement": 11711,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 3551
+      },
+      {
+       "kind": "municipal",
+       "name": "CASCADE",
+       "amount": 2255
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 5404
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 501
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -128368,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 3851,
+     "totalExpenditures": 4751,
+     "taxIncrement": 13475,
+     "debtProceeds": 0,
+     "totalRevenue": 13475,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -119644,
+     "surplus": -119644,
+     "worksheetIncrement": 13475,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 3980
+      },
+      {
+       "kind": "municipal",
+       "name": "CASCADE",
+       "amount": 2503
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 6414
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 578
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59112-001",
+   "coMuniCode": "59112",
+   "municipality": "CEDAR GROVE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2009-09-14",
+   "terminationDate": "2036-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 852300,
+     "baseValue": 244800,
+     "increment": 607500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 878800,
+     "baseValue": 244800,
+     "increment": 634000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 975800,
+     "baseValue": 244800,
+     "increment": 731000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 1116100,
+     "baseValue": 244800,
+     "increment": 871300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 2064300,
+     "baseValue": 221500,
+     "increment": 1842800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 165600,
+     "baseValue": 221500,
+     "increment": -55900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 1115600,
+     "baseValue": 221500,
+     "increment": 894100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -173571,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4339,
+     "totalExpenditures": 4889,
+     "taxIncrement": 13128,
+     "debtProceeds": 0,
+     "totalRevenue": 13426,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -165034,
+     "surplus": -165034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -165034,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4125,
+     "totalExpenditures": 7194,
+     "taxIncrement": 12983,
+     "debtProceeds": 0,
+     "totalRevenue": 13302,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -158926,
+     "surplus": -158926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -158926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3973,
+     "totalExpenditures": 6282,
+     "taxIncrement": 12694,
+     "debtProceeds": 0,
+     "totalRevenue": 12999,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -152209,
+     "surplus": -152209,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -152209,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3805,
+     "totalExpenditures": 4627,
+     "taxIncrement": 13137,
+     "debtProceeds": 0,
+     "totalRevenue": 13442,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -143394,
+     "surplus": -143394,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -143393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3585,
+     "totalExpenditures": 4610,
+     "taxIncrement": 12861,
+     "debtProceeds": 0,
+     "totalRevenue": 13166,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -134837,
+     "surplus": -134837,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -134837,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3371,
+     "totalExpenditures": 4371,
+     "taxIncrement": 13473,
+     "debtProceeds": 0,
+     "totalRevenue": 13778,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -125430,
+     "surplus": -125430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -125429,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3136,
+     "totalExpenditures": 4201,
+     "taxIncrement": 14462,
+     "debtProceeds": 0,
+     "totalRevenue": 14767,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -114863,
+     "surplus": -114863,
+     "worksheetIncrement": 14462,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 3273
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDAR GROVE",
+       "amount": 4909
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDAR GROVE-BELGIUM AREA",
+       "amount": 5780
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 500
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -114863,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2872,
+     "totalExpenditures": 3948,
+     "taxIncrement": 28908,
+     "debtProceeds": 0,
+     "totalRevenue": 30246,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -88565,
+     "surplus": -88565,
+     "worksheetIncrement": 28908,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 6352
+      },
+      {
+       "kind": "municipal",
+       "name": "CEDAR GROVE",
+       "amount": 9151
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CEDAR GROVE-BELGIUM AREA",
+       "amount": 12402
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1003
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59112-002",
+   "coMuniCode": "59112",
+   "municipality": "CEDAR GROVE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2017-09-11",
+   "terminationDate": "2037-09-11",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -19544,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1750,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -21294,
+     "surplus": -21294,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -21294,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 400,
+     "taxIncrement": 620,
+     "debtProceeds": 0,
+     "totalRevenue": 620,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -21074,
+     "surplus": -21074,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59112-003",
+   "coMuniCode": "59112",
+   "municipality": "CEDAR GROVE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2023-07-05",
+   "terminationDate": "2043-07-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 15334100,
+     "baseValue": 16534200,
+     "increment": -1200100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 16928800,
+     "baseValue": 16534200,
+     "increment": 394600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 18423400,
+     "baseValue": 16534200,
+     "increment": 1889200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 234899,
+     "adminCosts": 1386,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 290187,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -290187,
+     "surplus": -290187,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -290188,
+     "capitalExpenditures": 16629,
+     "adminCosts": 976,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19521,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -309709,
+     "surplus": -309709,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59121-002",
+   "coMuniCode": "59121",
+   "municipality": "ELKHART LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2013-05-20",
+   "terminationDate": "2033-05-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 29530300,
+     "baseValue": 11635700,
+     "increment": 17894600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 32826700,
+     "baseValue": 11635700,
+     "increment": 21191000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 38989600,
+     "baseValue": 11635700,
+     "increment": 27353900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 46892600,
+     "baseValue": 11635700,
+     "increment": 35256900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 49351700,
+     "baseValue": 10561600,
+     "increment": 38790100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 67338500,
+     "baseValue": 10561600,
+     "increment": 56776900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 72766600,
+     "baseValue": 10561600,
+     "increment": 62205000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -227572,
+     "capitalExpenditures": 3300,
+     "adminCosts": 5817,
+     "debtPrincipal": 110500,
+     "debtInterest": 53493,
+     "totalExpenditures": 401837,
+     "taxIncrement": 215586,
+     "debtProceeds": 0,
+     "totalRevenue": 238121,
+     "futureProjectCosts": 6533860,
+     "futureProjectRevenue": 7027705,
+     "endingBalance": -391288,
+     "surplus": 102557,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -391288,
+     "capitalExpenditures": 0,
+     "adminCosts": 7293,
+     "debtPrincipal": 111500,
+     "debtInterest": 51264,
+     "totalExpenditures": 246039,
+     "taxIncrement": 261975,
+     "debtProceeds": 0,
+     "totalRevenue": 266319,
+     "futureProjectCosts": 5676196,
+     "futureProjectRevenue": 6832680,
+     "endingBalance": -371008,
+     "surplus": 785476,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -371008,
+     "capitalExpenditures": 107385,
+     "adminCosts": 9762,
+     "debtPrincipal": 147500,
+     "debtInterest": 75739,
+     "totalExpenditures": 2448424,
+     "taxIncrement": 307220,
+     "debtProceeds": 2155000,
+     "totalRevenue": 2467785,
+     "futureProjectCosts": 5411197,
+     "futureProjectRevenue": 6261085,
+     "endingBalance": -351647,
+     "surplus": 498241,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -351647,
+     "capitalExpenditures": 16492,
+     "adminCosts": 10929,
+     "debtPrincipal": 148500,
+     "debtInterest": 98500,
+     "totalExpenditures": 279680,
+     "taxIncrement": 311039,
+     "debtProceeds": 0,
+     "totalRevenue": 420515,
+     "futureProjectCosts": 5169989,
+     "futureProjectRevenue": 5527236,
+     "endingBalance": -210812,
+     "surplus": 146435,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -210812,
+     "capitalExpenditures": 0,
+     "adminCosts": 23762,
+     "debtPrincipal": 174500,
+     "debtInterest": 94571,
+     "totalExpenditures": 313832,
+     "taxIncrement": 359609,
+     "debtProceeds": 0,
+     "totalRevenue": 367746,
+     "futureProjectCosts": 5613336,
+     "futureProjectRevenue": 6585783,
+     "endingBalance": -156898,
+     "surplus": 815549,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -156898,
+     "capitalExpenditures": 0,
+     "adminCosts": 25391,
+     "debtPrincipal": 190500,
+     "debtInterest": 90000,
+     "totalExpenditures": 328581,
+     "taxIncrement": 432071,
+     "debtProceeds": 0,
+     "totalRevenue": 440208,
+     "futureProjectCosts": 5141983,
+     "futureProjectRevenue": 5400000,
+     "endingBalance": -45271,
+     "surplus": 212746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -45271,
+     "capitalExpenditures": 0,
+     "adminCosts": 27738,
+     "debtPrincipal": 231000,
+     "debtInterest": 84648,
+     "totalExpenditures": 464923,
+     "taxIncrement": 514290,
+     "debtProceeds": 0,
+     "totalRevenue": 522427,
+     "futureProjectCosts": 4445370,
+     "futureProjectRevenue": 4860000,
+     "endingBalance": 12233,
+     "surplus": 426863,
+     "worksheetIncrement": 514290,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 132465
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 132059
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 229535
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 20231
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 12233,
+     "capitalExpenditures": 0,
+     "adminCosts": 31005,
+     "debtPrincipal": 257000,
+     "debtInterest": 78526,
+     "totalExpenditures": 368136,
+     "taxIncrement": 503652,
+     "debtProceeds": 0,
+     "totalRevenue": 599061,
+     "futureProjectCosts": 4217281,
+     "futureProjectRevenue": 4480000,
+     "endingBalance": 243158,
+     "surplus": 505877,
+     "worksheetIncrement": 503652,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 133709
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 127564
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 221258
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 21121
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59121-003",
+   "coMuniCode": "59121",
+   "municipality": "ELKHART LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2013-09-17",
+   "terminationDate": "2033-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 8031500,
+     "baseValue": 1850100,
+     "increment": 6181400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 8259800,
+     "baseValue": 1850100,
+     "increment": 6409700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 8518200,
+     "baseValue": 1850100,
+     "increment": 6668100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 7832700,
+     "baseValue": 1850100,
+     "increment": 5982600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 8601700,
+     "baseValue": 1699300,
+     "increment": 6902400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 11077700,
+     "baseValue": 1699300,
+     "increment": 9378400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 11552200,
+     "baseValue": 1699300,
+     "increment": 9852900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 59215,
+     "capitalExpenditures": 0,
+     "adminCosts": 1939,
+     "debtPrincipal": 50000,
+     "debtInterest": 33175,
+     "totalExpenditures": 88314,
+     "taxIncrement": 100288,
+     "debtProceeds": 0,
+     "totalRevenue": 100760,
+     "futureProjectCosts": 1516292,
+     "futureProjectRevenue": 1498000,
+     "endingBalance": 71661,
+     "surplus": 53369,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 71661,
+     "capitalExpenditures": 0,
+     "adminCosts": 2001,
+     "debtPrincipal": 60000,
+     "debtInterest": 32125,
+     "totalExpenditures": 97276,
+     "taxIncrement": 100182,
+     "debtProceeds": 0,
+     "totalRevenue": 100677,
+     "futureProjectCosts": 1419232,
+     "futureProjectRevenue": 1409029,
+     "endingBalance": 75062,
+     "surplus": 64859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 75063,
+     "capitalExpenditures": 0,
+     "adminCosts": 2182,
+     "debtPrincipal": 70000,
+     "debtInterest": 30709,
+     "totalExpenditures": 105406,
+     "taxIncrement": 105655,
+     "debtProceeds": 0,
+     "totalRevenue": 106077,
+     "futureProjectCosts": 1246323,
+     "futureProjectRevenue": 1248000,
+     "endingBalance": 75734,
+     "surplus": 77411,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 75734,
+     "capitalExpenditures": 0,
+     "adminCosts": 2240,
+     "debtPrincipal": 65000,
+     "debtInterest": 29101,
+     "totalExpenditures": 98241,
+     "taxIncrement": 107443,
+     "debtProceeds": 0,
+     "totalRevenue": 109167,
+     "futureProjectCosts": 1284285,
+     "futureProjectRevenue": 1248000,
+     "endingBalance": 86660,
+     "surplus": 50375,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 86660,
+     "capitalExpenditures": 0,
+     "adminCosts": 2476,
+     "debtPrincipal": 70000,
+     "debtInterest": 27472,
+     "totalExpenditures": 102061,
+     "taxIncrement": 108772,
+     "debtProceeds": 0,
+     "totalRevenue": 110159,
+     "futureProjectCosts": 1117353,
+     "futureProjectRevenue": 1166000,
+     "endingBalance": 94758,
+     "surplus": 143405,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 94758,
+     "capitalExpenditures": 0,
+     "adminCosts": 2555,
+     "debtPrincipal": 75000,
+     "debtInterest": 25679,
+     "totalExpenditures": 104484,
+     "taxIncrement": 105327,
+     "debtProceeds": 0,
+     "totalRevenue": 107602,
+     "futureProjectCosts": 1013377,
+     "futureProjectRevenue": 1060000,
+     "endingBalance": 97876,
+     "surplus": 144499,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 97876,
+     "capitalExpenditures": 0,
+     "adminCosts": 2743,
+     "debtPrincipal": 75000,
+     "debtInterest": 23789,
+     "totalExpenditures": 102982,
+     "taxIncrement": 87268,
+     "debtProceeds": 0,
+     "totalRevenue": 92883,
+     "futureProjectCosts": 903577,
+     "futureProjectRevenue": 855000,
+     "endingBalance": 87777,
+     "surplus": 39200,
+     "worksheetIncrement": 87268,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 22477
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 22409
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 38949
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3433
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 87777,
+     "capitalExpenditures": 0,
+     "adminCosts": 2845,
+     "debtPrincipal": 80000,
+     "debtInterest": 21807,
+     "totalExpenditures": 106002,
+     "taxIncrement": 89621,
+     "debtProceeds": 0,
+     "totalRevenue": 94579,
+     "futureProjectCosts": 797630,
+     "futureProjectRevenue": 752000,
+     "endingBalance": 76354,
+     "surplus": 30724,
+     "worksheetIncrement": 89621,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 23793
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 22699
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 39371
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3758
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59121-004",
+   "coMuniCode": "59121",
+   "municipality": "ELKHART LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2015-08-17",
+   "terminationDate": "2035-08-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 11906100,
+     "baseValue": 711400,
+     "increment": 11194700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 12819700,
+     "baseValue": 711400,
+     "increment": 12108300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 13222200,
+     "baseValue": 711400,
+     "increment": 12510800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 21638400,
+     "baseValue": 5525700,
+     "increment": 16112700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 25580700,
+     "baseValue": 6219600,
+     "increment": 19361100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 58507900,
+     "baseValue": 6219600,
+     "increment": 52288300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 71019600,
+     "baseValue": 6219600,
+     "increment": 64800000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -62500,
+     "capitalExpenditures": 9717,
+     "adminCosts": 5817,
+     "debtPrincipal": 15000,
+     "debtInterest": 28705,
+     "totalExpenditures": 69850,
+     "taxIncrement": 124072,
+     "debtProceeds": 0,
+     "totalRevenue": 124076,
+     "futureProjectCosts": 1748090,
+     "futureProjectRevenue": 2975000,
+     "endingBalance": -8274,
+     "surplus": 1218636,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -8273,
+     "capitalExpenditures": 19650,
+     "adminCosts": 5990,
+     "debtPrincipal": 50000,
+     "debtInterest": 28070,
+     "totalExpenditures": 168840,
+     "taxIncrement": 172443,
+     "debtProceeds": 0,
+     "totalRevenue": 172490,
+     "futureProjectCosts": 1921410,
+     "futureProjectRevenue": 2784000,
+     "endingBalance": -4623,
+     "surplus": 857967,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -4623,
+     "capitalExpenditures": 0,
+     "adminCosts": 7092,
+     "debtPrincipal": 50000,
+     "debtInterest": 26945,
+     "totalExpenditures": 165987,
+     "taxIncrement": 194407,
+     "debtProceeds": 0,
+     "totalRevenue": 194418,
+     "futureProjectCosts": 1922455,
+     "futureProjectRevenue": 2850000,
+     "endingBalance": 23808,
+     "surplus": 951353,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 23808,
+     "capitalExpenditures": 0,
+     "adminCosts": 7841,
+     "debtPrincipal": 55000,
+     "debtInterest": 25633,
+     "totalExpenditures": 170624,
+     "taxIncrement": 194583,
+     "debtProceeds": 0,
+     "totalRevenue": 194728,
+     "futureProjectCosts": 1798212,
+     "futureProjectRevenue": 2800000,
+     "endingBalance": 47912,
+     "surplus": 1049700,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 47913,
+     "capitalExpenditures": 0,
+     "adminCosts": 13201,
+     "debtPrincipal": 55000,
+     "debtInterest": 24253,
+     "totalExpenditures": 117928,
+     "taxIncrement": 205476,
+     "debtProceeds": 0,
+     "totalRevenue": 205860,
+     "futureProjectCosts": 6435359,
+     "futureProjectRevenue": 6594041,
+     "endingBalance": 135845,
+     "surplus": 294527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 135845,
+     "capitalExpenditures": 87905,
+     "adminCosts": 15313,
+     "debtPrincipal": 60000,
+     "debtInterest": 22820,
+     "totalExpenditures": 246668,
+     "taxIncrement": 197615,
+     "debtProceeds": 0,
+     "totalRevenue": 199435,
+     "futureProjectCosts": 5701285,
+     "futureProjectRevenue": 5995394,
+     "endingBalance": 88612,
+     "surplus": 382721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 88612,
+     "capitalExpenditures": 1778287,
+     "adminCosts": 17003,
+     "debtPrincipal": 60000,
+     "debtInterest": 51797,
+     "totalExpenditures": 2732193,
+     "taxIncrement": 235035,
+     "debtProceeds": 2510000,
+     "totalRevenue": 2870057,
+     "futureProjectCosts": 5749365,
+     "futureProjectRevenue": 6469500,
+     "endingBalance": 226476,
+     "surplus": 946611,
+     "worksheetIncrement": 235035,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 60537
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 60352
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 104900
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 9246
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 226476,
+     "capitalExpenditures": 61144,
+     "adminCosts": 31546,
+     "debtPrincipal": 60000,
+     "debtInterest": 88320,
+     "totalExpenditures": 501474,
+     "taxIncrement": 251385,
+     "debtProceeds": 0,
+     "totalRevenue": 290521,
+     "futureProjectCosts": 5729936,
+     "futureProjectRevenue": 6387000,
+     "endingBalance": 15523,
+     "surplus": 672587,
+     "worksheetIncrement": 251385,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 66737
+      },
+      {
+       "kind": "municipal",
+       "name": "ELKHART LAKE",
+       "amount": 63671
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 110435
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 10542
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59131-001",
+   "coMuniCode": "59131",
+   "municipality": "GLENBEULAH",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2004-10-13",
+   "terminationDate": "2031-10-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 3775800,
+     "baseValue": 1862900,
+     "increment": 1912900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4154800,
+     "baseValue": 1862900,
+     "increment": 2291900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 4770500,
+     "baseValue": 1862900,
+     "increment": 2907600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 5521300,
+     "baseValue": 1862900,
+     "increment": 3658400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 5666800,
+     "baseValue": 1862900,
+     "increment": 3803900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 5641400,
+     "baseValue": 1862900,
+     "increment": 3778500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 6564900,
+     "baseValue": 1862900,
+     "increment": 4702000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -441192,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 14567,
+     "debtInterest": 5731,
+     "totalExpenditures": 21348,
+     "taxIncrement": 31344,
+     "debtProceeds": 0,
+     "totalRevenue": 31832,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -430708,
+     "surplus": -430708,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -430708,
+     "capitalExpenditures": 0,
+     "adminCosts": 515,
+     "debtPrincipal": 14566,
+     "debtInterest": 4965,
+     "totalExpenditures": 20596,
+     "taxIncrement": 32423,
+     "debtProceeds": 0,
+     "totalRevenue": 33024,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -418280,
+     "surplus": -418280,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -418280,
+     "capitalExpenditures": 0,
+     "adminCosts": 515,
+     "debtPrincipal": 89771,
+     "debtInterest": 0,
+     "totalExpenditures": 91011,
+     "taxIncrement": 37138,
+     "debtProceeds": 89946,
+     "totalRevenue": 129320,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -379971,
+     "surplus": -379971,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -379971,
+     "capitalExpenditures": 0,
+     "adminCosts": 515,
+     "debtPrincipal": 93302,
+     "debtInterest": 0,
+     "totalExpenditures": 94367,
+     "taxIncrement": 37043,
+     "debtProceeds": 77261,
+     "totalRevenue": 114804,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -359534,
+     "surplus": -359534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -359535,
+     "capitalExpenditures": 0,
+     "adminCosts": 515,
+     "debtPrincipal": 14884,
+     "debtInterest": 0,
+     "totalExpenditures": 15949,
+     "taxIncrement": 43215,
+     "debtProceeds": 0,
+     "totalRevenue": 60334,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -315150,
+     "surplus": -315150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -315150,
+     "capitalExpenditures": 524,
+     "adminCosts": 400,
+     "debtPrincipal": 14527,
+     "debtInterest": 0,
+     "totalExpenditures": 15601,
+     "taxIncrement": 50276,
+     "debtProceeds": 0,
+     "totalRevenue": 52512,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -278239,
+     "surplus": -278239,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -278239,
+     "capitalExpenditures": 0,
+     "adminCosts": 520,
+     "debtPrincipal": 12729,
+     "debtInterest": 1445,
+     "totalExpenditures": 15244,
+     "taxIncrement": 58574,
+     "debtProceeds": 0,
+     "totalRevenue": 74984,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -218499,
+     "surplus": -218499,
+     "worksheetIncrement": 58574,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 14873
+      },
+      {
+       "kind": "municipal",
+       "name": "GLENBEULAH",
+       "amount": 17784
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 23818
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2099
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -218499,
+     "capitalExpenditures": 0,
+     "adminCosts": 520,
+     "debtPrincipal": 12730,
+     "debtInterest": 1088,
+     "totalExpenditures": 14888,
+     "taxIncrement": 54968,
+     "debtProceeds": 0,
+     "totalRevenue": 58474,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -174913,
+     "surplus": -174913,
+     "worksheetIncrement": 54968,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 14251
+      },
+      {
+       "kind": "municipal",
+       "name": "GLENBEULAH",
+       "amount": 16948
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ELKHART LAKE-GLENBEULAH",
+       "amount": 21698
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2071
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59135-001",
+   "coMuniCode": "59135",
+   "municipality": "HOWARDS GROVE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2005-05-03",
+   "terminationDate": "2032-05-03",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 2655600,
+     "baseValue": 1793600,
+     "increment": 862000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 2895500,
+     "baseValue": 1793600,
+     "increment": 1101900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -21837,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 945,
+     "taxIncrement": 10325,
+     "debtProceeds": 0,
+     "totalRevenue": 10476,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12306,
+     "surplus": -22306,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -12306,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 950,
+     "taxIncrement": 11779,
+     "debtProceeds": 0,
+     "totalRevenue": 11779,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1477,
+     "surplus": -11477,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1477,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 950,
+     "taxIncrement": 14227,
+     "debtProceeds": 0,
+     "totalRevenue": 14227,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11800,
+     "surplus": 6800,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 11800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 949,
+     "taxIncrement": 15317,
+     "debtProceeds": 0,
+     "totalRevenue": 15317,
+     "futureProjectCosts": 6000,
+     "futureProjectRevenue": 18800,
+     "endingBalance": 26168,
+     "surplus": 38968,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59135-002",
+   "coMuniCode": "59135",
+   "municipality": "HOWARDS GROVE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2011-02-01",
+   "terminationDate": "2031-02-01",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 3738300,
+     "baseValue": 72900,
+     "increment": 3665400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 4049000,
+     "baseValue": 72900,
+     "increment": 3976100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 13108,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41591,
+     "debtInterest": 5196,
+     "totalExpenditures": 48146,
+     "taxIncrement": 52955,
+     "debtProceeds": 0,
+     "totalRevenue": 67510,
+     "futureProjectCosts": 150000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32472,
+     "surplus": -117528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 18673,
+     "capitalExpenditures": 0,
+     "adminCosts": 152,
+     "debtPrincipal": 42828,
+     "debtInterest": 3959,
+     "totalExpenditures": 47889,
+     "taxIncrement": 52928,
+     "debtProceeds": 0,
+     "totalRevenue": 67129,
+     "futureProjectCosts": 70000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 37913,
+     "surplus": -32087,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 37913,
+     "capitalExpenditures": 0,
+     "adminCosts": 800,
+     "debtPrincipal": 0,
+     "debtInterest": 2685,
+     "totalExpenditures": 47737,
+     "taxIncrement": 65028,
+     "debtProceeds": 0,
+     "totalRevenue": 70724,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60900,
+     "surplus": 40900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 60900,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45428,
+     "debtInterest": 1292,
+     "totalExpenditures": 47865,
+     "taxIncrement": 65132,
+     "debtProceeds": 0,
+     "totalRevenue": 70825,
+     "futureProjectCosts": 12000,
+     "futureProjectRevenue": 68128,
+     "endingBalance": 83860,
+     "surplus": 139988,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59165-001",
+   "coMuniCode": "59165",
+   "municipality": "OOSTBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "1999-04-12",
+   "terminationDate": "2025-04-12",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 22592200,
+     "baseValue": 403600,
+     "increment": 22188600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 23499000,
+     "baseValue": 403600,
+     "increment": 23095400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 27866400,
+     "baseValue": 403600,
+     "increment": 27462800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 29753500,
+     "baseValue": 403600,
+     "increment": 29349900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -821591,
+     "capitalExpenditures": 34703,
+     "adminCosts": 0,
+     "debtPrincipal": 356905,
+     "debtInterest": 62919,
+     "totalExpenditures": 459503,
+     "taxIncrement": 462268,
+     "debtProceeds": 0,
+     "totalRevenue": 466464,
+     "futureProjectCosts": 2238235,
+     "futureProjectRevenue": 0,
+     "endingBalance": -814630,
+     "surplus": -3052865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -814630,
+     "capitalExpenditures": 1500,
+     "adminCosts": 0,
+     "debtPrincipal": 377730,
+     "debtInterest": 55283,
+     "totalExpenditures": 436748,
+     "taxIncrement": 460267,
+     "debtProceeds": 0,
+     "totalRevenue": 466508,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -784870,
+     "surplus": -784870,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -784870,
+     "capitalExpenditures": 4260,
+     "adminCosts": 0,
+     "debtPrincipal": 386866,
+     "debtInterest": 47363,
+     "totalExpenditures": 445192,
+     "taxIncrement": 462839,
+     "debtProceeds": 0,
+     "totalRevenue": 474197,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -755865,
+     "surplus": -755865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -755865,
+     "capitalExpenditures": 0,
+     "adminCosts": 16550,
+     "debtPrincipal": 480233,
+     "debtInterest": 39040,
+     "totalExpenditures": 539709,
+     "taxIncrement": 470364,
+     "debtProceeds": 71906,
+     "totalRevenue": 904042,
+     "futureProjectCosts": 1407714,
+     "futureProjectRevenue": 2146350,
+     "endingBalance": -391532,
+     "surplus": 347104,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -391532,
+     "capitalExpenditures": 0,
+     "adminCosts": 13753,
+     "debtPrincipal": 336314,
+     "debtInterest": 29455,
+     "totalExpenditures": 390219,
+     "taxIncrement": 467204,
+     "debtProceeds": 0,
+     "totalRevenue": 574227,
+     "futureProjectCosts": 1407714,
+     "futureProjectRevenue": 1817833,
+     "endingBalance": -207524,
+     "surplus": 202595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -207525,
+     "capitalExpenditures": 0,
+     "adminCosts": 7182,
+     "debtPrincipal": 359498,
+     "debtInterest": 20166,
+     "totalExpenditures": 386846,
+     "taxIncrement": 532851,
+     "debtProceeds": 0,
+     "totalRevenue": 550454,
+     "futureProjectCosts": 610998,
+     "futureProjectRevenue": 500031,
+     "endingBalance": -43917,
+     "surplus": -154884,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59165-002",
+   "coMuniCode": "59165",
+   "municipality": "OOSTBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2001-08-13",
+   "terminationDate": "2038-08-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 16832200,
+     "baseValue": 5477800,
+     "increment": 11354400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 19042100,
+     "baseValue": 5477800,
+     "increment": 13564300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 20162900,
+     "baseValue": 5477800,
+     "increment": 14685100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 20682400,
+     "baseValue": 5477800,
+     "increment": 15204600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 19041300,
+     "baseValue": 5477800,
+     "increment": 13563500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 22718800,
+     "baseValue": 5477800,
+     "increment": 17241000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 23469300,
+     "baseValue": 5477800,
+     "increment": 17991500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -925112,
+     "capitalExpenditures": 8647,
+     "adminCosts": 0,
+     "debtPrincipal": 297588,
+     "debtInterest": 57824,
+     "totalExpenditures": 366591,
+     "taxIncrement": 208777,
+     "debtProceeds": 0,
+     "totalRevenue": 214822,
+     "futureProjectCosts": 2294943,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1076881,
+     "surplus": -3371824,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1076881,
+     "capitalExpenditures": 43226,
+     "adminCosts": 0,
+     "debtPrincipal": 331236,
+     "debtInterest": 86233,
+     "totalExpenditures": 466722,
+     "taxIncrement": 208270,
+     "debtProceeds": 34082,
+     "totalRevenue": 258503,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1285100,
+     "surplus": -1285100,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1285100,
+     "capitalExpenditures": 1038,
+     "adminCosts": 0,
+     "debtPrincipal": 211964,
+     "debtInterest": 41497,
+     "totalExpenditures": 260799,
+     "taxIncrement": 215211,
+     "debtProceeds": 0,
+     "totalRevenue": 223515,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1322384,
+     "surplus": -1322384,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1322384,
+     "capitalExpenditures": 0,
+     "adminCosts": 3414,
+     "debtPrincipal": 627408,
+     "debtInterest": 34877,
+     "totalExpenditures": 675335,
+     "taxIncrement": 210133,
+     "debtProceeds": 396493,
+     "totalRevenue": 632176,
+     "futureProjectCosts": 1651770,
+     "futureProjectRevenue": 4241453,
+     "endingBalance": -1365543,
+     "surplus": 1224140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1365543,
+     "capitalExpenditures": 0,
+     "adminCosts": 50,
+     "debtPrincipal": 257314,
+     "debtInterest": 21838,
+     "totalExpenditures": 282772,
+     "taxIncrement": 262004,
+     "debtProceeds": 0,
+     "totalRevenue": 270308,
+     "futureProjectCosts": 1327654,
+     "futureProjectRevenue": 4784087,
+     "endingBalance": -1378007,
+     "surplus": 2078426,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1378006,
+     "capitalExpenditures": 0,
+     "adminCosts": 3544,
+     "debtPrincipal": 253624,
+     "debtInterest": 16626,
+     "totalExpenditures": 273794,
+     "taxIncrement": 277212,
+     "debtProceeds": 0,
+     "totalRevenue": 285516,
+     "futureProjectCosts": 877405,
+     "futureProjectRevenue": 3922050,
+     "endingBalance": -1366284,
+     "surplus": 1678361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1366284,
+     "capitalExpenditures": 0,
+     "adminCosts": 3173,
+     "debtPrincipal": 254021,
+     "debtInterest": 12307,
+     "totalExpenditures": 269501,
+     "taxIncrement": 253166,
+     "debtProceeds": 0,
+     "totalRevenue": 261470,
+     "futureProjectCosts": 631096,
+     "futureProjectRevenue": 2005411,
+     "endingBalance": -1374315,
+     "surplus": 0,
+     "worksheetIncrement": 253166,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 57126
+      },
+      {
+       "kind": "municipal",
+       "name": "OOSTBURG",
+       "amount": 83872
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OOSTBURG",
+       "amount": 103444
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 8724
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1374315,
+     "capitalExpenditures": 0,
+     "adminCosts": 3890,
+     "debtPrincipal": 262635,
+     "debtInterest": 11004,
+     "totalExpenditures": 277679,
+     "taxIncrement": 203925,
+     "debtProceeds": 0,
+     "totalRevenue": 220024,
+     "futureProjectCosts": 390748,
+     "futureProjectRevenue": 1822718,
+     "endingBalance": -1431970,
+     "surplus": 0,
+     "worksheetIncrement": 203925,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 46753
+      },
+      {
+       "kind": "municipal",
+       "name": "OOSTBURG",
+       "amount": 65448
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OOSTBURG",
+       "amount": 84338
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 7386
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59165-003",
+   "coMuniCode": "59165",
+   "municipality": "OOSTBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2017-03-13",
+   "terminationDate": "2038-03-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 18213600,
+     "baseValue": 708100,
+     "increment": 17505500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 18849900,
+     "baseValue": 708100,
+     "increment": 18141800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 24288300,
+     "baseValue": 708100,
+     "increment": 23580200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 31944000,
+     "baseValue": 708100,
+     "increment": 31235900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 27072200,
+     "baseValue": 708100,
+     "increment": 26364100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 27626600,
+     "baseValue": 708100,
+     "increment": 26918500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 29432800,
+     "baseValue": 708100,
+     "increment": 28724700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1746263,
+     "capitalExpenditures": 283308,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 61377,
+     "totalExpenditures": 347118,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2073400,
+     "futureProjectCosts": 1606409,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19981,
+     "surplus": -1626390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -19981,
+     "capitalExpenditures": 455950,
+     "adminCosts": 2121,
+     "debtPrincipal": 0,
+     "debtInterest": 142186,
+     "totalExpenditures": 600407,
+     "taxIncrement": 150023,
+     "debtProceeds": 537376,
+     "totalRevenue": 687399,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67011,
+     "surplus": 67011,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 67011,
+     "capitalExpenditures": 275031,
+     "adminCosts": 0,
+     "debtPrincipal": 122222,
+     "debtInterest": 106348,
+     "totalExpenditures": 506002,
+     "taxIncrement": 368712,
+     "debtProceeds": 10667,
+     "totalRevenue": 379379,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59612,
+     "surplus": -59612,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -59612,
+     "capitalExpenditures": 7770,
+     "adminCosts": 163,
+     "debtPrincipal": 627778,
+     "debtInterest": 95859,
+     "totalExpenditures": 746114,
+     "taxIncrement": 354811,
+     "debtProceeds": 558055,
+     "totalRevenue": 980007,
+     "futureProjectCosts": 3448759,
+     "futureProjectRevenue": 6458156,
+     "endingBalance": 174281,
+     "surplus": 3183678,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 174281,
+     "capitalExpenditures": 0,
+     "adminCosts": 19269,
+     "debtPrincipal": 130851,
+     "debtInterest": 83067,
+     "totalExpenditures": 276350,
+     "taxIncrement": 350407,
+     "debtProceeds": 0,
+     "totalRevenue": 350407,
+     "futureProjectCosts": 3129383,
+     "futureProjectRevenue": 7236798,
+     "endingBalance": 248338,
+     "surplus": 4355753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 248338,
+     "capitalExpenditures": 18139,
+     "adminCosts": 3045,
+     "debtPrincipal": 147317,
+     "debtInterest": 79989,
+     "totalExpenditures": 288490,
+     "taxIncrement": 445126,
+     "debtProceeds": 0,
+     "totalRevenue": 445126,
+     "futureProjectCosts": 4269090,
+     "futureProjectRevenue": 5488346,
+     "endingBalance": 404974,
+     "surplus": 1624230,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 404974,
+     "capitalExpenditures": 151075,
+     "adminCosts": 3348,
+     "debtPrincipal": 160547,
+     "debtInterest": 77296,
+     "totalExpenditures": 432416,
+     "taxIncrement": 520096,
+     "debtProceeds": 0,
+     "totalRevenue": 520096,
+     "futureProjectCosts": 4039028,
+     "futureProjectRevenue": 3866529,
+     "endingBalance": 492654,
+     "surplus": 320155,
+     "worksheetIncrement": 520096,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 117357
+      },
+      {
+       "kind": "municipal",
+       "name": "OOSTBURG",
+       "amount": 172303
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OOSTBURG",
+       "amount": 212513
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 17923
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 492654,
+     "capitalExpenditures": 10000,
+     "adminCosts": 5361,
+     "debtPrincipal": 168783,
+     "debtInterest": 73036,
+     "totalExpenditures": 279490,
+     "taxIncrement": 396379,
+     "debtProceeds": 0,
+     "totalRevenue": 576277,
+     "futureProjectCosts": 3946974,
+     "futureProjectRevenue": 3585616,
+     "endingBalance": 789441,
+     "surplus": 428083,
+     "worksheetIncrement": 396379,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 90877
+      },
+      {
+       "kind": "municipal",
+       "name": "OOSTBURG",
+       "amount": 127214
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OOSTBURG",
+       "amount": 163933
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 14355
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59271-004",
+   "coMuniCode": "59271",
+   "municipality": "PLYMOUTH",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2001-09-11",
+   "terminationDate": "2024-09-26",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 156094900,
+     "baseValue": 17503300,
+     "increment": 138591600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 161676200,
+     "baseValue": 17503300,
+     "increment": 144172900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 156901200,
+     "baseValue": 17503300,
+     "increment": 139397900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 183882800,
+     "baseValue": 17503300,
+     "increment": 166379500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 186214300,
+     "baseValue": 16723200,
+     "increment": 169491100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 994475,
+     "capitalExpenditures": 399568,
+     "adminCosts": 0,
+     "debtPrincipal": 1604237,
+     "debtInterest": 228606,
+     "totalExpenditures": 2297084,
+     "taxIncrement": 2026905,
+     "debtProceeds": 0,
+     "totalRevenue": 2069943,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 767334,
+     "surplus": 767334,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 767334,
+     "capitalExpenditures": 290786,
+     "adminCosts": 0,
+     "debtPrincipal": 1570950,
+     "debtInterest": 223723,
+     "totalExpenditures": 2215984,
+     "taxIncrement": 2165459,
+     "debtProceeds": 0,
+     "totalRevenue": 2232520,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 783870,
+     "surplus": 783870,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 783870,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1557000,
+     "debtInterest": 228871,
+     "totalExpenditures": 2035872,
+     "taxIncrement": 2539539,
+     "debtProceeds": 0,
+     "totalRevenue": 2620934,
+     "futureProjectCosts": 5192451,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1368932,
+     "surplus": -3823519,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1368932,
+     "capitalExpenditures": 0,
+     "adminCosts": 4500,
+     "debtPrincipal": 1653000,
+     "debtInterest": 190923,
+     "totalExpenditures": 2125162,
+     "taxIncrement": 2796884,
+     "debtProceeds": 0,
+     "totalRevenue": 2900356,
+     "futureProjectCosts": 4621860,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2144126,
+     "surplus": -2477734,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2144126,
+     "capitalExpenditures": 0,
+     "adminCosts": 8850,
+     "debtPrincipal": 1766000,
+     "debtInterest": 149105,
+     "totalExpenditures": 2208662,
+     "taxIncrement": 2773678,
+     "debtProceeds": 0,
+     "totalRevenue": 2866316,
+     "futureProjectCosts": 3309672,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2801780,
+     "surplus": -507892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2801780,
+     "capitalExpenditures": 0,
+     "adminCosts": 6082,
+     "debtPrincipal": 1950000,
+     "debtInterest": 102412,
+     "totalExpenditures": 2289844,
+     "taxIncrement": 2387501,
+     "debtProceeds": 0,
+     "totalRevenue": 2579595,
+     "futureProjectCosts": 1963424,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3091531,
+     "surplus": 1128107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3091531,
+     "capitalExpenditures": 0,
+     "adminCosts": 6583,
+     "debtPrincipal": 2619000,
+     "debtInterest": 44533,
+     "totalExpenditures": 3003616,
+     "taxIncrement": 2620741,
+     "debtProceeds": 0,
+     "totalRevenue": 2817284,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2905199,
+     "surplus": 2905199,
+     "worksheetIncrement": 2620740,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 625109
+      },
+      {
+       "kind": "municipal",
+       "name": "PLYMOUTH",
+       "amount": 870776
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 1029387
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 95469
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59271-005",
+   "coMuniCode": "59271",
+   "municipality": "PLYMOUTH",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2008-01-29",
+   "terminationDate": "2028-01-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 32238800,
+     "baseValue": 16600500,
+     "increment": 15638300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 33189000,
+     "baseValue": 16600500,
+     "increment": 16588500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 35144900,
+     "baseValue": 16600500,
+     "increment": 18544400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 42246300,
+     "baseValue": 16600500,
+     "increment": 25645800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 39088100,
+     "baseValue": 14967700,
+     "increment": 24120400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 41263300,
+     "baseValue": 14967700,
+     "increment": 26295600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 46666700,
+     "baseValue": 14967700,
+     "increment": 31699000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 457385,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 20832,
+     "totalExpenditures": 292399,
+     "taxIncrement": 224415,
+     "debtProceeds": 0,
+     "totalRevenue": 242229,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 407215,
+     "surplus": 407215,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 407214,
+     "capitalExpenditures": 79380,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 17519,
+     "totalExpenditures": 431370,
+     "taxIncrement": 241609,
+     "debtProceeds": 1540000,
+     "totalRevenue": 1857546,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1833390,
+     "surplus": 1833390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1833391,
+     "capitalExpenditures": 1754796,
+     "adminCosts": 0,
+     "debtPrincipal": 295000,
+     "debtInterest": 49057,
+     "totalExpenditures": 2154262,
+     "taxIncrement": 310467,
+     "debtProceeds": 0,
+     "totalRevenue": 444308,
+     "futureProjectCosts": 292508,
+     "futureProjectRevenue": 0,
+     "endingBalance": 123437,
+     "surplus": -169071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 123437,
+     "capitalExpenditures": 0,
+     "adminCosts": 3500,
+     "debtPrincipal": 300000,
+     "debtInterest": 44670,
+     "totalExpenditures": 400601,
+     "taxIncrement": 315593,
+     "debtProceeds": 0,
+     "totalRevenue": 344515,
+     "futureProjectCosts": 280000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67351,
+     "surplus": -212649,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 67351,
+     "capitalExpenditures": 39602,
+     "adminCosts": 3500,
+     "debtPrincipal": 215000,
+     "debtInterest": 37395,
+     "totalExpenditures": 359072,
+     "taxIncrement": 319139,
+     "debtProceeds": 0,
+     "totalRevenue": 335624,
+     "futureProjectCosts": 210000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 43903,
+     "surplus": -166097,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 43903,
+     "capitalExpenditures": 814726,
+     "adminCosts": 3526,
+     "debtPrincipal": 210000,
+     "debtInterest": 31294,
+     "totalExpenditures": 1112171,
+     "taxIncrement": 317614,
+     "debtProceeds": 0,
+     "totalRevenue": 1082582,
+     "futureProjectCosts": 895000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 14314,
+     "surplus": -880686,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 14314,
+     "capitalExpenditures": 0,
+     "adminCosts": 3815,
+     "debtPrincipal": 225000,
+     "debtInterest": 24888,
+     "totalExpenditures": 403227,
+     "taxIncrement": 403962,
+     "debtProceeds": 0,
+     "totalRevenue": 427581,
+     "futureProjectCosts": 730000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 38668,
+     "surplus": -691332,
+     "worksheetIncrement": 403962,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 96354
+      },
+      {
+       "kind": "municipal",
+       "name": "PLYMOUTH",
+       "amount": 134222
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 158670
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 14716
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 38668,
+     "capitalExpenditures": 0,
+     "adminCosts": 3843,
+     "debtPrincipal": 225000,
+     "debtInterest": 18175,
+     "totalExpenditures": 342542,
+     "taxIncrement": 360968,
+     "debtProceeds": 0,
+     "totalRevenue": 442332,
+     "futureProjectCosts": 615000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 138458,
+     "surplus": -476542,
+     "worksheetIncrement": 360968,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 83143
+      },
+      {
+       "kind": "municipal",
+       "name": "PLYMOUTH",
+       "amount": 119059
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 145632
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 13134
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59271-006",
+   "coMuniCode": "59271",
+   "municipality": "PLYMOUTH",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2010-12-07",
+   "terminationDate": "2030-12-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 7974100,
+     "baseValue": 42600,
+     "increment": 7931500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 7954700,
+     "baseValue": 42600,
+     "increment": 7912100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 7692000,
+     "baseValue": 42600,
+     "increment": 7649400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 7825700,
+     "baseValue": 42600,
+     "increment": 7783100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 7464800,
+     "baseValue": 42600,
+     "increment": 7422200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 7643400,
+     "baseValue": 42600,
+     "increment": 7600800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 7721800,
+     "baseValue": 42600,
+     "increment": 7679200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -773934,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 61364,
+     "totalExpenditures": 187498,
+     "taxIncrement": 180829,
+     "debtProceeds": 0,
+     "totalRevenue": 183365,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -778067,
+     "surplus": -778067,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -778067,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 130000,
+     "debtInterest": 57031,
+     "totalExpenditures": 188167,
+     "taxIncrement": 179124,
+     "debtProceeds": 0,
+     "totalRevenue": 182556,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -783678,
+     "surplus": -783678,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -783678,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1315000,
+     "debtInterest": 45782,
+     "totalExpenditures": 1383646,
+     "taxIncrement": 162482,
+     "debtProceeds": 1000000,
+     "totalRevenue": 1247342,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -919982,
+     "surplus": -919982,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -919982,
+     "capitalExpenditures": 0,
+     "adminCosts": 550,
+     "debtPrincipal": 130000,
+     "debtInterest": 25563,
+     "totalExpenditures": 156438,
+     "taxIncrement": 160064,
+     "debtProceeds": 0,
+     "totalRevenue": 182013,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -894407,
+     "surplus": -894407,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -894407,
+     "capitalExpenditures": 0,
+     "adminCosts": 550,
+     "debtPrincipal": 80000,
+     "debtInterest": 22400,
+     "totalExpenditures": 114329,
+     "taxIncrement": 152217,
+     "debtProceeds": 0,
+     "totalRevenue": 182764,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -825972,
+     "surplus": -825972,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -825972,
+     "capitalExpenditures": 0,
+     "adminCosts": 529,
+     "debtPrincipal": 85000,
+     "debtInterest": 19925,
+     "totalExpenditures": 105828,
+     "taxIncrement": 131013,
+     "debtProceeds": 0,
+     "totalRevenue": 135534,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -796266,
+     "surplus": -796266,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -796266,
+     "capitalExpenditures": 0,
+     "adminCosts": 572,
+     "debtPrincipal": 90000,
+     "debtInterest": 17300,
+     "totalExpenditures": 108246,
+     "taxIncrement": 122596,
+     "debtProceeds": 0,
+     "totalRevenue": 143527,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -760985,
+     "surplus": -760985,
+     "worksheetIncrement": 122596,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 29242
+      },
+      {
+       "kind": "municipal",
+       "name": "PLYMOUTH",
+       "amount": 40734
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 48154
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 4466
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -760985,
+     "capitalExpenditures": 0,
+     "adminCosts": 576,
+     "debtPrincipal": 85000,
+     "debtInterest": 14675,
+     "totalExpenditures": 100625,
+     "taxIncrement": 111075,
+     "debtProceeds": 0,
+     "totalRevenue": 156203,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -705407,
+     "surplus": -705407,
+     "worksheetIncrement": 111075,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 25584
+      },
+      {
+       "kind": "municipal",
+       "name": "PLYMOUTH",
+       "amount": 36636
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PLYMOUTH",
+       "amount": 44813
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 4042
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59271-007",
+   "coMuniCode": "59271",
+   "municipality": "PLYMOUTH",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2024-09-24",
+   "terminationDate": "2044-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 24508200,
+     "baseValue": 22156500,
+     "increment": 2351700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 39616800,
+     "baseValue": 22156500,
+     "increment": 17460300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12116,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12116,
+     "futureProjectCosts": 63316,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": -63316,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59271-008",
+   "coMuniCode": "59271",
+   "municipality": "PLYMOUTH",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 5889700,
+     "baseValue": 5129400,
+     "increment": 760300
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "59176-003",
+   "coMuniCode": "59176",
+   "municipality": "RANDOM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2014-09-02",
+   "terminationDate": "2034-09-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 2953800,
+     "baseValue": 1397100,
+     "increment": 1556700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 3144000,
+     "baseValue": 1397100,
+     "increment": 1746900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 4724900,
+     "baseValue": 1397100,
+     "increment": 3327800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 6523100,
+     "baseValue": 1397100,
+     "increment": 5126000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 3523100,
+     "baseValue": 1268200,
+     "increment": 2254900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 4076000,
+     "baseValue": 1268200,
+     "increment": 2807800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 4301200,
+     "baseValue": 1268200,
+     "increment": 3033000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -136,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 16152,
+     "debtInterest": 15175,
+     "totalExpenditures": 34802,
+     "taxIncrement": 42273,
+     "debtProceeds": 0,
+     "totalRevenue": 42464,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7526,
+     "surplus": 7526,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 7526,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 16757,
+     "debtInterest": 14570,
+     "totalExpenditures": 34977,
+     "taxIncrement": 30555,
+     "debtProceeds": 0,
+     "totalRevenue": 31115,
+     "futureProjectCosts": 817995,
+     "futureProjectRevenue": 435610,
+     "endingBalance": 3664,
+     "surplus": -378721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 3664,
+     "capitalExpenditures": 2650,
+     "adminCosts": 200,
+     "debtPrincipal": 17347,
+     "debtInterest": 0,
+     "totalExpenditures": 34327,
+     "taxIncrement": 29852,
+     "debtProceeds": 0,
+     "totalRevenue": 43936,
+     "futureProjectCosts": 1046500,
+     "futureProjectRevenue": 6000000,
+     "endingBalance": 13273,
+     "surplus": 4966773,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 526563,
+     "capitalExpenditures": 235214,
+     "adminCosts": 162,
+     "debtPrincipal": 18036,
+     "debtInterest": 13291,
+     "totalExpenditures": 279748,
+     "taxIncrement": 31936,
+     "debtProceeds": 265000,
+     "totalRevenue": 326034,
+     "futureProjectCosts": 770000,
+     "futureProjectRevenue": 760000,
+     "endingBalance": 572849,
+     "surplus": 562849,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 59559,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18712,
+     "debtInterest": 15762,
+     "totalExpenditures": 35735,
+     "taxIncrement": 35242,
+     "debtProceeds": 0,
+     "totalRevenue": 52326,
+     "futureProjectCosts": 760000,
+     "futureProjectRevenue": 770000,
+     "endingBalance": 76150,
+     "surplus": 86150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 76150,
+     "capitalExpenditures": 15618,
+     "adminCosts": 2240,
+     "debtPrincipal": 19414,
+     "debtInterest": 15295,
+     "totalExpenditures": 52717,
+     "taxIncrement": 66755,
+     "debtProceeds": 0,
+     "totalRevenue": 81597,
+     "futureProjectCosts": 1046500,
+     "futureProjectRevenue": 956001,
+     "endingBalance": 105030,
+     "surplus": 14531,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 105030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35112,
+     "debtInterest": 14445,
+     "totalExpenditures": 51947,
+     "taxIncrement": 86022,
+     "debtProceeds": 0,
+     "totalRevenue": 102366,
+     "futureProjectCosts": 652577,
+     "futureProjectRevenue": 801581,
+     "endingBalance": 155449,
+     "surplus": 304453,
+     "worksheetIncrement": 86022,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 19259
+      },
+      {
+       "kind": "municipal",
+       "name": "RANDOM LAKE",
+       "amount": 22533
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RANDOM LAKE",
+       "amount": 41289
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2941
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 155449,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40897,
+     "debtInterest": 13556,
+     "totalExpenditures": 72301,
+     "taxIncrement": 35586,
+     "debtProceeds": 0,
+     "totalRevenue": 74082,
+     "futureProjectCosts": 564478,
+     "futureProjectRevenue": 793330,
+     "endingBalance": 157230,
+     "surplus": 386082,
+     "worksheetIncrement": 35580,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 7774
+      },
+      {
+       "kind": "municipal",
+       "name": "RANDOM LAKE",
+       "amount": 9426
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RANDOM LAKE",
+       "amount": 17158
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1228
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59176-004",
+   "coMuniCode": "59176",
+   "municipality": "RANDOM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2021-04-05",
+   "terminationDate": "2042-04-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 9240600,
+     "baseValue": 9066800,
+     "increment": 173800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 13319300,
+     "baseValue": 9066800,
+     "increment": 4252500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 17323300,
+     "baseValue": 8807900,
+     "increment": 8515400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 21391200,
+     "baseValue": 8807900,
+     "increment": 12583300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 23788900,
+     "baseValue": 8807900,
+     "increment": 14981000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 49478,
+     "capitalExpenditures": 242887,
+     "adminCosts": 670,
+     "debtPrincipal": 21817,
+     "debtInterest": 18471,
+     "totalExpenditures": 633845,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 421243,
+     "futureProjectCosts": 3388058,
+     "futureProjectRevenue": 4923034,
+     "endingBalance": -163124,
+     "surplus": 1371852,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -163124,
+     "capitalExpenditures": 182261,
+     "adminCosts": 2626,
+     "debtPrincipal": 118183,
+     "debtInterest": 15316,
+     "totalExpenditures": 318536,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 222709,
+     "futureProjectCosts": 3158662,
+     "futureProjectRevenue": 3162292,
+     "endingBalance": -258951,
+     "surplus": -255321,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -258951,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 38885,
+     "debtInterest": 38406,
+     "totalExpenditures": 79806,
+     "taxIncrement": 71364,
+     "debtProceeds": 0,
+     "totalRevenue": 86125,
+     "futureProjectCosts": 1530511,
+     "futureProjectRevenue": 2702368,
+     "endingBalance": -252632,
+     "surplus": 919225,
+     "worksheetIncrement": 71364,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 15977
+      },
+      {
+       "kind": "municipal",
+       "name": "RANDOM LAKE",
+       "amount": 18693
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RANDOM LAKE",
+       "amount": 34254
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2440
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -252632,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 53871,
+     "debtInterest": 33209,
+     "totalExpenditures": 90462,
+     "taxIncrement": 134358,
+     "debtProceeds": 0,
+     "totalRevenue": 329184,
+     "futureProjectCosts": 1442523,
+     "futureProjectRevenue": 3498277,
+     "endingBalance": -13910,
+     "surplus": 2041844,
+     "worksheetIncrement": 134364,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 29351
+      },
+      {
+       "kind": "municipal",
+       "name": "RANDOM LAKE",
+       "amount": 35590
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RANDOM LAKE",
+       "amount": 64781
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 4636
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59024-001A",
+   "coMuniCode": "59024",
+   "municipality": "SHEBOYGAN",
+   "muniType": "TOWN",
+   "tidNumber": "001A",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2020-06-16",
+   "terminationDate": "2040-06-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 28242500,
+     "baseValue": 27001400,
+     "increment": 1241100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 40412600,
+     "baseValue": 27001400,
+     "increment": 13411200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 43729400,
+     "baseValue": 27001400,
+     "increment": 16728000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 64312100,
+     "baseValue": 26593100,
+     "increment": 37719000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 102353400,
+     "baseValue": 26593100,
+     "increment": 75760300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 149129600,
+     "baseValue": 36417600,
+     "increment": 112712000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 288176,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 733604,
+     "taxIncrement": 0,
+     "debtProceeds": 6511420,
+     "totalRevenue": 6511420,
+     "futureProjectCosts": 23226400,
+     "futureProjectRevenue": 17448584,
+     "endingBalance": 5777816,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 5777816,
+     "capitalExpenditures": 5040977,
+     "adminCosts": 58598,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5126501,
+     "taxIncrement": 20290,
+     "debtProceeds": 9350000,
+     "totalRevenue": 9397670,
+     "futureProjectCosts": 39184620,
+     "futureProjectRevenue": 29135635,
+     "endingBalance": 10048985,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 10048985,
+     "capitalExpenditures": 7305800,
+     "adminCosts": 45500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11784247,
+     "taxIncrement": 190735,
+     "debtProceeds": 3800000,
+     "totalRevenue": 4372351,
+     "futureProjectCosts": 27400373,
+     "futureProjectRevenue": 24763284,
+     "endingBalance": 2637089,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2637089,
+     "capitalExpenditures": 1591009,
+     "adminCosts": 26706,
+     "debtPrincipal": 0,
+     "debtInterest": 715555,
+     "totalExpenditures": 2551357,
+     "taxIncrement": 199260,
+     "debtProceeds": 0,
+     "totalRevenue": 493593,
+     "futureProjectCosts": 18400000,
+     "futureProjectRevenue": 17898840,
+     "endingBalance": 579325,
+     "surplus": 78165,
+     "worksheetIncrement": 211248,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 64256
+      },
+      {
+       "kind": "special",
+       "name": "SHEBOYGAN SANITARY DISTRICT #2",
+       "amount": 1802
+      },
+      {
+       "kind": "special",
+       "name": "TOWN OF SHEBOYGAN SANITARY DISTRICT #3",
+       "amount": 1436
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 26417
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 96295
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 9054
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 579325,
+     "capitalExpenditures": 960207,
+     "adminCosts": 26608,
+     "debtPrincipal": 160000,
+     "debtInterest": 796612,
+     "totalExpenditures": 2170391,
+     "taxIncrement": 434151,
+     "debtProceeds": 1200000,
+     "totalRevenue": 1935802,
+     "futureProjectCosts": 16200000,
+     "futureProjectRevenue": 15939819,
+     "endingBalance": 344736,
+     "surplus": 84555,
+     "worksheetIncrement": 434150,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 142268
+      },
+      {
+       "kind": "special",
+       "name": "SHEBOYGAN SANITARY DISTRICT #2",
+       "amount": 3992
+      },
+      {
+       "kind": "special",
+       "name": "TOWN OF SHEBOYGAN SANITARY DISTRICT #3",
+       "amount": 3042
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 58739
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 205572
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 20538
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-001E",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2002-08-05",
+   "terminationDate": "2025-08-05",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 7480100,
+     "baseValue": 1864600,
+     "increment": 5615500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 10510100,
+     "baseValue": 1864600,
+     "increment": 8645500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 7615200,
+     "baseValue": 1864600,
+     "increment": 5750600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 9119900,
+     "baseValue": 1864600,
+     "increment": 7255300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -284731,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 160000,
+     "debtInterest": 3040,
+     "totalExpenditures": 163690,
+     "taxIncrement": 114765,
+     "debtProceeds": 0,
+     "totalRevenue": 115518,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -332903,
+     "surplus": -332903,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -332902,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 117895,
+     "debtProceeds": 0,
+     "totalRevenue": 119512,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -214040,
+     "surplus": -214040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -214040,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 123103,
+     "debtProceeds": 0,
+     "totalRevenue": 124759,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -89931,
+     "surplus": -89931,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -89931,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 793,
+     "taxIncrement": 128400,
+     "debtProceeds": 0,
+     "totalRevenue": 130096,
+     "futureProjectCosts": 385200,
+     "futureProjectRevenue": 450,
+     "endingBalance": 39372,
+     "surplus": -345378,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 39373,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 5146,
+     "debtInterest": 0,
+     "totalExpenditures": 5796,
+     "taxIncrement": 188998,
+     "debtProceeds": 0,
+     "totalRevenue": 190676,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 381352,
+     "endingBalance": 224253,
+     "surplus": 605605,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 224253,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 300,
+     "taxIncrement": 110328,
+     "debtProceeds": 0,
+     "totalRevenue": 113645,
+     "futureProjectCosts": 467455,
+     "futureProjectRevenue": 129857,
+     "endingBalance": 337598,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-006",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "1992-01-20",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1992,
+     "currentValue": 88781900,
+     "baseValue": 19579000,
+     "increment": 69202900
+    },
+    {
+     "year": 2021,
+     "baseYear": 1992,
+     "currentValue": 89560300,
+     "baseValue": 19579000,
+     "increment": 69981300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1992,
+     "currentValue": 93998000,
+     "baseValue": 19579000,
+     "increment": 74419000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 499118,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 1264952,
+     "debtInterest": 77020,
+     "totalExpenditures": 1342622,
+     "taxIncrement": 1241979,
+     "debtProceeds": 0,
+     "totalRevenue": 1342282,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 498778,
+     "surplus": 498778,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 498778,
+     "capitalExpenditures": 0,
+     "adminCosts": 1862,
+     "debtPrincipal": 1244951,
+     "debtInterest": 64971,
+     "totalExpenditures": 1393002,
+     "taxIncrement": 1455334,
+     "debtProceeds": 0,
+     "totalRevenue": 1560394,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 666170,
+     "surplus": 666170,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 472387,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1130619,
+     "debtInterest": 131366,
+     "totalExpenditures": 1264129,
+     "taxIncrement": 1365883,
+     "debtProceeds": 0,
+     "totalRevenue": 1477564,
+     "futureProjectCosts": 2098385,
+     "futureProjectRevenue": 2749004,
+     "endingBalance": 685822,
+     "surplus": 1336441,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 685822,
+     "capitalExpenditures": 0,
+     "adminCosts": 1549,
+     "debtPrincipal": 1169951,
+     "debtInterest": 34735,
+     "totalExpenditures": 1217369,
+     "taxIncrement": 1582349,
+     "debtProceeds": 0,
+     "totalRevenue": 1688022,
+     "futureProjectCosts": 1181721,
+     "futureProjectRevenue": 1533933,
+     "endingBalance": 1156475,
+     "surplus": 1508687,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1156476,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 1114952,
+     "debtInterest": 18650,
+     "totalExpenditures": 1547668,
+     "taxIncrement": 1529852,
+     "debtProceeds": 0,
+     "totalRevenue": 1648119,
+     "futureProjectCosts": 1256927,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1256927,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-010",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "1997-05-19",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 16748900,
+     "baseValue": 3250600,
+     "increment": 13498300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 22052900,
+     "baseValue": 3250600,
+     "increment": 18802300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 23553700,
+     "baseValue": 3250600,
+     "increment": 20303100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -593231,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 40000,
+     "debtInterest": 760,
+     "totalExpenditures": 41410,
+     "taxIncrement": 262607,
+     "debtProceeds": 0,
+     "totalRevenue": 264359,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -370282,
+     "surplus": -370282,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -370282,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 270117,
+     "debtProceeds": 0,
+     "totalRevenue": 281070,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -89862,
+     "surplus": -89862,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -89862,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 283189,
+     "debtProceeds": 0,
+     "totalRevenue": 292612,
+     "futureProjectCosts": 310269,
+     "futureProjectRevenue": 855621,
+     "endingBalance": 202100,
+     "surplus": 747452,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 202100,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9921,
+     "taxIncrement": 308644,
+     "debtProceeds": 0,
+     "totalRevenue": 310282,
+     "futureProjectCosts": 262914,
+     "futureProjectRevenue": 392247,
+     "endingBalance": 502461,
+     "surplus": 631794,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 502460,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 19595,
+     "totalExpenditures": 154127,
+     "taxIncrement": 411035,
+     "debtProceeds": 0,
+     "totalRevenue": 413053,
+     "futureProjectCosts": 761386,
+     "futureProjectRevenue": 0,
+     "endingBalance": 761386,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-011",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "1998-09-21",
+   "terminationDate": "2020-04-15",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1587243,
+     "capitalExpenditures": 0,
+     "adminCosts": 32350,
+     "debtPrincipal": 145000,
+     "debtInterest": 17210,
+     "totalExpenditures": 195588,
+     "taxIncrement": 614115,
+     "debtProceeds": 0,
+     "totalRevenue": 648217,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2039872,
+     "surplus": 2039872,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2039872,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 145000,
+     "debtInterest": 1450,
+     "totalExpenditures": 147100,
+     "taxIncrement": 637732,
+     "debtProceeds": 0,
+     "totalRevenue": 719001,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2611773,
+     "surplus": 2611773,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-012",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2000-02-21",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 12550300,
+     "baseValue": 3825700,
+     "increment": 8724600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 12871100,
+     "baseValue": 3825700,
+     "increment": 9045400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 11755100,
+     "baseValue": 3825700,
+     "increment": 7929400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 265465,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 90000,
+     "debtInterest": 1710,
+     "totalExpenditures": 92360,
+     "taxIncrement": 164337,
+     "debtProceeds": 0,
+     "totalRevenue": 168585,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 341690,
+     "surplus": 341690,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 341691,
+     "capitalExpenditures": 13500,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 188854,
+     "taxIncrement": 174455,
+     "debtProceeds": 0,
+     "totalRevenue": 187118,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 339955,
+     "surplus": 339955,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 339956,
+     "capitalExpenditures": 6800,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 230477,
+     "taxIncrement": 191398,
+     "debtProceeds": 0,
+     "totalRevenue": 201426,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 310905,
+     "surplus": 310905,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 310905,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 235820,
+     "taxIncrement": 199491,
+     "debtProceeds": 0,
+     "totalRevenue": 203507,
+     "futureProjectCosts": 240011,
+     "futureProjectRevenue": 190704,
+     "endingBalance": 278592,
+     "surplus": 229285,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 278592,
+     "capitalExpenditures": 7407,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 249358,
+     "taxIncrement": 197740,
+     "debtProceeds": 0,
+     "totalRevenue": 201498,
+     "futureProjectCosts": 230732,
+     "futureProjectRevenue": 0,
+     "endingBalance": 230732,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-013",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2005-11-21",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 19645900,
+     "baseValue": 294400,
+     "increment": 19351500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 19726400,
+     "baseValue": 294400,
+     "increment": 19432000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 18354200,
+     "baseValue": 294400,
+     "increment": 18059800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 278417,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 390650,
+     "taxIncrement": 331434,
+     "debtProceeds": 0,
+     "totalRevenue": 333216,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 220983,
+     "surplus": 220983,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 220984,
+     "capitalExpenditures": 0,
+     "adminCosts": 10150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 398135,
+     "taxIncrement": 387985,
+     "debtProceeds": 0,
+     "totalRevenue": 398767,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 221616,
+     "surplus": 221616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 221616,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 300650,
+     "taxIncrement": 409563,
+     "debtProceeds": 0,
+     "totalRevenue": 417169,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 338135,
+     "surplus": 338135,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 338135,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 476756,
+     "taxIncrement": 442479,
+     "debtProceeds": 0,
+     "totalRevenue": 442479,
+     "futureProjectCosts": 479414,
+     "futureProjectRevenue": 405611,
+     "endingBalance": 303858,
+     "surplus": 230055,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 303858,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 481833,
+     "taxIncrement": 424800,
+     "debtProceeds": 0,
+     "totalRevenue": 425026,
+     "futureProjectCosts": 247051,
+     "futureProjectRevenue": 0,
+     "endingBalance": 247051,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-014",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2011-01-04",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 67649100,
+     "baseValue": 21193800,
+     "increment": 46455300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 84035500,
+     "baseValue": 21193800,
+     "increment": 62841700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 75660800,
+     "baseValue": 21193800,
+     "increment": 54467000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 473904,
+     "capitalExpenditures": 1052813,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1268529,
+     "taxIncrement": 424523,
+     "debtProceeds": 783607,
+     "totalRevenue": 1240874,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 446249,
+     "surplus": 421249,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 446249,
+     "capitalExpenditures": 378319,
+     "adminCosts": 650,
+     "debtPrincipal": 80000,
+     "debtInterest": 32449,
+     "totalExpenditures": 491418,
+     "taxIncrement": 479395,
+     "debtProceeds": 0,
+     "totalRevenue": 507777,
+     "futureProjectCosts": 779500,
+     "futureProjectRevenue": 779500,
+     "endingBalance": 462608,
+     "surplus": 462608,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 462608,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 20550,
+     "totalExpenditures": 101200,
+     "taxIncrement": 842077,
+     "debtProceeds": 0,
+     "totalRevenue": 885957,
+     "futureProjectCosts": 1086250,
+     "futureProjectRevenue": 842077,
+     "endingBalance": 1247365,
+     "surplus": 1003192,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1247365,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 80000,
+     "debtInterest": 18150,
+     "totalExpenditures": 492120,
+     "taxIncrement": 1062217,
+     "debtProceeds": 0,
+     "totalRevenue": 1102693,
+     "futureProjectCosts": 2340146,
+     "futureProjectRevenue": 1351626,
+     "endingBalance": 1857938,
+     "surplus": 869418,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1857937,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 85000,
+     "debtInterest": 15750,
+     "totalExpenditures": 558007,
+     "taxIncrement": 1373774,
+     "debtProceeds": 0,
+     "totalRevenue": 1401792,
+     "futureProjectCosts": 2701722,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2701722,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-015",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2011-04-06",
+   "terminationDate": "2023-03-21",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 21703100,
+     "baseValue": 12434900,
+     "increment": 9268200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 22148500,
+     "baseValue": 12434900,
+     "increment": 9713600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 22473400,
+     "baseValue": 12434900,
+     "increment": 10038500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 155865,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 155536,
+     "taxIncrement": 153191,
+     "debtProceeds": 0,
+     "totalRevenue": 158588,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 158917,
+     "surplus": 158917,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 158916,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 168454,
+     "debtProceeds": 0,
+     "totalRevenue": 182970,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 341236,
+     "surplus": 341236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 341236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 318908,
+     "taxIncrement": 186616,
+     "debtProceeds": 0,
+     "totalRevenue": 199334,
+     "futureProjectCosts": 1368829,
+     "futureProjectRevenue": 1866160,
+     "endingBalance": 221662,
+     "surplus": 718993,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 221662,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 156008,
+     "taxIncrement": 211921,
+     "debtProceeds": 0,
+     "totalRevenue": 219294,
+     "futureProjectCosts": 334295,
+     "futureProjectRevenue": 636032,
+     "endingBalance": 284948,
+     "surplus": 586685,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 284948,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 161853,
+     "taxIncrement": 212348,
+     "debtProceeds": 0,
+     "totalRevenue": 218868,
+     "futureProjectCosts": 341963,
+     "futureProjectRevenue": 0,
+     "endingBalance": 341963,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59281-016",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2015-09-21",
+   "terminationDate": "2035-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 50588700,
+     "baseValue": 22459200,
+     "increment": 28129500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 50912800,
+     "baseValue": 22459200,
+     "increment": 28453600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 47283100,
+     "baseValue": 22459200,
+     "increment": 24823900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 49306300,
+     "baseValue": 23633500,
+     "increment": 25672800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 57720800,
+     "baseValue": 21740700,
+     "increment": 35980100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 54107600,
+     "baseValue": 21740700,
+     "increment": 32366900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 54476700,
+     "baseValue": 21740700,
+     "increment": 32736000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -630366,
+     "capitalExpenditures": 390085,
+     "adminCosts": 150,
+     "debtPrincipal": 435000,
+     "debtInterest": 61956,
+     "totalExpenditures": 894666,
+     "taxIncrement": 79485,
+     "debtProceeds": 583864,
+     "totalRevenue": 704461,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -820571,
+     "surplus": -820571,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -820570,
+     "capitalExpenditures": 407063,
+     "adminCosts": 650,
+     "debtPrincipal": 505000,
+     "debtInterest": 102840,
+     "totalExpenditures": 1040645,
+     "taxIncrement": 262366,
+     "debtProceeds": 0,
+     "totalRevenue": 820995,
+     "futureProjectCosts": 4055000,
+     "futureProjectRevenue": 4055000,
+     "endingBalance": -1040220,
+     "surplus": -1040220,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1296811,
+     "capitalExpenditures": 300260,
+     "adminCosts": 650,
+     "debtPrincipal": 505000,
+     "debtInterest": 81776,
+     "totalExpenditures": 894100,
+     "taxIncrement": 530049,
+     "debtProceeds": 173774,
+     "totalRevenue": 1024255,
+     "futureProjectCosts": 5222205,
+     "futureProjectRevenue": 7420686,
+     "endingBalance": -1166656,
+     "surplus": 1031825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1361656,
+     "capitalExpenditures": 47867,
+     "adminCosts": 78,
+     "debtPrincipal": 715000,
+     "debtInterest": 77603,
+     "totalExpenditures": 845857,
+     "taxIncrement": 643191,
+     "debtProceeds": 0,
+     "totalRevenue": 682890,
+     "futureProjectCosts": 4705942,
+     "futureProjectRevenue": 6020901,
+     "endingBalance": -1524623,
+     "surplus": -209664,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1524622,
+     "capitalExpenditures": 204198,
+     "adminCosts": 5990,
+     "debtPrincipal": 725000,
+     "debtInterest": 107838,
+     "totalExpenditures": 1120428,
+     "taxIncrement": 622020,
+     "debtProceeds": 0,
+     "totalRevenue": 674764,
+     "futureProjectCosts": 4738817,
+     "futureProjectRevenue": 7028815,
+     "endingBalance": -1970286,
+     "surplus": 319712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1799945,
+     "capitalExpenditures": 171062,
+     "adminCosts": 323,
+     "debtPrincipal": 545000,
+     "debtInterest": 88836,
+     "totalExpenditures": 810757,
+     "taxIncrement": 476259,
+     "debtProceeds": 175000,
+     "totalRevenue": 690072,
+     "futureProjectCosts": 2773558,
+     "futureProjectRevenue": 6502885,
+     "endingBalance": -1920630,
+     "surplus": 1808697,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1920630,
+     "capitalExpenditures": 0,
+     "adminCosts": 70,
+     "debtPrincipal": 570000,
+     "debtInterest": 61493,
+     "totalExpenditures": 633537,
+     "taxIncrement": 448624,
+     "debtProceeds": 0,
+     "totalRevenue": 486297,
+     "futureProjectCosts": 2423240,
+     "futureProjectRevenue": 7771211,
+     "endingBalance": -2067870,
+     "surplus": 3280101,
+     "worksheetIncrement": 438188,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 98753
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 174380
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 160409
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 15082
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -2067870,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 580000,
+     "debtInterest": 47139,
+     "totalExpenditures": 628539,
+     "taxIncrement": 571304,
+     "debtProceeds": 0,
+     "totalRevenue": 640442,
+     "futureProjectCosts": 1558973,
+     "futureProjectRevenue": 6692280,
+     "endingBalance": -2055967,
+     "surplus": 3077340,
+     "worksheetIncrement": 571303,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 124023
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 231595
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 196095
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 19591
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-017",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2018-08-20",
+   "terminationDate": "2045-08-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 41199200,
+     "baseValue": 34021700,
+     "increment": 7177500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 62739700,
+     "baseValue": 34021700,
+     "increment": 28718000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 54663400,
+     "baseValue": 34021700,
+     "increment": 20641700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 55054700,
+     "baseValue": 34021700,
+     "increment": 21033000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 64336400,
+     "baseValue": 32590100,
+     "increment": 31746300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 81757900,
+     "baseValue": 32701500,
+     "increment": 49056400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 85319800,
+     "baseValue": 32701500,
+     "increment": 52618300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -41800,
+     "capitalExpenditures": 264380,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 295216,
+     "taxIncrement": 0,
+     "debtProceeds": 3360000,
+     "totalRevenue": 4152936,
+     "futureProjectCosts": 4609760,
+     "futureProjectRevenue": 4609760,
+     "endingBalance": 3815920,
+     "surplus": 3815920,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 3815921,
+     "capitalExpenditures": 3217439,
+     "adminCosts": 10806,
+     "debtPrincipal": 134960,
+     "debtInterest": 0,
+     "totalExpenditures": 3396161,
+     "taxIncrement": 48904,
+     "debtProceeds": 638876,
+     "totalRevenue": 1255724,
+     "futureProjectCosts": 5224800,
+     "futureProjectRevenue": 1173696,
+     "endingBalance": 1675484,
+     "surplus": -2375620,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1675484,
+     "capitalExpenditures": 269170,
+     "adminCosts": 7165,
+     "debtPrincipal": 60000,
+     "debtInterest": 113930,
+     "totalExpenditures": 498178,
+     "taxIncrement": 164116,
+     "debtProceeds": 170000,
+     "totalRevenue": 1051745,
+     "futureProjectCosts": 13360629,
+     "futureProjectRevenue": 20238337,
+     "endingBalance": 2229051,
+     "surplus": 9106759,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2229051,
+     "capitalExpenditures": 0,
+     "adminCosts": 12087,
+     "debtPrincipal": 115000,
+     "debtInterest": 112479,
+     "totalExpenditures": 546949,
+     "taxIncrement": 627800,
+     "debtProceeds": 0,
+     "totalRevenue": 1336225,
+     "futureProjectCosts": 11417740,
+     "futureProjectRevenue": 32225281,
+     "endingBalance": 3018327,
+     "surplus": 23825868,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3018327,
+     "capitalExpenditures": 0,
+     "adminCosts": 10844,
+     "debtPrincipal": 230000,
+     "debtInterest": 109644,
+     "totalExpenditures": 2773416,
+     "taxIncrement": 396021,
+     "debtProceeds": 0,
+     "totalRevenue": 425703,
+     "futureProjectCosts": 23619803,
+     "futureProjectRevenue": 26592780,
+     "endingBalance": 670614,
+     "surplus": 3643591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 670614,
+     "capitalExpenditures": 28250,
+     "adminCosts": 2751,
+     "debtPrincipal": 255000,
+     "debtInterest": 104076,
+     "totalExpenditures": 482175,
+     "taxIncrement": 360147,
+     "debtProceeds": 0,
+     "totalRevenue": 391740,
+     "futureProjectCosts": 28989825,
+     "futureProjectRevenue": 28775653,
+     "endingBalance": 580179,
+     "surplus": 366007,
+     "worksheetIncrement": 358995,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 79277
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 139989
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 128773
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 12108
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 580179,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 265000,
+     "debtInterest": 97765,
+     "totalExpenditures": 410652,
+     "taxIncrement": 504194,
+     "debtProceeds": 0,
+     "totalRevenue": 561176,
+     "futureProjectCosts": 28243007,
+     "futureProjectRevenue": 28299954,
+     "endingBalance": 730703,
+     "surplus": 787650,
+     "worksheetIncrement": 504078,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 109454
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 204390
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 173060
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 17290
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-018",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2017-12-18",
+   "terminationDate": "2041-12-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 24972200,
+     "baseValue": 12444400,
+     "increment": 12527800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 26051800,
+     "baseValue": 12444400,
+     "increment": 13607400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 30784000,
+     "baseValue": 12444200,
+     "increment": 18339800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 32896700,
+     "baseValue": 12444200,
+     "increment": 20452500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 46519700,
+     "baseValue": 12268200,
+     "increment": 34251500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 66655200,
+     "baseValue": 27053400,
+     "increment": 39601800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 68454500,
+     "baseValue": 27053400,
+     "increment": 41401100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 4065267,
+     "capitalExpenditures": 1354891,
+     "adminCosts": 17444,
+     "debtPrincipal": 3395000,
+     "debtInterest": 596360,
+     "totalExpenditures": 5389697,
+     "taxIncrement": 0,
+     "debtProceeds": 430000,
+     "totalRevenue": 454592,
+     "futureProjectCosts": 18010425,
+     "futureProjectRevenue": 18010425,
+     "endingBalance": -869838,
+     "surplus": -869838,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -869837,
+     "capitalExpenditures": 869575,
+     "adminCosts": 15787,
+     "debtPrincipal": 0,
+     "debtInterest": 547397,
+     "totalExpenditures": 1651237,
+     "taxIncrement": 97738,
+     "debtProceeds": 11510000,
+     "totalRevenue": 11795685,
+     "futureProjectCosts": 17463029,
+     "futureProjectRevenue": 977380,
+     "endingBalance": 9274611,
+     "surplus": -7211038,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1399183,
+     "capitalExpenditures": 546468,
+     "adminCosts": 12196,
+     "debtPrincipal": 155000,
+     "debtInterest": 375467,
+     "totalExpenditures": 1133334,
+     "taxIncrement": 286453,
+     "debtProceeds": 0,
+     "totalRevenue": 2182645,
+     "futureProjectCosts": 21110367,
+     "futureProjectRevenue": 33335993,
+     "endingBalance": -349872,
+     "surplus": 11875754,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -349873,
+     "capitalExpenditures": 13785,
+     "adminCosts": 12426,
+     "debtPrincipal": 160000,
+     "debtInterest": 432233,
+     "totalExpenditures": 811436,
+     "taxIncrement": 297470,
+     "debtProceeds": 0,
+     "totalRevenue": 297470,
+     "futureProjectCosts": 20569885,
+     "futureProjectRevenue": 31522968,
+     "endingBalance": -863839,
+     "surplus": 10089244,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -863839,
+     "capitalExpenditures": 90089,
+     "adminCosts": 5918,
+     "debtPrincipal": 165000,
+     "debtInterest": 384932,
+     "totalExpenditures": 699308,
+     "taxIncrement": 359492,
+     "debtProceeds": 0,
+     "totalRevenue": 913749,
+     "futureProjectCosts": 51192381,
+     "futureProjectRevenue": 57182418,
+     "endingBalance": -649398,
+     "surplus": 5340639,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -649399,
+     "capitalExpenditures": 0,
+     "adminCosts": 2271,
+     "debtPrincipal": 190000,
+     "debtInterest": 379508,
+     "totalExpenditures": 864267,
+     "taxIncrement": 349085,
+     "debtProceeds": 0,
+     "totalRevenue": 361719,
+     "futureProjectCosts": 49488797,
+     "futureProjectRevenue": 56458588,
+     "endingBalance": -1151947,
+     "surplus": 5817844,
+     "worksheetIncrement": 349087,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 76842
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 135689
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 124818
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 11736
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1151947,
+     "capitalExpenditures": 6400,
+     "adminCosts": 185,
+     "debtPrincipal": 305000,
+     "debtInterest": 373147,
+     "totalExpenditures": 884858,
+     "taxIncrement": 543856,
+     "debtProceeds": 0,
+     "totalRevenue": 586027,
+     "futureProjectCosts": 23081589,
+     "futureProjectRevenue": 25601302,
+     "endingBalance": -1450778,
+     "surplus": 1068935,
+     "worksheetIncrement": 543856,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 118065
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 220468
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 186673
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 18650
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-019",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2018-08-20",
+   "terminationDate": "2038-08-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 7480800,
+     "baseValue": 3399200,
+     "increment": 4081600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 7483300,
+     "baseValue": 3399200,
+     "increment": 4084100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 7100600,
+     "baseValue": 3399200,
+     "increment": 3701400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 9908500,
+     "baseValue": 3399200,
+     "increment": 6509300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 10776000,
+     "baseValue": 3364600,
+     "increment": 7411400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 11174700,
+     "baseValue": 3364600,
+     "increment": 7810100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 11169400,
+     "baseValue": 3364600,
+     "increment": 7804800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -362970,
+     "capitalExpenditures": 403300,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 470523,
+     "taxIncrement": 0,
+     "debtProceeds": 435000,
+     "totalRevenue": 471561,
+     "futureProjectCosts": 513223,
+     "futureProjectRevenue": 513223,
+     "endingBalance": -361932,
+     "surplus": -361932,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -361932,
+     "capitalExpenditures": 500000,
+     "adminCosts": 2865,
+     "debtPrincipal": 0,
+     "debtInterest": 17473,
+     "totalExpenditures": 534287,
+     "taxIncrement": 0,
+     "debtProceeds": 562211,
+     "totalRevenue": 587587,
+     "futureProjectCosts": 820750,
+     "futureProjectRevenue": 0,
+     "endingBalance": -308632,
+     "surplus": -1129382,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -308632,
+     "capitalExpenditures": 0,
+     "adminCosts": 1117,
+     "debtPrincipal": 30000,
+     "debtInterest": 27382,
+     "totalExpenditures": 61732,
+     "taxIncrement": 93327,
+     "debtProceeds": 0,
+     "totalRevenue": 133327,
+     "futureProjectCosts": 3775443,
+     "futureProjectRevenue": 3260438,
+     "endingBalance": -237037,
+     "surplus": -752042,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -237037,
+     "capitalExpenditures": 0,
+     "adminCosts": 894,
+     "debtPrincipal": 85000,
+     "debtInterest": 22080,
+     "totalExpenditures": 110562,
+     "taxIncrement": 89282,
+     "debtProceeds": 0,
+     "totalRevenue": 96666,
+     "futureProjectCosts": 3542307,
+     "futureProjectRevenue": 3167324,
+     "endingBalance": -250933,
+     "surplus": -625916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -250933,
+     "capitalExpenditures": 0,
+     "adminCosts": 12,
+     "debtPrincipal": 85000,
+     "debtInterest": 20018,
+     "totalExpenditures": 108532,
+     "taxIncrement": 71013,
+     "debtProceeds": 0,
+     "totalRevenue": 71013,
+     "futureProjectCosts": 1447597,
+     "futureProjectRevenue": 2602964,
+     "endingBalance": -288452,
+     "surplus": 866915,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -288451,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 17753,
+     "totalExpenditures": 152368,
+     "taxIncrement": 111102,
+     "debtProceeds": 0,
+     "totalRevenue": 112102,
+     "futureProjectCosts": 2358077,
+     "futureProjectRevenue": 3694567,
+     "endingBalance": -328717,
+     "surplus": 1007773,
+     "worksheetIncrement": 111102,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 24456
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 43185
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 39726
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3735
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -328717,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90000,
+     "debtInterest": 15423,
+     "totalExpenditures": 150124,
+     "taxIncrement": 134098,
+     "debtProceeds": 0,
+     "totalRevenue": 139469,
+     "futureProjectCosts": 840798,
+     "futureProjectRevenue": 1037263,
+     "endingBalance": -339372,
+     "surplus": -142907,
+     "worksheetIncrement": 117681,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 29111
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 54361
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 46028
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 4598
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-020",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "020",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2020-03-02",
+   "terminationDate": "2048-03-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 4700600,
+     "baseValue": 1408500,
+     "increment": 3292100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 25616400,
+     "baseValue": 1408500,
+     "increment": 24207900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 35812900,
+     "baseValue": 1408500,
+     "increment": 34404400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 43620100,
+     "baseValue": 1354900,
+     "increment": 42265200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 44722400,
+     "baseValue": 1354900,
+     "increment": 43367500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 41611300,
+     "baseValue": 1354900,
+     "increment": 40256400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -10292,
+     "capitalExpenditures": 440087,
+     "adminCosts": 292,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 464097,
+     "taxIncrement": 0,
+     "debtProceeds": 700000,
+     "totalRevenue": 738017,
+     "futureProjectCosts": 9276818,
+     "futureProjectRevenue": 25368302,
+     "endingBalance": 263628,
+     "surplus": 16355112,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 263628,
+     "capitalExpenditures": 0,
+     "adminCosts": 664,
+     "debtPrincipal": 115000,
+     "debtInterest": 53561,
+     "totalExpenditures": 169225,
+     "taxIncrement": 71968,
+     "debtProceeds": 0,
+     "totalRevenue": 81658,
+     "futureProjectCosts": 8885735,
+     "futureProjectRevenue": 24933320,
+     "endingBalance": 176061,
+     "surplus": 16223646,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 176061,
+     "capitalExpenditures": 0,
+     "adminCosts": 49,
+     "debtPrincipal": 0,
+     "debtInterest": 12100,
+     "totalExpenditures": 143486,
+     "taxIncrement": 464441,
+     "debtProceeds": 0,
+     "totalRevenue": 489543,
+     "futureProjectCosts": 7985391,
+     "futureProjectRevenue": 19102106,
+     "endingBalance": 522118,
+     "surplus": 11638833,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 522118,
+     "capitalExpenditures": 0,
+     "adminCosts": 106,
+     "debtPrincipal": 100000,
+     "debtInterest": 12100,
+     "totalExpenditures": 464427,
+     "taxIncrement": 587224,
+     "debtProceeds": 0,
+     "totalRevenue": 615308,
+     "futureProjectCosts": 7522027,
+     "futureProjectRevenue": 18500141,
+     "endingBalance": 672999,
+     "surplus": 11651113,
+     "worksheetIncrement": 587221,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 129262
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 228253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 209967
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 19742
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 672999,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 10100,
+     "totalExpenditures": 468401,
+     "taxIncrement": 671100,
+     "debtProceeds": 0,
+     "totalRevenue": 709842,
+     "futureProjectCosts": 7058907,
+     "futureProjectRevenue": 17889694,
+     "endingBalance": 914440,
+     "surplus": 11745227,
+     "worksheetIncrement": 671100,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 145687
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN",
+       "amount": 272051
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN AREA",
+       "amount": 230348
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 23014
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-021",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "021",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2024-03-25",
+   "terminationDate": "2052-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 261830100,
+     "baseValue": 255644000,
+     "increment": 6186100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 273385100,
+     "baseValue": 270966400,
+     "increment": 2418700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 1442430,
+     "capitalExpenditures": 6899972,
+     "adminCosts": 285,
+     "debtPrincipal": 0,
+     "debtInterest": 360260,
+     "totalExpenditures": 7908701,
+     "taxIncrement": 0,
+     "debtProceeds": 6525036,
+     "totalRevenue": 6998389,
+     "futureProjectCosts": 144413039,
+     "futureProjectRevenue": 148005981,
+     "endingBalance": 532118,
+     "surplus": 4125060,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-022",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "022",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2024-03-25",
+   "terminationDate": "2045-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 154505000,
+     "baseValue": 149156100,
+     "increment": 5348900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 161307700,
+     "baseValue": 149156100,
+     "increment": 12151600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -33263,
+     "capitalExpenditures": 795680,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 807430,
+     "taxIncrement": 0,
+     "debtProceeds": 417891,
+     "totalRevenue": 420274,
+     "futureProjectCosts": 10911369,
+     "futureProjectRevenue": 12967228,
+     "endingBalance": -420419,
+     "surplus": 1635440,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-023",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "023",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2024-03-25",
+   "terminationDate": "2052-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 17372200,
+     "baseValue": 12315000,
+     "increment": 5057200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 22768600,
+     "baseValue": 12315000,
+     "increment": 10453600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 8112115,
+     "capitalExpenditures": 3543021,
+     "adminCosts": 30,
+     "debtPrincipal": 0,
+     "debtInterest": 465027,
+     "totalExpenditures": 4034820,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 264283,
+     "futureProjectCosts": 170967296,
+     "futureProjectRevenue": 168107395,
+     "endingBalance": 4341578,
+     "surplus": 1481677,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-024",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "024",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2024-03-25",
+   "terminationDate": "2052-03-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 140300,
+     "baseValue": 0,
+     "increment": 140300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -22274,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13414,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1,
+     "futureProjectCosts": 1160000,
+     "futureProjectRevenue": 2234321,
+     "endingBalance": -35687,
+     "surplus": 1038634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59281-025",
+   "coMuniCode": "59281",
+   "municipality": "SHEBOYGAN",
+   "muniType": "CITY",
+   "tidNumber": "025",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 981400,
+     "baseValue": 1464900,
+     "increment": -483500
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "59282-003",
+   "coMuniCode": "59282",
+   "municipality": "SHEBOYGAN FALLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "1994-09-19",
+   "terminationDate": "2024-09-19",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 28751300,
+     "baseValue": 6188300,
+     "increment": 22563000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 28812400,
+     "baseValue": 6188300,
+     "increment": 22624100
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 28792700,
+     "baseValue": 6188300,
+     "increment": 22604400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 29086600,
+     "baseValue": 6188300,
+     "increment": 22898300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -2143437,
+     "capitalExpenditures": 0,
+     "adminCosts": 15000,
+     "debtPrincipal": 214766,
+     "debtInterest": 175649,
+     "totalExpenditures": 414890,
+     "taxIncrement": 487905,
+     "debtProceeds": 0,
+     "totalRevenue": 561335,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 2536649,
+     "endingBalance": -1996992,
+     "surplus": 539657,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1996992,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 223298,
+     "debtInterest": 142118,
+     "totalExpenditures": 371166,
+     "taxIncrement": 470456,
+     "debtProceeds": 0,
+     "totalRevenue": 549360,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 2038695,
+     "endingBalance": -1818798,
+     "surplus": 219897,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1818798,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 236830,
+     "debtInterest": 76934,
+     "totalExpenditures": 322314,
+     "taxIncrement": 460219,
+     "debtProceeds": 0,
+     "totalRevenue": 535406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 2066571,
+     "endingBalance": -1605706,
+     "surplus": 460865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1605706,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 14128,
+     "debtInterest": 35013,
+     "totalExpenditures": 57841,
+     "taxIncrement": 467426,
+     "debtProceeds": 0,
+     "totalRevenue": 632613,
+     "futureProjectCosts": 80000,
+     "futureProjectRevenue": 1110934,
+     "endingBalance": -1030934,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1030934,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 14128,
+     "debtInterest": 33643,
+     "totalExpenditures": 56121,
+     "taxIncrement": 441257,
+     "debtProceeds": 0,
+     "totalRevenue": 516444,
+     "futureProjectCosts": 106078,
+     "futureProjectRevenue": 1464327,
+     "endingBalance": -570611,
+     "surplus": 787638,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -570611,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 17660,
+     "debtInterest": 30642,
+     "totalExpenditures": 56252,
+     "taxIncrement": 413109,
+     "debtProceeds": 0,
+     "totalRevenue": 488296,
+     "futureProjectCosts": 68596,
+     "futureProjectRevenue": 465180,
+     "endingBalance": -138567,
+     "surplus": 258017,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "59282-004",
+   "coMuniCode": "59282",
+   "municipality": "SHEBOYGAN FALLS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2016-09-21",
+   "terminationDate": "2036-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 14633700,
+     "baseValue": 2510100,
+     "increment": 12123600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 19040700,
+     "baseValue": 2510100,
+     "increment": 16530600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 19820100,
+     "baseValue": 2510100,
+     "increment": 17310000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 22050700,
+     "baseValue": 2510100,
+     "increment": 19540600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 24548300,
+     "baseValue": 2510100,
+     "increment": 22038200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 30464300,
+     "baseValue": 2510100,
+     "increment": 27954200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 47778800,
+     "baseValue": 2510100,
+     "increment": 45268700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -241094,
+     "capitalExpenditures": 894128,
+     "adminCosts": 15000,
+     "debtPrincipal": 0,
+     "debtInterest": 3500,
+     "totalExpenditures": 964616,
+     "taxIncrement": 962,
+     "debtProceeds": 1005000,
+     "totalRevenue": 1005962,
+     "futureProjectCosts": 4335106,
+     "futureProjectRevenue": 5551546,
+     "endingBalance": -199748,
+     "surplus": 1016692,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -199748,
+     "capitalExpenditures": 54353,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 51934,
+     "totalExpenditures": 123787,
+     "taxIncrement": 111702,
+     "debtProceeds": 0,
+     "totalRevenue": 111709,
+     "futureProjectCosts": 4211319,
+     "futureProjectRevenue": 5484195,
+     "endingBalance": -211826,
+     "surplus": 1061050,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -211826,
+     "capitalExpenditures": 39683,
+     "adminCosts": 10000,
+     "debtPrincipal": 45000,
+     "debtInterest": 35561,
+     "totalExpenditures": 144333,
+     "taxIncrement": 154094,
+     "debtProceeds": 0,
+     "totalRevenue": 161546,
+     "futureProjectCosts": 4066987,
+     "futureProjectRevenue": 5277670,
+     "endingBalance": -194613,
+     "surplus": 1016070,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -194613,
+     "capitalExpenditures": 1661766,
+     "adminCosts": 10000,
+     "debtPrincipal": 100000,
+     "debtInterest": 44107,
+     "totalExpenditures": 1891237,
+     "taxIncrement": 251159,
+     "debtProceeds": 1850000,
+     "totalRevenue": 2200618,
+     "futureProjectCosts": 3865031,
+     "futureProjectRevenue": 4125000,
+     "endingBalance": 114768,
+     "surplus": 374737,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 114768,
+     "capitalExpenditures": 503665,
+     "adminCosts": 17500,
+     "debtPrincipal": 155000,
+     "debtInterest": 61312,
+     "totalExpenditures": 763107,
+     "taxIncrement": 322410,
+     "debtProceeds": 0,
+     "totalRevenue": 327016,
+     "futureProjectCosts": 6639769,
+     "futureProjectRevenue": 7992914,
+     "endingBalance": -321323,
+     "surplus": 1031822,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -321323,
+     "capitalExpenditures": 8335,
+     "adminCosts": 22500,
+     "debtPrincipal": 175000,
+     "debtInterest": 69162,
+     "totalExpenditures": 353068,
+     "taxIncrement": 316351,
+     "debtProceeds": 0,
+     "totalRevenue": 316351,
+     "futureProjectCosts": 7565282,
+     "futureProjectRevenue": 8819198,
+     "endingBalance": -358040,
+     "surplus": 895876,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -358040,
+     "capitalExpenditures": 33793,
+     "adminCosts": 22500,
+     "debtPrincipal": 185000,
+     "debtInterest": 66150,
+     "totalExpenditures": 364956,
+     "taxIncrement": 332966,
+     "debtProceeds": 0,
+     "totalRevenue": 332966,
+     "futureProjectCosts": 8226821,
+     "futureProjectRevenue": 9274242,
+     "endingBalance": -390030,
+     "surplus": 657391,
+     "worksheetIncrement": 332966,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 73417
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 93970
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 154367
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 11212
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -390030,
+     "capitalExpenditures": 29508,
+     "adminCosts": 20000,
+     "debtPrincipal": 200000,
+     "debtInterest": 62234,
+     "totalExpenditures": 392656,
+     "taxIncrement": 371916,
+     "debtProceeds": 0,
+     "totalRevenue": 374472,
+     "futureProjectCosts": 9511342,
+     "futureProjectRevenue": 12061038,
+     "endingBalance": -408214,
+     "surplus": 2141482,
+     "worksheetIncrement": 371916,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 75965
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 109785
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 174166
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 12000
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59282-005",
+   "coMuniCode": "59282",
+   "municipality": "SHEBOYGAN FALLS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2018-03-21",
+   "terminationDate": "2039-03-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 8007000,
+     "baseValue": 1233100,
+     "increment": 6773900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 26442900,
+     "baseValue": 10376000,
+     "increment": 16066900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 36150100,
+     "baseValue": 10785500,
+     "increment": 25364600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 44413300,
+     "baseValue": 10785500,
+     "increment": 33627800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 53479100,
+     "baseValue": 10526000,
+     "increment": 42953100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 37958500,
+     "baseValue": 10526000,
+     "increment": 27432500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 57253600,
+     "baseValue": 10526000,
+     "increment": 46727600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -16131,
+     "capitalExpenditures": 43978,
+     "adminCosts": 12500,
+     "debtPrincipal": 0,
+     "debtInterest": 12629,
+     "totalExpenditures": 81577,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 20,
+     "futureProjectCosts": 2168508,
+     "futureProjectRevenue": 4396952,
+     "endingBalance": -97688,
+     "surplus": 2130756,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -97688,
+     "capitalExpenditures": 115028,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 9625,
+     "totalExpenditures": 204220,
+     "taxIncrement": 16200,
+     "debtProceeds": 0,
+     "totalRevenue": 16200,
+     "futureProjectCosts": 1324811,
+     "futureProjectRevenue": 2250347,
+     "endingBalance": -285708,
+     "surplus": 639828,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -285708,
+     "capitalExpenditures": 87647,
+     "adminCosts": 10000,
+     "debtPrincipal": 50000,
+     "debtInterest": 12948,
+     "totalExpenditures": 225963,
+     "taxIncrement": 140331,
+     "debtProceeds": 0,
+     "totalRevenue": 140351,
+     "futureProjectCosts": 2735395,
+     "futureProjectRevenue": 5850000,
+     "endingBalance": -371320,
+     "surplus": 2743285,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -371320,
+     "capitalExpenditures": 124725,
+     "adminCosts": 17500,
+     "debtPrincipal": 50000,
+     "debtInterest": 17458,
+     "totalExpenditures": 289396,
+     "taxIncrement": 313366,
+     "debtProceeds": 0,
+     "totalRevenue": 313386,
+     "futureProjectCosts": 2631930,
+     "futureProjectRevenue": 8787901,
+     "endingBalance": -347330,
+     "surplus": 5808641,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -347330,
+     "capitalExpenditures": 123276,
+     "adminCosts": 22500,
+     "debtPrincipal": 50000,
+     "debtInterest": 16107,
+     "totalExpenditures": 501249,
+     "taxIncrement": 463553,
+     "debtProceeds": 0,
+     "totalRevenue": 463613,
+     "futureProjectCosts": 8443572,
+     "futureProjectRevenue": 10276912,
+     "endingBalance": -384966,
+     "surplus": 1448374,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -384966,
+     "capitalExpenditures": 5348,
+     "adminCosts": 22500,
+     "debtPrincipal": 50000,
+     "debtInterest": 19658,
+     "totalExpenditures": 429779,
+     "taxIncrement": 573007,
+     "debtProceeds": 0,
+     "totalRevenue": 586750,
+     "futureProjectCosts": 8824990,
+     "futureProjectRevenue": 12702990,
+     "endingBalance": -227995,
+     "surplus": 3650005,
+     "worksheetIncrement": 573007,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 126344
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 161715
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 265652
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 19296
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -227995,
+     "capitalExpenditures": 288273,
+     "adminCosts": 25000,
+     "debtPrincipal": 70000,
+     "debtInterest": 11452,
+     "totalExpenditures": 652747,
+     "taxIncrement": 724875,
+     "debtProceeds": 0,
+     "totalRevenue": 748598,
+     "futureProjectCosts": 2903001,
+     "futureProjectRevenue": 9073801,
+     "endingBalance": -132144,
+     "surplus": 6038656,
+     "worksheetIncrement": 724874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 148059
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 213973
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 339455
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 23388
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59282-006",
+   "coMuniCode": "59282",
+   "municipality": "SHEBOYGAN FALLS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2019-05-15",
+   "terminationDate": "2046-05-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 291300,
+     "baseValue": 0,
+     "increment": 291300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 10670600,
+     "baseValue": 0,
+     "increment": 10670600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 963200,
+     "baseValue": 0,
+     "increment": 963200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 4775800,
+     "baseValue": 0,
+     "increment": 4775800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 4360500,
+     "baseValue": 0,
+     "increment": 4360500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 4520500,
+     "baseValue": 0,
+     "increment": 4520500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 5129500,
+     "baseValue": 0,
+     "increment": 5129500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 1370929,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 3120,
+     "totalExpenditures": 1541015,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3469075,
+     "futureProjectRevenue": 3717220,
+     "endingBalance": -170086,
+     "surplus": 78059,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -170086,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 37824,
+     "debtInterest": 69029,
+     "totalExpenditures": 121553,
+     "taxIncrement": 6035,
+     "debtProceeds": 0,
+     "totalRevenue": 106786,
+     "futureProjectCosts": 2363237,
+     "futureProjectRevenue": 5200000,
+     "endingBalance": -184853,
+     "surplus": 2651910,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -184853,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 53369,
+     "debtInterest": 55694,
+     "totalExpenditures": 148083,
+     "taxIncrement": 208118,
+     "debtProceeds": 0,
+     "totalRevenue": 365559,
+     "futureProjectCosts": 2129724,
+     "futureProjectRevenue": 2658433,
+     "endingBalance": 32623,
+     "surplus": 561332,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 32623,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 55370,
+     "debtInterest": 54393,
+     "totalExpenditures": 117713,
+     "taxIncrement": 17603,
+     "debtProceeds": 0,
+     "totalRevenue": 55283,
+     "futureProjectCosts": 1926211,
+     "futureProjectRevenue": 2548034,
+     "endingBalance": -29807,
+     "surplus": 592016,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -29807,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 57321,
+     "debtInterest": 55693,
+     "totalExpenditures": 121114,
+     "taxIncrement": 81378,
+     "debtProceeds": 0,
+     "totalRevenue": 117909,
+     "futureProjectCosts": 1812698,
+     "futureProjectRevenue": 2437476,
+     "endingBalance": -33012,
+     "surplus": 591766,
+     "worksheetIncrement": 81378,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 17943
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 22967
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 37728
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2740
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -33012,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 59596,
+     "debtInterest": 52872,
+     "totalExpenditures": 120618,
+     "taxIncrement": 73588,
+     "debtProceeds": 0,
+     "totalRevenue": 118382,
+     "futureProjectCosts": 1634085,
+     "futureProjectRevenue": 2583209,
+     "endingBalance": -35248,
+     "surplus": 913876,
+     "worksheetIncrement": 73588,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 15031
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 21722
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 34461
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2374
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "59282-007",
+   "coMuniCode": "59282",
+   "municipality": "SHEBOYGAN FALLS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "SHEBOYGAN",
+   "createdDate": "2019-08-21",
+   "terminationDate": "2046-08-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 850900,
+     "baseValue": 319500,
+     "increment": 531400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 7519900,
+     "baseValue": 319500,
+     "increment": 7200400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 13047400,
+     "baseValue": 319500,
+     "increment": 12727900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 14515100,
+     "baseValue": 319500,
+     "increment": 14195600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 13781700,
+     "baseValue": 319500,
+     "increment": 13462200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 10305900,
+     "baseValue": 319500,
+     "increment": 9986400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 13910200,
+     "baseValue": 319500,
+     "increment": 13590700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -181365,
+     "capitalExpenditures": 8137,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 3660,
+     "totalExpenditures": 29338,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3340408,
+     "futureProjectRevenue": 4786921,
+     "endingBalance": -210703,
+     "surplus": 1235810,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -210703,
+     "capitalExpenditures": 54940,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 9140,
+     "totalExpenditures": 87370,
+     "taxIncrement": 11009,
+     "debtProceeds": 0,
+     "totalRevenue": 18509,
+     "futureProjectCosts": 3442000,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": -279564,
+     "surplus": 1278436,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -279564,
+     "capitalExpenditures": 0,
+     "adminCosts": 10000,
+     "debtPrincipal": 0,
+     "debtInterest": 15630,
+     "totalExpenditures": 190337,
+     "taxIncrement": 140435,
+     "debtProceeds": 0,
+     "totalRevenue": 204965,
+     "futureProjectCosts": 3090476,
+     "futureProjectRevenue": 5602543,
+     "endingBalance": -264936,
+     "surplus": 2247131,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -264936,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 24850,
+     "totalExpenditures": 219359,
+     "taxIncrement": 232610,
+     "debtProceeds": 0,
+     "totalRevenue": 242044,
+     "futureProjectCosts": 3800340,
+     "futureProjectRevenue": 5576416,
+     "endingBalance": -242251,
+     "surplus": 1533825,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -242251,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 23100,
+     "totalExpenditures": 219663,
+     "taxIncrement": 241889,
+     "debtProceeds": 0,
+     "totalRevenue": 248526,
+     "futureProjectCosts": 3626877,
+     "futureProjectRevenue": 5004468,
+     "endingBalance": -213388,
+     "surplus": 1164203,
+     "worksheetIncrement": 241889,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 53335
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 68266
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 112142
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 8146
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -213388,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 19125,
+     "totalExpenditures": 178312,
+     "taxIncrement": 227188,
+     "debtProceeds": 0,
+     "totalRevenue": 237153,
+     "futureProjectCosts": 3260280,
+     "futureProjectRevenue": 3752295,
+     "endingBalance": -154547,
+     "surplus": 337468,
+     "worksheetIncrement": 227187,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SHEBOYGAN",
+       "amount": 46404
+      },
+      {
+       "kind": "municipal",
+       "name": "SHEBOYGAN FALLS",
+       "amount": 67063
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHEBOYGAN FALLS",
+       "amount": 106391
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 7330
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

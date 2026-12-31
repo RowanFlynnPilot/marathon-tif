@@ -1,0 +1,1993 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "CRAWFORD",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "12116-001",
+   "coMuniCode": "12116",
+   "municipality": "DE SOTO",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "VERNON",
+   "createdDate": "2001-09-19",
+   "terminationDate": "2024-12-31",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 462100,
+     "baseValue": 161700,
+     "increment": 300400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 511300,
+     "baseValue": 161700,
+     "increment": 349600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 608900,
+     "baseValue": 161700,
+     "increment": 447200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 650800,
+     "baseValue": 161700,
+     "increment": 489100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 619600,
+     "baseValue": 161700,
+     "increment": 457900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 15738,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11204,
+     "taxIncrement": 14066,
+     "debtProceeds": 0,
+     "totalRevenue": 14088,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 18622,
+     "surplus": 18622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 18622,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 11054,
+     "debtInterest": 0,
+     "totalExpenditures": 11204,
+     "taxIncrement": 14066,
+     "debtProceeds": 0,
+     "totalRevenue": 14088,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21506,
+     "surplus": 21506,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 16549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 8955,
+     "debtInterest": 0,
+     "totalExpenditures": 9105,
+     "taxIncrement": 15294,
+     "debtProceeds": 0,
+     "totalRevenue": 15309,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22753,
+     "surplus": 22753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 22753,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13450,
+     "debtProceeds": 0,
+     "totalRevenue": 13465,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36068,
+     "surplus": 36068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 36068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13619,
+     "debtProceeds": 0,
+     "totalRevenue": 13658,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 49576,
+     "surplus": 49576,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 49576,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 693,
+     "taxIncrement": 15606,
+     "debtProceeds": 0,
+     "totalRevenue": 15716,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 64599,
+     "surplus": 64599,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 64599,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2493,
+     "taxIncrement": 15087,
+     "debtProceeds": 0,
+     "totalRevenue": 15176,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 77282,
+     "surplus": 77282,
+     "worksheetIncrement": 15087,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 2494
+      },
+      {
+       "kind": "municipal",
+       "name": "DE SOTO",
+       "amount": 2914
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DE SOTO AREA",
+       "amount": 6497
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 1129
+      },
+      {
+       "kind": "county",
+       "name": "VERNON",
+       "amount": 2053
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "12116-002",
+   "coMuniCode": "12116",
+   "municipality": "DE SOTO",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "VERNON",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 238300,
+     "baseValue": 218200,
+     "increment": 20100
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "12126-001",
+   "coMuniCode": "12126",
+   "municipality": "FERRYVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2003-07-23",
+   "terminationDate": "2030-07-23",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 337900,
+     "baseValue": 52100,
+     "increment": 285800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 369400,
+     "baseValue": 52100,
+     "increment": 317300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 373100,
+     "baseValue": 52100,
+     "increment": 321000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1707,
+     "adminCosts": 0,
+     "debtPrincipal": 3507,
+     "debtInterest": 553,
+     "totalExpenditures": 5767,
+     "taxIncrement": 5563,
+     "debtProceeds": 0,
+     "totalRevenue": 5767,
+     "futureProjectCosts": 29000,
+     "futureProjectRevenue": 29000,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 1591,
+     "adminCosts": 0,
+     "debtPrincipal": 3683,
+     "debtInterest": 378,
+     "totalExpenditures": 5802,
+     "taxIncrement": 5831,
+     "debtProceeds": 0,
+     "totalRevenue": 6040,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 238,
+     "surplus": 238,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 238,
+     "capitalExpenditures": 673,
+     "adminCosts": 0,
+     "debtPrincipal": 3868,
+     "debtInterest": 194,
+     "totalExpenditures": 4905,
+     "taxIncrement": 5853,
+     "debtProceeds": 0,
+     "totalRevenue": 5853,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1186,
+     "surplus": 1186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1186,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 5995,
+     "debtProceeds": 0,
+     "totalRevenue": 5995,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7031,
+     "surplus": 7031,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 7031,
+     "capitalExpenditures": 6214,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6364,
+     "taxIncrement": 6183,
+     "debtProceeds": 0,
+     "totalRevenue": 6183,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6850,
+     "surplus": 6850,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "12131-001",
+   "coMuniCode": "12131",
+   "municipality": "GAYS MILLS",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2000-09-28",
+   "terminationDate": "2026-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 2563600,
+     "baseValue": 7900,
+     "increment": 2555700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 2527800,
+     "baseValue": 7900,
+     "increment": 2519900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 2566300,
+     "baseValue": 7900,
+     "increment": 2558400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 2808400,
+     "baseValue": 7900,
+     "increment": 2800500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 2642800,
+     "baseValue": 7900,
+     "increment": 2634900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 2780400,
+     "baseValue": 7900,
+     "increment": 2772500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 2947500,
+     "baseValue": 7900,
+     "increment": 2939600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -7595,
+     "capitalExpenditures": 31346,
+     "adminCosts": 177,
+     "debtPrincipal": 22618,
+     "debtInterest": 2735,
+     "totalExpenditures": 60046,
+     "taxIncrement": 53776,
+     "debtProceeds": 0,
+     "totalRevenue": 57248,
+     "futureProjectCosts": 962503,
+     "futureProjectRevenue": 972464,
+     "endingBalance": -10393,
+     "surplus": -432,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -10393,
+     "capitalExpenditures": 35388,
+     "adminCosts": 0,
+     "debtPrincipal": 56584,
+     "debtInterest": 2407,
+     "totalExpenditures": 96029,
+     "taxIncrement": 55011,
+     "debtProceeds": 58462,
+     "totalRevenue": 117058,
+     "futureProjectCosts": 882460,
+     "futureProjectRevenue": 816881,
+     "endingBalance": 10636,
+     "surplus": -54943,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 10636,
+     "capitalExpenditures": 341985,
+     "adminCosts": 0,
+     "debtPrincipal": 55043,
+     "debtInterest": 2087,
+     "totalExpenditures": 400665,
+     "taxIncrement": 56810,
+     "debtProceeds": 321190,
+     "totalRevenue": 381556,
+     "futureProjectCosts": 515366,
+     "futureProjectRevenue": 409500,
+     "endingBalance": -8473,
+     "surplus": -114339,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -8390,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 107692,
+     "debtInterest": 9437,
+     "totalExpenditures": 121749,
+     "taxIncrement": 55096,
+     "debtProceeds": 60000,
+     "totalRevenue": 118652,
+     "futureProjectCosts": 325152,
+     "futureProjectRevenue": 351000,
+     "endingBalance": -11487,
+     "surplus": 14361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -11487,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 59816,
+     "debtInterest": 8207,
+     "totalExpenditures": 69823,
+     "taxIncrement": 53790,
+     "debtProceeds": 0,
+     "totalRevenue": 57346,
+     "futureProjectCosts": 255129,
+     "futureProjectRevenue": 282500,
+     "endingBalance": -23964,
+     "surplus": 3407,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -23964,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 61476,
+     "debtInterest": 6547,
+     "totalExpenditures": 69773,
+     "taxIncrement": 52864,
+     "debtProceeds": 0,
+     "totalRevenue": 56420,
+     "futureProjectCosts": 185107,
+     "futureProjectRevenue": 225267,
+     "endingBalance": -37317,
+     "surplus": 2843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -37317,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 63259,
+     "debtInterest": 4762,
+     "totalExpenditures": 69996,
+     "taxIncrement": 52042,
+     "debtProceeds": 0,
+     "totalRevenue": 55598,
+     "futureProjectCosts": 115084,
+     "futureProjectRevenue": 171055,
+     "endingBalance": -51715,
+     "surplus": 4256,
+     "worksheetIncrement": 52042,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 14382
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 14011
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 21055
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2594
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -51715,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 65121,
+     "debtInterest": 2902,
+     "totalExpenditures": 70120,
+     "taxIncrement": 48517,
+     "debtProceeds": 0,
+     "totalRevenue": 57018,
+     "futureProjectCosts": 45061,
+     "futureProjectRevenue": 116050,
+     "endingBalance": -64817,
+     "surplus": 6172,
+     "worksheetIncrement": 48517,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 16163
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 12431
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 17689
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2234
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12131-003",
+   "coMuniCode": "12131",
+   "municipality": "GAYS MILLS",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2018-07-02",
+   "terminationDate": "2038-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 26300,
+     "baseValue": 0,
+     "increment": 26300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 22300,
+     "baseValue": 0,
+     "increment": 22300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 22500,
+     "baseValue": 0,
+     "increment": 22500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 62200,
+     "baseValue": 0,
+     "increment": 62200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 36700,
+     "baseValue": 0,
+     "increment": 36700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 224000,
+     "baseValue": 0,
+     "increment": 224000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 367500,
+     "baseValue": 0,
+     "increment": 367500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -7369,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 600,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1378816,
+     "futureProjectRevenue": 1504281,
+     "endingBalance": -7969,
+     "surplus": 117496,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -7969,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1372047,
+     "futureProjectRevenue": 1480697,
+     "endingBalance": -9169,
+     "surplus": 99481,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -9169,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1300,
+     "taxIncrement": 567,
+     "debtProceeds": 0,
+     "totalRevenue": 567,
+     "futureProjectCosts": 1362106,
+     "futureProjectRevenue": 1445957,
+     "endingBalance": -9902,
+     "surplus": 73949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -9902,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1325,
+     "taxIncrement": 476,
+     "debtProceeds": 0,
+     "totalRevenue": 476,
+     "futureProjectCosts": 1352165,
+     "futureProjectRevenue": 1405737,
+     "endingBalance": -10751,
+     "surplus": 42821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10751,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1350,
+     "taxIncrement": 465,
+     "debtProceeds": 0,
+     "totalRevenue": 465,
+     "futureProjectCosts": 1034825,
+     "futureProjectRevenue": 1193351,
+     "endingBalance": -11636,
+     "surplus": 146890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -11636,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1600,
+     "taxIncrement": 1156,
+     "debtProceeds": 0,
+     "totalRevenue": 1156,
+     "futureProjectCosts": 1033900,
+     "futureProjectRevenue": 1139668,
+     "endingBalance": -12080,
+     "surplus": 93688,
+     "worksheetIncrement": 1156,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 319
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 311
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 468
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 58
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -12080,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1747,
+     "taxIncrement": 676,
+     "debtProceeds": 0,
+     "totalRevenue": 1199,
+     "futureProjectCosts": 1032397,
+     "futureProjectRevenue": 1088755,
+     "endingBalance": -12628,
+     "surplus": 43730,
+     "worksheetIncrement": 676,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 225
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 173
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 247
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 31
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12131-004",
+   "coMuniCode": "12131",
+   "municipality": "GAYS MILLS",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2018-07-02",
+   "terminationDate": "2038-07-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 209800,
+     "baseValue": 206800,
+     "increment": 3000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 222000,
+     "baseValue": 206800,
+     "increment": 15200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 1048200,
+     "baseValue": 206800,
+     "increment": 841400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 1633700,
+     "baseValue": 206800,
+     "increment": 1426900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 1323800,
+     "baseValue": 206800,
+     "increment": 1117000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 1455400,
+     "baseValue": 206800,
+     "increment": 1248600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 1703200,
+     "baseValue": 206800,
+     "increment": 1496400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -12066,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 600,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1560629,
+     "futureProjectRevenue": 1668598,
+     "endingBalance": -12666,
+     "surplus": 95303,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -12666,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1200,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1544076,
+     "futureProjectRevenue": 1647381,
+     "endingBalance": -13866,
+     "surplus": 89439,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -13866,
+     "capitalExpenditures": 112516,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 125991,
+     "taxIncrement": 65,
+     "debtProceeds": 170000,
+     "totalRevenue": 170065,
+     "futureProjectCosts": 1325108,
+     "futureProjectRevenue": 1421692,
+     "endingBalance": 30208,
+     "surplus": 126792,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 30208,
+     "capitalExpenditures": 0,
+     "adminCosts": 328,
+     "debtPrincipal": 15257,
+     "debtInterest": 4168,
+     "totalExpenditures": 21178,
+     "taxIncrement": 324,
+     "debtProceeds": 0,
+     "totalRevenue": 324,
+     "futureProjectCosts": 201057,
+     "futureProjectRevenue": 278174,
+     "endingBalance": 9354,
+     "surplus": 86471,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 9354,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15555,
+     "debtInterest": 3871,
+     "totalExpenditures": 20776,
+     "taxIncrement": 17386,
+     "debtProceeds": 0,
+     "totalRevenue": 17386,
+     "futureProjectCosts": 178682,
+     "futureProjectRevenue": 397745,
+     "endingBalance": 5964,
+     "surplus": 225027,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 5964,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15934,
+     "debtInterest": 3463,
+     "totalExpenditures": 20997,
+     "taxIncrement": 26516,
+     "debtProceeds": 0,
+     "totalRevenue": 26516,
+     "futureProjectCosts": 161031,
+     "futureProjectRevenue": 332745,
+     "endingBalance": 11483,
+     "surplus": 183197,
+     "worksheetIncrement": 26516,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 7328
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 7139
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 10728
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1321
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 11483,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 16342,
+     "debtInterest": 3083,
+     "totalExpenditures": 21172,
+     "taxIncrement": 20568,
+     "debtProceeds": 0,
+     "totalRevenue": 23768,
+     "futureProjectCosts": 141563,
+     "futureProjectRevenue": 331542,
+     "endingBalance": 14079,
+     "surplus": 204058,
+     "worksheetIncrement": 20568,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 6852
+      },
+      {
+       "kind": "municipal",
+       "name": "GAYS MILLS",
+       "amount": 5270
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTH CRAWFORD",
+       "amount": 7499
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 947
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12271-001E",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2007-09-18",
+   "terminationDate": "2030-09-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 518500,
+     "baseValue": 0,
+     "increment": 518500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 517600,
+     "baseValue": 0,
+     "increment": 517600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 559200,
+     "baseValue": 0,
+     "increment": 559200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 606300,
+     "baseValue": 0,
+     "increment": 606300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 600700,
+     "baseValue": 0,
+     "increment": 600700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 745700,
+     "baseValue": 0,
+     "increment": 745700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 783000,
+     "baseValue": 0,
+     "increment": 783000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -61796,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 500,
+     "taxIncrement": 11911,
+     "debtProceeds": 0,
+     "totalRevenue": 15230,
+     "futureProjectCosts": 11100,
+     "futureProjectRevenue": 195868,
+     "endingBalance": -47066,
+     "surplus": 137702,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -47066,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 11964,
+     "debtProceeds": 0,
+     "totalRevenue": 15530,
+     "futureProjectCosts": 10875,
+     "futureProjectRevenue": 201726,
+     "endingBalance": -32186,
+     "surplus": 158665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -32186,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 650,
+     "taxIncrement": 14209,
+     "debtProceeds": 0,
+     "totalRevenue": 16718,
+     "futureProjectCosts": 5675,
+     "futureProjectRevenue": 32718,
+     "endingBalance": -16118,
+     "surplus": 10925,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -16118,
+     "capitalExpenditures": 120000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 120955,
+     "taxIncrement": 13893,
+     "debtProceeds": 0,
+     "totalRevenue": 13907,
+     "futureProjectCosts": 19500,
+     "futureProjectRevenue": 145278,
+     "endingBalance": -123166,
+     "surplus": 2612,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -123166,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3650,
+     "taxIncrement": 13277,
+     "debtProceeds": 0,
+     "totalRevenue": 15241,
+     "futureProjectCosts": 15850,
+     "futureProjectRevenue": 130041,
+     "endingBalance": -111575,
+     "surplus": 2616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -111575,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 675,
+     "taxIncrement": 13935,
+     "debtProceeds": 0,
+     "totalRevenue": 19355,
+     "futureProjectCosts": 15175,
+     "futureProjectRevenue": 110686,
+     "endingBalance": -92895,
+     "surplus": 2616,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -92894,
+     "capitalExpenditures": 0,
+     "adminCosts": 2775,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2925,
+     "taxIncrement": 11605,
+     "debtProceeds": 0,
+     "totalRevenue": 11619,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -84200,
+     "surplus": -84200,
+     "worksheetIncrement": 11605,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 3092
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 4244
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 3707
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 562
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -84200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 15518,
+     "debtProceeds": 0,
+     "totalRevenue": 16289,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -68061,
+     "surplus": -68061,
+     "worksheetIncrement": 11770,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 4726
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 5415
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 4706
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 671
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12271-004",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "1994-07-14",
+   "terminationDate": "2021-07-14",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -410058,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60000,
+     "debtInterest": 600,
+     "totalExpenditures": 61100,
+     "taxIncrement": 104027,
+     "debtProceeds": 0,
+     "totalRevenue": 514301,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 102805,
+     "endingBalance": 43143,
+     "surplus": 140948,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "12271-005",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "1994-09-28",
+   "terminationDate": "2022-04-20",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 7285500,
+     "baseValue": 248800,
+     "increment": 7036700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 11157000,
+     "baseValue": 248800,
+     "increment": 10908200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -44687,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 144249,
+     "debtInterest": 9011,
+     "totalExpenditures": 153760,
+     "taxIncrement": 182947,
+     "debtProceeds": 0,
+     "totalRevenue": 183687,
+     "futureProjectCosts": 609701,
+     "futureProjectRevenue": 753627,
+     "endingBalance": -14760,
+     "surplus": 129166,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -14760,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 154553,
+     "debtInterest": 9865,
+     "totalExpenditures": 165068,
+     "taxIncrement": 178930,
+     "debtProceeds": 0,
+     "totalRevenue": 184389,
+     "futureProjectCosts": 444575,
+     "futureProjectRevenue": 616489,
+     "endingBalance": 4561,
+     "surplus": 176475,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 4561,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 9085,
+     "totalExpenditures": 129735,
+     "taxIncrement": 199571,
+     "debtProceeds": 0,
+     "totalRevenue": 202702,
+     "futureProjectCosts": 511746,
+     "futureProjectRevenue": 580397,
+     "endingBalance": 77528,
+     "surplus": 146179,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 77528,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 150000,
+     "debtInterest": 6713,
+     "totalExpenditures": 172227,
+     "taxIncrement": 188548,
+     "debtProceeds": 0,
+     "totalRevenue": 281484,
+     "futureProjectCosts": 442682,
+     "futureProjectRevenue": 283232,
+     "endingBalance": 186785,
+     "surplus": 27335,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "12271-006",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "1996-09-16",
+   "terminationDate": "2020-08-20",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 54031400,
+     "baseValue": 929600,
+     "increment": 53101800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1980093,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1540751,
+     "debtInterest": 77800,
+     "totalExpenditures": 2040477,
+     "taxIncrement": 1545939,
+     "debtProceeds": 0,
+     "totalRevenue": 1648136,
+     "futureProjectCosts": 3375231,
+     "futureProjectRevenue": 3198017,
+     "endingBalance": 1587752,
+     "surplus": 1410538,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1587752,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 2390447,
+     "debtInterest": 46358,
+     "totalExpenditures": 2444902,
+     "taxIncrement": 1474459,
+     "debtProceeds": 0,
+     "totalRevenue": 1737030,
+     "futureProjectCosts": 2198590,
+     "futureProjectRevenue": 2774400,
+     "endingBalance": 879880,
+     "surplus": 1455690,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 879880,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 920000,
+     "debtInterest": 16057,
+     "totalExpenditures": 941382,
+     "taxIncrement": 1260102,
+     "debtProceeds": 0,
+     "totalRevenue": 1524567,
+     "futureProjectCosts": 1428856,
+     "futureProjectRevenue": 1817597,
+     "endingBalance": 1463065,
+     "surplus": 1851806,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "12271-008",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2021-03-02",
+   "terminationDate": "2049-03-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2043300,
+     "baseValue": 1873900,
+     "increment": 169400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 7308900,
+     "baseValue": 1873900,
+     "increment": 5435000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 8903200,
+     "baseValue": 1811300,
+     "increment": 7091900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 7648500,
+     "baseValue": 1811300,
+     "increment": 5837200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 17408500,
+     "baseValue": 1811300,
+     "increment": 15597200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 865231,
+     "capitalExpenditures": 71629,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 18321,
+     "totalExpenditures": 984794,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 4042,
+     "futureProjectCosts": 10415986,
+     "futureProjectRevenue": 13532238,
+     "endingBalance": -115521,
+     "surplus": 3000731,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -115521,
+     "capitalExpenditures": 37051,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 19521,
+     "totalExpenditures": 85828,
+     "taxIncrement": 4222,
+     "debtProceeds": 0,
+     "totalRevenue": 59111,
+     "futureProjectCosts": 10330158,
+     "futureProjectRevenue": 13473127,
+     "endingBalance": -142238,
+     "surplus": 3000731,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -142237,
+     "capitalExpenditures": 362132,
+     "adminCosts": 8057,
+     "debtPrincipal": 0,
+     "debtInterest": 19585,
+     "totalExpenditures": 524940,
+     "taxIncrement": 114915,
+     "debtProceeds": 690000,
+     "totalRevenue": 817735,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 150558,
+     "surplus": 150558,
+     "worksheetIncrement": 104030,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 30622
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 42028
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 36705
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 5560
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 150558,
+     "capitalExpenditures": 0,
+     "adminCosts": 2252,
+     "debtPrincipal": 0,
+     "debtInterest": 40193,
+     "totalExpenditures": 149602,
+     "taxIncrement": 146153,
+     "debtProceeds": 0,
+     "totalRevenue": 152894,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 153850,
+     "surplus": 153850,
+     "worksheetIncrement": 138955,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 44511
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 50997
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 44321
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 6324
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12271-009",
+   "coMuniCode": "12271",
+   "municipality": "PRAIRIE DU CHIEN",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "2021-03-02",
+   "terminationDate": "2042-03-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 6417500,
+     "baseValue": 6175100,
+     "increment": 242400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 9126200,
+     "baseValue": 6175100,
+     "increment": 2951100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 9067900,
+     "baseValue": 5540200,
+     "increment": 3527700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 9582000,
+     "baseValue": 5540200,
+     "increment": 4041800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 10284400,
+     "baseValue": 5540200,
+     "increment": 4744200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -29309,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2671,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 508,
+     "futureProjectCosts": 8551935,
+     "futureProjectRevenue": 8707046,
+     "endingBalance": -31472,
+     "surplus": 123639,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -31472,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1074,
+     "taxIncrement": 6040,
+     "debtProceeds": 0,
+     "totalRevenue": 6040,
+     "futureProjectCosts": 8550861,
+     "futureProjectRevenue": 8701006,
+     "endingBalance": -26506,
+     "surplus": 123639,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -26506,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19650,
+     "taxIncrement": 59546,
+     "debtProceeds": 0,
+     "totalRevenue": 59546,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 13390,
+     "surplus": 13390,
+     "worksheetIncrement": 56486,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 15867
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 21778
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 19020
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2881
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 13390,
+     "capitalExpenditures": 0,
+     "adminCosts": 6086,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 25985,
+     "taxIncrement": 71423,
+     "debtProceeds": 0,
+     "totalRevenue": 80567,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67972,
+     "surplus": 67972,
+     "worksheetIncrement": 69120,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "CRAWFORD",
+       "amount": 21752
+      },
+      {
+       "kind": "municipal",
+       "name": "PRAIRIE DU CHIEN",
+       "amount": 24922
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PRAIRIE DU CHIEN AREA",
+       "amount": 21659
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 3090
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "12191-002",
+   "coMuniCode": "12191",
+   "municipality": "WAUZEKA",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "CRAWFORD",
+   "createdDate": "1997-09-08",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 2748000,
+     "baseValue": 790100,
+     "increment": 1957900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 23003,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 27038,
+     "debtInterest": 0,
+     "totalExpenditures": 27188,
+     "taxIncrement": 55152,
+     "debtProceeds": 0,
+     "totalRevenue": 55173,
+     "futureProjectCosts": 27038,
+     "futureProjectRevenue": 55000,
+     "endingBalance": 50988,
+     "surplus": 78950,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 50988,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 27038,
+     "debtInterest": 0,
+     "totalExpenditures": 28349,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 154,
+     "futureProjectCosts": 27038,
+     "futureProjectRevenue": 58365,
+     "endingBalance": 22793,
+     "surplus": 54120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 22795,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18372,
+     "debtInterest": 0,
+     "totalExpenditures": 18522,
+     "taxIncrement": 56415,
+     "debtProceeds": 0,
+     "totalRevenue": 56424,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60697,
+     "surplus": 60697,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  }
+ ]
+}

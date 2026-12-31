@@ -1,0 +1,4283 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "LINCOLN",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "35251-003",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2005-09-13",
+   "terminationDate": "2028-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 48253800,
+     "baseValue": 15367900,
+     "increment": 32885900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 51576600,
+     "baseValue": 15367900,
+     "increment": 36208700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 57764100,
+     "baseValue": 15367900,
+     "increment": 42396200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 67675300,
+     "baseValue": 15367900,
+     "increment": 52307400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 44477800,
+     "baseValue": 15367900,
+     "increment": 29109900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 54772500,
+     "baseValue": 15367900,
+     "increment": 39404600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 55678200,
+     "baseValue": 15367900,
+     "increment": 40310300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 33228,
+     "capitalExpenditures": 1282419,
+     "adminCosts": 22371,
+     "debtPrincipal": 212350,
+     "debtInterest": 54257,
+     "totalExpenditures": 1802966,
+     "taxIncrement": 487269,
+     "debtProceeds": 1724000,
+     "totalRevenue": 2303609,
+     "futureProjectCosts": 6533871,
+     "futureProjectRevenue": 6000000,
+     "endingBalance": 533871,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 533870,
+     "capitalExpenditures": 2153582,
+     "adminCosts": 38119,
+     "debtPrincipal": 406500,
+     "debtInterest": 106376,
+     "totalExpenditures": 2888101,
+     "taxIncrement": 681185,
+     "debtProceeds": 1500000,
+     "totalRevenue": 2234632,
+     "futureProjectCosts": 6380401,
+     "futureProjectRevenue": 6500000,
+     "endingBalance": -119599,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -119599,
+     "capitalExpenditures": 166665,
+     "adminCosts": 21580,
+     "debtPrincipal": 4774025,
+     "debtInterest": 141587,
+     "totalExpenditures": 5643188,
+     "taxIncrement": 889641,
+     "debtProceeds": 4420000,
+     "totalRevenue": 5764153,
+     "futureProjectCosts": 5401366,
+     "futureProjectRevenue": 5400000,
+     "endingBalance": 1366,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1366,
+     "capitalExpenditures": 0,
+     "adminCosts": 2664,
+     "debtPrincipal": 746362,
+     "debtInterest": 50698,
+     "totalExpenditures": 1017588,
+     "taxIncrement": 968674,
+     "debtProceeds": 0,
+     "totalRevenue": 1018219,
+     "futureProjectCosts": 5001997,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 1997,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1998,
+     "capitalExpenditures": 0,
+     "adminCosts": 2782,
+     "debtPrincipal": 711650,
+     "debtInterest": 80565,
+     "totalExpenditures": 1060647,
+     "taxIncrement": 1014953,
+     "debtProceeds": 0,
+     "totalRevenue": 1062248,
+     "futureProjectCosts": 4878599,
+     "futureProjectRevenue": 4875000,
+     "endingBalance": 3599,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3599,
+     "capitalExpenditures": 0,
+     "adminCosts": 2850,
+     "debtPrincipal": 726650,
+     "debtInterest": 66332,
+     "totalExpenditures": 1038232,
+     "taxIncrement": 991440,
+     "debtProceeds": 0,
+     "totalRevenue": 1038734,
+     "futureProjectCosts": 3460605,
+     "futureProjectRevenue": 3456504,
+     "endingBalance": 4101,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 4102,
+     "capitalExpenditures": 0,
+     "adminCosts": 284,
+     "debtPrincipal": 747125,
+     "debtInterest": 51799,
+     "totalExpenditures": 1110516,
+     "taxIncrement": 1152168,
+     "debtProceeds": 0,
+     "totalRevenue": 1199462,
+     "futureProjectCosts": 1636952,
+     "futureProjectRevenue": 1543904,
+     "endingBalance": 93048,
+     "surplus": 0,
+     "worksheetIncrement": 1152168,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 220531
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 567955
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 305334
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 58348
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 93048,
+     "capitalExpenditures": 0,
+     "adminCosts": 7133,
+     "debtPrincipal": 756650,
+     "debtInterest": 36857,
+     "totalExpenditures": 934540,
+     "taxIncrement": 603692,
+     "debtProceeds": 0,
+     "totalRevenue": 721744,
+     "futureProjectCosts": 2767225,
+     "futureProjectRevenue": 2886973,
+     "endingBalance": -119748,
+     "surplus": 0,
+     "worksheetIncrement": 603691,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 120318
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 301490
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 150500
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 31384
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-004",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2007-09-11",
+   "terminationDate": "2030-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 15602000,
+     "baseValue": 8884500,
+     "increment": 6717500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 15721400,
+     "baseValue": 8884500,
+     "increment": 6836900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 16055100,
+     "baseValue": 8884500,
+     "increment": 7170600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 18775800,
+     "baseValue": 8884500,
+     "increment": 9891300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 12728400,
+     "baseValue": 8884500,
+     "increment": 3843900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 13158700,
+     "baseValue": 8884500,
+     "increment": 4274200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 14988900,
+     "baseValue": 8884500,
+     "increment": 6104400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -112812,
+     "capitalExpenditures": 3358,
+     "adminCosts": 8603,
+     "debtPrincipal": 66000,
+     "debtInterest": 23974,
+     "totalExpenditures": 104765,
+     "taxIncrement": 219256,
+     "debtProceeds": 0,
+     "totalRevenue": 232106,
+     "futureProjectCosts": 2414529,
+     "futureProjectRevenue": 2400000,
+     "endingBalance": 14529,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 14529,
+     "capitalExpenditures": 9365,
+     "adminCosts": 9127,
+     "debtPrincipal": 62310,
+     "debtInterest": 26600,
+     "totalExpenditures": 109802,
+     "taxIncrement": 221852,
+     "debtProceeds": 0,
+     "totalRevenue": 245773,
+     "futureProjectCosts": 2150500,
+     "futureProjectRevenue": 2000000,
+     "endingBalance": 150500,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 150500,
+     "capitalExpenditures": 26450,
+     "adminCosts": 1342,
+     "debtPrincipal": 73000,
+     "debtInterest": 20902,
+     "totalExpenditures": 379598,
+     "taxIncrement": 208267,
+     "debtProceeds": 0,
+     "totalRevenue": 232144,
+     "futureProjectCosts": 1328046,
+     "futureProjectRevenue": 1325000,
+     "endingBalance": 3046,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 3046,
+     "capitalExpenditures": 0,
+     "adminCosts": 6651,
+     "debtPrincipal": 74000,
+     "debtInterest": 18683,
+     "totalExpenditures": 219987,
+     "taxIncrement": 197868,
+     "debtProceeds": 0,
+     "totalRevenue": 221701,
+     "futureProjectCosts": 1204760,
+     "futureProjectRevenue": 1200000,
+     "endingBalance": 4760,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4759,
+     "capitalExpenditures": 0,
+     "adminCosts": 17474,
+     "debtPrincipal": 76000,
+     "debtInterest": 16434,
+     "totalExpenditures": 636682,
+     "taxIncrement": 191643,
+     "debtProceeds": 426091,
+     "totalRevenue": 641611,
+     "futureProjectCosts": 909688,
+     "futureProjectRevenue": 900000,
+     "endingBalance": 9688,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 10907,
+     "capitalExpenditures": 0,
+     "adminCosts": 5922,
+     "debtPrincipal": 77000,
+     "debtInterest": 19636,
+     "totalExpenditures": 199542,
+     "taxIncrement": 167685,
+     "debtProceeds": 0,
+     "totalRevenue": 191563,
+     "futureProjectCosts": 1745920,
+     "futureProjectRevenue": 1742992,
+     "endingBalance": 2928,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2928,
+     "capitalExpenditures": 0,
+     "adminCosts": 784,
+     "debtPrincipal": 234289,
+     "debtInterest": 43001,
+     "totalExpenditures": 341062,
+     "taxIncrement": 217874,
+     "debtProceeds": 0,
+     "totalRevenue": 241752,
+     "futureProjectCosts": 849069,
+     "futureProjectRevenue": 945451,
+     "endingBalance": -96382,
+     "surplus": 0,
+     "worksheetIncrement": 217874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 41702
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 107400
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 57738
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 11034
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -185388,
+     "capitalExpenditures": 0,
+     "adminCosts": 7127,
+     "debtPrincipal": 114756,
+     "debtInterest": 24073,
+     "totalExpenditures": 149856,
+     "taxIncrement": 79716,
+     "debtProceeds": 0,
+     "totalRevenue": 153283,
+     "futureProjectCosts": 584454,
+     "futureProjectRevenue": 766415,
+     "endingBalance": -181961,
+     "surplus": 0,
+     "worksheetIncrement": 79716,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 15888
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 39811
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 19873
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4144
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-005",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2007-09-11",
+   "terminationDate": "2027-09-11",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 666900,
+     "baseValue": 74000,
+     "increment": 592900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 663500,
+     "baseValue": 74000,
+     "increment": 589500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 678300,
+     "baseValue": 74000,
+     "increment": 604300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 721700,
+     "baseValue": 74000,
+     "increment": 647700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 673100,
+     "baseValue": 74000,
+     "increment": 599100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 723500,
+     "baseValue": 74000,
+     "increment": 649500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3080,
+     "capitalExpenditures": 8711,
+     "adminCosts": 296,
+     "debtPrincipal": 1489,
+     "debtInterest": 1033,
+     "totalExpenditures": 12179,
+     "taxIncrement": 16645,
+     "debtProceeds": 0,
+     "totalRevenue": 16779,
+     "futureProjectCosts": 232680,
+     "futureProjectRevenue": 225000,
+     "endingBalance": 7680,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 7680,
+     "capitalExpenditures": 0,
+     "adminCosts": 319,
+     "debtPrincipal": 1489,
+     "debtInterest": 995,
+     "totalExpenditures": 3453,
+     "taxIncrement": 17645,
+     "debtProceeds": 0,
+     "totalRevenue": 17993,
+     "futureProjectCosts": 222220,
+     "futureProjectRevenue": 200000,
+     "endingBalance": 22220,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 22220,
+     "capitalExpenditures": 30259,
+     "adminCosts": 944,
+     "debtPrincipal": 1489,
+     "debtInterest": 958,
+     "totalExpenditures": 34300,
+     "taxIncrement": 17322,
+     "debtProceeds": 0,
+     "totalRevenue": 17459,
+     "futureProjectCosts": 135129,
+     "futureProjectRevenue": 129750,
+     "endingBalance": 5379,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 5379,
+     "capitalExpenditures": 6236,
+     "adminCosts": 206,
+     "debtPrincipal": 1489,
+     "debtInterest": 917,
+     "totalExpenditures": 9709,
+     "taxIncrement": 17464,
+     "debtProceeds": 0,
+     "totalRevenue": 17601,
+     "futureProjectCosts": 113271,
+     "futureProjectRevenue": 100000,
+     "endingBalance": 13271,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 13272,
+     "capitalExpenditures": 22243,
+     "adminCosts": 376,
+     "debtPrincipal": 1489,
+     "debtInterest": 873,
+     "totalExpenditures": 25631,
+     "taxIncrement": 16524,
+     "debtProceeds": 0,
+     "totalRevenue": 16661,
+     "futureProjectCosts": 88302,
+     "futureProjectRevenue": 84000,
+     "endingBalance": 4302,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4302,
+     "capitalExpenditures": 0,
+     "adminCosts": 713,
+     "debtPrincipal": 1489,
+     "debtInterest": 828,
+     "totalExpenditures": 3680,
+     "taxIncrement": 14132,
+     "debtProceeds": 0,
+     "totalRevenue": 14269,
+     "futureProjectCosts": 86226,
+     "futureProjectRevenue": 71335,
+     "endingBalance": 14891,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 14892,
+     "capitalExpenditures": 0,
+     "adminCosts": 45,
+     "debtPrincipal": 1489,
+     "debtInterest": 783,
+     "totalExpenditures": 11355,
+     "taxIncrement": 14267,
+     "debtProceeds": 0,
+     "totalRevenue": 14404,
+     "futureProjectCosts": 22521,
+     "futureProjectRevenue": 4580,
+     "endingBalance": 17941,
+     "surplus": 0,
+     "worksheetIncrement": 14267,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 2731
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 7033
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 3781
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 722
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 17940,
+     "capitalExpenditures": 0,
+     "adminCosts": 9878,
+     "debtPrincipal": 1500,
+     "debtInterest": 736,
+     "totalExpenditures": 15064,
+     "taxIncrement": 12424,
+     "debtProceeds": 0,
+     "totalRevenue": 13681,
+     "futureProjectCosts": 16557,
+     "futureProjectRevenue": 0,
+     "endingBalance": 16557,
+     "surplus": 0,
+     "worksheetIncrement": 12424,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 2476
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 6205
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 3097
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 646
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "35251-006",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2009-05-12",
+   "terminationDate": "2036-05-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 13939500,
+     "baseValue": 11982400,
+     "increment": 1957100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 14595200,
+     "baseValue": 11982400,
+     "increment": 2612800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 16825300,
+     "baseValue": 11982400,
+     "increment": 4842900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 19852700,
+     "baseValue": 11982400,
+     "increment": 7870300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 16264900,
+     "baseValue": 11982400,
+     "increment": 4282500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 19559400,
+     "baseValue": 11982400,
+     "increment": 7577000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 20376000,
+     "baseValue": 11982400,
+     "increment": 8393600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -417887,
+     "capitalExpenditures": 105117,
+     "adminCosts": 3126,
+     "debtPrincipal": 17662,
+     "debtInterest": 9075,
+     "totalExpenditures": 197518,
+     "taxIncrement": 0,
+     "debtProceeds": 104265,
+     "totalRevenue": 110915,
+     "futureProjectCosts": 1245510,
+     "futureProjectRevenue": 1750000,
+     "endingBalance": -504490,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -504491,
+     "capitalExpenditures": 29600,
+     "adminCosts": 5213,
+     "debtPrincipal": 23303,
+     "debtInterest": 11213,
+     "totalExpenditures": 95479,
+     "taxIncrement": 32863,
+     "debtProceeds": 0,
+     "totalRevenue": 35707,
+     "futureProjectCosts": 285737,
+     "futureProjectRevenue": 850000,
+     "endingBalance": -564263,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -564263,
+     "capitalExpenditures": 3276,
+     "adminCosts": 2485,
+     "debtPrincipal": 22662,
+     "debtInterest": 11324,
+     "totalExpenditures": 88021,
+     "taxIncrement": 41797,
+     "debtProceeds": 0,
+     "totalRevenue": 89641,
+     "futureProjectCosts": 397357,
+     "futureProjectRevenue": 960000,
+     "endingBalance": -562643,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -562643,
+     "capitalExpenditures": 0,
+     "adminCosts": 2177,
+     "debtPrincipal": 22662,
+     "debtInterest": 10806,
+     "totalExpenditures": 110246,
+     "taxIncrement": 57648,
+     "debtProceeds": 0,
+     "totalRevenue": 115553,
+     "futureProjectCosts": 267664,
+     "futureProjectRevenue": 825000,
+     "endingBalance": -557336,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -557336,
+     "capitalExpenditures": 0,
+     "adminCosts": 2272,
+     "debtPrincipal": 22663,
+     "debtInterest": 10257,
+     "totalExpenditures": 76284,
+     "taxIncrement": 73239,
+     "debtProceeds": 0,
+     "totalRevenue": 76083,
+     "futureProjectCosts": 982463,
+     "futureProjectRevenue": 1540000,
+     "endingBalance": -557537,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -557538,
+     "capitalExpenditures": 0,
+     "adminCosts": 1781,
+     "debtPrincipal": 22662,
+     "debtInterest": 9699,
+     "totalExpenditures": 49168,
+     "taxIncrement": 113252,
+     "debtProceeds": 0,
+     "totalRevenue": 130744,
+     "futureProjectCosts": 1951050,
+     "futureProjectRevenue": 2427012,
+     "endingBalance": -475962,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -475961,
+     "capitalExpenditures": 0,
+     "adminCosts": 2171,
+     "debtPrincipal": 22651,
+     "debtInterest": 9157,
+     "totalExpenditures": 52754,
+     "taxIncrement": 173358,
+     "debtProceeds": 0,
+     "totalRevenue": 176202,
+     "futureProjectCosts": 1901141,
+     "futureProjectRevenue": 2253654,
+     "endingBalance": -352513,
+     "surplus": 0,
+     "worksheetIncrement": 173358,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 33182
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 85456
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 45941
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 8779
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -352512,
+     "capitalExpenditures": 0,
+     "adminCosts": 23493,
+     "debtPrincipal": 23244,
+     "debtInterest": 8535,
+     "totalExpenditures": 59422,
+     "taxIncrement": 88812,
+     "debtProceeds": 0,
+     "totalRevenue": 231919,
+     "futureProjectCosts": 996089,
+     "futureProjectRevenue": 1176104,
+     "endingBalance": -180015,
+     "surplus": 0,
+     "worksheetIncrement": 88812,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 17700
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 44354
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 22141
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4617
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-007",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2009-08-11",
+   "terminationDate": "2036-08-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 11745300,
+     "baseValue": 7787000,
+     "increment": 3958300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 12457200,
+     "baseValue": 7787000,
+     "increment": 4670200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 14314900,
+     "baseValue": 7787000,
+     "increment": 6527900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 17281700,
+     "baseValue": 7787000,
+     "increment": 9494700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 16346000,
+     "baseValue": 7787000,
+     "increment": 8559000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 18540600,
+     "baseValue": 7787000,
+     "increment": 10753600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 20173900,
+     "baseValue": 7787000,
+     "increment": 12386900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -45237,
+     "capitalExpenditures": 20150,
+     "adminCosts": 1607,
+     "debtPrincipal": 5000,
+     "debtInterest": 8192,
+     "totalExpenditures": 37523,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 37523,
+     "futureProjectCosts": 404763,
+     "futureProjectRevenue": 450000,
+     "endingBalance": -45237,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -45237,
+     "capitalExpenditures": 7499,
+     "adminCosts": 3870,
+     "debtPrincipal": 5000,
+     "debtInterest": 8411,
+     "totalExpenditures": 131116,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 36724,
+     "futureProjectCosts": 435371,
+     "futureProjectRevenue": 575000,
+     "endingBalance": -139629,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -139629,
+     "capitalExpenditures": 0,
+     "adminCosts": 2024,
+     "debtPrincipal": 5000,
+     "debtInterest": 8279,
+     "totalExpenditures": 53669,
+     "taxIncrement": 18501,
+     "debtProceeds": 0,
+     "totalRevenue": 54977,
+     "futureProjectCosts": 1736679,
+     "futureProjectRevenue": 1875000,
+     "endingBalance": -138321,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -138321,
+     "capitalExpenditures": 0,
+     "adminCosts": 7352,
+     "debtPrincipal": 85000,
+     "debtInterest": 8093,
+     "totalExpenditures": 139046,
+     "taxIncrement": 116594,
+     "debtProceeds": 0,
+     "totalRevenue": 126834,
+     "futureProjectCosts": 1649467,
+     "futureProjectRevenue": 1800000,
+     "endingBalance": -150533,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -150534,
+     "capitalExpenditures": 909622,
+     "adminCosts": 8451,
+     "debtPrincipal": 10000,
+     "debtInterest": 4725,
+     "totalExpenditures": 955290,
+     "taxIncrement": 130909,
+     "debtProceeds": 800000,
+     "totalRevenue": 962385,
+     "futureProjectCosts": 1856561,
+     "futureProjectRevenue": 2000000,
+     "endingBalance": -143439,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -135641,
+     "capitalExpenditures": 45835,
+     "adminCosts": 17526,
+     "debtPrincipal": 110000,
+     "debtInterest": 48705,
+     "totalExpenditures": 224716,
+     "taxIncrement": 152656,
+     "debtProceeds": 0,
+     "totalRevenue": 155132,
+     "futureProjectCosts": 2722707,
+     "futureProjectRevenue": 2927932,
+     "endingBalance": -205225,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -205225,
+     "capitalExpenditures": 198655,
+     "adminCosts": 28067,
+     "debtPrincipal": 10000,
+     "debtInterest": 42495,
+     "totalExpenditures": 342045,
+     "taxIncrement": 209138,
+     "debtProceeds": 629202,
+     "totalRevenue": 851084,
+     "futureProjectCosts": 3022608,
+     "futureProjectRevenue": 2718794,
+     "endingBalance": 303814,
+     "surplus": 0,
+     "worksheetIncrement": 209138,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 40030
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 103094
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 55423
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10591
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 387092,
+     "capitalExpenditures": 133545,
+     "adminCosts": 12508,
+     "debtPrincipal": 10000,
+     "debtInterest": 83612,
+     "totalExpenditures": 259322,
+     "taxIncrement": 177500,
+     "debtProceeds": 0,
+     "totalRevenue": 209022,
+     "futureProjectCosts": 2365582,
+     "futureProjectRevenue": 2028790,
+     "endingBalance": 336792,
+     "surplus": 0,
+     "worksheetIncrement": 177500,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 35376
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 88645
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 44251
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 9228
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-008",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2011-09-27",
+   "terminationDate": "2038-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 19294600,
+     "baseValue": 17316700,
+     "increment": 1977900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 20002700,
+     "baseValue": 17316700,
+     "increment": 2686000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 22809100,
+     "baseValue": 17316700,
+     "increment": 5492400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 29244800,
+     "baseValue": 17316700,
+     "increment": 11928100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 28749700,
+     "baseValue": 17316700,
+     "increment": 11433000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 36552700,
+     "baseValue": 17316700,
+     "increment": 19236000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 41094600,
+     "baseValue": 17316700,
+     "increment": 23777900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -355407,
+     "capitalExpenditures": 434523,
+     "adminCosts": 4371,
+     "debtPrincipal": 5000,
+     "debtInterest": 5857,
+     "totalExpenditures": 645021,
+     "taxIncrement": 0,
+     "debtProceeds": 474265,
+     "totalRevenue": 524181,
+     "futureProjectCosts": 773753,
+     "futureProjectRevenue": 1250000,
+     "endingBalance": -476247,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -476247,
+     "capitalExpenditures": 3758,
+     "adminCosts": 5686,
+     "debtPrincipal": 30000,
+     "debtInterest": 20674,
+     "totalExpenditures": 146765,
+     "taxIncrement": 20221,
+     "debtProceeds": 0,
+     "totalRevenue": 23889,
+     "futureProjectCosts": 400877,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -599123,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -599123,
+     "capitalExpenditures": 665521,
+     "adminCosts": 25128,
+     "debtPrincipal": 30000,
+     "debtInterest": 19863,
+     "totalExpenditures": 802970,
+     "taxIncrement": 40348,
+     "debtProceeds": 620000,
+     "totalRevenue": 807273,
+     "futureProjectCosts": 905180,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": -594820,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -594820,
+     "capitalExpenditures": 414510,
+     "adminCosts": 37338,
+     "debtPrincipal": 55000,
+     "debtInterest": 43474,
+     "totalExpenditures": 1177656,
+     "taxIncrement": 58260,
+     "debtProceeds": 1019696,
+     "totalRevenue": 1192064,
+     "futureProjectCosts": 1669588,
+     "futureProjectRevenue": 2250000,
+     "endingBalance": -580412,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -580413,
+     "capitalExpenditures": 1063855,
+     "adminCosts": 50810,
+     "debtPrincipal": 105000,
+     "debtInterest": 52191,
+     "totalExpenditures": 1570254,
+     "taxIncrement": 75290,
+     "debtProceeds": 875000,
+     "totalRevenue": 1447113,
+     "futureProjectCosts": 2096446,
+     "futureProjectRevenue": 2800000,
+     "endingBalance": -703554,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -695025,
+     "capitalExpenditures": 327933,
+     "adminCosts": 102782,
+     "debtPrincipal": 75000,
+     "debtInterest": 90157,
+     "totalExpenditures": 765100,
+     "taxIncrement": 128440,
+     "debtProceeds": 0,
+     "totalRevenue": 347338,
+     "futureProjectCosts": 4611037,
+     "futureProjectRevenue": 5723824,
+     "endingBalance": -1112787,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1112786,
+     "capitalExpenditures": 47945,
+     "adminCosts": 1545,
+     "debtPrincipal": 105000,
+     "debtInterest": 50195,
+     "totalExpenditures": 355447,
+     "taxIncrement": 262739,
+     "debtProceeds": 427504,
+     "totalRevenue": 1008912,
+     "futureProjectCosts": 5001762,
+     "futureProjectRevenue": 5461083,
+     "endingBalance": -459321,
+     "surplus": 0,
+     "worksheetIncrement": 262739,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 50289
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 129516
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 69628
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 13306
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -495898,
+     "capitalExpenditures": 0,
+     "adminCosts": 10636,
+     "debtPrincipal": 105000,
+     "debtInterest": 122424,
+     "totalExpenditures": 254310,
+     "taxIncrement": 237102,
+     "debtProceeds": 0,
+     "totalRevenue": 293281,
+     "futureProjectCosts": 3133712,
+     "futureProjectRevenue": 3590639,
+     "endingBalance": -456927,
+     "surplus": 0,
+     "worksheetIncrement": 237102,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 47255
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 118412
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 59109
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 12326
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-009",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2013-09-24",
+   "terminationDate": "2043-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 5300400,
+     "baseValue": 5936000,
+     "increment": -635600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 4803200,
+     "baseValue": 5936000,
+     "increment": -1132800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 5347600,
+     "baseValue": 5936000,
+     "increment": -588400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 6546900,
+     "baseValue": 5936000,
+     "increment": 610900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 4941900,
+     "baseValue": 5936000,
+     "increment": -994100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 5086000,
+     "baseValue": 5936000,
+     "increment": -850000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 5936000,
+     "baseValue": 5936000,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -508599,
+     "capitalExpenditures": 5286,
+     "adminCosts": 1980,
+     "debtPrincipal": 10000,
+     "debtInterest": 8608,
+     "totalExpenditures": 42899,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 6405,
+     "futureProjectCosts": 1204907,
+     "futureProjectRevenue": 1750000,
+     "endingBalance": -545093,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -545093,
+     "capitalExpenditures": 0,
+     "adminCosts": 2109,
+     "debtPrincipal": 10000,
+     "debtInterest": 8950,
+     "totalExpenditures": 30295,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 7716,
+     "futureProjectCosts": 432328,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -567672,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -567672,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 8650,
+     "totalExpenditures": 20716,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 217896,
+     "futureProjectCosts": 629508,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -370492,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -370492,
+     "capitalExpenditures": 0,
+     "adminCosts": 2236,
+     "debtPrincipal": 15000,
+     "debtInterest": 8350,
+     "totalExpenditures": 27992,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 29765,
+     "futureProjectCosts": 631281,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -368719,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -368720,
+     "capitalExpenditures": 0,
+     "adminCosts": 3534,
+     "debtPrincipal": 15000,
+     "debtInterest": 7900,
+     "totalExpenditures": 62197,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 62478,
+     "futureProjectCosts": 131561,
+     "futureProjectRevenue": 500000,
+     "endingBalance": -368439,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -368439,
+     "capitalExpenditures": 61,
+     "adminCosts": 16024,
+     "debtPrincipal": 15000,
+     "debtInterest": 7450,
+     "totalExpenditures": 49410,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 100271,
+     "futureProjectCosts": 714630,
+     "futureProjectRevenue": 1032208,
+     "endingBalance": -317578,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -317578,
+     "capitalExpenditures": 977666,
+     "adminCosts": 41116,
+     "debtPrincipal": 15000,
+     "debtInterest": 7000,
+     "totalExpenditures": 1087671,
+     "taxIncrement": 13456,
+     "debtProceeds": 1173000,
+     "totalRevenue": 1241927,
+     "futureProjectCosts": 855429,
+     "futureProjectRevenue": 1018751,
+     "endingBalance": -163322,
+     "surplus": 0,
+     "worksheetIncrement": 13456,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 2576
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 6633
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 3566
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 681
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -68323,
+     "capitalExpenditures": 0,
+     "adminCosts": 7389,
+     "debtPrincipal": 15000,
+     "debtInterest": 71747,
+     "totalExpenditures": 151308,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 12921,
+     "futureProjectCosts": 38789,
+     "futureProjectRevenue": 245499,
+     "endingBalance": -206710,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-010",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2015-09-22",
+   "terminationDate": "2042-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 0,
+     "baseValue": 296800,
+     "increment": -296800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 0,
+     "baseValue": 296800,
+     "increment": -296800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 2792200,
+     "baseValue": 296800,
+     "increment": 2495400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 5568000,
+     "baseValue": 296800,
+     "increment": 5271200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 8886400,
+     "baseValue": 296800,
+     "increment": 8589600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 3152900,
+     "baseValue": 296800,
+     "increment": 2856100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 6692200,
+     "baseValue": 296800,
+     "increment": 6395400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -7535,
+     "capitalExpenditures": 0,
+     "adminCosts": 2952,
+     "debtPrincipal": 0,
+     "debtInterest": 20025,
+     "totalExpenditures": 23852,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1118613,
+     "futureProjectRevenue": 1150000,
+     "endingBalance": -31387,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -31387,
+     "capitalExpenditures": 0,
+     "adminCosts": 4705,
+     "debtPrincipal": 0,
+     "debtInterest": 20025,
+     "totalExpenditures": 25130,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 25000,
+     "futureProjectCosts": 2468483,
+     "futureProjectRevenue": 2500000,
+     "endingBalance": -31517,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -31517,
+     "capitalExpenditures": 0,
+     "adminCosts": 4818,
+     "debtPrincipal": 0,
+     "debtInterest": 20132,
+     "totalExpenditures": 26900,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3491583,
+     "futureProjectRevenue": 3550000,
+     "endingBalance": -58417,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -58417,
+     "capitalExpenditures": 0,
+     "adminCosts": 5712,
+     "debtPrincipal": 495000,
+     "debtInterest": 19913,
+     "totalExpenditures": 615413,
+     "taxIncrement": 0,
+     "debtProceeds": 565000,
+     "totalRevenue": 565001,
+     "futureProjectCosts": 2391171,
+     "futureProjectRevenue": 2500000,
+     "endingBalance": -108829,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -108828,
+     "capitalExpenditures": 0,
+     "adminCosts": 7182,
+     "debtPrincipal": 0,
+     "debtInterest": 12987,
+     "totalExpenditures": 221628,
+     "taxIncrement": 0,
+     "debtProceeds": 250909,
+     "totalRevenue": 250909,
+     "futureProjectCosts": 1420453,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": -79547,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -79547,
+     "capitalExpenditures": 698609,
+     "adminCosts": 83849,
+     "debtPrincipal": 0,
+     "debtInterest": 14125,
+     "totalExpenditures": 807483,
+     "taxIncrement": 58355,
+     "debtProceeds": 0,
+     "totalRevenue": 58780,
+     "futureProjectCosts": 1493910,
+     "futureProjectRevenue": 2322160,
+     "endingBalance": -828250,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -828249,
+     "capitalExpenditures": 0,
+     "adminCosts": 33,
+     "debtPrincipal": 20059,
+     "debtInterest": 30149,
+     "totalExpenditures": 77911,
+     "taxIncrement": 116108,
+     "debtProceeds": 756000,
+     "totalRevenue": 872108,
+     "futureProjectCosts": 2172000,
+     "futureProjectRevenue": 2206052,
+     "endingBalance": -34052,
+     "surplus": 0,
+     "worksheetIncrement": 116108,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 22224
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 57235
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 30769
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 5880
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -34052,
+     "capitalExpenditures": 0,
+     "adminCosts": 7016,
+     "debtPrincipal": 23963,
+     "debtInterest": 68168,
+     "totalExpenditures": 100797,
+     "taxIncrement": 178134,
+     "debtProceeds": 0,
+     "totalRevenue": 178134,
+     "futureProjectCosts": 3071563,
+     "futureProjectRevenue": 3028278,
+     "endingBalance": 43285,
+     "surplus": 0,
+     "worksheetIncrement": 178134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 35503
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 88962
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 44408
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 9261
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-011",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2016-05-10",
+   "terminationDate": "2037-05-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 19905800,
+     "baseValue": 14980600,
+     "increment": 4925200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 21238500,
+     "baseValue": 14980600,
+     "increment": 6257900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 25075100,
+     "baseValue": 14980600,
+     "increment": 10094500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 31056500,
+     "baseValue": 14980600,
+     "increment": 16075900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 35156500,
+     "baseValue": 14980600,
+     "increment": 20175900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 29556400,
+     "baseValue": 14980600,
+     "increment": 14575800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 39447400,
+     "baseValue": 14980600,
+     "increment": 24466800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -89154,
+     "capitalExpenditures": 6145,
+     "adminCosts": 6157,
+     "debtPrincipal": 25000,
+     "debtInterest": 38343,
+     "totalExpenditures": 78435,
+     "taxIncrement": 12611,
+     "debtProceeds": 0,
+     "totalRevenue": 13251,
+     "futureProjectCosts": 2095662,
+     "futureProjectRevenue": 2250000,
+     "endingBalance": -154338,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -154339,
+     "capitalExpenditures": 13027,
+     "adminCosts": 10758,
+     "debtPrincipal": 25000,
+     "debtInterest": 38929,
+     "totalExpenditures": 90364,
+     "taxIncrement": 69961,
+     "debtProceeds": 0,
+     "totalRevenue": 82529,
+     "futureProjectCosts": 2087826,
+     "futureProjectRevenue": 2250000,
+     "endingBalance": -162174,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -162174,
+     "capitalExpenditures": 49062,
+     "adminCosts": 17508,
+     "debtPrincipal": 25000,
+     "debtInterest": 38289,
+     "totalExpenditures": 343317,
+     "taxIncrement": 113060,
+     "debtProceeds": 205000,
+     "totalRevenue": 334365,
+     "futureProjectCosts": 2578874,
+     "futureProjectRevenue": 2750000,
+     "endingBalance": -171126,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -171126,
+     "capitalExpenditures": 696817,
+     "adminCosts": 20513,
+     "debtPrincipal": 540000,
+     "debtInterest": 42777,
+     "totalExpenditures": 1517775,
+     "taxIncrement": 145075,
+     "debtProceeds": 1195000,
+     "totalRevenue": 1360497,
+     "futureProjectCosts": 2471596,
+     "futureProjectRevenue": 2800000,
+     "endingBalance": -328404,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -328405,
+     "capitalExpenditures": 49931,
+     "adminCosts": 21260,
+     "debtPrincipal": 70000,
+     "debtInterest": 40748,
+     "totalExpenditures": 426419,
+     "taxIncrement": 175413,
+     "debtProceeds": 200000,
+     "totalRevenue": 391718,
+     "futureProjectCosts": 811894,
+     "futureProjectRevenue": 1175000,
+     "endingBalance": -363106,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -361157,
+     "capitalExpenditures": 255018,
+     "adminCosts": 48248,
+     "debtPrincipal": 70000,
+     "debtInterest": 38415,
+     "totalExpenditures": 554421,
+     "taxIncrement": 236061,
+     "debtProceeds": 0,
+     "totalRevenue": 252366,
+     "futureProjectCosts": 4648318,
+     "futureProjectRevenue": 5311530,
+     "endingBalance": -663212,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -663212,
+     "capitalExpenditures": 0,
+     "adminCosts": 6496,
+     "debtPrincipal": 115000,
+     "debtInterest": 46701,
+     "totalExpenditures": 205298,
+     "taxIncrement": 354102,
+     "debtProceeds": 186758,
+     "totalRevenue": 557165,
+     "futureProjectCosts": 4646082,
+     "futureProjectRevenue": 4957427,
+     "endingBalance": -311345,
+     "surplus": 0,
+     "worksheetIncrement": 354102,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 67777
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 174553
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 93840
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 17932
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -320693,
+     "capitalExpenditures": 899673,
+     "adminCosts": 89514,
+     "debtPrincipal": 185000,
+     "debtInterest": 55300,
+     "totalExpenditures": 1232487,
+     "taxIncrement": 418415,
+     "debtProceeds": 0,
+     "totalRevenue": 462922,
+     "futureProjectCosts": 4001884,
+     "futureProjectRevenue": 5092142,
+     "endingBalance": -1090258,
+     "surplus": 0,
+     "worksheetIncrement": 418415,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 83392
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 208961
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 104310
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 21752
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-012",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2017-08-23",
+   "terminationDate": "2037-08-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 2287100,
+     "baseValue": 1594700,
+     "increment": 692400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 2433400,
+     "baseValue": 1594700,
+     "increment": 838700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 2680600,
+     "baseValue": 1594700,
+     "increment": 1085900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 2942100,
+     "baseValue": 1594700,
+     "increment": 1347400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 2214000,
+     "baseValue": 1594700,
+     "increment": 619300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 2523600,
+     "baseValue": 1594700,
+     "increment": 928900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 3947700,
+     "baseValue": 1594700,
+     "increment": 2353000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -12056,
+     "capitalExpenditures": 0,
+     "adminCosts": 575,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 975,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 661969,
+     "futureProjectRevenue": 675000,
+     "endingBalance": -13031,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -13031,
+     "capitalExpenditures": 17553,
+     "adminCosts": 191,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18179,
+     "taxIncrement": 22005,
+     "debtProceeds": 125000,
+     "totalRevenue": 147005,
+     "futureProjectCosts": 615795,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 115795,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 115796,
+     "capitalExpenditures": 126790,
+     "adminCosts": 944,
+     "debtPrincipal": 5000,
+     "debtInterest": 2919,
+     "totalExpenditures": 136553,
+     "taxIncrement": 20970,
+     "debtProceeds": 0,
+     "totalRevenue": 20970,
+     "futureProjectCosts": 240213,
+     "futureProjectRevenue": 240000,
+     "endingBalance": 213,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 213,
+     "capitalExpenditures": 5965,
+     "adminCosts": 666,
+     "debtPrincipal": 5000,
+     "debtInterest": 3075,
+     "totalExpenditures": 15606,
+     "taxIncrement": 20395,
+     "debtProceeds": 0,
+     "totalRevenue": 20395,
+     "futureProjectCosts": 300000,
+     "futureProjectRevenue": 294998,
+     "endingBalance": 5002,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 5002,
+     "capitalExpenditures": 0,
+     "adminCosts": 695,
+     "debtPrincipal": 5000,
+     "debtInterest": 2925,
+     "totalExpenditures": 9520,
+     "taxIncrement": 23509,
+     "debtProceeds": 0,
+     "totalRevenue": 23509,
+     "futureProjectCosts": 368991,
+     "futureProjectRevenue": 350000,
+     "endingBalance": 18991,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 18991,
+     "capitalExpenditures": 0,
+     "adminCosts": 1305,
+     "debtPrincipal": 5000,
+     "debtInterest": 2775,
+     "totalExpenditures": 13087,
+     "taxIncrement": 25394,
+     "debtProceeds": 0,
+     "totalRevenue": 25394,
+     "futureProjectCosts": 476483,
+     "futureProjectRevenue": 445185,
+     "endingBalance": 31298,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 31297,
+     "capitalExpenditures": 52710,
+     "adminCosts": 10215,
+     "debtPrincipal": 5000,
+     "debtInterest": 2625,
+     "totalExpenditures": 78481,
+     "taxIncrement": 29679,
+     "debtProceeds": 0,
+     "totalRevenue": 61723,
+     "futureProjectCosts": 430045,
+     "futureProjectRevenue": 415506,
+     "endingBalance": 14539,
+     "surplus": 0,
+     "worksheetIncrement": 29679,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 5681
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 14630
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 7865
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1503
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 14539,
+     "capitalExpenditures": 0,
+     "adminCosts": 7016,
+     "debtPrincipal": 5000,
+     "debtInterest": 2475,
+     "totalExpenditures": 15641,
+     "taxIncrement": 12843,
+     "debtProceeds": 0,
+     "totalRevenue": 27450,
+     "futureProjectCosts": 355757,
+     "futureProjectRevenue": 329409,
+     "endingBalance": 26348,
+     "surplus": 0,
+     "worksheetIncrement": 12843,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 2559
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 6414
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 3202
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 668
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-013",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2021-02-09",
+   "terminationDate": "2042-02-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 77000,
+     "baseValue": 68100,
+     "increment": 8900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 90600,
+     "baseValue": 68100,
+     "increment": 22500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 58300,
+     "baseValue": 68100,
+     "increment": -9800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 52300,
+     "baseValue": 68100,
+     "increment": -15800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 56400,
+     "baseValue": 68100,
+     "increment": -11700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -11085,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 400,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 988515,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -11485,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -11485,
+     "capitalExpenditures": 0,
+     "adminCosts": 1505,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2155,
+     "taxIncrement": 208,
+     "debtProceeds": 0,
+     "totalRevenue": 208,
+     "futureProjectCosts": 986568,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": -13432,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -13431,
+     "capitalExpenditures": 0,
+     "adminCosts": 533,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1245,
+     "taxIncrement": 496,
+     "debtProceeds": 0,
+     "totalRevenue": 496,
+     "futureProjectCosts": 735819,
+     "futureProjectRevenue": 749999,
+     "endingBalance": -14180,
+     "surplus": 0,
+     "worksheetIncrement": 496,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 95
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 245
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 131
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 25
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -14181,
+     "capitalExpenditures": 0,
+     "adminCosts": 7389,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10039,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 725780,
+     "futureProjectRevenue": 750000,
+     "endingBalance": -24220,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35251-014",
+   "coMuniCode": "35251",
+   "municipality": "MERRILL",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2021-06-08",
+   "terminationDate": "2048-06-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 834200,
+     "baseValue": 263000,
+     "increment": 571200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 980600,
+     "baseValue": 263000,
+     "increment": 717600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 692900,
+     "baseValue": 263000,
+     "increment": 429900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 601700,
+     "baseValue": 263000,
+     "increment": 338700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 720900,
+     "baseValue": 263000,
+     "increment": 457900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -67597,
+     "capitalExpenditures": 0,
+     "adminCosts": 1391,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41791,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 290612,
+     "futureProjectRevenue": 400000,
+     "endingBalance": -109388,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -109388,
+     "capitalExpenditures": 0,
+     "adminCosts": 1069,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41469,
+     "taxIncrement": 13358,
+     "debtProceeds": 0,
+     "totalRevenue": 13358,
+     "futureProjectCosts": 162815,
+     "futureProjectRevenue": 300314,
+     "endingBalance": -137499,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -137499,
+     "capitalExpenditures": 0,
+     "adminCosts": 283,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 714,
+     "taxIncrement": 15806,
+     "debtProceeds": 0,
+     "totalRevenue": 15806,
+     "futureProjectCosts": 162101,
+     "futureProjectRevenue": 284508,
+     "endingBalance": -122407,
+     "surplus": 0,
+     "worksheetIncrement": 15806,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 3025
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 7792
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 4189
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 800
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -122407,
+     "capitalExpenditures": 0,
+     "adminCosts": 7016,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7666,
+     "taxIncrement": 8915,
+     "debtProceeds": 0,
+     "totalRevenue": 8977,
+     "futureProjectCosts": 85375,
+     "futureProjectRevenue": 206471,
+     "endingBalance": -121096,
+     "surplus": 0,
+     "worksheetIncrement": 8915,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 1777
+      },
+      {
+       "kind": "municipal",
+       "name": "MERRILL",
+       "amount": 4452
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MERRILL AREA",
+       "amount": 2223
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 463
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35286-001",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "1995-05-18",
+   "terminationDate": "2035-05-18",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 6033500,
+     "baseValue": 772400,
+     "increment": 5261100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 6264800,
+     "baseValue": 772400,
+     "increment": 5492400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 7730300,
+     "baseValue": 772400,
+     "increment": 6957900
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 6283200,
+     "baseValue": 772400,
+     "increment": 5510800
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 6898600,
+     "baseValue": 772400,
+     "increment": 6126200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134706,
+     "taxIncrement": 128968,
+     "debtProceeds": 0,
+     "totalRevenue": 134706,
+     "futureProjectCosts": 951104,
+     "futureProjectRevenue": 951104,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 145106,
+     "taxIncrement": 138576,
+     "debtProceeds": 0,
+     "totalRevenue": 145106,
+     "futureProjectCosts": 805998,
+     "futureProjectRevenue": 805998,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 390,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134242,
+     "taxIncrement": 128060,
+     "debtProceeds": 0,
+     "totalRevenue": 134306,
+     "futureProjectCosts": 660956,
+     "futureProjectRevenue": 660892,
+     "endingBalance": 64,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 25064,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 158104,
+     "taxIncrement": 126988,
+     "debtProceeds": 0,
+     "totalRevenue": 132950,
+     "futureProjectCosts": 374910,
+     "futureProjectRevenue": 375000,
+     "endingBalance": -90,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -984,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 128544,
+     "taxIncrement": 121404,
+     "debtProceeds": 0,
+     "totalRevenue": 127650,
+     "futureProjectCosts": 325000,
+     "futureProjectRevenue": 360000,
+     "endingBalance": -1878,
+     "surplus": 33122,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10680,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 135988,
+     "taxIncrement": 118458,
+     "debtProceeds": 0,
+     "totalRevenue": 124704,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 90000,
+     "endingBalance": -21964,
+     "surplus": 48036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 77930,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7528,
+     "taxIncrement": 139535,
+     "debtProceeds": 0,
+     "totalRevenue": 145781,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 125000,
+     "endingBalance": 216183,
+     "surplus": 331183,
+     "worksheetIncrement": 89274,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 36314
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 49347
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 52675
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1199
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "35286-001E",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2005-03-01",
+   "terminationDate": "2028-03-01",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 1089900,
+     "baseValue": 154400,
+     "increment": 935500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 2090700,
+     "baseValue": 154400,
+     "increment": 1936300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 2331300,
+     "baseValue": 154400,
+     "increment": 2176900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 2882300,
+     "baseValue": 154400,
+     "increment": 2727900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -71940,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 3737,
+     "totalExpenditures": 54547,
+     "taxIncrement": 12332,
+     "debtProceeds": 0,
+     "totalRevenue": 126487,
+     "futureProjectCosts": 102828,
+     "futureProjectRevenue": 102828,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 0,
+     "totalExpenditures": 53113,
+     "taxIncrement": 12525,
+     "debtProceeds": 0,
+     "totalRevenue": 53113,
+     "futureProjectCosts": 55825,
+     "futureProjectRevenue": 55825,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 825,
+     "totalExpenditures": 56365,
+     "taxIncrement": 12207,
+     "debtProceeds": 0,
+     "totalRevenue": 4427950,
+     "futureProjectCosts": 13000,
+     "futureProjectRevenue": 13000,
+     "endingBalance": 4371585,
+     "surplus": 4371585,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 512,
+     "taxIncrement": 22580,
+     "debtProceeds": 0,
+     "totalRevenue": 22580,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 50000,
+     "endingBalance": 22068,
+     "surplus": 62068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 22068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 833,
+     "taxIncrement": 42800,
+     "debtProceeds": 0,
+     "totalRevenue": 42800,
+     "futureProjectCosts": 30000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 64035,
+     "surplus": 34035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 60832,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 683,
+     "taxIncrement": 36664,
+     "debtProceeds": 0,
+     "totalRevenue": 36664,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96813,
+     "surplus": 76813,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "35286-002",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4S",
+   "tidTypeDesc": "Industrial post-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "1997-06-17",
+   "terminationDate": "2037-06-17",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 19043100,
+     "baseValue": 8285900,
+     "increment": 10757200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 19579900,
+     "baseValue": 8285900,
+     "increment": 11294000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 21185500,
+     "baseValue": 8285900,
+     "increment": 12899600
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 24487100,
+     "baseValue": 8230300,
+     "increment": 16256800
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 19480200,
+     "baseValue": 8230300,
+     "increment": 11249900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1444864,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 163456,
+     "debtInterest": 22998,
+     "totalExpenditures": 187264,
+     "taxIncrement": 250554,
+     "debtProceeds": 0,
+     "totalRevenue": 309050,
+     "futureProjectCosts": 514385,
+     "futureProjectRevenue": 1837463,
+     "endingBalance": -1323078,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1323008,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 168457,
+     "debtInterest": 19673,
+     "totalExpenditures": 188880,
+     "taxIncrement": 269220,
+     "debtProceeds": 0,
+     "totalRevenue": 412986,
+     "futureProjectCosts": 325505,
+     "futureProjectRevenue": 1424407,
+     "endingBalance": -1098902,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1098971,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 178917,
+     "debtInterest": 10479,
+     "totalExpenditures": 189936,
+     "taxIncrement": 254172,
+     "debtProceeds": 0,
+     "totalRevenue": 382031,
+     "futureProjectCosts": 146900,
+     "futureProjectRevenue": 1053776,
+     "endingBalance": -906876,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -954466,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 127548,
+     "debtInterest": 4347,
+     "totalExpenditures": 132345,
+     "taxIncrement": 259649,
+     "debtProceeds": 0,
+     "totalRevenue": 433995,
+     "futureProjectCosts": 100000,
+     "futureProjectRevenue": 750000,
+     "endingBalance": -652816,
+     "surplus": -2816,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -652816,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10624,
+     "taxIncrement": 229019,
+     "debtProceeds": 0,
+     "totalRevenue": 373886,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 350000,
+     "endingBalance": -289554,
+     "surplus": 35446,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -290221,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1728,
+     "taxIncrement": 338241,
+     "debtProceeds": 0,
+     "totalRevenue": 490597,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 250000,
+     "endingBalance": 198648,
+     "surplus": 423648,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 327420,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12360,
+     "taxIncrement": 240096,
+     "debtProceeds": 0,
+     "totalRevenue": 257903,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 137000,
+     "endingBalance": 572963,
+     "surplus": 699963,
+     "worksheetIncrement": 263359,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 62485
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 84910
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 90637
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 2064
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "35286-003",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2008-07-01",
+   "terminationDate": "2035-07-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 2327700,
+     "baseValue": 178200,
+     "increment": 2149500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 2542800,
+     "baseValue": 178200,
+     "increment": 2364600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 2783200,
+     "baseValue": 178200,
+     "increment": 2605000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 3183700,
+     "baseValue": 178200,
+     "increment": 3005500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 3531400,
+     "baseValue": 178200,
+     "increment": 3353200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 4733200,
+     "baseValue": 178200,
+     "increment": 4555000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 1704300,
+     "baseValue": 178200,
+     "increment": 1526100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -130771,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 64531,
+     "taxIncrement": 51391,
+     "debtProceeds": 0,
+     "totalRevenue": 93041,
+     "futureProjectCosts": 1022721,
+     "futureProjectRevenue": 1124982,
+     "endingBalance": -102261,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -81224,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 73349,
+     "taxIncrement": 52159,
+     "debtProceeds": 0,
+     "totalRevenue": 94386,
+     "futureProjectCosts": 949372,
+     "futureProjectRevenue": 1009559,
+     "endingBalance": -60187,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -81225,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 71842,
+     "taxIncrement": 51442,
+     "debtProceeds": 0,
+     "totalRevenue": 92684,
+     "futureProjectCosts": 925894,
+     "futureProjectRevenue": 986277,
+     "endingBalance": -60383,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -60382,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 72132,
+     "taxIncrement": 51883,
+     "debtProceeds": 0,
+     "totalRevenue": 51883,
+     "futureProjectCosts": 925000,
+     "futureProjectRevenue": 1005631,
+     "endingBalance": -80631,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -163996,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 65775,
+     "taxIncrement": 52267,
+     "debtProceeds": 0,
+     "totalRevenue": 52292,
+     "futureProjectCosts": 925000,
+     "futureProjectRevenue": 1102479,
+     "endingBalance": -177479,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -181465,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 66718,
+     "taxIncrement": 43787,
+     "debtProceeds": 0,
+     "totalRevenue": 43812,
+     "futureProjectCosts": 925000,
+     "futureProjectRevenue": 1129371,
+     "endingBalance": -204371,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -200053,
+     "capitalExpenditures": 946,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 65759,
+     "taxIncrement": 52804,
+     "debtProceeds": 0,
+     "totalRevenue": 80863,
+     "futureProjectCosts": 900000,
+     "futureProjectRevenue": 1084949,
+     "endingBalance": -184949,
+     "surplus": 0,
+     "worksheetIncrement": 48689,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 13742
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 18674
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 19934
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 454
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -197812,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 70472,
+     "taxIncrement": 51849,
+     "debtProceeds": 0,
+     "totalRevenue": 52378,
+     "futureProjectCosts": 830000,
+     "futureProjectRevenue": 830000,
+     "endingBalance": -215906,
+     "surplus": -215906,
+     "worksheetIncrement": 51849,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 13859
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 18800
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 18739
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 451
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35286-004",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2013-09-10",
+   "terminationDate": "2040-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 5724900,
+     "baseValue": 2052200,
+     "increment": 3672700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 5564000,
+     "baseValue": 2052200,
+     "increment": 3511800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 5996800,
+     "baseValue": 2052200,
+     "increment": 3944600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 7012900,
+     "baseValue": 2052200,
+     "increment": 4960700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 7951300,
+     "baseValue": 2052200,
+     "increment": 5899100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 6395800,
+     "baseValue": 2052200,
+     "increment": 4343600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 9087600,
+     "baseValue": 2052200,
+     "increment": 7035400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -93493,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 34000,
+     "debtInterest": 62379,
+     "totalExpenditures": 103186,
+     "taxIncrement": 89066,
+     "debtProceeds": 0,
+     "totalRevenue": 92566,
+     "futureProjectCosts": 2500082,
+     "futureProjectRevenue": 2604195,
+     "endingBalance": -104113,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -87111,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 59269,
+     "totalExpenditures": 97019,
+     "taxIncrement": 109984,
+     "debtProceeds": 0,
+     "totalRevenue": 114019,
+     "futureProjectCosts": 2403063,
+     "futureProjectRevenue": 2473174,
+     "endingBalance": -70111,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 89164,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 36000,
+     "debtInterest": 80683,
+     "totalExpenditures": 117594,
+     "taxIncrement": 105382,
+     "debtProceeds": 0,
+     "totalRevenue": 111592,
+     "futureProjectCosts": 2285469,
+     "futureProjectRevenue": 2202307,
+     "endingBalance": 83162,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -70603,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 51000,
+     "debtInterest": 53760,
+     "totalExpenditures": 106404,
+     "taxIncrement": 88649,
+     "debtProceeds": 0,
+     "totalRevenue": 97034,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1579973,
+     "endingBalance": -79973,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -134230,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 1293000,
+     "debtInterest": 5576,
+     "totalExpenditures": 1327592,
+     "taxIncrement": 77625,
+     "debtProceeds": 1195000,
+     "totalRevenue": 1278835,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1682987,
+     "endingBalance": -182987,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -121279,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80274,
+     "debtInterest": 50730,
+     "totalExpenditures": 136967,
+     "taxIncrement": 66430,
+     "debtProceeds": 0,
+     "totalRevenue": 72640,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1685606,
+     "endingBalance": -185606,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -179193,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1096,
+     "taxIncrement": 79832,
+     "debtProceeds": 0,
+     "totalRevenue": 86042,
+     "futureProjectCosts": 1235000,
+     "futureProjectRevenue": 1329247,
+     "endingBalance": -94247,
+     "surplus": 0,
+     "worksheetIncrement": 80363,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 20776
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 28233
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 30137
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 686
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -218661,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 65000,
+     "debtInterest": 30440,
+     "totalExpenditures": 102036,
+     "taxIncrement": 91216,
+     "debtProceeds": 0,
+     "totalRevenue": 103016,
+     "futureProjectCosts": 1140000,
+     "futureProjectRevenue": 1357681,
+     "endingBalance": -217681,
+     "surplus": 0,
+     "worksheetIncrement": 91216,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 24382
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 33074
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 32967
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 793
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35286-005",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2015-07-07",
+   "terminationDate": "2035-07-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 616000,
+     "baseValue": 610200,
+     "increment": 5800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 632700,
+     "baseValue": 610200,
+     "increment": 22500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 660800,
+     "baseValue": 610200,
+     "increment": 50600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 835500,
+     "baseValue": 610200,
+     "increment": 225300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 898400,
+     "baseValue": 610200,
+     "increment": 288200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 1480600,
+     "baseValue": 610200,
+     "increment": 870400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 2172100,
+     "baseValue": 610200,
+     "increment": 1561900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -6888,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 6523,
+     "debtProceeds": 0,
+     "totalRevenue": 6523,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1215515,
+     "endingBalance": -515,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 908,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 1541,
+     "debtProceeds": 0,
+     "totalRevenue": 1574,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1212668,
+     "endingBalance": 2332,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 908,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 540,
+     "taxIncrement": 1514,
+     "debtProceeds": 0,
+     "totalRevenue": 2469,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1212163,
+     "endingBalance": 2837,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 2838,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 450,
+     "taxIncrement": 140,
+     "debtProceeds": 0,
+     "totalRevenue": 2017,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1210595,
+     "endingBalance": 4405,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4405,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1093,
+     "taxIncrement": 497,
+     "debtProceeds": 0,
+     "totalRevenue": 1452,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1200000,
+     "endingBalance": 4764,
+     "surplus": -10236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 5056,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 863,
+     "taxIncrement": 893,
+     "debtProceeds": 0,
+     "totalRevenue": 1848,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1215000,
+     "endingBalance": 6041,
+     "surplus": 6041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6082,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1096,
+     "taxIncrement": 983,
+     "debtProceeds": 0,
+     "totalRevenue": 1938,
+     "futureProjectCosts": 1215000,
+     "futureProjectRevenue": 1208076,
+     "endingBalance": 6924,
+     "surplus": 0,
+     "worksheetIncrement": 3650,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 256
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 348
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 371
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 8
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 14853,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1066,
+     "taxIncrement": 4456,
+     "debtProceeds": 0,
+     "totalRevenue": 6328,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 5000,
+     "endingBalance": 20115,
+     "surplus": 15115,
+     "worksheetIncrement": 4456,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 1191
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 1616
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 1610
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 39
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "35286-006",
+   "coMuniCode": "35286",
+   "municipality": "TOMAHAWK",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LINCOLN",
+   "createdDate": "2022-09-06",
+   "terminationDate": "2042-09-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 1486200,
+     "baseValue": 1273800,
+     "increment": 212400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 1931200,
+     "baseValue": 1273800,
+     "increment": 657400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 3761000,
+     "baseValue": 1273800,
+     "increment": 2487200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 3050000,
+     "baseValue": 1273800,
+     "increment": 1776200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15992,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 2015992,
+     "endingBalance": -15992,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -147674,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1096,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 2150000,
+     "endingBalance": -148770,
+     "surplus": 1230,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -291567,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 205635,
+     "taxIncrement": 59398,
+     "debtProceeds": 0,
+     "totalRevenue": 59398,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 2437804,
+     "endingBalance": -437804,
+     "surplus": 0,
+     "worksheetIncrement": 10165,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LINCOLN",
+       "amount": 15877
+      },
+      {
+       "kind": "municipal",
+       "name": "TOMAHAWK",
+       "amount": 21537
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TOMAHAWK",
+       "amount": 21468
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 516
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

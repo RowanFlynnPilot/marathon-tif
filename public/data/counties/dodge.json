@@ -1,0 +1,6692 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "DODGE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "14206-004",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1994-09-26",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 81739400,
+     "baseValue": 10065100,
+     "increment": 71674300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 366279,
+     "capitalExpenditures": 36045,
+     "adminCosts": 0,
+     "debtPrincipal": 1570000,
+     "debtInterest": 90193,
+     "totalExpenditures": 1699238,
+     "taxIncrement": 1785769,
+     "debtProceeds": 0,
+     "totalRevenue": 1814669,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 481710,
+     "surplus": 481710,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 367335,
+     "capitalExpenditures": 0,
+     "adminCosts": 34720,
+     "debtPrincipal": 1595000,
+     "debtInterest": 64399,
+     "totalExpenditures": 1695119,
+     "taxIncrement": 1729917,
+     "debtProceeds": 0,
+     "totalRevenue": 1798448,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 470664,
+     "surplus": 470664,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 470665,
+     "capitalExpenditures": 0,
+     "adminCosts": 17921,
+     "debtPrincipal": 1630000,
+     "debtInterest": 32930,
+     "totalExpenditures": 1686525,
+     "taxIncrement": 1719610,
+     "debtProceeds": 0,
+     "totalRevenue": 1783473,
+     "futureProjectCosts": 1721374,
+     "futureProjectRevenue": 1721374,
+     "endingBalance": 567613,
+     "surplus": 567613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14206-006",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2008-12-15",
+   "terminationDate": "2035-12-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 7086200,
+     "baseValue": 832700,
+     "increment": 6253500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 7131200,
+     "baseValue": 832700,
+     "increment": 6298500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 7195500,
+     "baseValue": 832700,
+     "increment": 6362800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 5587700,
+     "baseValue": 832700,
+     "increment": 4755000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 5952700,
+     "baseValue": 806300,
+     "increment": 5146400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 5766000,
+     "baseValue": 806300,
+     "increment": 4959700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 7716700,
+     "baseValue": 806300,
+     "increment": 6910400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 29059,
+     "capitalExpenditures": 170672,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 285642,
+     "taxIncrement": 158760,
+     "debtProceeds": 120000,
+     "totalRevenue": 493662,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 237079,
+     "surplus": 237079,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 96537,
+     "capitalExpenditures": 0,
+     "adminCosts": 4883,
+     "debtPrincipal": 120000,
+     "debtInterest": 2068,
+     "totalExpenditures": 257767,
+     "taxIncrement": 163134,
+     "debtProceeds": 125000,
+     "totalRevenue": 307762,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 146532,
+     "surplus": 146532,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 138711,
+     "capitalExpenditures": 117683,
+     "adminCosts": 4451,
+     "debtPrincipal": 60000,
+     "debtInterest": 4485,
+     "totalExpenditures": 240867,
+     "taxIncrement": 150346,
+     "debtProceeds": 0,
+     "totalRevenue": 151232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 49076,
+     "surplus": 49076,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 49075,
+     "capitalExpenditures": 136892,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 1500,
+     "totalExpenditures": 178389,
+     "taxIncrement": 150187,
+     "debtProceeds": 0,
+     "totalRevenue": 150187,
+     "futureProjectCosts": 13733593,
+     "futureProjectRevenue": 15212721,
+     "endingBalance": 20873,
+     "surplus": 1500001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 20873,
+     "capitalExpenditures": 278978,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 525,
+     "totalExpenditures": 321236,
+     "taxIncrement": 142936,
+     "debtProceeds": 0,
+     "totalRevenue": 497250,
+     "futureProjectCosts": 13412356,
+     "futureProjectRevenue": 14715470,
+     "endingBalance": 196887,
+     "surplus": 1500001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 196887,
+     "capitalExpenditures": 512616,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 521226,
+     "taxIncrement": 134898,
+     "debtProceeds": 0,
+     "totalRevenue": 147010,
+     "futureProjectCosts": 12891130,
+     "futureProjectRevenue": 14568460,
+     "endingBalance": -177329,
+     "surplus": 1500001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -177329,
+     "capitalExpenditures": 282736,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 328176,
+     "taxIncrement": 97171,
+     "debtProceeds": 0,
+     "totalRevenue": 666469,
+     "futureProjectCosts": 12562954,
+     "futureProjectRevenue": 13901991,
+     "endingBalance": 160964,
+     "surplus": 1500001,
+     "worksheetIncrement": 97171,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 17321
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 43370
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 33705
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2775
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 160964,
+     "capitalExpenditures": 119452,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 190483,
+     "taxIncrement": 96660,
+     "debtProceeds": 0,
+     "totalRevenue": 106617,
+     "futureProjectCosts": 12372471,
+     "futureProjectRevenue": 13795374,
+     "endingBalance": 77098,
+     "surplus": 1500001,
+     "worksheetIncrement": 96660,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 17445
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 40950
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 35432
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2833
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14206-007",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2016-05-16",
+   "terminationDate": "2036-05-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 26649300,
+     "baseValue": 0,
+     "increment": 26649300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 27791300,
+     "baseValue": 0,
+     "increment": 27791300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 28040100,
+     "baseValue": 0,
+     "increment": 28040100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 28000100,
+     "baseValue": 0,
+     "increment": 28000100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 30589500,
+     "baseValue": 0,
+     "increment": 30589500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 37068400,
+     "baseValue": 0,
+     "increment": 37068400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 66320900,
+     "baseValue": 0,
+     "increment": 66320900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -10499,
+     "capitalExpenditures": 15036,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 21388,
+     "totalExpenditures": 241275,
+     "taxIncrement": 340945,
+     "debtProceeds": 0,
+     "totalRevenue": 344369,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 92595,
+     "surplus": 92595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 103610,
+     "capitalExpenditures": 242878,
+     "adminCosts": 4600,
+     "debtPrincipal": 200000,
+     "debtInterest": 16543,
+     "totalExpenditures": 475025,
+     "taxIncrement": 529995,
+     "debtProceeds": 0,
+     "totalRevenue": 552352,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 180937,
+     "surplus": 180937,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 180936,
+     "capitalExpenditures": 496909,
+     "adminCosts": 16069,
+     "debtPrincipal": 205000,
+     "debtInterest": 13142,
+     "totalExpenditures": 748271,
+     "taxIncrement": 533375,
+     "debtProceeds": 573703,
+     "totalRevenue": 1118193,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 550858,
+     "surplus": 550858,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 550857,
+     "capitalExpenditures": 9216,
+     "adminCosts": 0,
+     "debtPrincipal": 285000,
+     "debtInterest": 20292,
+     "totalExpenditures": 324816,
+     "taxIncrement": 640024,
+     "debtProceeds": 0,
+     "totalRevenue": 642426,
+     "futureProjectCosts": 36068191,
+     "futureProjectRevenue": 33186712,
+     "endingBalance": 868467,
+     "surplus": -2013012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 868467,
+     "capitalExpenditures": 12832,
+     "adminCosts": 0,
+     "debtPrincipal": 290000,
+     "debtInterest": 13588,
+     "totalExpenditures": 657731,
+     "taxIncrement": 630684,
+     "debtProceeds": 0,
+     "totalRevenue": 651419,
+     "futureProjectCosts": 35410460,
+     "futureProjectRevenue": 32535293,
+     "endingBalance": 862155,
+     "surplus": -2013012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 862155,
+     "capitalExpenditures": 47533,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 7250,
+     "totalExpenditures": 392990,
+     "taxIncrement": 594479,
+     "debtProceeds": 0,
+     "totalRevenue": 667497,
+     "futureProjectCosts": 35017470,
+     "futureProjectRevenue": 31867796,
+     "endingBalance": 1136662,
+     "surplus": -2013012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1136662,
+     "capitalExpenditures": 975032,
+     "adminCosts": 0,
+     "debtPrincipal": 80000,
+     "debtInterest": 5700,
+     "totalExpenditures": 1352588,
+     "taxIncrement": 572195,
+     "debtProceeds": 2000000,
+     "totalRevenue": 2805258,
+     "futureProjectCosts": 33664882,
+     "futureProjectRevenue": 29062538,
+     "endingBalance": 2589332,
+     "surplus": -2013012,
+     "worksheetIncrement": 572195,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 101992
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 255388
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 198476
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 16339
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2589332,
+     "capitalExpenditures": 4608163,
+     "adminCosts": 186999,
+     "debtPrincipal": 275000,
+     "debtInterest": 115614,
+     "totalExpenditures": 5185776,
+     "taxIncrement": 574533,
+     "debtProceeds": 2500000,
+     "totalRevenue": 3166437,
+     "futureProjectCosts": 28479106,
+     "futureProjectRevenue": 25896101,
+     "endingBalance": 569993,
+     "surplus": -2013012,
+     "worksheetIncrement": 574533,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 103688
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 243401
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 210606
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 16838
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14206-008",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2018-08-20",
+   "terminationDate": "2038-08-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 17008000,
+     "baseValue": 7192000,
+     "increment": 9816000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 23682700,
+     "baseValue": 7192000,
+     "increment": 16490700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 36292500,
+     "baseValue": 7192000,
+     "increment": 29100500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 43613200,
+     "baseValue": 8225400,
+     "increment": 35387800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 51072100,
+     "baseValue": 7304500,
+     "increment": 43767600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 59629500,
+     "baseValue": 7304500,
+     "increment": 52325000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 72054900,
+     "baseValue": 7304500,
+     "increment": 64750400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -17831,
+     "capitalExpenditures": 112575,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 833772,
+     "taxIncrement": 0,
+     "debtProceeds": 830000,
+     "totalRevenue": 1043321,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 191718,
+     "surplus": 191718,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 191717,
+     "capitalExpenditures": 0,
+     "adminCosts": 5004,
+     "debtPrincipal": 0,
+     "debtInterest": 34395,
+     "totalExpenditures": 41282,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 205907,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 356342,
+     "surplus": 356342,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 356341,
+     "capitalExpenditures": 248,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 22400,
+     "totalExpenditures": 943323,
+     "taxIncrement": 235746,
+     "debtProceeds": 0,
+     "totalRevenue": 240550,
+     "futureProjectCosts": 2913676,
+     "futureProjectRevenue": 13987610,
+     "endingBalance": -346432,
+     "surplus": 10727502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -346432,
+     "capitalExpenditures": 180,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 19325,
+     "totalExpenditures": 175140,
+     "taxIncrement": 374233,
+     "debtProceeds": 0,
+     "totalRevenue": 377246,
+     "futureProjectCosts": 2738536,
+     "futureProjectRevenue": 13610364,
+     "endingBalance": -144326,
+     "surplus": 10727502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -144326,
+     "capitalExpenditures": 9764,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 41395,
+     "totalExpenditures": 299687,
+     "taxIncrement": 616961,
+     "debtProceeds": 0,
+     "totalRevenue": 679015,
+     "futureProjectCosts": 2438849,
+     "futureProjectRevenue": 12931349,
+     "endingBalance": 235002,
+     "surplus": 10727502,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 235002,
+     "capitalExpenditures": 76467,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 12925,
+     "totalExpenditures": 492507,
+     "taxIncrement": 733190,
+     "debtProceeds": 0,
+     "totalRevenue": 764851,
+     "futureProjectCosts": 1946342,
+     "futureProjectRevenue": 12166498,
+     "endingBalance": 507346,
+     "surplus": 10727502,
+     "worksheetIncrement": 723166,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 130689
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 327245
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 254320
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 20936
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 507346,
+     "capitalExpenditures": 15445,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 9375,
+     "totalExpenditures": 376767,
+     "taxIncrement": 822045,
+     "debtProceeds": 0,
+     "totalRevenue": 931939,
+     "futureProjectCosts": 1569575,
+     "futureProjectRevenue": 11234559,
+     "endingBalance": 1062518,
+     "surplus": 10727502,
+     "worksheetIncrement": 822045,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 148358
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 348259
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 301337
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 24091
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14206-009",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2018-12-17",
+   "terminationDate": "2046-12-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 642900,
+     "baseValue": 642700,
+     "increment": 200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 805600,
+     "baseValue": 642700,
+     "increment": 162900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 910400,
+     "baseValue": 642700,
+     "increment": 267700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 1502200,
+     "baseValue": 1394800,
+     "increment": 107400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 1455200,
+     "baseValue": 1394800,
+     "increment": 60400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 4623800,
+     "baseValue": 1394800,
+     "increment": 3229000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 9974200,
+     "baseValue": 1394800,
+     "increment": 8579400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 142020,
+     "capitalExpenditures": 86100,
+     "adminCosts": 1126,
+     "debtPrincipal": 0,
+     "debtInterest": 56870,
+     "totalExpenditures": 149633,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 96701,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 89088,
+     "surplus": 89088,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 89088,
+     "capitalExpenditures": 9606,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 39600,
+     "totalExpenditures": 53939,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 11,
+     "futureProjectCosts": 1143106,
+     "futureProjectRevenue": 4120618,
+     "endingBalance": 35160,
+     "surplus": 3012672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 35160,
+     "capitalExpenditures": 671590,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 41019,
+     "totalExpenditures": 759437,
+     "taxIncrement": 3697,
+     "debtProceeds": 690000,
+     "totalRevenue": 774849,
+     "futureProjectCosts": 383669,
+     "futureProjectRevenue": 3345769,
+     "endingBalance": 50572,
+     "surplus": 3012672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 50572,
+     "capitalExpenditures": 3488,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 80986,
+     "totalExpenditures": 134139,
+     "taxIncrement": 5676,
+     "debtProceeds": 0,
+     "totalRevenue": 7394,
+     "futureProjectCosts": 249530,
+     "futureProjectRevenue": 3338375,
+     "endingBalance": -76173,
+     "surplus": 3012672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -76173,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 68225,
+     "totalExpenditures": 152154,
+     "taxIncrement": 79264,
+     "debtProceeds": 0,
+     "totalRevenue": 91486,
+     "futureProjectCosts": 97376,
+     "futureProjectRevenue": 3246889,
+     "endingBalance": -136841,
+     "surplus": 3012672,
+     "worksheetIncrement": 2195,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 14129
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 35378
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 27494
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2263
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -136841,
+     "capitalExpenditures": 151,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 65475,
+     "totalExpenditures": 148617,
+     "taxIncrement": 69977,
+     "debtProceeds": 0,
+     "totalRevenue": 78573,
+     "futureProjectCosts": 51241,
+     "futureProjectRevenue": 3168316,
+     "endingBalance": -206885,
+     "surplus": 2910190,
+     "worksheetIncrement": 1134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 12629
+      },
+      {
+       "kind": "municipal",
+       "name": "BEAVER DAM",
+       "amount": 29646
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BEAVER DAM",
+       "amount": 25651
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2051
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14206-010",
+   "coMuniCode": "14206",
+   "municipality": "BEAVER DAM",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 206468600,
+     "baseValue": 2250300,
+     "increment": 204218300
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "14014-001T",
+   "coMuniCode": "14014",
+   "municipality": "ELBA",
+   "muniType": "TOWN",
+   "tidNumber": "001T",
+   "tidType": "7A",
+   "tidTypeDesc": "Ag",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2010-06-21",
+   "terminationDate": "2026-06-21",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 17334,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 11818,
+     "debtInterest": 1399,
+     "totalExpenditures": 13367,
+     "taxIncrement": 13167,
+     "debtProceeds": 0,
+     "totalRevenue": 13950,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 17917,
+     "surplus": 17917,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5516,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 5516,
+     "debtInterest": 75,
+     "totalExpenditures": 5741,
+     "taxIncrement": 5592,
+     "debtProceeds": 0,
+     "totalRevenue": 6241,
+     "futureProjectCosts": 4000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6016,
+     "surplus": 2016,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14226-002",
+   "coMuniCode": "14226",
+   "municipality": "FOX LAKE",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2015-08-05",
+   "terminationDate": "2035-08-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 14064600,
+     "baseValue": 7196000,
+     "increment": 6868600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 16201300,
+     "baseValue": 7196000,
+     "increment": 9005300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 20647000,
+     "baseValue": 7606600,
+     "increment": 13040400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 25252600,
+     "baseValue": 7606600,
+     "increment": 17646000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 29146000,
+     "baseValue": 7361500,
+     "increment": 21784500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 31385200,
+     "baseValue": 7361500,
+     "increment": 24023700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 41503400,
+     "baseValue": 7361500,
+     "increment": 34141900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 8428,
+     "capitalExpenditures": 146827,
+     "adminCosts": 0,
+     "debtPrincipal": 390000,
+     "debtInterest": 9206,
+     "totalExpenditures": 569992,
+     "taxIncrement": 19203,
+     "debtProceeds": 390000,
+     "totalRevenue": 527986,
+     "futureProjectCosts": 390000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -33578,
+     "surplus": -423578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -33578,
+     "capitalExpenditures": 64625,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2800,
+     "totalExpenditures": 77993,
+     "taxIncrement": 63443,
+     "debtProceeds": 605000,
+     "totalRevenue": 670825,
+     "futureProjectCosts": 995000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 559254,
+     "surplus": -435746,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 559254,
+     "capitalExpenditures": 5350,
+     "adminCosts": 0,
+     "debtPrincipal": 6289,
+     "debtInterest": 26493,
+     "totalExpenditures": 604237,
+     "taxIncrement": 67824,
+     "debtProceeds": 0,
+     "totalRevenue": 72898,
+     "futureProjectCosts": 988711,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27915,
+     "surplus": -960796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 27915,
+     "capitalExpenditures": 165069,
+     "adminCosts": 307,
+     "debtPrincipal": 31581,
+     "debtInterest": 46792,
+     "totalExpenditures": 334617,
+     "taxIncrement": 160424,
+     "debtProceeds": 86000,
+     "totalRevenue": 253756,
+     "futureProjectCosts": 1043130,
+     "futureProjectRevenue": 0,
+     "endingBalance": -52946,
+     "surplus": -1096076,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -52946,
+     "capitalExpenditures": 0,
+     "adminCosts": 21919,
+     "debtPrincipal": 1043130,
+     "debtInterest": 79372,
+     "totalExpenditures": 1162389,
+     "taxIncrement": 198167,
+     "debtProceeds": 1021975,
+     "totalRevenue": 1225216,
+     "futureProjectCosts": 1010000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9881,
+     "surplus": -1000119,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 9881,
+     "capitalExpenditures": 239135,
+     "adminCosts": 21726,
+     "debtPrincipal": 45000,
+     "debtInterest": 40062,
+     "totalExpenditures": 376192,
+     "taxIncrement": 275344,
+     "debtProceeds": 200000,
+     "totalRevenue": 543959,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 177648,
+     "surplus": 177648,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 177648,
+     "capitalExpenditures": 717896,
+     "adminCosts": 24344,
+     "debtPrincipal": 65000,
+     "debtInterest": 34009,
+     "totalExpenditures": 877701,
+     "taxIncrement": 351438,
+     "debtProceeds": 310000,
+     "totalRevenue": 916750,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 216697,
+     "surplus": 216697,
+     "worksheetIncrement": 350574,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 64435
+      },
+      {
+       "kind": "municipal",
+       "name": "FOX LAKE",
+       "amount": 151522
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 125158
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 10323
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 216697,
+     "capitalExpenditures": 928509,
+     "adminCosts": 39734,
+     "debtPrincipal": 113272,
+     "debtInterest": 77764,
+     "totalExpenditures": 1283304,
+     "taxIncrement": 397519,
+     "debtProceeds": 889609,
+     "totalRevenue": 1640531,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 573924,
+     "surplus": 573924,
+     "worksheetIncrement": 396580,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 74017
+      },
+      {
+       "kind": "municipal",
+       "name": "FOX LAKE",
+       "amount": 169507
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 141975
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 12020
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14226-003",
+   "coMuniCode": "14226",
+   "municipality": "FOX LAKE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2015-12-02",
+   "terminationDate": "2036-12-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 8778600,
+     "baseValue": 4634300,
+     "increment": 4144300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 9302800,
+     "baseValue": 4634300,
+     "increment": 4668500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 10279900,
+     "baseValue": 4635600,
+     "increment": 5644300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 14447400,
+     "baseValue": 4635600,
+     "increment": 9811800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 18411700,
+     "baseValue": 4614800,
+     "increment": 13796900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 18465500,
+     "baseValue": 4614800,
+     "increment": 13850700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 23295600,
+     "baseValue": 4614800,
+     "increment": 18680800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1065654,
+     "capitalExpenditures": 278472,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 29633,
+     "totalExpenditures": 429298,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 66423,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1428529,
+     "surplus": -1428529,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1428529,
+     "capitalExpenditures": 62983,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 50283,
+     "totalExpenditures": 190032,
+     "taxIncrement": 16190,
+     "debtProceeds": 195000,
+     "totalRevenue": 212940,
+     "futureProjectCosts": 195000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1405621,
+     "surplus": -1600621,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1405621,
+     "capitalExpenditures": 2450,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 46042,
+     "totalExpenditures": 111959,
+     "taxIncrement": 75030,
+     "debtProceeds": 0,
+     "totalRevenue": 76318,
+     "futureProjectCosts": 195000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1441262,
+     "surplus": -1636262,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1441262,
+     "capitalExpenditures": 0,
+     "adminCosts": 307,
+     "debtPrincipal": 5178,
+     "debtInterest": 56865,
+     "totalExpenditures": 102484,
+     "taxIncrement": 96795,
+     "debtProceeds": 0,
+     "totalRevenue": 96812,
+     "futureProjectCosts": 189822,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1446934,
+     "surplus": -1636756,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1446934,
+     "capitalExpenditures": 1522780,
+     "adminCosts": 25192,
+     "debtPrincipal": 201870,
+     "debtInterest": 88219,
+     "totalExpenditures": 1906072,
+     "taxIncrement": 102733,
+     "debtProceeds": 1705537,
+     "totalRevenue": 1808431,
+     "futureProjectCosts": 1690602,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1544575,
+     "surplus": -3235177,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1544575,
+     "capitalExpenditures": 0,
+     "adminCosts": 26072,
+     "debtPrincipal": 60028,
+     "debtInterest": 141782,
+     "totalExpenditures": 315936,
+     "taxIncrement": 119178,
+     "debtProceeds": 80000,
+     "totalRevenue": 199178,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1661333,
+     "surplus": -1661333,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1661333,
+     "capitalExpenditures": 0,
+     "adminCosts": 25042,
+     "debtPrincipal": 69665,
+     "debtInterest": 134651,
+     "totalExpenditures": 244115,
+     "taxIncrement": 195412,
+     "debtProceeds": 0,
+     "totalRevenue": 195412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1710036,
+     "surplus": -1710036,
+     "worksheetIncrement": 196275,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 35583
+      },
+      {
+       "kind": "special",
+       "name": "FOX LAKE PROT & REHAB DISTRICT",
+       "amount": 1337
+      },
+      {
+       "kind": "municipal",
+       "name": "FOX LAKE",
+       "amount": 83675
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 69116
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 5701
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1710036,
+     "capitalExpenditures": 0,
+     "adminCosts": 28621,
+     "debtPrincipal": 70997,
+     "debtInterest": 105253,
+     "totalExpenditures": 273113,
+     "taxIncrement": 251763,
+     "debtProceeds": 0,
+     "totalRevenue": 251763,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1731386,
+     "surplus": -1731386,
+     "worksheetIncrement": 252702,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 46593
+      },
+      {
+       "kind": "special",
+       "name": "FOX LAKE PROT & REHAB DISTRICT",
+       "amount": 1528
+      },
+      {
+       "kind": "municipal",
+       "name": "FOX LAKE",
+       "amount": 106704
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 89372
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 7566
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14230-007",
+   "coMuniCode": "14230",
+   "municipality": "HARTFORD",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": true,
+   "filesUnderCounty": "WASHINGTON",
+   "createdDate": "2011-08-09",
+   "terminationDate": "2031-08-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 6451300,
+     "baseValue": 13800,
+     "increment": 6437500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 6662500,
+     "baseValue": 13800,
+     "increment": 6648700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 6712400,
+     "baseValue": 13800,
+     "increment": 6698600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 7356900,
+     "baseValue": 13800,
+     "increment": 7343100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 7261900,
+     "baseValue": 13800,
+     "increment": 7248100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 7625000,
+     "baseValue": 13800,
+     "increment": 7611200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 9126600,
+     "baseValue": 13800,
+     "increment": 9112800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 15374,
+     "capitalExpenditures": 0,
+     "adminCosts": 2535,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 144117,
+     "taxIncrement": 173039,
+     "debtProceeds": 0,
+     "totalRevenue": 180370,
+     "futureProjectCosts": 2416401,
+     "futureProjectRevenue": 2363348,
+     "endingBalance": 51627,
+     "surplus": -1426,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 53053,
+     "capitalExpenditures": 679723,
+     "adminCosts": 2585,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 822549,
+     "taxIncrement": 171364,
+     "debtProceeds": 0,
+     "totalRevenue": 184252,
+     "futureProjectCosts": 1599587,
+     "futureProjectRevenue": 2179096,
+     "endingBalance": -585244,
+     "surplus": -5735,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -585245,
+     "capitalExpenditures": 0,
+     "adminCosts": 2510,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 139892,
+     "taxIncrement": 169665,
+     "debtProceeds": 0,
+     "totalRevenue": 181078,
+     "futureProjectCosts": 1404855,
+     "futureProjectRevenue": 1948914,
+     "endingBalance": -544059,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -544059,
+     "capitalExpenditures": 0,
+     "adminCosts": 2577,
+     "debtPrincipal": 0,
+     "debtInterest": 399,
+     "totalExpenditures": 141073,
+     "taxIncrement": 170558,
+     "debtProceeds": 0,
+     "totalRevenue": 178293,
+     "futureProjectCosts": 1293161,
+     "futureProjectRevenue": 1800000,
+     "endingBalance": -506839,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -506838,
+     "capitalExpenditures": 0,
+     "adminCosts": 2690,
+     "debtPrincipal": 0,
+     "debtInterest": 4646,
+     "totalExpenditures": 138743,
+     "taxIncrement": 162152,
+     "debtProceeds": 0,
+     "totalRevenue": 171116,
+     "futureProjectCosts": 1644465,
+     "futureProjectRevenue": 1540044,
+     "endingBalance": -474465,
+     "surplus": -578886,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -474465,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 132463,
+     "taxIncrement": 163472,
+     "debtProceeds": 0,
+     "totalRevenue": 180184,
+     "futureProjectCosts": 834544,
+     "futureProjectRevenue": 1261288,
+     "endingBalance": -426744,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -426744,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 130298,
+     "taxIncrement": 160733,
+     "debtProceeds": 0,
+     "totalRevenue": 178929,
+     "futureProjectCosts": 900102,
+     "futureProjectRevenue": 1252503,
+     "endingBalance": -378113,
+     "surplus": -25712,
+     "worksheetIncrement": 160733,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 26748
+      },
+      {
+       "kind": "municipal",
+       "name": "HARTFORD",
+       "amount": 51101
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF HARTFORD UNION HIGH",
+       "amount": 23346
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HARTFORD J 1",
+       "amount": 46504
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6643
+      },
+      {
+       "kind": "county",
+       "name": "WASHINGTON",
+       "amount": 6391
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -479723,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 125895,
+     "taxIncrement": 145878,
+     "debtProceeds": 0,
+     "totalRevenue": 162928,
+     "futureProjectCosts": 849103,
+     "futureProjectRevenue": 998945,
+     "endingBalance": -442690,
+     "surplus": -292848,
+     "worksheetIncrement": 145878,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 24569
+      },
+      {
+       "kind": "municipal",
+       "name": "HARTFORD",
+       "amount": 46124
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF HARTFORD UNION HIGH",
+       "amount": 19925
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HARTFORD J 1",
+       "amount": 42747
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6264
+      },
+      {
+       "kind": "county",
+       "name": "WASHINGTON",
+       "amount": 6249
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14230-009",
+   "coMuniCode": "14230",
+   "municipality": "HARTFORD",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2015-09-08",
+   "terminationDate": "2035-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 11004100,
+     "baseValue": 4428900,
+     "increment": 6575200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 11380400,
+     "baseValue": 4428900,
+     "increment": 6951500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 12362700,
+     "baseValue": 4428900,
+     "increment": 7933800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 16007100,
+     "baseValue": 4428900,
+     "increment": 11578200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 15672600,
+     "baseValue": 4051600,
+     "increment": 11621000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 16335500,
+     "baseValue": 4051600,
+     "increment": 12283900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 17344500,
+     "baseValue": 4051600,
+     "increment": 13292900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 2664,
+     "capitalExpenditures": 15144,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35272,
+     "taxIncrement": 28755,
+     "debtProceeds": 0,
+     "totalRevenue": 36797,
+     "futureProjectCosts": 1328881,
+     "futureProjectRevenue": 1324692,
+     "endingBalance": 4189,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4189,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34710,
+     "taxIncrement": 111130,
+     "debtProceeds": 0,
+     "totalRevenue": 122141,
+     "futureProjectCosts": 1297321,
+     "futureProjectRevenue": 1202678,
+     "endingBalance": 91620,
+     "surplus": -3023,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 91620,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27844,
+     "taxIncrement": 107219,
+     "debtProceeds": 0,
+     "totalRevenue": 118403,
+     "futureProjectCosts": 1911079,
+     "futureProjectRevenue": 1728900,
+     "endingBalance": 182179,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 182179,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 681,
+     "totalExpenditures": 29432,
+     "taxIncrement": 128799,
+     "debtProceeds": 0,
+     "totalRevenue": 137080,
+     "futureProjectCosts": 2109827,
+     "futureProjectRevenue": 1820000,
+     "endingBalance": 289827,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 289827,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7040,
+     "totalExpenditures": 32459,
+     "taxIncrement": 125989,
+     "debtProceeds": 0,
+     "totalRevenue": 137599,
+     "futureProjectCosts": 2321353,
+     "futureProjectRevenue": 1926386,
+     "endingBalance": 394967,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 394967,
+     "capitalExpenditures": 0,
+     "adminCosts": 12786,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32609,
+     "taxIncrement": 127453,
+     "debtProceeds": 0,
+     "totalRevenue": 159451,
+     "futureProjectCosts": 2275770,
+     "futureProjectRevenue": 1753961,
+     "endingBalance": 521809,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 521843,
+     "capitalExpenditures": 0,
+     "adminCosts": 13155,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 33494,
+     "taxIncrement": 171938,
+     "debtProceeds": 0,
+     "totalRevenue": 218474,
+     "futureProjectCosts": 3110037,
+     "futureProjectRevenue": 2403214,
+     "endingBalance": 706823,
+     "surplus": 0,
+     "worksheetIncrement": 171938,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 42174
+      },
+      {
+       "kind": "municipal",
+       "name": "HARTFORD",
+       "amount": 51970
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF HARTFORD UNION HIGH",
+       "amount": 23743
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HARTFORD J 1",
+       "amount": 47294
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6757
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 706823,
+     "capitalExpenditures": 0,
+     "adminCosts": 13395,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30227,
+     "taxIncrement": 156889,
+     "debtProceeds": 0,
+     "totalRevenue": 202863,
+     "futureProjectCosts": 2908097,
+     "futureProjectRevenue": 2028638,
+     "endingBalance": 879459,
+     "surplus": 0,
+     "worksheetIncrement": 156889,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 39391
+      },
+      {
+       "kind": "municipal",
+       "name": "HARTFORD",
+       "amount": 47101
+      },
+      {
+       "kind": "school",
+       "name": "UHS D OF HARTFORD UNION HIGH",
+       "amount": 20347
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HARTFORD J 1",
+       "amount": 43653
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6397
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14236-004",
+   "coMuniCode": "14236",
+   "municipality": "HORICON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2007-09-25",
+   "terminationDate": "2027-09-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 16817700,
+     "baseValue": 4962700,
+     "increment": 11855000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 17161500,
+     "baseValue": 4799600,
+     "increment": 12361900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 20111100,
+     "baseValue": 4799600,
+     "increment": 15311500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 22899100,
+     "baseValue": 4799600,
+     "increment": 18099500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 30429200,
+     "baseValue": 4439400,
+     "increment": 25989800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 27674300,
+     "baseValue": 4439400,
+     "increment": 23234900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 39002000,
+     "baseValue": 4439400,
+     "increment": 34562600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 609952,
+     "capitalExpenditures": 231076,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 275314,
+     "taxIncrement": 150797,
+     "debtProceeds": 0,
+     "totalRevenue": 155453,
+     "futureProjectCosts": 3330127,
+     "futureProjectRevenue": 0,
+     "endingBalance": 490091,
+     "surplus": -2840036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 490091,
+     "capitalExpenditures": 86231,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 115728,
+     "taxIncrement": 175158,
+     "debtProceeds": 0,
+     "totalRevenue": 181536,
+     "futureProjectCosts": 2924306,
+     "futureProjectRevenue": 0,
+     "endingBalance": 555899,
+     "surplus": -2368407,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 555899,
+     "capitalExpenditures": 26391,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100161,
+     "taxIncrement": 201072,
+     "debtProceeds": 0,
+     "totalRevenue": 206580,
+     "futureProjectCosts": 3370400,
+     "futureProjectRevenue": 0,
+     "endingBalance": 662318,
+     "surplus": -2708082,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 662318,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 378343,
+     "taxIncrement": 309622,
+     "debtProceeds": 0,
+     "totalRevenue": 534390,
+     "futureProjectCosts": 4723524,
+     "futureProjectRevenue": 3853177,
+     "endingBalance": 818365,
+     "surplus": -51982,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 818365,
+     "capitalExpenditures": 806405,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1253790,
+     "taxIncrement": 298364,
+     "debtProceeds": 935000,
+     "totalRevenue": 1406564,
+     "futureProjectCosts": 5884812,
+     "futureProjectRevenue": 5553089,
+     "endingBalance": 971139,
+     "surplus": 639416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 971139,
+     "capitalExpenditures": 2359889,
+     "adminCosts": 0,
+     "debtPrincipal": 135000,
+     "debtInterest": 32570,
+     "totalExpenditures": 2629588,
+     "taxIncrement": 339554,
+     "debtProceeds": 2000000,
+     "totalRevenue": 2901230,
+     "futureProjectCosts": 3529310,
+     "futureProjectRevenue": 2519568,
+     "endingBalance": 1242781,
+     "surplus": 233039,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1242781,
+     "capitalExpenditures": 105352,
+     "adminCosts": 0,
+     "debtPrincipal": 399006,
+     "debtInterest": 112243,
+     "totalExpenditures": 706251,
+     "taxIncrement": 361842,
+     "debtProceeds": 0,
+     "totalRevenue": 371251,
+     "futureProjectCosts": 3266205,
+     "futureProjectRevenue": 3244931,
+     "endingBalance": 907781,
+     "surplus": 886507,
+     "worksheetIncrement": 361842,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 65928
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 150259
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 135093
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 10562
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 907780,
+     "capitalExpenditures": 1550,
+     "adminCosts": 0,
+     "debtPrincipal": 415703,
+     "debtInterest": 95969,
+     "totalExpenditures": 776317,
+     "taxIncrement": 484453,
+     "debtProceeds": 0,
+     "totalRevenue": 546740,
+     "futureProjectCosts": 2486205,
+     "futureProjectRevenue": 2519931,
+     "endingBalance": 678203,
+     "surplus": 711929,
+     "worksheetIncrement": 484453,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 88097
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 200229
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 181821
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 14306
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14236-005",
+   "coMuniCode": "14236",
+   "municipality": "HORICON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2015-09-29",
+   "terminationDate": "2035-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 31837100,
+     "baseValue": 4402600,
+     "increment": 27434500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 31416100,
+     "baseValue": 4402600,
+     "increment": 27013500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 20662500,
+     "baseValue": 4402600,
+     "increment": 16259900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 22635900,
+     "baseValue": 4402600,
+     "increment": 18233300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 21538900,
+     "baseValue": 3783300,
+     "increment": 17755600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 25369200,
+     "baseValue": 3783300,
+     "increment": 21585900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 25198100,
+     "baseValue": 3783300,
+     "increment": 21414800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -228953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 68635,
+     "totalExpenditures": 95632,
+     "taxIncrement": 11566,
+     "debtProceeds": 0,
+     "totalRevenue": 23355,
+     "futureProjectCosts": 5702094,
+     "futureProjectRevenue": 0,
+     "endingBalance": -301230,
+     "surplus": -6003324,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -301228,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45250,
+     "debtInterest": 71555,
+     "totalExpenditures": 1023164,
+     "taxIncrement": 1226480,
+     "debtProceeds": 0,
+     "totalRevenue": 1239997,
+     "futureProjectCosts": 5702094,
+     "futureProjectRevenue": 0,
+     "endingBalance": -84395,
+     "surplus": -5786489,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -84396,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 48079,
+     "debtInterest": 61977,
+     "totalExpenditures": 601256,
+     "taxIncrement": 728676,
+     "debtProceeds": 0,
+     "totalRevenue": 743069,
+     "futureProjectCosts": 5702094,
+     "futureProjectRevenue": 0,
+     "endingBalance": 57417,
+     "surplus": -5644677,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 57417,
+     "capitalExpenditures": 166286,
+     "adminCosts": 0,
+     "debtPrincipal": 50906,
+     "debtInterest": 55342,
+     "totalExpenditures": 778855,
+     "taxIncrement": 716518,
+     "debtProceeds": 0,
+     "totalRevenue": 725911,
+     "futureProjectCosts": 5535808,
+     "futureProjectRevenue": 6627000,
+     "endingBalance": 4473,
+     "surplus": 1095665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4473,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50906,
+     "debtInterest": 56441,
+     "totalExpenditures": 551341,
+     "taxIncrement": 651991,
+     "debtProceeds": 0,
+     "totalRevenue": 663884,
+     "futureProjectCosts": 9961198,
+     "futureProjectRevenue": 6638739,
+     "endingBalance": 117016,
+     "surplus": -3205443,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 117016,
+     "capitalExpenditures": 1730231,
+     "adminCosts": 0,
+     "debtPrincipal": 56563,
+     "debtInterest": 50922,
+     "totalExpenditures": 2106176,
+     "taxIncrement": 360586,
+     "debtProceeds": 0,
+     "totalRevenue": 823989,
+     "futureProjectCosts": 5194380,
+     "futureProjectRevenue": 7732106,
+     "endingBalance": -1165171,
+     "surplus": 1372555,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1165171,
+     "capitalExpenditures": 492048,
+     "adminCosts": 0,
+     "debtPrincipal": 62219,
+     "debtInterest": 92899,
+     "totalExpenditures": 750305,
+     "taxIncrement": 364517,
+     "debtProceeds": 1500000,
+     "totalRevenue": 2034884,
+     "futureProjectCosts": 4623585,
+     "futureProjectRevenue": 6217822,
+     "endingBalance": 119408,
+     "surplus": 1713645,
+     "worksheetIncrement": 364517,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 66416
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 151370
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 136091
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 10640
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 119408,
+     "capitalExpenditures": 33629,
+     "adminCosts": 0,
+     "debtPrincipal": 62219,
+     "debtInterest": 42340,
+     "totalExpenditures": 199244,
+     "taxIncrement": 330967,
+     "debtProceeds": 0,
+     "totalRevenue": 613997,
+     "futureProjectCosts": 4059931,
+     "futureProjectRevenue": 5467822,
+     "endingBalance": 534161,
+     "surplus": 1942052,
+     "worksheetIncrement": 330967,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 60186
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 136792
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 124216
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 9773
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14236-006",
+   "coMuniCode": "14236",
+   "municipality": "HORICON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2017-09-12",
+   "terminationDate": "2044-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 14477700,
+     "baseValue": 13427800,
+     "increment": 1049900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 15427700,
+     "baseValue": 13427800,
+     "increment": 1999900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 17771700,
+     "baseValue": 13427800,
+     "increment": 4343900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 19189700,
+     "baseValue": 13427800,
+     "increment": 5761900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 21212000,
+     "baseValue": 12238800,
+     "increment": 8973200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 15012200,
+     "baseValue": 12238800,
+     "increment": 2773400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 19749800,
+     "baseValue": 12238800,
+     "increment": 7511000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -26392,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1056,
+     "totalExpenditures": 18179,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 9867519,
+     "futureProjectRevenue": 0,
+     "endingBalance": -44571,
+     "surplus": -9912090,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -44571,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1783,
+     "totalExpenditures": 2976,
+     "taxIncrement": 8983,
+     "debtProceeds": 0,
+     "totalRevenue": 8983,
+     "futureProjectCosts": 9867519,
+     "futureProjectRevenue": 0,
+     "endingBalance": -38564,
+     "surplus": -9906083,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -38564,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1543,
+     "totalExpenditures": 3811,
+     "taxIncrement": 20021,
+     "debtProceeds": 0,
+     "totalRevenue": 20021,
+     "futureProjectCosts": 9867519,
+     "futureProjectRevenue": 0,
+     "endingBalance": -22354,
+     "surplus": -9889873,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -22354,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 895,
+     "totalExpenditures": 2569,
+     "taxIncrement": 27421,
+     "debtProceeds": 0,
+     "totalRevenue": 27421,
+     "futureProjectCosts": 9023519,
+     "futureProjectRevenue": 594000,
+     "endingBalance": 2498,
+     "surplus": -8427021,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 2498,
+     "capitalExpenditures": 0,
+     "adminCosts": 13565,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13715,
+     "taxIncrement": 48269,
+     "debtProceeds": 0,
+     "totalRevenue": 48269,
+     "futureProjectCosts": 9023519,
+     "futureProjectRevenue": 4273032,
+     "endingBalance": 37052,
+     "surplus": -4713435,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 37052,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 45039,
+     "taxIncrement": 96332,
+     "debtProceeds": 0,
+     "totalRevenue": 96732,
+     "futureProjectCosts": 1568150,
+     "futureProjectRevenue": 4236379,
+     "endingBalance": 88745,
+     "surplus": 2756974,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 88745,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 87548,
+     "taxIncrement": 115191,
+     "debtProceeds": 0,
+     "totalRevenue": 232103,
+     "futureProjectCosts": 1383150,
+     "futureProjectRevenue": 3512502,
+     "endingBalance": 233300,
+     "surplus": 2362652,
+     "worksheetIncrement": 115191,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 20988
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 47835
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 43006
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3362
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 233300,
+     "capitalExpenditures": 293970,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 391333,
+     "taxIncrement": 167262,
+     "debtProceeds": 0,
+     "totalRevenue": 237405,
+     "futureProjectCosts": 994817,
+     "futureProjectRevenue": 2762502,
+     "endingBalance": 79372,
+     "surplus": 1847057,
+     "worksheetIncrement": 167262,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 30416
+      },
+      {
+       "kind": "municipal",
+       "name": "HORICON",
+       "amount": 69131
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HORICON",
+       "amount": 62776
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4939
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14136-001",
+   "coMuniCode": "14136",
+   "municipality": "HUSTISFORD",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2017-09-27",
+   "terminationDate": "2037-09-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 7224800,
+     "baseValue": 5412600,
+     "increment": 1812200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 7305600,
+     "baseValue": 5412600,
+     "increment": 1893000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 8285500,
+     "baseValue": 5412600,
+     "increment": 2872900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 13178600,
+     "baseValue": 5412600,
+     "increment": 7766000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 11199500,
+     "baseValue": 5081200,
+     "increment": 6118300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 11473200,
+     "baseValue": 5081200,
+     "increment": 6392000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 12068300,
+     "baseValue": 5081200,
+     "increment": 6987100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -13555,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24573,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 12152154,
+     "futureProjectRevenue": 13577809,
+     "endingBalance": -38128,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -38128,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34290,
+     "taxIncrement": 16948,
+     "debtProceeds": 0,
+     "totalRevenue": 16948,
+     "futureProjectCosts": 12117864,
+     "futureProjectRevenue": 13560861,
+     "endingBalance": -55470,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -55470,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 104111,
+     "taxIncrement": 32338,
+     "debtProceeds": 0,
+     "totalRevenue": 32338,
+     "futureProjectCosts": 12013753,
+     "futureProjectRevenue": 13528523,
+     "endingBalance": -127243,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -127243,
+     "capitalExpenditures": 928878,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1073541,
+     "taxIncrement": 44308,
+     "debtProceeds": 1675000,
+     "totalRevenue": 1719308,
+     "futureProjectCosts": 10940212,
+     "futureProjectRevenue": 11809215,
+     "endingBalance": 518524,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 518524,
+     "capitalExpenditures": 454534,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 496538,
+     "taxIncrement": 40085,
+     "debtProceeds": 0,
+     "totalRevenue": 40085,
+     "futureProjectCosts": 10443674,
+     "futureProjectRevenue": 11769130,
+     "endingBalance": 62071,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 62071,
+     "capitalExpenditures": 119175,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 141299,
+     "taxIncrement": 52186,
+     "debtProceeds": 0,
+     "totalRevenue": 52186,
+     "futureProjectCosts": 10302375,
+     "futureProjectRevenue": 11716944,
+     "endingBalance": -27042,
+     "surplus": 1387527,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -27042,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 22395,
+     "totalExpenditures": 97395,
+     "taxIncrement": 122586,
+     "debtProceeds": 0,
+     "totalRevenue": 122586,
+     "futureProjectCosts": 10204980,
+     "futureProjectRevenue": 11594358,
+     "endingBalance": -1851,
+     "surplus": 1387527,
+     "worksheetIncrement": 122586,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 28288
+      },
+      {
+       "kind": "municipal",
+       "name": "HUSTISFORD",
+       "amount": 43123
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUSTISFORD",
+       "amount": 46643
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4532
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1851,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 21562,
+     "totalExpenditures": 121562,
+     "taxIncrement": 93881,
+     "debtProceeds": 0,
+     "totalRevenue": 93881,
+     "futureProjectCosts": 12190282,
+     "futureProjectRevenue": 13577809,
+     "endingBalance": -29532,
+     "surplus": 1357995,
+     "worksheetIncrement": 87727,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 22194
+      },
+      {
+       "kind": "municipal",
+       "name": "HUSTISFORD",
+       "amount": 32856
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HUSTISFORD",
+       "amount": 35227
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3604
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14241-002",
+   "coMuniCode": "14241",
+   "municipality": "JUNEAU",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1996-07-11",
+   "terminationDate": "2018-09-11",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 517778,
+     "capitalExpenditures": 15073,
+     "adminCosts": 0,
+     "debtPrincipal": 745304,
+     "debtInterest": 0,
+     "totalExpenditures": 792355,
+     "taxIncrement": 477450,
+     "debtProceeds": 0,
+     "totalRevenue": 542054,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 267477,
+     "surplus": 267477,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14241-003",
+   "coMuniCode": "14241",
+   "municipality": "JUNEAU",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1996-09-30",
+   "terminationDate": "2020-03-12",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 30885,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 22467,
+     "debtInterest": 982,
+     "totalExpenditures": 23734,
+     "taxIncrement": 50374,
+     "debtProceeds": 0,
+     "totalRevenue": 50604,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 57755,
+     "surplus": 57755,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14241-004",
+   "coMuniCode": "14241",
+   "municipality": "JUNEAU",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2018-09-20",
+   "terminationDate": "2038-09-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 8891300,
+     "baseValue": 7477100,
+     "increment": 1414200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 10713600,
+     "baseValue": 7477100,
+     "increment": 3236500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 14886200,
+     "baseValue": 7477100,
+     "increment": 7409100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 17270800,
+     "baseValue": 7477100,
+     "increment": 9793700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 22908000,
+     "baseValue": 7477100,
+     "increment": 15430900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 26230300,
+     "baseValue": 7477100,
+     "increment": 18753200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 28393400,
+     "baseValue": 7477100,
+     "increment": 20916300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -18786,
+     "capitalExpenditures": 400164,
+     "adminCosts": 916,
+     "debtPrincipal": 0,
+     "debtInterest": 6667,
+     "totalExpenditures": 425812,
+     "taxIncrement": 0,
+     "debtProceeds": 325000,
+     "totalRevenue": 370230,
+     "futureProjectCosts": 7814515,
+     "futureProjectRevenue": 9511643,
+     "endingBalance": -74368,
+     "surplus": 1622760,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -74368,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32940,
+     "debtInterest": 10484,
+     "totalExpenditures": 49859,
+     "taxIncrement": 10080,
+     "debtProceeds": 0,
+     "totalRevenue": 24208,
+     "futureProjectCosts": 5293280,
+     "futureProjectRevenue": 9482971,
+     "endingBalance": -100019,
+     "surplus": 4089672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -100019,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35135,
+     "debtInterest": 7411,
+     "totalExpenditures": 56693,
+     "taxIncrement": 33729,
+     "debtProceeds": 0,
+     "totalRevenue": 49476,
+     "futureProjectCosts": 5236587,
+     "futureProjectRevenue": 9433495,
+     "endingBalance": -107236,
+     "surplus": 4089672,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -107236,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 83447,
+     "debtInterest": 4975,
+     "totalExpenditures": 91885,
+     "taxIncrement": 75129,
+     "debtProceeds": 0,
+     "totalRevenue": 80256,
+     "futureProjectCosts": 13956932,
+     "futureProjectRevenue": 14075797,
+     "endingBalance": -118865,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -118865,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 85643,
+     "debtInterest": 3017,
+     "totalExpenditures": 89987,
+     "taxIncrement": 140177,
+     "debtProceeds": 0,
+     "totalRevenue": 153580,
+     "futureProjectCosts": 13866945,
+     "futureProjectRevenue": 13922217,
+     "endingBalance": -55272,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -55272,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 87835,
+     "debtInterest": 1017,
+     "totalExpenditures": 91899,
+     "taxIncrement": 182121,
+     "debtProceeds": 0,
+     "totalRevenue": 187421,
+     "futureProjectCosts": 13775046,
+     "futureProjectRevenue": 13734796,
+     "endingBalance": 40250,
+     "surplus": 0,
+     "worksheetIncrement": 182121,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 35674
+      },
+      {
+       "kind": "municipal",
+       "name": "JUNEAU",
+       "amount": 77894
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DODGELAND (JUNEAU)",
+       "amount": 62838
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 5715
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 40250,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1966,
+     "taxIncrement": 274145,
+     "debtProceeds": 0,
+     "totalRevenue": 311891,
+     "futureProjectCosts": 14599967,
+     "futureProjectRevenue": 14249792,
+     "endingBalance": 350175,
+     "surplus": 0,
+     "worksheetIncrement": 274145,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 52306
+      },
+      {
+       "kind": "municipal",
+       "name": "JUNEAU",
+       "amount": 118339
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DODGELAND (JUNEAU)",
+       "amount": 95006
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 8494
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14146-004",
+   "coMuniCode": "14146",
+   "municipality": "LOMIRA",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "5D",
+   "tidTypeDesc": "Industrial Post-04 D",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2005-12-07",
+   "terminationDate": "2035-12-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 12766800,
+     "baseValue": 894000,
+     "increment": 11872800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 12504600,
+     "baseValue": 894000,
+     "increment": 11610600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 12863700,
+     "baseValue": 894000,
+     "increment": 11969700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 19619100,
+     "baseValue": 894000,
+     "increment": 18725100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 19090200,
+     "baseValue": 894000,
+     "increment": 18196200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 19967400,
+     "baseValue": 894000,
+     "increment": 19073400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 20543300,
+     "baseValue": 894000,
+     "increment": 19649300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 339612,
+     "capitalExpenditures": 0,
+     "adminCosts": 2272,
+     "debtPrincipal": 35197,
+     "debtInterest": 242841,
+     "totalExpenditures": 397697,
+     "taxIncrement": 250893,
+     "debtProceeds": 913,
+     "totalRevenue": 261313,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 203228,
+     "surplus": 203228,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 203228,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 83138,
+     "totalExpenditures": 224538,
+     "taxIncrement": 256065,
+     "debtProceeds": 0,
+     "totalRevenue": 262709,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 241399,
+     "surplus": 241399,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 204763,
+     "capitalExpenditures": 0,
+     "adminCosts": 1400,
+     "debtPrincipal": 183001,
+     "debtInterest": 77378,
+     "totalExpenditures": 261929,
+     "taxIncrement": 272124,
+     "debtProceeds": 0,
+     "totalRevenue": 272124,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 214958,
+     "surplus": 214958,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 211042,
+     "capitalExpenditures": 0,
+     "adminCosts": 1250,
+     "debtPrincipal": 189561,
+     "debtInterest": 70744,
+     "totalExpenditures": 261705,
+     "taxIncrement": 251025,
+     "debtProceeds": 0,
+     "totalRevenue": 257640,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 206977,
+     "surplus": 206977,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 211042,
+     "capitalExpenditures": 0,
+     "adminCosts": 2660,
+     "debtPrincipal": 191010,
+     "debtInterest": 63911,
+     "totalExpenditures": 257731,
+     "taxIncrement": 254515,
+     "debtProceeds": 0,
+     "totalRevenue": 255350,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 208661,
+     "surplus": 208661,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 208661,
+     "capitalExpenditures": 0,
+     "adminCosts": 3925,
+     "debtPrincipal": 202794,
+     "debtInterest": 56636,
+     "totalExpenditures": 263505,
+     "taxIncrement": 243748,
+     "debtProceeds": 0,
+     "totalRevenue": 249586,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 194742,
+     "surplus": 194742,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 194742,
+     "capitalExpenditures": 0,
+     "adminCosts": 625,
+     "debtPrincipal": 204516,
+     "debtInterest": 48970,
+     "totalExpenditures": 254261,
+     "taxIncrement": 319074,
+     "debtProceeds": 0,
+     "totalRevenue": 345075,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 285556,
+     "surplus": 285556,
+     "worksheetIncrement": 304103,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 71565
+      },
+      {
+       "kind": "municipal",
+       "name": "LOMIRA",
+       "amount": 92562
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LOMIRA",
+       "amount": 143482
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 11465
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 285556,
+     "capitalExpenditures": 0,
+     "adminCosts": 18961,
+     "debtPrincipal": 211301,
+     "debtInterest": 42064,
+     "totalExpenditures": 272476,
+     "taxIncrement": 318330,
+     "debtProceeds": 0,
+     "totalRevenue": 324147,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 337227,
+     "surplus": 337227,
+     "worksheetIncrement": 282035,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 69617
+      },
+      {
+       "kind": "municipal",
+       "name": "LOMIRA",
+       "amount": 92336
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LOMIRA",
+       "amount": 145072
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 11305
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14146-005",
+   "coMuniCode": "14146",
+   "municipality": "LOMIRA",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2015-09-23",
+   "terminationDate": "2035-12-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 13917000,
+     "baseValue": 297600,
+     "increment": 13619400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 14327400,
+     "baseValue": 297600,
+     "increment": 14029800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 16701500,
+     "baseValue": 297600,
+     "increment": 16403900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 18848100,
+     "baseValue": 297600,
+     "increment": 18550500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 19398500,
+     "baseValue": 297600,
+     "increment": 19100900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 18811800,
+     "baseValue": 297600,
+     "increment": 18514200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 17196400,
+     "baseValue": 297600,
+     "increment": 16898800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 152469,
+     "capitalExpenditures": 146060,
+     "adminCosts": 18774,
+     "debtPrincipal": 55284,
+     "debtInterest": 32018,
+     "totalExpenditures": 252286,
+     "taxIncrement": 352647,
+     "debtProceeds": 0,
+     "totalRevenue": 352647,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 252830,
+     "surplus": 252830,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 252830,
+     "capitalExpenditures": 1780439,
+     "adminCosts": 302699,
+     "debtPrincipal": 55284,
+     "debtInterest": 34467,
+     "totalExpenditures": 2173039,
+     "taxIncrement": 281213,
+     "debtProceeds": 1933563,
+     "totalRevenue": 2214776,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 294567,
+     "surplus": 294567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 299457,
+     "capitalExpenditures": 886848,
+     "adminCosts": 235974,
+     "debtPrincipal": 178463,
+     "debtInterest": 71988,
+     "totalExpenditures": 1373423,
+     "taxIncrement": 290551,
+     "debtProceeds": 0,
+     "totalRevenue": 1164669,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 90703,
+     "surplus": 90703,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 53899,
+     "capitalExpenditures": 373853,
+     "adminCosts": 71587,
+     "debtPrincipal": 193902,
+     "debtInterest": 75126,
+     "totalExpenditures": 714618,
+     "taxIncrement": 287953,
+     "debtProceeds": 66217,
+     "totalRevenue": 677664,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 16945,
+     "surplus": 16945,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 53899,
+     "capitalExpenditures": 43342,
+     "adminCosts": 1081,
+     "debtPrincipal": 199773,
+     "debtInterest": 71878,
+     "totalExpenditures": 316224,
+     "taxIncrement": 283615,
+     "debtProceeds": 0,
+     "totalRevenue": 283615,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21290,
+     "surplus": 21290,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 21290,
+     "capitalExpenditures": 0,
+     "adminCosts": 191,
+     "debtPrincipal": 202975,
+     "debtInterest": 67614,
+     "totalExpenditures": 270930,
+     "taxIncrement": 306905,
+     "debtProceeds": 0,
+     "totalRevenue": 306905,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 57265,
+     "surplus": 57265,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 57265,
+     "capitalExpenditures": 47282,
+     "adminCosts": 67271,
+     "debtPrincipal": 206093,
+     "debtInterest": 63161,
+     "totalExpenditures": 383957,
+     "taxIncrement": 306101,
+     "debtProceeds": 0,
+     "totalRevenue": 306101,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20591,
+     "surplus": -20591,
+     "worksheetIncrement": 301268,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 68655
+      },
+      {
+       "kind": "municipal",
+       "name": "LOMIRA",
+       "amount": 88799
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LOMIRA",
+       "amount": 137648
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 10999
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -20591,
+     "capitalExpenditures": 0,
+     "adminCosts": 475,
+     "debtPrincipal": 214280,
+     "debtInterest": 58176,
+     "totalExpenditures": 273081,
+     "taxIncrement": 304414,
+     "debtProceeds": 0,
+     "totalRevenue": 304414,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10742,
+     "surplus": 10742,
+     "worksheetIncrement": 296058,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 66573
+      },
+      {
+       "kind": "municipal",
+       "name": "LOMIRA",
+       "amount": 88300
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LOMIRA",
+       "amount": 138730
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 10811
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14251-003",
+   "coMuniCode": "14251",
+   "municipality": "MAYVILLE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1997-08-25",
+   "terminationDate": "2020-08-25",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 844788,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 456315,
+     "debtInterest": 27667,
+     "totalExpenditures": 485337,
+     "taxIncrement": 610249,
+     "debtProceeds": 0,
+     "totalRevenue": 644906,
+     "futureProjectCosts": 1753445,
+     "futureProjectRevenue": 749088,
+     "endingBalance": 1004357,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14251-004",
+   "coMuniCode": "14251",
+   "municipality": "MAYVILLE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2009-03-09",
+   "terminationDate": "2029-03-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 2368200,
+     "baseValue": 1548600,
+     "increment": 819600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 2331700,
+     "baseValue": 1548600,
+     "increment": 783100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 2384000,
+     "baseValue": 1548600,
+     "increment": 835400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 2696500,
+     "baseValue": 1548600,
+     "increment": 1147900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 2481500,
+     "baseValue": 1548600,
+     "increment": 932900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 2869000,
+     "baseValue": 1548600,
+     "increment": 1320400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 3025900,
+     "baseValue": 1548600,
+     "increment": 1477300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -51320,
+     "capitalExpenditures": 0,
+     "adminCosts": 1231,
+     "debtPrincipal": 12500,
+     "debtInterest": 2888,
+     "totalExpenditures": 16769,
+     "taxIncrement": 14545,
+     "debtProceeds": 0,
+     "totalRevenue": 14741,
+     "futureProjectCosts": 184500,
+     "futureProjectRevenue": 128700,
+     "endingBalance": -53348,
+     "surplus": -109148,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -56234,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12500,
+     "debtInterest": 5363,
+     "totalExpenditures": 18723,
+     "taxIncrement": 15730,
+     "debtProceeds": 0,
+     "totalRevenue": 75931,
+     "futureProjectCosts": 162237,
+     "futureProjectRevenue": 175216,
+     "endingBalance": 974,
+     "surplus": 13953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 974,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 12500,
+     "debtInterest": 4950,
+     "totalExpenditures": 18398,
+     "taxIncrement": 17026,
+     "debtProceeds": 0,
+     "totalRevenue": 17227,
+     "futureProjectCosts": 151517,
+     "futureProjectRevenue": 171438,
+     "endingBalance": -197,
+     "surplus": 19724,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -197,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 137500,
+     "debtInterest": 4714,
+     "totalExpenditures": 143879,
+     "taxIncrement": 17797,
+     "debtProceeds": 0,
+     "totalRevenue": 17999,
+     "futureProjectCosts": 292132,
+     "futureProjectRevenue": 457947,
+     "endingBalance": -126077,
+     "surplus": 39738,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -126077,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2992,
+     "taxIncrement": 16358,
+     "debtProceeds": 0,
+     "totalRevenue": 16559,
+     "futureProjectCosts": 289140,
+     "futureProjectRevenue": 441388,
+     "endingBalance": -112510,
+     "surplus": 39738,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -112510,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2149,
+     "taxIncrement": 14488,
+     "debtProceeds": 0,
+     "totalRevenue": 14689,
+     "futureProjectCosts": 12500,
+     "futureProjectRevenue": 75000,
+     "endingBalance": -99970,
+     "surplus": -37470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -99970,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3474,
+     "taxIncrement": 19233,
+     "debtProceeds": 0,
+     "totalRevenue": 19434,
+     "futureProjectCosts": 15500,
+     "futureProjectRevenue": 98171,
+     "endingBalance": -84010,
+     "surplus": -1339,
+     "worksheetIncrement": 19233,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 4181
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 6037
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 8345
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 670
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -84010,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2900,
+     "taxIncrement": 14822,
+     "debtProceeds": 0,
+     "totalRevenue": 19835,
+     "futureProjectCosts": 15000,
+     "futureProjectRevenue": 103960,
+     "endingBalance": -67075,
+     "surplus": 21885,
+     "worksheetIncrement": 14822,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 3162
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 4630
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 6517
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 513
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14251-005",
+   "coMuniCode": "14251",
+   "municipality": "MAYVILLE",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2013-09-17",
+   "terminationDate": "2033-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 6187900,
+     "baseValue": 2333200,
+     "increment": 3854700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 6330700,
+     "baseValue": 2333200,
+     "increment": 3997500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 5049100,
+     "baseValue": 2333200,
+     "increment": 2715900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 4630600,
+     "baseValue": 2333200,
+     "increment": 2297400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 5393300,
+     "baseValue": 2333200,
+     "increment": 3060100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 5948400,
+     "baseValue": 2333200,
+     "increment": 3615200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 6359800,
+     "baseValue": 2313700,
+     "increment": 4046100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -24542,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 66474,
+     "debtInterest": 36766,
+     "totalExpenditures": 107592,
+     "taxIncrement": 83256,
+     "debtProceeds": 0,
+     "totalRevenue": 95042,
+     "futureProjectCosts": 2019233,
+     "futureProjectRevenue": 3740008,
+     "endingBalance": -37092,
+     "surplus": 1683683,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -34205,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 67600,
+     "debtInterest": 32213,
+     "totalExpenditures": 105558,
+     "taxIncrement": 82849,
+     "debtProceeds": 0,
+     "totalRevenue": 101861,
+     "futureProjectCosts": 1174516,
+     "futureProjectRevenue": 1523764,
+     "endingBalance": -37902,
+     "surplus": 311346,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -37902,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 78707,
+     "debtInterest": 30369,
+     "totalExpenditures": 110199,
+     "taxIncrement": 86267,
+     "debtProceeds": 0,
+     "totalRevenue": 97454,
+     "futureProjectCosts": 1059258,
+     "futureProjectRevenue": 1313398,
+     "endingBalance": -50647,
+     "surplus": 203493,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -50647,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 28095,
+     "totalExpenditures": 114565,
+     "taxIncrement": 83701,
+     "debtProceeds": 0,
+     "totalRevenue": 104566,
+     "futureProjectCosts": 3019610,
+     "futureProjectRevenue": 3222625,
+     "endingBalance": -60646,
+     "surplus": 142369,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -60646,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 91267,
+     "debtInterest": 25595,
+     "totalExpenditures": 119854,
+     "taxIncrement": 83503,
+     "debtProceeds": 0,
+     "totalRevenue": 85550,
+     "futureProjectCosts": 2899756,
+     "futureProjectRevenue": 3137075,
+     "endingBalance": -94950,
+     "surplus": 142369,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -94950,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 97596,
+     "debtInterest": 22746,
+     "totalExpenditures": 122892,
+     "taxIncrement": 47100,
+     "debtProceeds": 0,
+     "totalRevenue": 49147,
+     "futureProjectCosts": 648120,
+     "futureProjectRevenue": 503428,
+     "endingBalance": -168695,
+     "surplus": -313387,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -168695,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 98930,
+     "debtInterest": 19722,
+     "totalExpenditures": 123365,
+     "taxIncrement": 38493,
+     "debtProceeds": 0,
+     "totalRevenue": 40540,
+     "futureProjectCosts": 533769,
+     "futureProjectRevenue": 503806,
+     "endingBalance": -251520,
+     "surplus": -281483,
+     "worksheetIncrement": 38493,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 8368
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 12083
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 16701
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 1341
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -251520,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35423,
+     "debtInterest": 17384,
+     "totalExpenditures": 55708,
+     "taxIncrement": 125938,
+     "debtProceeds": 0,
+     "totalRevenue": 156923,
+     "futureProjectCosts": 473614,
+     "futureProjectRevenue": 815517,
+     "endingBalance": -150305,
+     "surplus": 191598,
+     "worksheetIncrement": 48620,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 26868
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 39338
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 55369
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4363
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14251-006",
+   "coMuniCode": "14251",
+   "municipality": "MAYVILLE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2021-04-12",
+   "terminationDate": "2042-04-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 20852000,
+     "baseValue": 21761900,
+     "increment": -909900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 27099100,
+     "baseValue": 21761900,
+     "increment": 5337200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 28258600,
+     "baseValue": 21761900,
+     "increment": 6496700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 31154000,
+     "baseValue": 21761900,
+     "increment": 9392100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 38301200,
+     "baseValue": 20759900,
+     "increment": 17541300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -25673,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7068,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1709116,
+     "futureProjectRevenue": 2833865,
+     "endingBalance": -32741,
+     "surplus": 1092008,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -32741,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3727,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1660413,
+     "futureProjectRevenue": 2987368,
+     "endingBalance": -36468,
+     "surplus": 1290487,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -36468,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2866,
+     "taxIncrement": 89425,
+     "debtProceeds": 0,
+     "totalRevenue": 92508,
+     "futureProjectCosts": 1236260,
+     "futureProjectRevenue": 2022433,
+     "endingBalance": 53174,
+     "surplus": 839347,
+     "worksheetIncrement": 89425,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 19441
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 28070
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 38800
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3114
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 53174,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39165,
+     "taxIncrement": 103221,
+     "debtProceeds": 0,
+     "totalRevenue": 120482,
+     "futureProjectCosts": 899279,
+     "futureProjectRevenue": 3937178,
+     "endingBalance": 134491,
+     "surplus": 3172390,
+     "worksheetIncrement": 103222,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 22022
+      },
+      {
+       "kind": "municipal",
+       "name": "MAYVILLE",
+       "amount": 32242
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MAYVILLE",
+       "amount": 45381
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3576
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14251-007",
+   "coMuniCode": "14251",
+   "municipality": "MAYVILLE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 13587700,
+     "baseValue": 12606400,
+     "increment": 981300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 14333700,
+     "baseValue": 12606400,
+     "increment": 1727300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 79643,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 104926,
+     "taxIncrement": 0,
+     "debtProceeds": 1120000,
+     "totalRevenue": 1120000,
+     "futureProjectCosts": 5515826,
+     "futureProjectRevenue": 4500752,
+     "endingBalance": 1015074,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14176-001",
+   "coMuniCode": "14176",
+   "municipality": "RANDOLPH",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1993-09-13",
+   "terminationDate": "2030-09-13",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 647595,
+     "capitalExpenditures": 0,
+     "adminCosts": 968,
+     "debtPrincipal": 19890,
+     "debtInterest": 9656,
+     "totalExpenditures": 30514,
+     "taxIncrement": 338742,
+     "debtProceeds": 0,
+     "totalRevenue": 341321,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 958402,
+     "surplus": 958402,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 958402,
+     "capitalExpenditures": 0,
+     "adminCosts": 1000,
+     "debtPrincipal": 0,
+     "debtInterest": 5115,
+     "totalExpenditures": 26115,
+     "taxIncrement": 334225,
+     "debtProceeds": 0,
+     "totalRevenue": 342394,
+     "futureProjectCosts": 1263460,
+     "futureProjectRevenue": 355777,
+     "endingBalance": 1274681,
+     "surplus": 366998,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14176-002",
+   "coMuniCode": "14176",
+   "municipality": "RANDOLPH",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1995-09-25",
+   "terminationDate": "2032-09-25",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 259675,
+     "capitalExpenditures": 0,
+     "adminCosts": 1050,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 434859,
+     "taxIncrement": 385601,
+     "debtProceeds": 0,
+     "totalRevenue": 385780,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 210596,
+     "surplus": 210596,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 210596,
+     "capitalExpenditures": 0,
+     "adminCosts": 1100,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 476121,
+     "taxIncrement": 253469,
+     "debtProceeds": 0,
+     "totalRevenue": 277796,
+     "futureProjectCosts": 1544450,
+     "futureProjectRevenue": 1532179,
+     "endingBalance": 12271,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14176-003",
+   "coMuniCode": "14176",
+   "municipality": "RANDOLPH",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 7547800,
+     "baseValue": 7747900,
+     "increment": -200100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 9836500,
+     "baseValue": 7747900,
+     "increment": 2088600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30234,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2224852,
+     "futureProjectRevenue": 2246179,
+     "endingBalance": -30234,
+     "surplus": -8907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14177-002",
+   "coMuniCode": "14177",
+   "municipality": "REESEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1998-06-25",
+   "terminationDate": "2021-06-25",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1998,
+     "currentValue": 8600,
+     "baseValue": 26900,
+     "increment": -18300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -134511,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -134659,
+     "surplus": -134659,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -134659,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 34,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -134775,
+     "surplus": -134775,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -134775,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 24,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -134901,
+     "surplus": -134901,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14177-003",
+   "coMuniCode": "14177",
+   "municipality": "REESEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2011-09-08",
+   "terminationDate": "2031-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 8062900,
+     "baseValue": 912700,
+     "increment": 7150200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 9680600,
+     "baseValue": 912700,
+     "increment": 8767900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 10701800,
+     "baseValue": 912700,
+     "increment": 9789100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 8471300,
+     "baseValue": 912700,
+     "increment": 7558600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 8049300,
+     "baseValue": 912700,
+     "increment": 7136600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 9066800,
+     "baseValue": 912700,
+     "increment": 8154100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 9279700,
+     "baseValue": 912700,
+     "increment": 8367000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 185665,
+     "capitalExpenditures": 0,
+     "adminCosts": 1345,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 61367,
+     "taxIncrement": 86654,
+     "debtProceeds": 0,
+     "totalRevenue": 87412,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 211710,
+     "surplus": 211710,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 211710,
+     "capitalExpenditures": 0,
+     "adminCosts": 3122,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60667,
+     "taxIncrement": 122131,
+     "debtProceeds": 0,
+     "totalRevenue": 123614,
+     "futureProjectCosts": 1738657,
+     "futureProjectRevenue": 1464000,
+     "endingBalance": 274657,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 274657,
+     "capitalExpenditures": 6860,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1339,
+     "totalExpenditures": 74213,
+     "taxIncrement": 139369,
+     "debtProceeds": 0,
+     "totalRevenue": 140440,
+     "futureProjectCosts": 1869884,
+     "futureProjectRevenue": 1529000,
+     "endingBalance": 340884,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 301614,
+     "capitalExpenditures": 34516,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 227714,
+     "taxIncrement": 149723,
+     "debtProceeds": 0,
+     "totalRevenue": 193485,
+     "futureProjectCosts": 1767385,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": 267385,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 267385,
+     "capitalExpenditures": 44803,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 166872,
+     "taxIncrement": 151573,
+     "debtProceeds": 0,
+     "totalRevenue": 152482,
+     "futureProjectCosts": 175855,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 252995,
+     "surplus": 477140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 240037,
+     "capitalExpenditures": 240066,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 354008,
+     "taxIncrement": 113601,
+     "debtProceeds": 849,
+     "totalRevenue": 115961,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1990,
+     "surplus": 1990,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1990,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 7165,
+     "totalExpenditures": 220228,
+     "taxIncrement": 113601,
+     "debtProceeds": 0,
+     "totalRevenue": 220232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1994,
+     "surplus": 1994,
+     "worksheetIncrement": 113601,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 27532
+      },
+      {
+       "kind": "municipal",
+       "name": "REESEVILLE",
+       "amount": 33161
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DODGELAND (JUNEAU)",
+       "amount": 48497
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4411
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1998,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 1800,
+     "totalExpenditures": 169367,
+     "taxIncrement": 89012,
+     "debtProceeds": 0,
+     "totalRevenue": 169367,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1998,
+     "surplus": 1998,
+     "worksheetIncrement": 98827,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 21788
+      },
+      {
+       "kind": "municipal",
+       "name": "REESEVILLE",
+       "amount": 24110
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DODGELAND (JUNEAU)",
+       "amount": 39576
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3538
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14291-008",
+   "coMuniCode": "14291",
+   "municipality": "WATERTOWN",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "JEFFERSON",
+   "createdDate": "2021-03-16",
+   "terminationDate": "2049-03-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 74200,
+     "baseValue": 72100,
+     "increment": 2100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -24132,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 251,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 61591033,
+     "futureProjectRevenue": 65137950,
+     "endingBalance": -24383,
+     "surplus": 3522534,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24383,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3137,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 15145000,
+     "futureProjectRevenue": 28106148,
+     "endingBalance": -27520,
+     "surplus": 12933628,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -27520,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4784,
+     "taxIncrement": 108759,
+     "debtProceeds": 0,
+     "totalRevenue": 108759,
+     "futureProjectCosts": 2860000,
+     "futureProjectRevenue": 5161995,
+     "endingBalance": 76455,
+     "surplus": 2378450,
+     "worksheetIncrement": 108759,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 19381
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 44708
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 40481
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4189
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 79592,
+     "capitalExpenditures": 0,
+     "adminCosts": 47351,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47501,
+     "taxIncrement": 64201,
+     "debtProceeds": 0,
+     "totalRevenue": 71538,
+     "futureProjectCosts": 2860000,
+     "futureProjectRevenue": 5458698,
+     "endingBalance": 103629,
+     "surplus": 2702327,
+     "worksheetIncrement": 64201,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "JEFFERSON",
+       "amount": 10988
+      },
+      {
+       "kind": "municipal",
+       "name": "WATERTOWN",
+       "amount": 27276
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WATERTOWN",
+       "amount": 23454
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2483
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14292-001",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "1987-09-30",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1987,
+     "currentValue": 13481300,
+     "baseValue": 858500,
+     "increment": 12622800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -768118,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 19803,
+     "totalExpenditures": 20917,
+     "taxIncrement": 257778,
+     "debtProceeds": 0,
+     "totalRevenue": 258844,
+     "futureProjectCosts": 22950,
+     "futureProjectRevenue": 782482,
+     "endingBalance": -530191,
+     "surplus": 229341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -530191,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 11420,
+     "totalExpenditures": 12476,
+     "taxIncrement": 258881,
+     "debtProceeds": 0,
+     "totalRevenue": 261274,
+     "futureProjectCosts": 12400,
+     "futureProjectRevenue": 523838,
+     "endingBalance": -281393,
+     "surplus": 230045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -281393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 438,
+     "totalExpenditures": 1419,
+     "taxIncrement": 261919,
+     "debtProceeds": 0,
+     "totalRevenue": 264843,
+     "futureProjectCosts": 5050,
+     "futureProjectRevenue": 271505,
+     "endingBalance": -17969,
+     "surplus": 248486,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14292-003",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2005-05-31",
+   "terminationDate": "2032-05-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 8928500,
+     "baseValue": 7038800,
+     "increment": 1889700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 9739800,
+     "baseValue": 7038800,
+     "increment": 2701000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 10028900,
+     "baseValue": 7038800,
+     "increment": 2990100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 10822800,
+     "baseValue": 7038800,
+     "increment": 3784000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 11760700,
+     "baseValue": 7038800,
+     "increment": 4721900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 12080500,
+     "baseValue": 7038800,
+     "increment": 5041700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 16877300,
+     "baseValue": 7038800,
+     "increment": 9838500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -590501,
+     "capitalExpenditures": 22643,
+     "adminCosts": 1251,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43508,
+     "taxIncrement": 121349,
+     "debtProceeds": 0,
+     "totalRevenue": 138160,
+     "futureProjectCosts": 1608153,
+     "futureProjectRevenue": 2199271,
+     "endingBalance": -495849,
+     "surplus": 95269,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -495849,
+     "capitalExpenditures": 80359,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 81417,
+     "taxIncrement": 89312,
+     "debtProceeds": 0,
+     "totalRevenue": 108176,
+     "futureProjectCosts": 1661539,
+     "futureProjectRevenue": 2192104,
+     "endingBalance": -469090,
+     "surplus": 61475,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -469090,
+     "capitalExpenditures": 87314,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 88144,
+     "taxIncrement": 102592,
+     "debtProceeds": 0,
+     "totalRevenue": 132613,
+     "futureProjectCosts": 1996496,
+     "futureProjectRevenue": 2471072,
+     "endingBalance": -424621,
+     "surplus": 49955,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -424621,
+     "capitalExpenditures": 86903,
+     "adminCosts": 6490,
+     "debtPrincipal": 0,
+     "debtInterest": 8962,
+     "totalExpenditures": 103005,
+     "taxIncrement": 133830,
+     "debtProceeds": 0,
+     "totalRevenue": 175927,
+     "futureProjectCosts": 2383190,
+     "futureProjectRevenue": 2749412,
+     "endingBalance": -351699,
+     "surplus": 14523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -351699,
+     "capitalExpenditures": 181754,
+     "adminCosts": 4224,
+     "debtPrincipal": 0,
+     "debtInterest": 3386,
+     "totalExpenditures": 190144,
+     "taxIncrement": 150805,
+     "debtProceeds": 440000,
+     "totalRevenue": 621217,
+     "futureProjectCosts": 2047463,
+     "futureProjectRevenue": 2129000,
+     "endingBalance": 79374,
+     "surplus": 160911,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 79374,
+     "capitalExpenditures": 180615,
+     "adminCosts": 24921,
+     "debtPrincipal": 20000,
+     "debtInterest": 12895,
+     "totalExpenditures": 242605,
+     "taxIncrement": 138597,
+     "debtProceeds": 0,
+     "totalRevenue": 303157,
+     "futureProjectCosts": 2925697,
+     "futureProjectRevenue": 3257474,
+     "endingBalance": 139926,
+     "surplus": 471703,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 139926,
+     "capitalExpenditures": 183182,
+     "adminCosts": 14550,
+     "debtPrincipal": 20000,
+     "debtInterest": 12377,
+     "totalExpenditures": 346569,
+     "taxIncrement": 172044,
+     "debtProceeds": 0,
+     "totalRevenue": 353789,
+     "futureProjectCosts": 1820872,
+     "futureProjectRevenue": 2211368,
+     "endingBalance": 147146,
+     "surplus": 537642,
+     "worksheetIncrement": 172044,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 13783
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 55951
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 69157
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 5704
+      },
+      {
+       "kind": "county",
+       "name": "FOND DU LAC",
+       "amount": 27449
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 147146,
+     "capitalExpenditures": 35449,
+     "adminCosts": 12689,
+     "debtPrincipal": 20000,
+     "debtInterest": 11754,
+     "totalExpenditures": 365258,
+     "taxIncrement": 194170,
+     "debtProceeds": 0,
+     "totalRevenue": 343772,
+     "futureProjectCosts": 2937423,
+     "futureProjectRevenue": 3160769,
+     "endingBalance": 125660,
+     "surplus": 349006,
+     "worksheetIncrement": 194170,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 16006
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 64648
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 76893
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 6510
+      },
+      {
+       "kind": "county",
+       "name": "FOND DU LAC",
+       "amount": 30113
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14292-005",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2008-09-16",
+   "terminationDate": "2034-09-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 17921500,
+     "baseValue": 1950300,
+     "increment": 15971200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 22814700,
+     "baseValue": 1950300,
+     "increment": 20864400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 24053700,
+     "baseValue": 1950300,
+     "increment": 22103400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 26747200,
+     "baseValue": 1950300,
+     "increment": 24796900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 31097700,
+     "baseValue": 1950300,
+     "increment": 29147400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 29782100,
+     "baseValue": 1950300,
+     "increment": 27831800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 35639900,
+     "baseValue": 1950300,
+     "increment": 33689600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1747609,
+     "capitalExpenditures": 238316,
+     "adminCosts": 4899,
+     "debtPrincipal": 296575,
+     "debtInterest": 140683,
+     "totalExpenditures": 687213,
+     "taxIncrement": 260022,
+     "debtProceeds": 0,
+     "totalRevenue": 610586,
+     "futureProjectCosts": 6073942,
+     "futureProjectRevenue": 7902105,
+     "endingBalance": -1824236,
+     "surplus": 3927,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1824236,
+     "capitalExpenditures": 139307,
+     "adminCosts": 2000,
+     "debtPrincipal": 325480,
+     "debtInterest": 132153,
+     "totalExpenditures": 599996,
+     "taxIncrement": 246164,
+     "debtProceeds": 350000,
+     "totalRevenue": 730357,
+     "futureProjectCosts": 4924208,
+     "futureProjectRevenue": 6623965,
+     "endingBalance": -1693875,
+     "surplus": 5882,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1693875,
+     "capitalExpenditures": 36450,
+     "adminCosts": 0,
+     "debtPrincipal": 3749844,
+     "debtInterest": 248338,
+     "totalExpenditures": 4045455,
+     "taxIncrement": 360559,
+     "debtProceeds": 3145000,
+     "totalRevenue": 3947967,
+     "futureProjectCosts": 4217518,
+     "futureProjectRevenue": 6008881,
+     "endingBalance": -1791363,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1791363,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 274528,
+     "debtInterest": 148656,
+     "totalExpenditures": 423834,
+     "taxIncrement": 339156,
+     "debtProceeds": 0,
+     "totalRevenue": 422324,
+     "futureProjectCosts": 3724815,
+     "futureProjectRevenue": 5517688,
+     "endingBalance": -1792873,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1792873,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 270000,
+     "debtInterest": 114850,
+     "totalExpenditures": 385630,
+     "taxIncrement": 411737,
+     "debtProceeds": 0,
+     "totalRevenue": 431547,
+     "futureProjectCosts": 3338365,
+     "futureProjectRevenue": 5022000,
+     "endingBalance": -1746956,
+     "surplus": -63321,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1746956,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 327025,
+     "debtInterest": 52025,
+     "totalExpenditures": 381214,
+     "taxIncrement": 399554,
+     "debtProceeds": 0,
+     "totalRevenue": 436787,
+     "futureProjectCosts": 3665489,
+     "futureProjectRevenue": 5356872,
+     "endingBalance": -1691383,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1691382,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 285000,
+     "debtInterest": 93050,
+     "totalExpenditures": 386528,
+     "taxIncrement": 422183,
+     "debtProceeds": 0,
+     "totalRevenue": 459870,
+     "futureProjectCosts": 2707239,
+     "futureProjectRevenue": 4325280,
+     "endingBalance": -1618040,
+     "surplus": 1,
+     "worksheetIncrement": 422183,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 90324
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 141943
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 175446
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 14470
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1618040,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 305000,
+     "debtInterest": 81650,
+     "totalExpenditures": 388207,
+     "taxIncrement": 463690,
+     "debtProceeds": 0,
+     "totalRevenue": 508094,
+     "futureProjectCosts": 2750695,
+     "futureProjectRevenue": 4248848,
+     "endingBalance": -1498153,
+     "surplus": 0,
+     "worksheetIncrement": 463690,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 98800
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 159334
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 189512
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 16044
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14292-006",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2012-08-21",
+   "terminationDate": "2039-08-21",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 11285100,
+     "baseValue": 5180600,
+     "increment": 6104500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 12027100,
+     "baseValue": 5279100,
+     "increment": 6748000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 10730700,
+     "baseValue": 5279100,
+     "increment": 5451600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 11698400,
+     "baseValue": 5279100,
+     "increment": 6419300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 13825100,
+     "baseValue": 5279100,
+     "increment": 8546000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 13500100,
+     "baseValue": 5279100,
+     "increment": 8221000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -544569,
+     "capitalExpenditures": 50500,
+     "adminCosts": 7,
+     "debtPrincipal": 0,
+     "debtInterest": 17810,
+     "totalExpenditures": 69431,
+     "taxIncrement": 123592,
+     "debtProceeds": 0,
+     "totalRevenue": 137168,
+     "futureProjectCosts": 2210923,
+     "futureProjectRevenue": 2717061,
+     "endingBalance": -476832,
+     "surplus": 29306,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -476832,
+     "capitalExpenditures": 53000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 17585,
+     "totalExpenditures": 71643,
+     "taxIncrement": 109593,
+     "debtProceeds": 0,
+     "totalRevenue": 115166,
+     "futureProjectCosts": 3791830,
+     "futureProjectRevenue": 4414777,
+     "endingBalance": -433309,
+     "surplus": 189638,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -433309,
+     "capitalExpenditures": 81478,
+     "adminCosts": 2646,
+     "debtPrincipal": 0,
+     "debtInterest": 10283,
+     "totalExpenditures": 112808,
+     "taxIncrement": 116327,
+     "debtProceeds": 0,
+     "totalRevenue": 124815,
+     "futureProjectCosts": 2720588,
+     "futureProjectRevenue": 3169145,
+     "endingBalance": -421302,
+     "surplus": 27255,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -421302,
+     "capitalExpenditures": 4363,
+     "adminCosts": 3918,
+     "debtPrincipal": 0,
+     "debtInterest": 8479,
+     "totalExpenditures": 71747,
+     "taxIncrement": 129632,
+     "debtProceeds": 0,
+     "totalRevenue": 141036,
+     "futureProjectCosts": 2417955,
+     "futureProjectRevenue": 2827365,
+     "endingBalance": -352013,
+     "surplus": 57397,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -352013,
+     "capitalExpenditures": 156401,
+     "adminCosts": 495,
+     "debtPrincipal": 0,
+     "debtInterest": 14935,
+     "totalExpenditures": 172611,
+     "taxIncrement": 133165,
+     "debtProceeds": 0,
+     "totalRevenue": 141653,
+     "futureProjectCosts": 2231325,
+     "futureProjectRevenue": 2543000,
+     "endingBalance": -382971,
+     "surplus": -71296,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -382971,
+     "capitalExpenditures": 53000,
+     "adminCosts": 12899,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 68062,
+     "taxIncrement": 98546,
+     "debtProceeds": 0,
+     "totalRevenue": 107034,
+     "futureProjectCosts": 1675662,
+     "futureProjectRevenue": 2099466,
+     "endingBalance": -343999,
+     "surplus": 79805,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -343998,
+     "capitalExpenditures": 55000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56083,
+     "taxIncrement": 109293,
+     "debtProceeds": 0,
+     "totalRevenue": 117781,
+     "futureProjectCosts": 1075168,
+     "futureProjectRevenue": 1867905,
+     "endingBalance": -282300,
+     "surplus": 510437,
+     "worksheetIncrement": 109293,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 23383
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 36746
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 45418
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 3746
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -282300,
+     "capitalExpenditures": 55000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 155423,
+     "taxIncrement": 136902,
+     "debtProceeds": 0,
+     "totalRevenue": 291214,
+     "futureProjectCosts": 1075168,
+     "futureProjectRevenue": 1867905,
+     "endingBalance": -146509,
+     "surplus": 646228,
+     "worksheetIncrement": 136902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 28968
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 47026
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 55933
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 4735
+      },
+      {
+       "kind": "county",
+       "name": "FOND DU LAC",
+       "amount": 240
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "14292-007",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2017-03-14",
+   "terminationDate": "2038-03-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 2983300,
+     "baseValue": 22100,
+     "increment": 2961200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 3234800,
+     "baseValue": 22100,
+     "increment": 3212700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 2785300,
+     "baseValue": 22100,
+     "increment": 2763200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 3394600,
+     "baseValue": 22100,
+     "increment": 3372500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 4712700,
+     "baseValue": 22100,
+     "increment": 4690600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 6923200,
+     "baseValue": 22100,
+     "increment": 6901100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 6341800,
+     "baseValue": 22100,
+     "increment": 6319700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 41832,
+     "capitalExpenditures": 121192,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 65590,
+     "totalExpenditures": 187846,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 9505,
+     "futureProjectCosts": 4141103,
+     "futureProjectRevenue": 4379672,
+     "endingBalance": -136509,
+     "surplus": 102060,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -136509,
+     "capitalExpenditures": 880,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 58738,
+     "totalExpenditures": 66921,
+     "taxIncrement": 48829,
+     "debtProceeds": 0,
+     "totalRevenue": 77087,
+     "futureProjectCosts": 4070864,
+     "futureProjectRevenue": 4169021,
+     "endingBalance": -126343,
+     "surplus": -28186,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -126343,
+     "capitalExpenditures": 1276,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 108738,
+     "totalExpenditures": 110994,
+     "taxIncrement": 48906,
+     "debtProceeds": 0,
+     "totalRevenue": 59690,
+     "futureProjectCosts": 2627101,
+     "futureProjectRevenue": 2804748,
+     "endingBalance": -177647,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -177647,
+     "capitalExpenditures": 911,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 108038,
+     "totalExpenditures": 109598,
+     "taxIncrement": 62882,
+     "debtProceeds": 0,
+     "totalRevenue": 63050,
+     "futureProjectCosts": 3633263,
+     "futureProjectRevenue": 3857458,
+     "endingBalance": -224195,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -224195,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 57338,
+     "totalExpenditures": 133117,
+     "taxIncrement": 63399,
+     "debtProceeds": 0,
+     "totalRevenue": 113838,
+     "futureProjectCosts": 3259775,
+     "futureProjectRevenue": 3789858,
+     "endingBalance": -243474,
+     "surplus": 286609,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -243474,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 56138,
+     "totalExpenditures": 133301,
+     "taxIncrement": 49949,
+     "debtProceeds": 0,
+     "totalRevenue": 258421,
+     "futureProjectCosts": 2339530,
+     "futureProjectRevenue": 1484614,
+     "endingBalance": -118354,
+     "surplus": -973270,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -118353,
+     "capitalExpenditures": 5544,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 54938,
+     "totalExpenditures": 161565,
+     "taxIncrement": 57419,
+     "debtProceeds": 0,
+     "totalRevenue": 57419,
+     "futureProjectCosts": 2906763,
+     "futureProjectRevenue": 1158982,
+     "endingBalance": -222499,
+     "surplus": -1970280,
+     "worksheetIncrement": 57419,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 12285
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 19305
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 23861
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 1968
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -222499,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 52939,
+     "totalExpenditures": 159647,
+     "taxIncrement": 74620,
+     "debtProceeds": 0,
+     "totalRevenue": 77983,
+     "futureProjectCosts": 2906763,
+     "futureProjectRevenue": 1572639,
+     "endingBalance": -304163,
+     "surplus": -1638287,
+     "worksheetIncrement": 74620,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 15900
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 25641
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 30497
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 2582
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14292-009",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2022-09-13",
+   "terminationDate": "2042-09-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 3738300,
+     "baseValue": 2218600,
+     "increment": 1519700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 34775600,
+     "baseValue": 2218600,
+     "increment": 32557000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 32383800,
+     "baseValue": 2218600,
+     "increment": 30165200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 42409300,
+     "baseValue": 2673100,
+     "increment": 39736200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -902368,
+     "capitalExpenditures": 2007474,
+     "adminCosts": 15214,
+     "debtPrincipal": 0,
+     "debtInterest": 150080,
+     "totalExpenditures": 2175065,
+     "taxIncrement": 0,
+     "debtProceeds": 2345000,
+     "totalRevenue": 2542391,
+     "futureProjectCosts": 10906865,
+     "futureProjectRevenue": 11497307,
+     "endingBalance": -535042,
+     "surplus": 55400,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -535041,
+     "capitalExpenditures": 271782,
+     "adminCosts": 13435,
+     "debtPrincipal": 0,
+     "debtInterest": 103500,
+     "totalExpenditures": 1240863,
+     "taxIncrement": 25874,
+     "debtProceeds": 0,
+     "totalRevenue": 56214,
+     "futureProjectCosts": 14118719,
+     "futureProjectRevenue": 17756746,
+     "endingBalance": -1719690,
+     "surplus": 1918337,
+     "worksheetIncrement": 25874,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 5536
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 8699
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 10752
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 887
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1719690,
+     "capitalExpenditures": 55540,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 103500,
+     "totalExpenditures": 1550171,
+     "taxIncrement": 517932,
+     "debtProceeds": 0,
+     "totalRevenue": 536818,
+     "futureProjectCosts": 13922941,
+     "futureProjectRevenue": 17239390,
+     "endingBalance": -2733043,
+     "surplus": 583406,
+     "worksheetIncrement": 517932,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DODGE",
+       "amount": 110358
+      },
+      {
+       "kind": "municipal",
+       "name": "WAUPUN",
+       "amount": 177973
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WAUPUN",
+       "amount": 211681
+      },
+      {
+       "kind": "technical",
+       "name": "MORAINE PARK TECHNICAL COLLEGE FDLC",
+       "amount": 17920
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "14292-010",
+   "coMuniCode": "14292",
+   "municipality": "WAUPUN",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DODGE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 1252300,
+     "baseValue": 1160400,
+     "increment": 91900
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,1519 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "BURNETT",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "07131-003",
+   "coMuniCode": "07131",
+   "municipality": "GRANTSBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "1994-09-12",
+   "terminationDate": "2021-09-12",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -30901,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 115877,
+     "taxIncrement": 122277,
+     "debtProceeds": 0,
+     "totalRevenue": 122277,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -24501,
+     "surplus": -24501,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -24500,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 155551,
+     "debtProceeds": 0,
+     "totalRevenue": 155551,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 131051,
+     "surplus": 131051,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "07131-004",
+   "coMuniCode": "07131",
+   "municipality": "GRANTSBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2005-09-12",
+   "terminationDate": "2025-09-12",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 4329500,
+     "baseValue": 1091000,
+     "increment": 3238500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4769600,
+     "baseValue": 1091000,
+     "increment": 3678600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 5319800,
+     "baseValue": 1091000,
+     "increment": 4228800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6408900,
+     "baseValue": 1091000,
+     "increment": 5317900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 8119500,
+     "baseValue": 1091000,
+     "increment": 7028500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 8588700,
+     "baseValue": 1056100,
+     "increment": 7532600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -140598,
+     "capitalExpenditures": 100000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6579,
+     "totalExpenditures": 106579,
+     "taxIncrement": 51553,
+     "debtProceeds": 0,
+     "totalRevenue": 51553,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -195624,
+     "surplus": -195624,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -195624,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4401,
+     "totalExpenditures": 4401,
+     "taxIncrement": 60679,
+     "debtProceeds": 0,
+     "totalRevenue": 60679,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -139346,
+     "surplus": -139346,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -139346,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2619,
+     "totalExpenditures": 2619,
+     "taxIncrement": 57863,
+     "debtProceeds": 0,
+     "totalRevenue": 57863,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -84102,
+     "surplus": -84102,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -84102,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 0,
+     "debtInterest": 734,
+     "totalExpenditures": 1034,
+     "taxIncrement": 63938,
+     "debtProceeds": 0,
+     "totalRevenue": 72393,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12743,
+     "surplus": -12743,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12743,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29532,
+     "taxIncrement": 64977,
+     "debtProceeds": 0,
+     "totalRevenue": 108738,
+     "futureProjectCosts": 50000,
+     "futureProjectRevenue": 333908,
+     "endingBalance": 66463,
+     "surplus": 350371,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -12743,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 82723,
+     "taxIncrement": 66099,
+     "debtProceeds": 0,
+     "totalRevenue": 70520,
+     "futureProjectCosts": 37500,
+     "futureProjectRevenue": 140000,
+     "endingBalance": -24946,
+     "surplus": 77554,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 54260,
+     "capitalExpenditures": 0,
+     "adminCosts": 278,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 76136,
+     "taxIncrement": 71943,
+     "debtProceeds": 0,
+     "totalRevenue": 76364,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 70000,
+     "endingBalance": 54488,
+     "surplus": 99488,
+     "worksheetIncrement": 71943,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 14527
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 27057
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 29021
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1338
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 54488,
+     "capitalExpenditures": 0,
+     "adminCosts": 586,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13086,
+     "taxIncrement": 89176,
+     "debtProceeds": 0,
+     "totalRevenue": 96220,
+     "futureProjectCosts": 137622,
+     "futureProjectRevenue": 0,
+     "endingBalance": 137622,
+     "surplus": 0,
+     "worksheetIncrement": 89176,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 16653
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 33339
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 37499
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1685
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "07131-005",
+   "coMuniCode": "07131",
+   "municipality": "GRANTSBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2008-05-12",
+   "terminationDate": "2041-05-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 102000,
+     "baseValue": 212600,
+     "increment": -110600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 637600,
+     "baseValue": 212600,
+     "increment": 425000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 746600,
+     "baseValue": 102000,
+     "increment": 644600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 1137500,
+     "baseValue": 102000,
+     "increment": 1035500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 5866300,
+     "baseValue": 4309500,
+     "increment": 1556800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 6426700,
+     "baseValue": 4309500,
+     "increment": 2117200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 5672700,
+     "baseValue": 4309500,
+     "increment": 1363200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 242889,
+     "capitalExpenditures": 11000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11000,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 115877,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 347766,
+     "surplus": 347766,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 347766,
+     "capitalExpenditures": 18467,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18467,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 329299,
+     "surplus": 329299,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 329299,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 329299,
+     "surplus": 329299,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 329299,
+     "capitalExpenditures": 0,
+     "adminCosts": 394,
+     "debtPrincipal": 45725,
+     "debtInterest": 28694,
+     "totalExpenditures": 80526,
+     "taxIncrement": 8546,
+     "debtProceeds": 0,
+     "totalRevenue": 8546,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 257319,
+     "surplus": 257319,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 257319,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 20163,
+     "debtInterest": 11446,
+     "totalExpenditures": 51529,
+     "taxIncrement": 7507,
+     "debtProceeds": 0,
+     "totalRevenue": 17903,
+     "futureProjectCosts": 1515094,
+     "futureProjectRevenue": 965279,
+     "endingBalance": 223693,
+     "surplus": -326122,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 257319,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 20685,
+     "debtInterest": 10924,
+     "totalExpenditures": 40289,
+     "taxIncrement": 10076,
+     "debtProceeds": 0,
+     "totalRevenue": 76539,
+     "futureProjectCosts": 661500,
+     "futureProjectRevenue": 702000,
+     "endingBalance": 293569,
+     "surplus": 334069,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 259942,
+     "capitalExpenditures": 11241,
+     "adminCosts": 275,
+     "debtPrincipal": 21216,
+     "debtInterest": 10393,
+     "totalExpenditures": 49615,
+     "taxIncrement": 14009,
+     "debtProceeds": 0,
+     "totalRevenue": 77367,
+     "futureProjectCosts": 621212,
+     "futureProjectRevenue": 625461,
+     "endingBalance": 287694,
+     "surplus": 291943,
+     "worksheetIncrement": 14009,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 2829
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 5269
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 5651
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 260
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 287694,
+     "capitalExpenditures": 946581,
+     "adminCosts": 670,
+     "debtPrincipal": 21768,
+     "debtInterest": 12520,
+     "totalExpenditures": 987141,
+     "taxIncrement": 19752,
+     "debtProceeds": 215083,
+     "totalRevenue": 979144,
+     "futureProjectCosts": 365930,
+     "futureProjectRevenue": 327675,
+     "endingBalance": 279697,
+     "surplus": 241442,
+     "worksheetIncrement": 19752,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 3688
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 7385
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 8306
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 373
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "07131-006",
+   "coMuniCode": "07131",
+   "municipality": "GRANTSBURG",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2021-07-12",
+   "terminationDate": "2041-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 4331500,
+     "baseValue": 3908600,
+     "increment": 422900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 4667600,
+     "baseValue": 3908600,
+     "increment": 759000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 7054000,
+     "baseValue": 3908600,
+     "increment": 3145400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 8131500,
+     "baseValue": 3908600,
+     "increment": 4222900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 4243900,
+     "baseValue": 3908600,
+     "increment": 335300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 93943,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3131057,
+     "futureProjectRevenue": 3225000,
+     "endingBalance": -93943,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 458,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32523,
+     "taxIncrement": 6610,
+     "debtProceeds": 0,
+     "totalRevenue": 6610,
+     "futureProjectCosts": 3560774,
+     "futureProjectRevenue": 3746250,
+     "endingBalance": -25913,
+     "surplus": 159563,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -119855,
+     "capitalExpenditures": 2361449,
+     "adminCosts": 194,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2361943,
+     "taxIncrement": 10268,
+     "debtProceeds": 2069212,
+     "totalRevenue": 3491003,
+     "futureProjectCosts": 1198832,
+     "futureProjectRevenue": 1677038,
+     "endingBalance": 1009205,
+     "surplus": 1487411,
+     "worksheetIncrement": 10268,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 2073
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 3862
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 4142
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 191
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1009206,
+     "capitalExpenditures": 638200,
+     "adminCosts": 276,
+     "debtPrincipal": 671212,
+     "debtInterest": 121222,
+     "totalExpenditures": 1438903,
+     "taxIncrement": 39908,
+     "debtProceeds": 524100,
+     "totalRevenue": 830597,
+     "futureProjectCosts": 1901548,
+     "futureProjectRevenue": 1566268,
+     "endingBalance": 400900,
+     "surplus": 65620,
+     "worksheetIncrement": 39908,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 7452
+      },
+      {
+       "kind": "municipal",
+       "name": "GRANTSBURG",
+       "amount": 14920
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GRANTSBURG",
+       "amount": 16782
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 754
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "07181-001",
+   "coMuniCode": "07181",
+   "municipality": "SIREN",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "1994-09-08",
+   "terminationDate": "2031-09-08",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 1417300,
+     "baseValue": 58700,
+     "increment": 1358600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 1421400,
+     "baseValue": 58700,
+     "increment": 1362700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -219982,
+     "capitalExpenditures": 0,
+     "adminCosts": 6,
+     "debtPrincipal": 12707,
+     "debtInterest": 0,
+     "totalExpenditures": 15424,
+     "taxIncrement": 24600,
+     "debtProceeds": 0,
+     "totalRevenue": 58351,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -177055,
+     "surplus": -177055,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -177055,
+     "capitalExpenditures": 1178,
+     "adminCosts": 22,
+     "debtPrincipal": 13342,
+     "debtInterest": 0,
+     "totalExpenditures": 16596,
+     "taxIncrement": 28071,
+     "debtProceeds": 0,
+     "totalRevenue": 41976,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -151675,
+     "surplus": -151675,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -151675,
+     "capitalExpenditures": 1709,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1709,
+     "taxIncrement": 28855,
+     "debtProceeds": 0,
+     "totalRevenue": 38019,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -115365,
+     "surplus": -115365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -115365,
+     "capitalExpenditures": 0,
+     "adminCosts": 26,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1252,
+     "taxIncrement": 30414,
+     "debtProceeds": 0,
+     "totalRevenue": 31670,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -84947,
+     "surplus": -84947,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "07181-002",
+   "coMuniCode": "07181",
+   "municipality": "SIREN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2003-09-29",
+   "terminationDate": "2031-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 26875000,
+     "baseValue": 18762600,
+     "increment": 8112400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 25887900,
+     "baseValue": 18762600,
+     "increment": 7125300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 27780300,
+     "baseValue": 18762600,
+     "increment": 9017700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 34883800,
+     "baseValue": 18762600,
+     "increment": 16121200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 56082600,
+     "baseValue": 18762600,
+     "increment": 37320000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 18762600,
+     "baseValue": 18762600,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 37032300,
+     "baseValue": 18762600,
+     "increment": 18269700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -164661,
+     "capitalExpenditures": 0,
+     "adminCosts": 7,
+     "debtPrincipal": 105000,
+     "debtInterest": 0,
+     "totalExpenditures": 132865,
+     "taxIncrement": 99766,
+     "debtProceeds": 0,
+     "totalRevenue": 103281,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -194245,
+     "surplus": -194245,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -194245,
+     "capitalExpenditures": 0,
+     "adminCosts": 22,
+     "debtPrincipal": 95000,
+     "debtInterest": 0,
+     "totalExpenditures": 120748,
+     "taxIncrement": 123362,
+     "debtProceeds": 0,
+     "totalRevenue": 124864,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -190129,
+     "surplus": -190129,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -190129,
+     "capitalExpenditures": 2209,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 21980,
+     "totalExpenditures": 119189,
+     "taxIncrement": 146694,
+     "debtProceeds": 0,
+     "totalRevenue": 163759,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -145559,
+     "surplus": -145559,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -145559,
+     "capitalExpenditures": 26,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 19825,
+     "totalExpenditures": 121477,
+     "taxIncrement": 181609,
+     "debtProceeds": 0,
+     "totalRevenue": 202114,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -64922,
+     "surplus": -64922,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -64922,
+     "capitalExpenditures": 11962,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 17500,
+     "totalExpenditures": 193277,
+     "taxIncrement": 155761,
+     "debtProceeds": 0,
+     "totalRevenue": 175581,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -82618,
+     "surplus": -82618,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -82618,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 110000,
+     "debtInterest": 14685,
+     "totalExpenditures": 126902,
+     "taxIncrement": 164765,
+     "debtProceeds": 0,
+     "totalRevenue": 176125,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -33395,
+     "surplus": -33395,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -33395,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 11645,
+     "totalExpenditures": 128727,
+     "taxIncrement": 247186,
+     "debtProceeds": 0,
+     "totalRevenue": 264546,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 102424,
+     "surplus": 102424,
+     "worksheetIncrement": 247186,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 45092
+      },
+      {
+       "kind": "municipal",
+       "name": "SIREN",
+       "amount": 91161
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SIREN",
+       "amount": 106878
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 4055
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 102424,
+     "capitalExpenditures": 1931,
+     "adminCosts": 0,
+     "debtPrincipal": 105000,
+     "debtInterest": 8516,
+     "totalExpenditures": 115447,
+     "taxIncrement": 604916,
+     "debtProceeds": 0,
+     "totalRevenue": 629243,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 616220,
+     "surplus": 616220,
+     "worksheetIncrement": 604916,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 90498
+      },
+      {
+       "kind": "municipal",
+       "name": "SIREN",
+       "amount": 273107
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SIREN",
+       "amount": 232365
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 8946
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "07181-003",
+   "coMuniCode": "07181",
+   "municipality": "SIREN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2021-09-02",
+   "terminationDate": "2041-09-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 587000,
+     "baseValue": 588100,
+     "increment": -1100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 825600,
+     "baseValue": 588100,
+     "increment": 237500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 4891400,
+     "baseValue": 588100,
+     "increment": 4303300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 1440300,
+     "baseValue": 588100,
+     "increment": 852200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 4505900,
+     "baseValue": 588100,
+     "increment": 3917800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 68784,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 137212,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 50000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -87212,
+     "surplus": -87212,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -87212,
+     "capitalExpenditures": 18072,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18519,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -105731,
+     "surplus": -105731,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -105731,
+     "capitalExpenditures": 107915,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 110236,
+     "taxIncrement": 3642,
+     "debtProceeds": 0,
+     "totalRevenue": 3642,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -212325,
+     "surplus": -212325,
+     "worksheetIncrement": 3642,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 664
+      },
+      {
+       "kind": "municipal",
+       "name": "SIREN",
+       "amount": 1343
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SIREN",
+       "amount": 1575
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 60
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -394180,
+     "capitalExpenditures": 95593,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 95593,
+     "taxIncrement": 69752,
+     "debtProceeds": 0,
+     "totalRevenue": 69774,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -419999,
+     "surplus": -419999,
+     "worksheetIncrement": 69752,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 10435
+      },
+      {
+       "kind": "municipal",
+       "name": "SIREN",
+       "amount": 31492
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SIREN",
+       "amount": 26794
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1031
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "07191-002",
+   "coMuniCode": "07191",
+   "municipality": "WEBSTER",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BURNETT",
+   "createdDate": "2005-07-13",
+   "terminationDate": "2031-07-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 4064400,
+     "baseValue": 3223200,
+     "increment": 841200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4316100,
+     "baseValue": 3223200,
+     "increment": 1092900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 4962200,
+     "baseValue": 3223200,
+     "increment": 1739000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6476700,
+     "baseValue": 3223200,
+     "increment": 3253500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 6160700,
+     "baseValue": 2889500,
+     "increment": 3271200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 7399000,
+     "baseValue": 2889500,
+     "increment": 4509500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 8472100,
+     "baseValue": 2889500,
+     "increment": 5582600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -570309,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 750,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 58,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -571001,
+     "surplus": -571001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -571001,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 750,
+     "taxIncrement": 19384,
+     "debtProceeds": 0,
+     "totalRevenue": 19444,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -552307,
+     "surplus": -552307,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -552307,
+     "capitalExpenditures": 0,
+     "adminCosts": 780,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 780,
+     "taxIncrement": 13567,
+     "debtProceeds": 0,
+     "totalRevenue": 18627,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -534460,
+     "surplus": -534460,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -534460,
+     "capitalExpenditures": 0,
+     "adminCosts": 1047,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1047,
+     "taxIncrement": 17494,
+     "debtProceeds": 0,
+     "totalRevenue": 37554,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -497953,
+     "surplus": -497953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -497953,
+     "capitalExpenditures": 0,
+     "adminCosts": 1401,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1401,
+     "taxIncrement": 22066,
+     "debtProceeds": 0,
+     "totalRevenue": 27126,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -472228,
+     "surplus": -472228,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -472228,
+     "capitalExpenditures": 0,
+     "adminCosts": 2225,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2225,
+     "taxIncrement": 32046,
+     "debtProceeds": 0,
+     "totalRevenue": 32106,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -442347,
+     "surplus": -442347,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -442347,
+     "capitalExpenditures": 3011,
+     "adminCosts": 0,
+     "debtPrincipal": 9000,
+     "debtInterest": 0,
+     "totalExpenditures": 12011,
+     "taxIncrement": 49639,
+     "debtProceeds": 0,
+     "totalRevenue": 59699,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -394659,
+     "surplus": -394659,
+     "worksheetIncrement": 49639,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 8888
+      },
+      {
+       "kind": "municipal",
+       "name": "WEBSTER",
+       "amount": 28892
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEBSTER",
+       "amount": 11041
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 818
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -394659,
+     "capitalExpenditures": 0,
+     "adminCosts": 701,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13394,
+     "taxIncrement": 46502,
+     "debtProceeds": 0,
+     "totalRevenue": 46562,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -361491,
+     "surplus": -361491,
+     "worksheetIncrement": 46502,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BURNETT",
+       "amount": 7750
+      },
+      {
+       "kind": "municipal",
+       "name": "WEBSTER",
+       "amount": 27909
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEBSTER",
+       "amount": 10059
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 784
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

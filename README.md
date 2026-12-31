@@ -16,8 +16,16 @@ Revenue public data, for Wausau Pilot & Review.
   `https://ww2.revenue.wi.gov/VaultPublic/rest/core/submission?subId=TIDAR-{year}-{auth}-{tidnum}-{tidacct}&system=tidar`
   per filing.
 
-`fetch_tif_data.py` distills both into `public/data/districts.json`. Data
-refreshes monthly via GitHub Actions; a data commit redeploys the site.
+- **Tax Increment Worksheets** (Form PC-202, one PDF per levy year, 2023+):
+  `https://www.revenue.wi.gov/SLFReportscotvc/TIW-{year}.pdf`, with
+  `{year}tifsch.xlsx` and `{year}tifspl.xlsx` beside the certifications for
+  each TID's school and special district split (`jurisdictions.py`).
+
+`fetch_tif_data.py` distills all three into one file per county,
+`public/data/counties/<county>.json`, and `public/data/index.json`, which lists
+every county with its totals. Filings already fetched are kept in
+`data/filings/` and not requested again. Data refreshes weekly via GitHub
+Actions; a data commit redeploys the site.
 
 ## Embedding
 
@@ -52,6 +60,12 @@ the standalone page.
 
 `embed-test.html` in the repo root exercises this against a local dev server
 (`npm run dev`, then open `http://localhost:5173/marathon-tif/embed-test.html`).
+
+## Choosing a county
+
+With no query string the widget shows Marathon County. `?county=<name>` (e.g.
+`?county=st-croix`) shows another, and `?county=statewide` ranks all of them. A
+district outside Marathon needs both: `?county=dane&district=<id>`.
 
 ## Development
 

@@ -1,10 +1,26 @@
 import { useEffect, useMemo, useState } from "react";
 import District from "./District.jsx";
-import { moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
+import Statewide from "./Statewide.jsx";
+import { countyName, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
-const deepLinkId = new URLSearchParams(window.location.search).get("district");
+const params = new URLSearchParams(window.location.search);
+const deepLinkId = params.get("district");
+
+// ?county=<name> picks the county; the published embed passes nothing and gets
+// Marathon. ?county=statewide ranks them all.
+const DEFAULT_COUNTY = "marathon";
+const STATEWIDE = "statewide";
+const slugify = (name) => name.trim().toLowerCase().replace(/\./g, "").replace(/[\s-]+/g, "-");
+const requestedCounty = slugify(params.get("county") ?? DEFAULT_COUNTY);
+
+const dataUrl = (path) => `${import.meta.env.BASE_URL}data/${path}`;
+async function fetchJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`data fetch failed: ${r.status}`);
+  return r.json();
+}
 
 const SORT_LABELS = {
   increment: "Increment",
@@ -15,7 +31,10 @@ const SORT_LABELS = {
 };
 
 export default function App() {
+  const [index, setIndex] = useState(null);
+  const [selected, setSelected] = useState(requestedCounty);
   const [data, setData] = useState(null);
+  const [agreements, setAgreements] = useState(null);
   const [error, setError] = useState(null);
   const [sort, setSort] = useState("increment");
   const [sortDir, setSortDir] = useState(1);
@@ -31,15 +50,36 @@ export default function App() {
 
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
+    let stale = false;
     setError(null);
-    fetch(`${import.meta.env.BASE_URL}data/districts.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`data fetch failed: ${r.status}`);
-        return r.json();
-      })
-      .then(setData)
-      .catch((e) => setError(e.message));
-  }, [attempt]);
+    setData(null);
+    (async () => {
+      const list = index ?? (await fetchJson(dataUrl("index.json")));
+      if (stale) return;
+      setIndex(list);
+      if (selected === STATEWIDE) return;
+      if (!list.counties.some((c) => c.slug === selected)) {
+        throw new Error(`no county named “${selected}”`);
+      }
+      const [county, deals] = await Promise.all([
+        fetchJson(dataUrl(`counties/${selected}.json`)),
+        fetchJson(dataUrl("agreements.json")),
+      ]);
+      if (stale) return;
+      setAgreements(deals);
+      setData(county);
+    })().catch((e) => !stale && setError(e.message));
+    return () => { stale = true; };
+  }, [attempt, selected]);
+
+  // Keep the address shareable; a district link belongs to the county it came
+  // with, so it goes when the reader picks another.
+  const selectCounty = (slug) => {
+    const query = slug === DEFAULT_COUNTY ? "" : `?county=${slug}`;
+    window.history.replaceState(null, "", window.location.pathname + query);
+    setQuery("");
+    setSelected(slug);
+  };
 
   const snaps = useMemo(
     () => (data ? data.districts.map(snapshot) : []),
@@ -62,9 +102,26 @@ export default function App() {
     return sortSnapshots(pool, sort, sortDir);
   }, [snaps, sort, sortDir, showClosed, query]);
 
+  const picker = index && (
+    <label className="picker">
+      <span className="picker__label">County</span>
+      <select
+        value={error ? "" : selected}
+        onChange={(e) => selectCounty(e.target.value)}
+      >
+        {error && <option value="" disabled>Choose a county</option>}
+        <option value={STATEWIDE}>All counties</option>
+        {index.counties.map((c) => (
+          <option key={c.slug} value={c.slug}>{countyName(c.county)}</option>
+        ))}
+      </select>
+    </label>
+  );
+
   if (error) {
     return (
       <main className="wrap">
+        {picker}
         <p className="loadstate">
           Couldn't load district data ({error}).{" "}
           <button className="retry" onClick={() => setAttempt(attempt + 1)}>
@@ -74,7 +131,8 @@ export default function App() {
       </main>
     );
   }
-  if (!data) {
+  const statewide = selected === STATEWIDE;
+  if (!index || (!statewide && !data)) {
     return (
       <main className="wrap">
         <p className="loadstate">Loading district data…</p>
@@ -82,6 +140,45 @@ export default function App() {
     );
   }
 
+  const place = statewide ? "Wisconsin" : `${countyName(data.county)} County`;
+  const masthead = (
+    <header className="masthead">
+      <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
+      <h1>The TIF Scorecard</h1>
+      <p className="masthead__dek">
+        When a {place} community creates a tax increment district, new
+        property value inside it — the <em>increment</em> — pays for the
+        district's projects instead of funding schools, the county and the
+        technical college. Each district's own annual filings say whether
+        that bet is paying off.
+      </p>
+      {picker}
+    </header>
+  );
+
+  if (statewide) {
+    return (
+      <main className="wrap">
+        {masthead}
+        <Statewide index={index} onSelect={selectCounty} />
+        <footer className="method">
+          <h2>About this data</h2>
+          <p>
+            Values come from Wisconsin Department of Revenue TID certifications;
+            finances come from each municipality's annual report (Form PE-300)
+            filed with DOR. "Short" repeats the municipality's own filed
+            arithmetic: projected remaining revenue plus fund balance falls
+            below remaining project costs. Shares are of active districts that
+            have filed a report. A district that spans county lines counts in
+            each of its counties, with that county's portion of its value, and
+            once in the statewide totals. Updated {index.generated.slice(0, 10)}.
+          </p>
+        </footer>
+      </main>
+    );
+  }
+
+  const countyQuery = selected === DEFAULT_COUNTY ? "" : `county=${selected}&`;
   const top = toplines(snaps, data.valueYears[1]);
   const maxAbsOutlook = Math.max(
     ...shown.map((s) => Math.abs(s.outlook ?? 0)),
@@ -90,29 +187,21 @@ export default function App() {
 
   return (
     <main className="wrap">
-      <header className="masthead">
-        <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
-        <h1>The TIF Scorecard</h1>
-        <p className="masthead__dek">
-          When a Marathon County community creates a tax increment district, new
-          property value inside it — the <em>increment</em> — pays for the
-          district's projects instead of funding schools, the county and the
-          technical college. Each district's own annual filings say whether
-          that bet is paying off.
-        </p>
-      </header>
+      {masthead}
 
       <section className="ledger" aria-label="County totals">
         <div className="ledger__item">
           <span className="ledger__fig">{moneyCompact(top.lockedIncrement)}</span>
           <span className="ledger__label">
-            of property value locked as increment across {top.activeCount} active districts ({top.year})
+            of property value locked as increment across {top.activeCount} active {top.activeCount === 1 ? "district" : "districts"} ({top.year})
           </span>
         </div>
         <div className="ledger__item">
-          <span className="ledger__fig">{moneyCompact(top.taxCollected)}</span>
+          <span className="ledger__fig">{top.taxYear ? moneyCompact(top.taxCollected) : "—"}</span>
           <span className="ledger__label">
-            in property taxes those districts collected on increment in {top.taxYear}
+            {top.taxYear
+              ? `in property taxes those districts collected on increment in ${top.taxYear}`
+              : "in property taxes: no active district has filed an annual report"}
           </span>
         </div>
         <div className="ledger__item">
@@ -122,7 +211,7 @@ export default function App() {
           </span>
         </div>
         <div className="ledger__item">
-          <span className="ledger__fig ledger__fig--short">{top.shortCount} of {top.activeCount}</span>
+          <span className="ledger__fig ledger__fig--short">{top.shortCount} of {top.reportedCount}</span>
           <span className="ledger__label">
             districts projected short by their own filings
           </span>
@@ -170,12 +259,16 @@ export default function App() {
 
       <section className="board" aria-label="District scorecard">
         {shown.length === 0 && (
-          <p className="loadstate">No districts match “{query.trim()}”.</p>
+          <p className="loadstate">
+            {query.trim() ? `No districts match “${query.trim()}”.` : "No active districts."}
+          </p>
         )}
         {shown.map((snap) => (
           <District
             key={snap.id}
             snap={snap}
+            county={{ name: data.county, query: countyQuery, unsplit: data.unsplit }}
+            agreements={agreements[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
             initialOpen={snap.id === deepLinkId}
           />
@@ -191,8 +284,10 @@ export default function App() {
           filed arithmetic: projected remaining revenue plus fund balance,
           minus remaining project costs. Districts marked "Closing" have a
           final wind-down filing on record. For municipalities that span
-          county lines, value figures are the Marathon County portion only.
-          Report years {data.reportYears[0]}–{top.taxYear}; updated{" "}
+          county lines, value figures are the {place} portion only.
+          Taxes by jurisdiction apply the levy rates on each municipality's Tax
+          Increment Worksheet (Form PC-202) to the taxes it reported.{" "}
+          {top.taxYear && `Report years ${data.reportYears[0]}–${top.taxYear}. `}Updated{" "}
           {data.generated.slice(0, 10)}.
         </p>
       </footer>

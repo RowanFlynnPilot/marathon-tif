@@ -1,0 +1,523 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "VILAS",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "63221-002",
+   "coMuniCode": "63221",
+   "municipality": "EAGLE RIVER",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "VILAS",
+   "createdDate": "2007-09-11",
+   "terminationDate": "2047-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 12150400,
+     "baseValue": 4062400,
+     "increment": 8088000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 13021700,
+     "baseValue": 4062400,
+     "increment": 8959300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 14606000,
+     "baseValue": 4062400,
+     "increment": 10543600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 17940700,
+     "baseValue": 4062400,
+     "increment": 13878300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 15752200,
+     "baseValue": 3976300,
+     "increment": 11775900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 22714100,
+     "baseValue": 3976300,
+     "increment": 18737800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 23658200,
+     "baseValue": 3976300,
+     "increment": 19681900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -924654,
+     "capitalExpenditures": 271965,
+     "adminCosts": 1200,
+     "debtPrincipal": 100000,
+     "debtInterest": 30780,
+     "totalExpenditures": 404095,
+     "taxIncrement": 111663,
+     "debtProceeds": 0,
+     "totalRevenue": 112999,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1215750,
+     "surplus": -1215750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1215750,
+     "capitalExpenditures": 767518,
+     "adminCosts": 995,
+     "debtPrincipal": 105000,
+     "debtInterest": 30520,
+     "totalExpenditures": 904183,
+     "taxIncrement": 129805,
+     "debtProceeds": 574797,
+     "totalRevenue": 818932,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1301001,
+     "surplus": -1301001,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1301001,
+     "capitalExpenditures": 318754,
+     "adminCosts": 0,
+     "debtPrincipal": 805000,
+     "debtInterest": 45473,
+     "totalExpenditures": 1169227,
+     "taxIncrement": 131506,
+     "debtProceeds": 694718,
+     "totalRevenue": 1181907,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1288321,
+     "surplus": -1288321,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1288319,
+     "capitalExpenditures": 812,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7721,
+     "totalExpenditures": 8533,
+     "taxIncrement": 141160,
+     "debtProceeds": 0,
+     "totalRevenue": 169261,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1127591,
+     "surplus": -1127591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1127591,
+     "capitalExpenditures": 9179,
+     "adminCosts": 959,
+     "debtPrincipal": 160394,
+     "debtInterest": 29141,
+     "totalExpenditures": 364045,
+     "taxIncrement": 144620,
+     "debtProceeds": 0,
+     "totalRevenue": 146099,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1345537,
+     "surplus": -1345537,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1338335,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 66638,
+     "debtInterest": 19336,
+     "totalExpenditures": 87114,
+     "taxIncrement": 153810,
+     "debtProceeds": 0,
+     "totalRevenue": 155289,
+     "futureProjectCosts": 560000,
+     "futureProjectRevenue": 1830160,
+     "endingBalance": -1270160,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -563012,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18000,
+     "debtInterest": 3937,
+     "totalExpenditures": 190433,
+     "taxIncrement": 180302,
+     "debtProceeds": 0,
+     "totalRevenue": 181781,
+     "futureProjectCosts": 250000,
+     "futureProjectRevenue": 821664,
+     "endingBalance": -571664,
+     "surplus": 0,
+     "worksheetIncrement": 181302,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VILAS",
+       "amount": 22274
+      },
+      {
+       "kind": "municipal",
+       "name": "EAGLE RIVER",
+       "amount": 100194
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHLAND PINES (EAGLE RIVER)",
+       "amount": 55912
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1922
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -570664,
+     "capitalExpenditures": 0,
+     "adminCosts": 19,
+     "debtPrincipal": 18000,
+     "debtInterest": 3495,
+     "totalExpenditures": 134276,
+     "taxIncrement": 131380,
+     "debtProceeds": 0,
+     "totalRevenue": 145336,
+     "futureProjectCosts": 250000,
+     "futureProjectRevenue": 809604,
+     "endingBalance": -559604,
+     "surplus": 0,
+     "worksheetIncrement": 131379,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VILAS",
+       "amount": 17383
+      },
+      {
+       "kind": "municipal",
+       "name": "EAGLE RIVER",
+       "amount": 73149
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHLAND PINES (EAGLE RIVER)",
+       "amount": 39265
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 1583
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "63221-003",
+   "coMuniCode": "63221",
+   "municipality": "EAGLE RIVER",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "VILAS",
+   "createdDate": "2007-09-11",
+   "terminationDate": "2047-09-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 19572400,
+     "baseValue": 8138700,
+     "increment": 11433700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 21353200,
+     "baseValue": 8138700,
+     "increment": 13214500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 25642400,
+     "baseValue": 8138700,
+     "increment": 17503700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 31580600,
+     "baseValue": 8138700,
+     "increment": 23441900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 27451200,
+     "baseValue": 7753200,
+     "increment": 19698000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 42050100,
+     "baseValue": 7753200,
+     "increment": 34296900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 50646200,
+     "baseValue": 7753200,
+     "increment": 42893000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -620506,
+     "capitalExpenditures": 226681,
+     "adminCosts": 1350,
+     "debtPrincipal": 0,
+     "debtInterest": 32207,
+     "totalExpenditures": 344613,
+     "taxIncrement": 124784,
+     "debtProceeds": 0,
+     "totalRevenue": 126119,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -839000,
+     "surplus": -839000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -839000,
+     "capitalExpenditures": 280914,
+     "adminCosts": 1145,
+     "debtPrincipal": 0,
+     "debtInterest": 111852,
+     "totalExpenditures": 393911,
+     "taxIncrement": 138453,
+     "debtProceeds": 0,
+     "totalRevenue": 252826,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -980085,
+     "surplus": -980085,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -980085,
+     "capitalExpenditures": 390979,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 116437,
+     "totalExpenditures": 616956,
+     "taxIncrement": 159694,
+     "debtProceeds": 333992,
+     "totalRevenue": 495079,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1101962,
+     "surplus": -1101962,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1101962,
+     "capitalExpenditures": 108774,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 31661,
+     "totalExpenditures": 140435,
+     "taxIncrement": 199553,
+     "debtProceeds": 0,
+     "totalRevenue": 200732,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1041665,
+     "surplus": -1041665,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1041665,
+     "capitalExpenditures": 16437,
+     "adminCosts": 506,
+     "debtPrincipal": 158013,
+     "debtInterest": 103127,
+     "totalExpenditures": 278233,
+     "taxIncrement": 213307,
+     "debtProceeds": 0,
+     "totalRevenue": 217128,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1102770,
+     "surplus": -1102770,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1095567,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 191709,
+     "debtInterest": 64599,
+     "totalExpenditures": 256308,
+     "taxIncrement": 255343,
+     "debtProceeds": 0,
+     "totalRevenue": 259164,
+     "futureProjectCosts": 725000,
+     "futureProjectRevenue": 1817711,
+     "endingBalance": -1092711,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 370450,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 140000,
+     "debtInterest": 42116,
+     "totalExpenditures": 194446,
+     "taxIncrement": 306238,
+     "debtProceeds": 260000,
+     "totalRevenue": 570059,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 753937,
+     "endingBalance": 746063,
+     "surplus": 0,
+     "worksheetIncrement": 306238,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VILAS",
+       "amount": 37832
+      },
+      {
+       "kind": "municipal",
+       "name": "EAGLE RIVER",
+       "amount": 170177
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHLAND PINES (EAGLE RIVER)",
+       "amount": 94965
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 3264
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 746062,
+     "capitalExpenditures": 0,
+     "adminCosts": 19,
+     "debtPrincipal": 143000,
+     "debtInterest": 33508,
+     "totalExpenditures": 176677,
+     "taxIncrement": 219763,
+     "debtProceeds": 0,
+     "totalRevenue": 232544,
+     "futureProjectCosts": 1600000,
+     "futureProjectRevenue": 798071,
+     "endingBalance": 801929,
+     "surplus": 0,
+     "worksheetIncrement": 219763,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "VILAS",
+       "amount": 29077
+      },
+      {
+       "kind": "municipal",
+       "name": "EAGLE RIVER",
+       "amount": 122358
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF NORTHLAND PINES (EAGLE RIVER)",
+       "amount": 65680
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 2648
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

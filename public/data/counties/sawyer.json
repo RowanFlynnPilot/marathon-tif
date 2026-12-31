@@ -1,0 +1,444 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "SAWYER",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "57236-005",
+   "coMuniCode": "57236",
+   "municipality": "HAYWARD",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAWYER",
+   "createdDate": "2018-09-10",
+   "terminationDate": "2038-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 877300,
+     "baseValue": 693400,
+     "increment": 183900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 1342400,
+     "baseValue": 693400,
+     "increment": 649000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 1587900,
+     "baseValue": 693400,
+     "increment": 894500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 1942000,
+     "baseValue": 693400,
+     "increment": 1248600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 2156000,
+     "baseValue": 689200,
+     "increment": 1466800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 2376600,
+     "baseValue": 689200,
+     "increment": 1687400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 2336200,
+     "baseValue": 689200,
+     "increment": 1647000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -18183,
+     "capitalExpenditures": 39365,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39515,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -57698,
+     "surplus": -57698,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -57698,
+     "capitalExpenditures": 0,
+     "adminCosts": 300,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 450,
+     "taxIncrement": 3222,
+     "debtProceeds": 0,
+     "totalRevenue": 3222,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -54926,
+     "surplus": -54926,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -54926,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 2889,
+     "debtProceeds": 0,
+     "totalRevenue": 2889,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -52187,
+     "surplus": -52187,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -52187,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10006,
+     "debtProceeds": 0,
+     "totalRevenue": 10006,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -42331,
+     "surplus": -42331,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -42331,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12923,
+     "debtProceeds": 0,
+     "totalRevenue": 12923,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -29558,
+     "surplus": -29558,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -29558,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 15306,
+     "debtProceeds": 0,
+     "totalRevenue": 15306,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -14402,
+     "surplus": -14402,
+     "worksheetIncrement": 15305,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAWYER",
+       "amount": 3316
+      },
+      {
+       "kind": "municipal",
+       "name": "HAYWARD",
+       "amount": 5273
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HAYWARD COMMUNITY",
+       "amount": 6403
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 314
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -14402,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16801,
+     "debtProceeds": 0,
+     "totalRevenue": 17158,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2606,
+     "surplus": 2606,
+     "worksheetIncrement": 16800,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAWYER",
+       "amount": 3607
+      },
+      {
+       "kind": "municipal",
+       "name": "HAYWARD",
+       "amount": 5665
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HAYWARD COMMUNITY",
+       "amount": 7177
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 352
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "57236-006",
+   "coMuniCode": "57236",
+   "municipality": "HAYWARD",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "SAWYER",
+   "createdDate": "2020-09-14",
+   "terminationDate": "2040-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 6167900,
+     "baseValue": 2987300,
+     "increment": 3180600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 8721400,
+     "baseValue": 2987300,
+     "increment": 5734100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 10699900,
+     "baseValue": 2987300,
+     "increment": 7712600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 16799600,
+     "baseValue": 2976000,
+     "increment": 13823600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 20806900,
+     "baseValue": 2976000,
+     "increment": 17830900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 18458400,
+     "baseValue": 2976000,
+     "increment": 15482400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -19211,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19361,
+     "surplus": -19361,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -19361,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 49039,
+     "debtProceeds": 0,
+     "totalRevenue": 49039,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 29528,
+     "surplus": 29528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 29528,
+     "capitalExpenditures": 295225,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 295375,
+     "taxIncrement": 82842,
+     "debtProceeds": 0,
+     "totalRevenue": 82842,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -183005,
+     "surplus": -183005,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -183005,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 94541,
+     "debtProceeds": 0,
+     "totalRevenue": 94541,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -88614,
+     "surplus": -88614,
+     "worksheetIncrement": 94542,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAWYER",
+       "amount": 20484
+      },
+      {
+       "kind": "municipal",
+       "name": "HAYWARD",
+       "amount": 32566
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HAYWARD COMMUNITY",
+       "amount": 39551
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1940
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -88614,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 158333,
+     "debtProceeds": 0,
+     "totalRevenue": 158333,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 69569,
+     "surplus": 69569,
+     "worksheetIncrement": 158333,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "SAWYER",
+       "amount": 33993
+      },
+      {
+       "kind": "municipal",
+       "name": "HAYWARD",
+       "amount": 53390
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HAYWARD COMMUNITY",
+       "amount": 67636
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3314
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

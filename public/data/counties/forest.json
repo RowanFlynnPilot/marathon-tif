@@ -1,0 +1,248 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "FOREST",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "21211-001",
+   "coMuniCode": "21211",
+   "municipality": "CRANDON",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "FOREST",
+   "createdDate": "2002-06-05",
+   "terminationDate": "2028-06-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 3881000,
+     "baseValue": 1551000,
+     "increment": 2330000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 4472000,
+     "baseValue": 1551000,
+     "increment": 2921000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 4714800,
+     "baseValue": 1551000,
+     "increment": 3163800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 5398100,
+     "baseValue": 1551000,
+     "increment": 3847100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 5871800,
+     "baseValue": 1551000,
+     "increment": 4320800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 6603500,
+     "baseValue": 1551000,
+     "increment": 5052500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 6829800,
+     "baseValue": 1551000,
+     "increment": 5278800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 39755,
+     "capitalExpenditures": 55550,
+     "adminCosts": 1087,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56637,
+     "taxIncrement": 48962,
+     "debtProceeds": 0,
+     "totalRevenue": 49884,
+     "futureProjectCosts": 727341,
+     "futureProjectRevenue": 727341,
+     "endingBalance": 33002,
+     "surplus": 33002,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -731361,
+     "capitalExpenditures": 0,
+     "adminCosts": 5520,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5520,
+     "taxIncrement": 53118,
+     "debtProceeds": 0,
+     "totalRevenue": 53118,
+     "futureProjectCosts": 683763,
+     "futureProjectRevenue": 683763,
+     "endingBalance": -683763,
+     "surplus": -683763,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -683763,
+     "capitalExpenditures": 0,
+     "adminCosts": 600,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 600,
+     "taxIncrement": 49876,
+     "debtProceeds": 0,
+     "totalRevenue": 50065,
+     "futureProjectCosts": 634298,
+     "futureProjectRevenue": 634298,
+     "endingBalance": -634298,
+     "surplus": -634298,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -634298,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 51865,
+     "debtProceeds": 0,
+     "totalRevenue": 52054,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -582394,
+     "surplus": -582394,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -582394,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 59811,
+     "debtProceeds": 0,
+     "totalRevenue": 59811,
+     "futureProjectCosts": 900,
+     "futureProjectRevenue": 330000,
+     "endingBalance": -522583,
+     "surplus": -193483,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -522733,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 55192,
+     "debtProceeds": 0,
+     "totalRevenue": 55192,
+     "futureProjectCosts": 150,
+     "futureProjectRevenue": 330000,
+     "endingBalance": -467541,
+     "surplus": -137691,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -408101,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 62936,
+     "debtProceeds": 0,
+     "totalRevenue": 62936,
+     "futureProjectCosts": 200,
+     "futureProjectRevenue": 330000,
+     "endingBalance": -345165,
+     "surplus": -15365,
+     "worksheetIncrement": 59590,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "FOREST",
+       "amount": 14611
+      },
+      {
+       "kind": "municipal",
+       "name": "CRANDON",
+       "amount": 23567
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CRANDON",
+       "amount": 24192
+      },
+      {
+       "kind": "technical",
+       "name": "NICOLET TECHNICAL COLLEGE RHIN",
+       "amount": 566
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 345165,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 345165,
+     "surplus": 345165,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

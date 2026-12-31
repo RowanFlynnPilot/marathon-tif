@@ -1,0 +1,6596 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "MANITOWOC",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "36112-001",
+   "coMuniCode": "36112",
+   "municipality": "CLEVELAND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1996-06-27",
+   "terminationDate": "2019-06-27",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 507795,
+     "capitalExpenditures": 0,
+     "adminCosts": 614,
+     "debtPrincipal": 81600,
+     "debtInterest": 13740,
+     "totalExpenditures": 167501,
+     "taxIncrement": 161114,
+     "debtProceeds": 0,
+     "totalRevenue": 176742,
+     "futureProjectCosts": 334496,
+     "futureProjectRevenue": 157092,
+     "endingBalance": 517036,
+     "surplus": 339632,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36112-002",
+   "coMuniCode": "36112",
+   "municipality": "CLEVELAND",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2023-11-07",
+   "terminationDate": "2044-11-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 905600,
+     "baseValue": 891000,
+     "increment": 14600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 5865100,
+     "baseValue": 891000,
+     "increment": 4974100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -118146,
+     "capitalExpenditures": 0,
+     "adminCosts": 8579,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11414,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 10640000,
+     "futureProjectRevenue": 18150000,
+     "endingBalance": -129560,
+     "surplus": 7380440,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36126-002",
+   "coMuniCode": "36126",
+   "municipality": "FRANCIS CREEK",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2003-10-13",
+   "terminationDate": "2026-10-13",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 1564400,
+     "baseValue": 219600,
+     "increment": 1344800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 2017400,
+     "baseValue": 219600,
+     "increment": 1797800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 2154300,
+     "baseValue": 219600,
+     "increment": 1934700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 44839,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 22334,
+     "debtInterest": 2003,
+     "totalExpenditures": 24487,
+     "taxIncrement": 26763,
+     "debtProceeds": 0,
+     "totalRevenue": 27213,
+     "futureProjectCosts": 137285,
+     "futureProjectRevenue": 89720,
+     "endingBalance": 47565,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 47565,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 23450,
+     "debtInterest": 1712,
+     "totalExpenditures": 25312,
+     "taxIncrement": 22430,
+     "debtProceeds": 0,
+     "totalRevenue": 23143,
+     "futureProjectCosts": 112650,
+     "futureProjectRevenue": 67254,
+     "endingBalance": 45396,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 45396,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 23451,
+     "debtInterest": 1360,
+     "totalExpenditures": 24961,
+     "taxIncrement": 22418,
+     "debtProceeds": 0,
+     "totalRevenue": 23258,
+     "futureProjectCosts": 93811,
+     "futureProjectRevenue": 50118,
+     "endingBalance": 43693,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 43693,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 23450,
+     "debtInterest": 962,
+     "totalExpenditures": 24562,
+     "taxIncrement": 25059,
+     "debtProceeds": 0,
+     "totalRevenue": 35804,
+     "futureProjectCosts": 88137,
+     "futureProjectRevenue": 33202,
+     "endingBalance": 54935,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 54935,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 24567,
+     "debtInterest": 516,
+     "totalExpenditures": 25233,
+     "taxIncrement": 33202,
+     "debtProceeds": 0,
+     "totalRevenue": 39301,
+     "futureProjectCosts": 99695,
+     "futureProjectRevenue": 30692,
+     "endingBalance": 69003,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36132-001",
+   "coMuniCode": "36132",
+   "municipality": "KELLNERSVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2003-07-28",
+   "terminationDate": "2030-07-28",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 1397200,
+     "baseValue": 783600,
+     "increment": 613600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 1329700,
+     "baseValue": 783600,
+     "increment": 546100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 1508000,
+     "baseValue": 783600,
+     "increment": 724400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 1674200,
+     "baseValue": 783600,
+     "increment": 890600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 1666500,
+     "baseValue": 754000,
+     "increment": 912500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 12016,
+     "debtProceeds": 0,
+     "totalRevenue": 12016,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11866,
+     "surplus": 11866,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10608,
+     "debtProceeds": 0,
+     "totalRevenue": 10783,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10633,
+     "surplus": 10633,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10555,
+     "debtProceeds": 0,
+     "totalRevenue": 13273,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 13123,
+     "surplus": 13123,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 15512,
+     "capitalExpenditures": 0,
+     "adminCosts": 8111,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26993,
+     "taxIncrement": 12370,
+     "debtProceeds": 0,
+     "totalRevenue": 47526,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 36045,
+     "surplus": 36045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 54927,
+     "capitalExpenditures": 0,
+     "adminCosts": 725,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11646,
+     "taxIncrement": 10637,
+     "debtProceeds": 0,
+     "totalRevenue": 13355,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 56636,
+     "surplus": 56636,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 56636,
+     "capitalExpenditures": 0,
+     "adminCosts": 2389,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2389,
+     "taxIncrement": 9447,
+     "debtProceeds": 0,
+     "totalRevenue": 23085,
+     "futureProjectCosts": 170000,
+     "futureProjectRevenue": 100000,
+     "endingBalance": 77332,
+     "surplus": 7332,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 77332,
+     "capitalExpenditures": 0,
+     "adminCosts": 4093,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4093,
+     "taxIncrement": 11549,
+     "debtProceeds": 0,
+     "totalRevenue": 14266,
+     "futureProjectCosts": 70000,
+     "futureProjectRevenue": 13585,
+     "endingBalance": 87505,
+     "surplus": 31090,
+     "worksheetIncrement": 11549,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 3613
+      },
+      {
+       "kind": "municipal",
+       "name": "KELLNERSVILLE",
+       "amount": 1709
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF REEDSVILLE",
+       "amount": 5716
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 511
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36241-001E",
+   "coMuniCode": "36241",
+   "municipality": "KIEL",
+   "muniType": "CITY",
+   "tidNumber": "001E",
+   "tidType": "8",
+   "tidTypeDesc": "ER pre-17",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2005-03-02",
+   "terminationDate": "2028-03-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 242500,
+     "baseValue": 249900,
+     "increment": -7400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 516300,
+     "baseValue": 249900,
+     "increment": 266400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 1035600,
+     "baseValue": 249900,
+     "increment": 785700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 1315700,
+     "baseValue": 249900,
+     "increment": 1065800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 1012200,
+     "baseValue": 244900,
+     "increment": 767300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 1273600,
+     "baseValue": 244900,
+     "increment": 1028700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 1391200,
+     "baseValue": 244900,
+     "increment": 1146300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -132134,
+     "capitalExpenditures": 775,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 3606,
+     "totalExpenditures": 19381,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 397,
+     "futureProjectCosts": 2036638,
+     "futureProjectRevenue": 0,
+     "endingBalance": -151118,
+     "surplus": -2187756,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -151118,
+     "capitalExpenditures": 0,
+     "adminCosts": 157,
+     "debtPrincipal": 10000,
+     "debtInterest": 3737,
+     "totalExpenditures": 14644,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -165356,
+     "surplus": -165356,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -165356,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 3338,
+     "totalExpenditures": 21448,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -186398,
+     "surplus": -186398,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -186398,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 3100,
+     "totalExpenditures": 13500,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -199492,
+     "surplus": -199492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -199492,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 10000,
+     "debtInterest": 2825,
+     "totalExpenditures": 13225,
+     "taxIncrement": 5023,
+     "debtProceeds": 0,
+     "totalRevenue": 5023,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -207694,
+     "surplus": -207694,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -207694,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 2525,
+     "totalExpenditures": 12675,
+     "taxIncrement": 12794,
+     "debtProceeds": 0,
+     "totalRevenue": 13606,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -206763,
+     "surplus": -206763,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -206763,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 2100,
+     "totalExpenditures": 17250,
+     "taxIncrement": 16954,
+     "debtProceeds": 0,
+     "totalRevenue": 17360,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -206653,
+     "surplus": -206653,
+     "worksheetIncrement": 16954,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 4080
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 4633
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 7629
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 612
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -206652,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 2100,
+     "totalExpenditures": 17250,
+     "taxIncrement": 10380,
+     "debtProceeds": 0,
+     "totalRevenue": 10786,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -213116,
+     "surplus": -213116,
+     "worksheetIncrement": 10380,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 2733
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 3022
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 4207
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 418
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36241-004",
+   "coMuniCode": "36241",
+   "municipality": "KIEL",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2011-04-26",
+   "terminationDate": "2031-04-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2011,
+     "currentValue": 32751700,
+     "baseValue": 3697100,
+     "increment": 29054600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2011,
+     "currentValue": 30071700,
+     "baseValue": 3697100,
+     "increment": 26374600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2011,
+     "currentValue": 36329000,
+     "baseValue": 3697100,
+     "increment": 32631900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2011,
+     "currentValue": 46880400,
+     "baseValue": 3697100,
+     "increment": 43183300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2011,
+     "currentValue": 29924300,
+     "baseValue": 3599400,
+     "increment": 26324900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2011,
+     "currentValue": 41897800,
+     "baseValue": 3599400,
+     "increment": 38298400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2011,
+     "currentValue": 46616900,
+     "baseValue": 3599400,
+     "increment": 43017500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -226069,
+     "capitalExpenditures": 31428,
+     "adminCosts": 25707,
+     "debtPrincipal": 75000,
+     "debtInterest": 51383,
+     "totalExpenditures": 339071,
+     "taxIncrement": 287117,
+     "debtProceeds": 0,
+     "totalRevenue": 287776,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -277364,
+     "surplus": -277364,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -277364,
+     "capitalExpenditures": 193429,
+     "adminCosts": 56153,
+     "debtPrincipal": 122005,
+     "debtInterest": 62748,
+     "totalExpenditures": 532683,
+     "taxIncrement": 385818,
+     "debtProceeds": 0,
+     "totalRevenue": 587839,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -222208,
+     "surplus": -222208,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -222206,
+     "capitalExpenditures": 931437,
+     "adminCosts": 44081,
+     "debtPrincipal": 600139,
+     "debtInterest": 52864,
+     "totalExpenditures": 1800321,
+     "taxIncrement": 472961,
+     "debtProceeds": 1160000,
+     "totalRevenue": 1667303,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -355224,
+     "surplus": -355224,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -355224,
+     "capitalExpenditures": 121458,
+     "adminCosts": 35586,
+     "debtPrincipal": 191220,
+     "debtInterest": 77771,
+     "totalExpenditures": 622888,
+     "taxIncrement": 574521,
+     "debtProceeds": 0,
+     "totalRevenue": 600529,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -377583,
+     "surplus": -377583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -377583,
+     "capitalExpenditures": 54150,
+     "adminCosts": 50159,
+     "debtPrincipal": 207313,
+     "debtInterest": 62559,
+     "totalExpenditures": 605788,
+     "taxIncrement": 497323,
+     "debtProceeds": 0,
+     "totalRevenue": 565071,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -418300,
+     "surplus": -418300,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -418299,
+     "capitalExpenditures": 0,
+     "adminCosts": 75578,
+     "debtPrincipal": 248443,
+     "debtInterest": 56790,
+     "totalExpenditures": 445439,
+     "taxIncrement": 531344,
+     "debtProceeds": 0,
+     "totalRevenue": 548019,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -315719,
+     "surplus": -315719,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -315719,
+     "capitalExpenditures": 0,
+     "adminCosts": 74346,
+     "debtPrincipal": 0,
+     "debtInterest": 50165,
+     "totalExpenditures": 376386,
+     "taxIncrement": 686920,
+     "debtProceeds": 0,
+     "totalRevenue": 687595,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4510,
+     "surplus": -4510,
+     "worksheetIncrement": 686920,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 165308
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 187713
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 309120
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 24779
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -4510,
+     "capitalExpenditures": 0,
+     "adminCosts": 77080,
+     "debtPrincipal": 0,
+     "debtInterest": 60156,
+     "totalExpenditures": 412111,
+     "taxIncrement": 356133,
+     "debtProceeds": 0,
+     "totalRevenue": 403610,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -13011,
+     "surplus": -13011,
+     "worksheetIncrement": 356133,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 93777
+      },
+      {
+       "kind": "municipal",
+       "name": "KIEL",
+       "amount": 103674
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF KIEL AREA",
+       "amount": 144348
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 14334
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-009",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1995-05-15",
+   "terminationDate": "2020-09-16",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 18168,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 1250,
+     "totalExpenditures": 23692,
+     "taxIncrement": 228594,
+     "debtProceeds": 0,
+     "totalRevenue": 233056,
+     "futureProjectCosts": 280020,
+     "futureProjectRevenue": 228594,
+     "endingBalance": 227532,
+     "surplus": 176106,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 227532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 850,
+     "totalExpenditures": 22993,
+     "taxIncrement": 143120,
+     "debtProceeds": 0,
+     "totalRevenue": 148886,
+     "futureProjectCosts": 362401,
+     "futureProjectRevenue": 331826,
+     "endingBalance": 353425,
+     "surplus": 322850,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-010",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1997-06-16",
+   "terminationDate": "2021-02-17",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 8610600,
+     "baseValue": 2694400,
+     "increment": 5916200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 45728,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 3075,
+     "totalExpenditures": 39381,
+     "taxIncrement": 105014,
+     "debtProceeds": 0,
+     "totalRevenue": 107325,
+     "futureProjectCosts": 263823,
+     "futureProjectRevenue": 136855,
+     "endingBalance": 113672,
+     "surplus": -13296,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 113672,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40000,
+     "debtInterest": 2325,
+     "totalExpenditures": 43351,
+     "taxIncrement": 134410,
+     "debtProceeds": 0,
+     "totalRevenue": 137326,
+     "futureProjectCosts": 226088,
+     "futureProjectRevenue": 134876,
+     "endingBalance": 207647,
+     "surplus": 116435,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 207647,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 40000,
+     "debtInterest": 1525,
+     "totalExpenditures": 177220,
+     "taxIncrement": 131960,
+     "debtProceeds": 0,
+     "totalRevenue": 134327,
+     "futureProjectCosts": 295808,
+     "futureProjectRevenue": 131054,
+     "endingBalance": 164754,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-012",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1999-08-16",
+   "terminationDate": "2021-02-17",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 7597700,
+     "baseValue": 61500,
+     "increment": 7536200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 9953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 195000,
+     "debtInterest": 15327,
+     "totalExpenditures": 212880,
+     "taxIncrement": 184251,
+     "debtProceeds": 0,
+     "totalRevenue": 186244,
+     "futureProjectCosts": 467837,
+     "futureProjectRevenue": 632367,
+     "endingBalance": -16683,
+     "surplus": 147847,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -16683,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 205000,
+     "debtInterest": 10370,
+     "totalExpenditures": 216001,
+     "taxIncrement": 209287,
+     "debtProceeds": 0,
+     "totalRevenue": 212292,
+     "futureProjectCosts": 422732,
+     "futureProjectRevenue": 475533,
+     "endingBalance": -20392,
+     "surplus": 32409,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -20393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5680,
+     "totalExpenditures": 151165,
+     "taxIncrement": 167261,
+     "debtProceeds": 0,
+     "totalRevenue": 304303,
+     "futureProjectCosts": 298711,
+     "futureProjectRevenue": 165966,
+     "endingBalance": 132745,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-014",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2001-09-12",
+   "terminationDate": "2028-09-12",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -707449,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 15000,
+     "debtInterest": 1200,
+     "totalExpenditures": 16350,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 763636,
+     "futureProjectCosts": 50000,
+     "futureProjectRevenue": 5000,
+     "endingBalance": 39837,
+     "surplus": -5163,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-015",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2002-05-20",
+   "terminationDate": "2034-06-16",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 112456,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 800000,
+     "debtInterest": 14400,
+     "totalExpenditures": 1580885,
+     "taxIncrement": 1478108,
+     "debtProceeds": 0,
+     "totalRevenue": 1507204,
+     "futureProjectCosts": 1183338,
+     "futureProjectRevenue": 1348100,
+     "endingBalance": 38775,
+     "surplus": 203537,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-016",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2003-08-18",
+   "terminationDate": "2030-08-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 38507100,
+     "baseValue": 23530300,
+     "increment": 14976800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 41642800,
+     "baseValue": 23530300,
+     "increment": 18112500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 39196600,
+     "baseValue": 23530300,
+     "increment": 15666300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 41447800,
+     "baseValue": 23530300,
+     "increment": 17917500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 53267500,
+     "baseValue": 23530300,
+     "increment": 29737200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 51670600,
+     "baseValue": 23530300,
+     "increment": 28140300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 52734300,
+     "baseValue": 23530300,
+     "increment": 29204000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1619550,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 240000,
+     "debtInterest": 77266,
+     "totalExpenditures": 317416,
+     "taxIncrement": 297594,
+     "debtProceeds": 0,
+     "totalRevenue": 328775,
+     "futureProjectCosts": 2527089,
+     "futureProjectRevenue": 4265646,
+     "endingBalance": -1608191,
+     "surplus": 130366,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1608191,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 230000,
+     "debtInterest": 70540,
+     "totalExpenditures": 300690,
+     "taxIncrement": 318647,
+     "debtProceeds": 0,
+     "totalRevenue": 352139,
+     "futureProjectCosts": 2245730,
+     "futureProjectRevenue": 4013981,
+     "endingBalance": -1556742,
+     "surplus": 211509,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1556742,
+     "capitalExpenditures": 0,
+     "adminCosts": 4631,
+     "debtPrincipal": 235000,
+     "debtInterest": 53255,
+     "totalExpenditures": 292886,
+     "taxIncrement": 331415,
+     "debtProceeds": 0,
+     "totalRevenue": 876019,
+     "futureProjectCosts": 1951475,
+     "futureProjectRevenue": 3173307,
+     "endingBalance": -973609,
+     "surplus": 248223,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -973609,
+     "capitalExpenditures": 0,
+     "adminCosts": 2308,
+     "debtPrincipal": 330000,
+     "debtInterest": 46204,
+     "totalExpenditures": 425297,
+     "taxIncrement": 325769,
+     "debtProceeds": 0,
+     "totalRevenue": 531485,
+     "futureProjectCosts": 1569290,
+     "futureProjectRevenue": 3049410,
+     "endingBalance": -867421,
+     "surplus": 612699,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -867422,
+     "capitalExpenditures": 0,
+     "adminCosts": 981,
+     "debtPrincipal": 340000,
+     "debtInterest": 28064,
+     "totalExpenditures": 380574,
+     "taxIncrement": 383776,
+     "debtProceeds": 0,
+     "totalRevenue": 636380,
+     "futureProjectCosts": 1584240,
+     "futureProjectRevenue": 3194161,
+     "endingBalance": -611616,
+     "surplus": 998305,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -611616,
+     "capitalExpenditures": 0,
+     "adminCosts": 160,
+     "debtPrincipal": 338000,
+     "debtInterest": 24151,
+     "totalExpenditures": 391988,
+     "taxIncrement": 276068,
+     "debtProceeds": 0,
+     "totalRevenue": 320672,
+     "futureProjectCosts": 933425,
+     "futureProjectRevenue": 2200700,
+     "endingBalance": -682932,
+     "surplus": 584343,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -681232,
+     "capitalExpenditures": 0,
+     "adminCosts": 1289,
+     "debtPrincipal": 90000,
+     "debtInterest": 21300,
+     "totalExpenditures": 217232,
+     "taxIncrement": 315286,
+     "debtProceeds": 0,
+     "totalRevenue": 445513,
+     "futureProjectCosts": 1725000,
+     "futureProjectRevenue": 2200700,
+     "endingBalance": -452951,
+     "surplus": 22749,
+     "worksheetIncrement": 315286,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 68482
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 117360
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 119163
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 10281
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -486767,
+     "capitalExpenditures": 0,
+     "adminCosts": 2847,
+     "debtPrincipal": 90000,
+     "debtInterest": 24450,
+     "totalExpenditures": 1836376,
+     "taxIncrement": 514631,
+     "debtProceeds": 0,
+     "totalRevenue": 1859852,
+     "futureProjectCosts": 608225,
+     "futureProjectRevenue": 1071516,
+     "endingBalance": -463291,
+     "surplus": 0,
+     "worksheetIncrement": 514631,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 105772
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 182944
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 209723
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 16192
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-017",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2007-08-06",
+   "terminationDate": "2023-02-20",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 10505500,
+     "baseValue": 192200,
+     "increment": 10313300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 10996000,
+     "baseValue": 192200,
+     "increment": 10803800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 10714400,
+     "baseValue": 192200,
+     "increment": 10522200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 11909600,
+     "baseValue": 192200,
+     "increment": 11717400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 120838,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 70000,
+     "debtInterest": 8809,
+     "totalExpenditures": 103681,
+     "taxIncrement": 206808,
+     "debtProceeds": 0,
+     "totalRevenue": 220616,
+     "futureProjectCosts": 548628,
+     "futureProjectRevenue": 474578,
+     "endingBalance": 237773,
+     "surplus": 163723,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 237773,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 70000,
+     "debtInterest": 6800,
+     "totalExpenditures": 85675,
+     "taxIncrement": 223470,
+     "debtProceeds": 0,
+     "totalRevenue": 238693,
+     "futureProjectCosts": 1333219,
+     "futureProjectRevenue": 948359,
+     "endingBalance": 390791,
+     "surplus": 5931,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 390791,
+     "capitalExpenditures": 0,
+     "adminCosts": 452,
+     "debtPrincipal": 70000,
+     "debtInterest": 0,
+     "totalExpenditures": 588535,
+     "taxIncrement": 221866,
+     "debtProceeds": 0,
+     "totalRevenue": 236174,
+     "futureProjectCosts": 712345,
+     "futureProjectRevenue": 715918,
+     "endingBalance": 38430,
+     "surplus": 42003,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 38430,
+     "capitalExpenditures": 0,
+     "adminCosts": 698,
+     "debtPrincipal": 75000,
+     "debtInterest": 3250,
+     "totalExpenditures": 228948,
+     "taxIncrement": 224331,
+     "debtProceeds": 0,
+     "totalRevenue": 237725,
+     "futureProjectCosts": 479793,
+     "futureProjectRevenue": 470521,
+     "endingBalance": 47207,
+     "surplus": 37935,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 47207,
+     "capitalExpenditures": 0,
+     "adminCosts": 187,
+     "debtPrincipal": 80000,
+     "debtInterest": 1250,
+     "totalExpenditures": 289437,
+     "taxIncrement": 228916,
+     "debtProceeds": 0,
+     "totalRevenue": 243225,
+     "futureProjectCosts": 187920,
+     "futureProjectRevenue": 370840,
+     "endingBalance": 995,
+     "surplus": 183915,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 995,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 195150,
+     "taxIncrement": 185420,
+     "debtProceeds": 0,
+     "totalRevenue": 199729,
+     "futureProjectCosts": 211760,
+     "futureProjectRevenue": 206186,
+     "endingBalance": 5574,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36251-018",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2015-09-21",
+   "terminationDate": "2035-09-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 19028200,
+     "baseValue": 13492300,
+     "increment": 5535900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 22688700,
+     "baseValue": 13492300,
+     "increment": 9196400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 30760800,
+     "baseValue": 13492300,
+     "increment": 17268500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 32276200,
+     "baseValue": 13492300,
+     "increment": 18783900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 46162900,
+     "baseValue": 12518200,
+     "increment": 33644700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 46730100,
+     "baseValue": 12518200,
+     "increment": 34211900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 46826500,
+     "baseValue": 12518200,
+     "increment": 34308300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 4873,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 6281,
+     "futureProjectCosts": 5800000,
+     "futureProjectRevenue": 6200000,
+     "endingBalance": 11004,
+     "surplus": 411004,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 11004,
+     "capitalExpenditures": 350264,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 350414,
+     "taxIncrement": 0,
+     "debtProceeds": 1000000,
+     "totalRevenue": 1006433,
+     "futureProjectCosts": 5000000,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 667023,
+     "surplus": 667023,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 667024,
+     "capitalExpenditures": 2729256,
+     "adminCosts": 4580,
+     "debtPrincipal": 0,
+     "debtInterest": 24597,
+     "totalExpenditures": 3092113,
+     "taxIncrement": 0,
+     "debtProceeds": 4000000,
+     "totalRevenue": 4006433,
+     "futureProjectCosts": 5000000,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 1581344,
+     "surplus": 1581344,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1581344,
+     "capitalExpenditures": 40922,
+     "adminCosts": 1059,
+     "debtPrincipal": 0,
+     "debtInterest": 146914,
+     "totalExpenditures": 188895,
+     "taxIncrement": 120415,
+     "debtProceeds": 0,
+     "totalRevenue": 126848,
+     "futureProjectCosts": 3442000,
+     "futureProjectRevenue": 3442000,
+     "endingBalance": 1519297,
+     "surplus": 1519297,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1519297,
+     "capitalExpenditures": 682190,
+     "adminCosts": 1107,
+     "debtPrincipal": 115000,
+     "debtInterest": 122163,
+     "totalExpenditures": 920460,
+     "taxIncrement": 194858,
+     "debtProceeds": 0,
+     "totalRevenue": 201291,
+     "futureProjectCosts": 3955928,
+     "futureProjectRevenue": 3955928,
+     "endingBalance": 800128,
+     "surplus": 800128,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 800129,
+     "capitalExpenditures": 34223,
+     "adminCosts": 0,
+     "debtPrincipal": 310000,
+     "debtInterest": 115788,
+     "totalExpenditures": 502806,
+     "taxIncrement": 304302,
+     "debtProceeds": 0,
+     "totalRevenue": 310735,
+     "futureProjectCosts": 6980000,
+     "futureProjectRevenue": 6400000,
+     "endingBalance": 608058,
+     "surplus": 28058,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 606499,
+     "capitalExpenditures": 366904,
+     "adminCosts": 5761,
+     "debtPrincipal": 320000,
+     "debtInterest": 106338,
+     "totalExpenditures": 799003,
+     "taxIncrement": 330532,
+     "debtProceeds": 0,
+     "totalRevenue": 747037,
+     "futureProjectCosts": 6450000,
+     "futureProjectRevenue": 5917403,
+     "endingBalance": 554533,
+     "surplus": 21936,
+     "worksheetIncrement": 330532,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 71793
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 123035
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 124926
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 10778
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 554533,
+     "capitalExpenditures": 1368336,
+     "adminCosts": 0,
+     "debtPrincipal": 340000,
+     "debtInterest": 143657,
+     "totalExpenditures": 1852267,
+     "taxIncrement": 582254,
+     "debtProceeds": 0,
+     "totalRevenue": 713928,
+     "futureProjectCosts": 4579174,
+     "futureProjectRevenue": 5467511,
+     "endingBalance": -583806,
+     "surplus": 304531,
+     "worksheetIncrement": 582254,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 119671
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 206983
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 237280
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 18320
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-019",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2017-09-18",
+   "terminationDate": "2044-09-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 67277600,
+     "baseValue": 58414600,
+     "increment": 8863000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 72545000,
+     "baseValue": 58414600,
+     "increment": 14130400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 75120100,
+     "baseValue": 58414600,
+     "increment": 16705500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 77839900,
+     "baseValue": 58414600,
+     "increment": 19425300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 95786600,
+     "baseValue": 52252200,
+     "increment": 43534400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 94642400,
+     "baseValue": 52252200,
+     "increment": 42390200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 94519800,
+     "baseValue": 52252200,
+     "increment": 42267600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -10736,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6291,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2525000,
+     "futureProjectRevenue": 2750000,
+     "endingBalance": -17027,
+     "surplus": 207973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -17027,
+     "capitalExpenditures": 50747,
+     "adminCosts": 3776,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 56771,
+     "taxIncrement": 19004,
+     "debtProceeds": 0,
+     "totalRevenue": 19004,
+     "futureProjectCosts": 3126990,
+     "futureProjectRevenue": 3262936,
+     "endingBalance": -54794,
+     "surplus": 81152,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -54794,
+     "capitalExpenditures": 299316,
+     "adminCosts": 5061,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 755119,
+     "taxIncrement": 120849,
+     "debtProceeds": 0,
+     "totalRevenue": 370849,
+     "futureProjectCosts": 5015457,
+     "futureProjectRevenue": 5612393,
+     "endingBalance": -439064,
+     "surplus": 157872,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -439064,
+     "capitalExpenditures": 257408,
+     "adminCosts": 8446,
+     "debtPrincipal": 0,
+     "debtInterest": 7491,
+     "totalExpenditures": 446805,
+     "taxIncrement": 192784,
+     "debtProceeds": 505000,
+     "totalRevenue": 734570,
+     "futureProjectCosts": 4235247,
+     "futureProjectRevenue": 3924409,
+     "endingBalance": -151299,
+     "surplus": -462137,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -151300,
+     "capitalExpenditures": 24190,
+     "adminCosts": 6462,
+     "debtPrincipal": 505000,
+     "debtInterest": 4193,
+     "totalExpenditures": 761203,
+     "taxIncrement": 299401,
+     "debtProceeds": 485000,
+     "totalRevenue": 822596,
+     "futureProjectCosts": 4252000,
+     "futureProjectRevenue": 4100000,
+     "endingBalance": -89907,
+     "surplus": -241907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -89907,
+     "capitalExpenditures": 0,
+     "adminCosts": 1678,
+     "debtPrincipal": 10000,
+     "debtInterest": 24751,
+     "totalExpenditures": 206493,
+     "taxIncrement": 294381,
+     "debtProceeds": 0,
+     "totalRevenue": 294381,
+     "futureProjectCosts": 7490000,
+     "futureProjectRevenue": 7500000,
+     "endingBalance": -2019,
+     "surplus": 7981,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2020,
+     "capitalExpenditures": 0,
+     "adminCosts": 2324,
+     "debtPrincipal": 15000,
+     "debtInterest": 18700,
+     "totalExpenditures": 308513,
+     "taxIncrement": 341818,
+     "debtProceeds": 0,
+     "totalRevenue": 341818,
+     "futureProjectCosts": 7100000,
+     "futureProjectRevenue": 7080000,
+     "endingBalance": 31285,
+     "surplus": 11285,
+     "worksheetIncrement": 341818,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 74245
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 127236
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 129191
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 11146
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 31285,
+     "capitalExpenditures": 0,
+     "adminCosts": 3183,
+     "debtPrincipal": 20000,
+     "debtInterest": 18000,
+     "totalExpenditures": 321281,
+     "taxIncrement": 753404,
+     "debtProceeds": 0,
+     "totalRevenue": 843379,
+     "futureProjectCosts": 2878576,
+     "futureProjectRevenue": 2325193,
+     "endingBalance": 553383,
+     "surplus": 0,
+     "worksheetIncrement": 753404,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 154848
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 267824
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 307027
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 23705
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-020",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "020",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2018-04-16",
+   "terminationDate": "2039-04-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 37396900,
+     "baseValue": 21640000,
+     "increment": 15756900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 48413000,
+     "baseValue": 21640000,
+     "increment": 26773000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 52185500,
+     "baseValue": 21640000,
+     "increment": 30545500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 53073700,
+     "baseValue": 21640000,
+     "increment": 31433700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 58912500,
+     "baseValue": 19633700,
+     "increment": 39278800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 63165000,
+     "baseValue": 19633700,
+     "increment": 43531300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 44130100,
+     "baseValue": 19633700,
+     "increment": 24496400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 3351,
+     "adminCosts": 2940,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12460,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 7854500,
+     "futureProjectRevenue": 7900000,
+     "endingBalance": -12460,
+     "surplus": 33040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -13539,
+     "capitalExpenditures": 0,
+     "adminCosts": 693,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 693,
+     "taxIncrement": 2946,
+     "debtProceeds": 0,
+     "totalRevenue": 2946,
+     "futureProjectCosts": 10029112,
+     "futureProjectRevenue": 10145114,
+     "endingBalance": -11286,
+     "surplus": 104716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -11286,
+     "capitalExpenditures": 0,
+     "adminCosts": 358,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 108304,
+     "taxIncrement": 342738,
+     "debtProceeds": 0,
+     "totalRevenue": 342738,
+     "futureProjectCosts": 9946756,
+     "futureProjectRevenue": 9828324,
+     "endingBalance": 223148,
+     "surplus": 104716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 223148,
+     "capitalExpenditures": 0,
+     "adminCosts": 288,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 430113,
+     "taxIncrement": 567279,
+     "debtProceeds": 0,
+     "totalRevenue": 567279,
+     "futureProjectCosts": 9340550,
+     "futureProjectRevenue": 9150535,
+     "endingBalance": 360314,
+     "surplus": 170299,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 360313,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 362525,
+     "taxIncrement": 538267,
+     "debtProceeds": 0,
+     "totalRevenue": 538267,
+     "futureProjectCosts": 5544261,
+     "futureProjectRevenue": 5544261,
+     "endingBalance": 536055,
+     "surplus": 536055,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 536055,
+     "capitalExpenditures": 0,
+     "adminCosts": 41,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 399700,
+     "taxIncrement": 553124,
+     "debtProceeds": 0,
+     "totalRevenue": 553124,
+     "futureProjectCosts": 4707146,
+     "futureProjectRevenue": 4017667,
+     "endingBalance": 689479,
+     "surplus": 0,
+     "worksheetIncrement": 553125,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 120142
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 205890
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 209055
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 18037
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 689480,
+     "capitalExpenditures": 0,
+     "adminCosts": 20,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 402571,
+     "taxIncrement": 679757,
+     "debtProceeds": 0,
+     "totalRevenue": 777206,
+     "futureProjectCosts": 4246266,
+     "futureProjectRevenue": 3182151,
+     "endingBalance": 1064115,
+     "surplus": 0,
+     "worksheetIncrement": 679757,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 139711
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 241644
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 277015
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 21387
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-021",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "021",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2018-06-18",
+   "terminationDate": "2038-06-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 30364900,
+     "baseValue": 22730400,
+     "increment": 7634500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 32105000,
+     "baseValue": 22730400,
+     "increment": 9374600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 57679300,
+     "baseValue": 22730400,
+     "increment": 34948900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 65109400,
+     "baseValue": 22730400,
+     "increment": 42379000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 79014400,
+     "baseValue": 19723100,
+     "increment": 59291300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 86987700,
+     "baseValue": 19723100,
+     "increment": 67264600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 112613400,
+     "baseValue": 19723100,
+     "increment": 92890300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -2936,
+     "capitalExpenditures": 0,
+     "adminCosts": 2516,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9352,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1600000,
+     "endingBalance": -12288,
+     "surplus": 87712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -12288,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9423,
+     "taxIncrement": 7923,
+     "debtProceeds": 0,
+     "totalRevenue": 7923,
+     "futureProjectCosts": 7228353,
+     "futureProjectRevenue": 7350000,
+     "endingBalance": -13788,
+     "surplus": 107859,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -13788,
+     "capitalExpenditures": 0,
+     "adminCosts": 2469,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 517868,
+     "taxIncrement": 166063,
+     "debtProceeds": 759000,
+     "totalRevenue": 1015246,
+     "futureProjectCosts": 3955578,
+     "futureProjectRevenue": 4612410,
+     "endingBalance": 483590,
+     "surplus": 1140422,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 483588,
+     "capitalExpenditures": 13467,
+     "adminCosts": 1864,
+     "debtPrincipal": 0,
+     "debtInterest": 17217,
+     "totalExpenditures": 366887,
+     "taxIncrement": 108451,
+     "debtProceeds": 0,
+     "totalRevenue": 198634,
+     "futureProjectCosts": 7557353,
+     "futureProjectRevenue": 7350000,
+     "endingBalance": 315335,
+     "surplus": 107982,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 315334,
+     "capitalExpenditures": 0,
+     "adminCosts": 692,
+     "debtPrincipal": 78000,
+     "debtInterest": 12024,
+     "totalExpenditures": 466353,
+     "taxIncrement": 615863,
+     "debtProceeds": 0,
+     "totalRevenue": 615863,
+     "futureProjectCosts": 10000000,
+     "futureProjectRevenue": 9853803,
+     "endingBalance": 464844,
+     "surplus": 318647,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 464843,
+     "capitalExpenditures": 0,
+     "adminCosts": 560,
+     "debtPrincipal": 79000,
+     "debtInterest": 10713,
+     "totalExpenditures": 411974,
+     "taxIncrement": 745724,
+     "debtProceeds": 0,
+     "totalRevenue": 745724,
+     "futureProjectCosts": 3906409,
+     "futureProjectRevenue": 3200000,
+     "endingBalance": 798593,
+     "surplus": 92184,
+     "worksheetIncrement": 745724,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 161976
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 277582
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 281849
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 24317
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 798593,
+     "capitalExpenditures": 0,
+     "adminCosts": 2736,
+     "debtPrincipal": 80000,
+     "debtInterest": 9385,
+     "totalExpenditures": 475967,
+     "taxIncrement": 1026092,
+     "debtProceeds": 0,
+     "totalRevenue": 1072527,
+     "futureProjectCosts": 4606555,
+     "futureProjectRevenue": 3211402,
+     "endingBalance": 1395153,
+     "surplus": 0,
+     "worksheetIncrement": 1026092,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 210894
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 364761
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 418153
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 32284
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-022",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "022",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2020-03-16",
+   "terminationDate": "2048-03-16",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 2695500,
+     "baseValue": 3151400,
+     "increment": -455900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 3363500,
+     "baseValue": 3151400,
+     "increment": 212100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 12503000,
+     "baseValue": 3151400,
+     "increment": 9351600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 18261600,
+     "baseValue": 3113300,
+     "increment": 15148300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 13030600,
+     "baseValue": 3113300,
+     "increment": 9917300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 15887200,
+     "baseValue": 3113300,
+     "increment": 12773900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 178041,
+     "capitalExpenditures": 2228172,
+     "adminCosts": 8073,
+     "debtPrincipal": 0,
+     "debtInterest": 49543,
+     "totalExpenditures": 3298299,
+     "taxIncrement": 0,
+     "debtProceeds": 3340000,
+     "totalRevenue": 3925778,
+     "futureProjectCosts": 5739043,
+     "futureProjectRevenue": 5923789,
+     "endingBalance": 805520,
+     "surplus": 990266,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 805520,
+     "capitalExpenditures": 2544487,
+     "adminCosts": 8073,
+     "debtPrincipal": 4753000,
+     "debtInterest": 32124,
+     "totalExpenditures": 8166154,
+     "taxIncrement": 0,
+     "debtProceeds": 9554444,
+     "totalRevenue": 9794581,
+     "futureProjectCosts": 11000000,
+     "futureProjectRevenue": 9000000,
+     "endingBalance": 2433947,
+     "surplus": 433947,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2433947,
+     "capitalExpenditures": 4998186,
+     "adminCosts": 12234,
+     "debtPrincipal": 0,
+     "debtInterest": 297653,
+     "totalExpenditures": 7800909,
+     "taxIncrement": 3738,
+     "debtProceeds": 3500000,
+     "totalRevenue": 4095606,
+     "futureProjectCosts": 13839000,
+     "futureProjectRevenue": 15110356,
+     "endingBalance": -1271356,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -315443,
+     "capitalExpenditures": 1754173,
+     "adminCosts": 10755,
+     "debtPrincipal": 3520000,
+     "debtInterest": 422635,
+     "totalExpenditures": 6521075,
+     "taxIncrement": 164555,
+     "debtProceeds": 7080402,
+     "totalRevenue": 7436582,
+     "futureProjectCosts": 10800000,
+     "futureProjectRevenue": 10199936,
+     "endingBalance": 600064,
+     "surplus": 0,
+     "worksheetIncrement": 164556,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 35742
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 61253
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 62194
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 5366
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 987195,
+     "capitalExpenditures": 1871720,
+     "adminCosts": 7950,
+     "debtPrincipal": 3500000,
+     "debtInterest": 658491,
+     "totalExpenditures": 6299959,
+     "taxIncrement": 262156,
+     "debtProceeds": 7074897,
+     "totalRevenue": 7406734,
+     "futureProjectCosts": 35000000,
+     "futureProjectRevenue": 32906030,
+     "endingBalance": 2093970,
+     "surplus": 0,
+     "worksheetIncrement": 262156,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 53881
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 93193
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 106834
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 8248
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-023",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "023",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2022-04-18",
+   "terminationDate": "2043-04-18",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 16735400,
+     "baseValue": 11307500,
+     "increment": 5427900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 36937900,
+     "baseValue": 10791200,
+     "increment": 26146700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 34117000,
+     "baseValue": 10791200,
+     "increment": 23325800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 44195900,
+     "baseValue": 10791200,
+     "increment": 33404700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -31554,
+     "capitalExpenditures": 90848,
+     "adminCosts": 3483,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 94481,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 15364377,
+     "futureProjectRevenue": 16440053,
+     "endingBalance": -126035,
+     "surplus": 949641,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -126034,
+     "capitalExpenditures": 0,
+     "adminCosts": 1262,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31904,
+     "taxIncrement": 95512,
+     "debtProceeds": 0,
+     "totalRevenue": 95512,
+     "futureProjectCosts": 15206438,
+     "futureProjectRevenue": 15450000,
+     "endingBalance": -62426,
+     "surplus": 181136,
+     "worksheetIncrement": 95512,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 20746
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 35553
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 36099
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3114
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -62427,
+     "capitalExpenditures": 0,
+     "adminCosts": 1274,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 136647,
+     "taxIncrement": 452494,
+     "debtProceeds": 1634801,
+     "totalRevenue": 2087295,
+     "futureProjectCosts": 10930913,
+     "futureProjectRevenue": 9042692,
+     "endingBalance": 1888221,
+     "surplus": 0,
+     "worksheetIncrement": 452494,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 93001
+      },
+      {
+       "kind": "municipal",
+       "name": "MANITOWOC",
+       "amount": 160855
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF MANITOWOC",
+       "amount": 184401
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 14237
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36251-024",
+   "coMuniCode": "36251",
+   "municipality": "MANITOWOC",
+   "muniType": "CITY",
+   "tidNumber": "024",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2024-06-17",
+   "terminationDate": "2051-06-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 2500000,
+     "baseValue": 2270200,
+     "increment": 229800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 1480400,
+     "baseValue": 2270200,
+     "increment": -789800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -152315,
+     "capitalExpenditures": 763401,
+     "adminCosts": 11013,
+     "debtPrincipal": 6300000,
+     "debtInterest": 241272,
+     "totalExpenditures": 7413594,
+     "taxIncrement": 0,
+     "debtProceeds": 8635000,
+     "totalRevenue": 8785001,
+     "futureProjectCosts": 10933043,
+     "futureProjectRevenue": 9713951,
+     "endingBalance": 1219092,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36147-001",
+   "coMuniCode": "36147",
+   "municipality": "MARIBEL",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2017-04-20",
+   "terminationDate": "2038-04-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 4027100,
+     "baseValue": 1247400,
+     "increment": 2779700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 4367600,
+     "baseValue": 1247400,
+     "increment": 3120200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 4883500,
+     "baseValue": 1247400,
+     "increment": 3636100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 5399000,
+     "baseValue": 1247400,
+     "increment": 4151600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 5148900,
+     "baseValue": 1247400,
+     "increment": 3901500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 5738100,
+     "baseValue": 1247400,
+     "increment": 4490700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 3692400,
+     "baseValue": 1247400,
+     "increment": 2445000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -13030,
+     "capitalExpenditures": 1821,
+     "adminCosts": 4609,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6580,
+     "taxIncrement": 0,
+     "debtProceeds": 12500,
+     "totalRevenue": 24299,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4689,
+     "surplus": 4689,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4689,
+     "capitalExpenditures": 67230,
+     "adminCosts": 151,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 87531,
+     "taxIncrement": 0,
+     "debtProceeds": 95000,
+     "totalRevenue": 116214,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 33372,
+     "surplus": 33372,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 33372,
+     "capitalExpenditures": 0,
+     "adminCosts": 1200,
+     "debtPrincipal": 21214,
+     "debtInterest": 7241,
+     "totalExpenditures": 33531,
+     "taxIncrement": 41486,
+     "debtProceeds": 0,
+     "totalRevenue": 41486,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 41327,
+     "surplus": 41327,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 41177,
+     "capitalExpenditures": 0,
+     "adminCosts": 1460,
+     "debtPrincipal": 14031,
+     "debtInterest": 14424,
+     "totalExpenditures": 60869,
+     "taxIncrement": 51326,
+     "debtProceeds": 0,
+     "totalRevenue": 51326,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 31634,
+     "surplus": 31634,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 31634,
+     "capitalExpenditures": 0,
+     "adminCosts": 2005,
+     "debtPrincipal": 14608,
+     "debtInterest": 13847,
+     "totalExpenditures": 30460,
+     "taxIncrement": 55870,
+     "debtProceeds": 0,
+     "totalRevenue": 55870,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 57044,
+     "surplus": 57044,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 57044,
+     "capitalExpenditures": 0,
+     "adminCosts": 1880,
+     "debtPrincipal": 25209,
+     "debtInterest": 13246,
+     "totalExpenditures": 40335,
+     "taxIncrement": 61274,
+     "debtProceeds": 0,
+     "totalRevenue": 61274,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 360000,
+     "endingBalance": 77983,
+     "surplus": 37983,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 77983,
+     "capitalExpenditures": 0,
+     "adminCosts": 2930,
+     "debtPrincipal": 25800,
+     "debtInterest": 12655,
+     "totalExpenditures": 41535,
+     "taxIncrement": 56554,
+     "debtProceeds": 0,
+     "totalRevenue": 56554,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 1000000,
+     "endingBalance": 93002,
+     "surplus": 93002,
+     "worksheetIncrement": 56555,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 16842
+      },
+      {
+       "kind": "municipal",
+       "name": "MARIBEL",
+       "amount": 8874
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DENMARK",
+       "amount": 28345
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2493
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 93002,
+     "capitalExpenditures": 0,
+     "adminCosts": 1863,
+     "debtPrincipal": 16484,
+     "debtInterest": 11971,
+     "totalExpenditures": 30318,
+     "taxIncrement": 49766,
+     "debtProceeds": 0,
+     "totalRevenue": 51080,
+     "futureProjectCosts": 763764,
+     "futureProjectRevenue": 650000,
+     "endingBalance": 113764,
+     "surplus": 0,
+     "worksheetIncrement": 49766,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 14777
+      },
+      {
+       "kind": "municipal",
+       "name": "MARIBEL",
+       "amount": 6833
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DENMARK",
+       "amount": 25959
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2197
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36151-002",
+   "coMuniCode": "36151",
+   "municipality": "MISHICOT",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 9023500,
+     "baseValue": 4956100,
+     "increment": 4067400
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "36286-003",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1992-05-18",
+   "terminationDate": "2020-01-31",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 890,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 13022,
+     "debtProceeds": 0,
+     "totalRevenue": 18304,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 13000,
+     "endingBalance": 19044,
+     "surplus": 32044,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 19044,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 10867,
+     "debtProceeds": 0,
+     "totalRevenue": 16340,
+     "futureProjectCosts": 48026,
+     "futureProjectRevenue": 12792,
+     "endingBalance": 35234,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36286-004",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1994-05-26",
+   "terminationDate": "2022-02-15",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 2958000,
+     "baseValue": 1146900,
+     "increment": 1811100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 3273300,
+     "baseValue": 1146900,
+     "increment": 2126400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -138155,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4009,
+     "totalExpenditures": 18159,
+     "taxIncrement": 46854,
+     "debtProceeds": 0,
+     "totalRevenue": 47634,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 138750,
+     "endingBalance": -108680,
+     "surplus": 10070,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -108681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2931,
+     "totalExpenditures": 3081,
+     "taxIncrement": 45057,
+     "debtProceeds": 0,
+     "totalRevenue": 46083,
+     "futureProjectCosts": 17000,
+     "futureProjectRevenue": 92500,
+     "endingBalance": -65679,
+     "surplus": 9821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -65679,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 561,
+     "totalExpenditures": 711,
+     "taxIncrement": 45692,
+     "debtProceeds": 0,
+     "totalRevenue": 47135,
+     "futureProjectCosts": 50000,
+     "futureProjectRevenue": 45500,
+     "endingBalance": -19255,
+     "surplus": -23755,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -19254,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 43905,
+     "debtProceeds": 0,
+     "totalRevenue": 45767,
+     "futureProjectCosts": 55000,
+     "futureProjectRevenue": 49647,
+     "endingBalance": 26363,
+     "surplus": 21010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36286-005",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "1999-08-30",
+   "terminationDate": "2019-07-02",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -38487,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1329,
+     "totalExpenditures": 1479,
+     "taxIncrement": 81988,
+     "debtProceeds": 0,
+     "totalRevenue": 82989,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 81800,
+     "endingBalance": 43023,
+     "surplus": 124823,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36286-006",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2000-07-17",
+   "terminationDate": "2027-07-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 916000,
+     "baseValue": 0,
+     "increment": 916000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 980800,
+     "baseValue": 0,
+     "increment": 980800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 1170000,
+     "baseValue": 0,
+     "increment": 1170000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 1342600,
+     "baseValue": 0,
+     "increment": 1342600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2000,
+     "currentValue": 937000,
+     "baseValue": 0,
+     "increment": 937000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2000,
+     "currentValue": 2933200,
+     "baseValue": 0,
+     "increment": 2933200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2000,
+     "currentValue": 2160400,
+     "baseValue": 0,
+     "increment": 2160400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -254403,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7236,
+     "totalExpenditures": 7386,
+     "taxIncrement": 13343,
+     "debtProceeds": 0,
+     "totalRevenue": 13348,
+     "futureProjectCosts": 67500,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -248441,
+     "surplus": -115941,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -248441,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6947,
+     "totalExpenditures": 7097,
+     "taxIncrement": 16947,
+     "debtProceeds": 0,
+     "totalRevenue": 17017,
+     "futureProjectCosts": 60400,
+     "futureProjectRevenue": 153000,
+     "endingBalance": -238521,
+     "surplus": -145921,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -238522,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 30232,
+     "debtProceeds": 0,
+     "totalRevenue": 30237,
+     "futureProjectCosts": 244350,
+     "futureProjectRevenue": 210000,
+     "endingBalance": -208435,
+     "surplus": -242785,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -208434,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6490,
+     "totalExpenditures": 6705,
+     "taxIncrement": 22206,
+     "debtProceeds": 0,
+     "totalRevenue": 22211,
+     "futureProjectCosts": 215000,
+     "futureProjectRevenue": 180000,
+     "endingBalance": -192928,
+     "surplus": -227928,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -192928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 6003,
+     "totalExpenditures": 6153,
+     "taxIncrement": 22900,
+     "debtProceeds": 0,
+     "totalRevenue": 22905,
+     "futureProjectCosts": 21035,
+     "futureProjectRevenue": 138000,
+     "endingBalance": -176176,
+     "surplus": -59211,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -176175,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5524,
+     "totalExpenditures": 6724,
+     "taxIncrement": 23141,
+     "debtProceeds": 0,
+     "totalRevenue": 23146,
+     "futureProjectCosts": 13323,
+     "futureProjectRevenue": 115000,
+     "endingBalance": -159753,
+     "surplus": -58076,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -159753,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5055,
+     "totalExpenditures": 8617,
+     "taxIncrement": 24740,
+     "debtProceeds": 0,
+     "totalRevenue": 24745,
+     "futureProjectCosts": 14063,
+     "futureProjectRevenue": 64000,
+     "endingBalance": -143625,
+     "surplus": -93688,
+     "worksheetIncrement": 24740,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 5132
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 9717
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 9121
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 770
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -143625,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4741,
+     "totalExpenditures": 6141,
+     "taxIncrement": 16811,
+     "debtProceeds": 0,
+     "totalRevenue": 16898,
+     "futureProjectCosts": 15500,
+     "futureProjectRevenue": 150000,
+     "endingBalance": -132868,
+     "surplus": 1632,
+     "worksheetIncrement": 16811,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 3333
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 5902
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 7066
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 510
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-007",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2001-08-20",
+   "terminationDate": "2028-08-20",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 6156900,
+     "baseValue": 0,
+     "increment": 6156900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 4415600,
+     "baseValue": 0,
+     "increment": 4415600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 3843300,
+     "baseValue": 0,
+     "increment": 3843300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 5092100,
+     "baseValue": 0,
+     "increment": 5092100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 3495900,
+     "baseValue": 0,
+     "increment": 3495900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 4287600,
+     "baseValue": 0,
+     "increment": 4287600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 4352200,
+     "baseValue": 0,
+     "increment": 4352200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 570902,
+     "capitalExpenditures": 31083,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31233,
+     "taxIncrement": 159933,
+     "debtProceeds": 0,
+     "totalRevenue": 172879,
+     "futureProjectCosts": 2037000,
+     "futureProjectRevenue": 1600000,
+     "endingBalance": 712548,
+     "surplus": 275548,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 712548,
+     "capitalExpenditures": 64447,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 64597,
+     "taxIncrement": 158094,
+     "debtProceeds": 0,
+     "totalRevenue": 168419,
+     "futureProjectCosts": 1972000,
+     "futureProjectRevenue": 1440000,
+     "endingBalance": 816370,
+     "surplus": 284370,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 816370,
+     "capitalExpenditures": 88876,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 89026,
+     "taxIncrement": 157915,
+     "debtProceeds": 0,
+     "totalRevenue": 164607,
+     "futureProjectCosts": 1883000,
+     "futureProjectRevenue": 1275000,
+     "endingBalance": 891951,
+     "surplus": 283951,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 891951,
+     "capitalExpenditures": 72158,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 72308,
+     "taxIncrement": 149258,
+     "debtProceeds": 0,
+     "totalRevenue": 175124,
+     "futureProjectCosts": 1805000,
+     "futureProjectRevenue": 1050000,
+     "endingBalance": 994767,
+     "surplus": 239767,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 994767,
+     "capitalExpenditures": 97038,
+     "adminCosts": 1444,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 98632,
+     "taxIncrement": 103096,
+     "debtProceeds": 0,
+     "totalRevenue": 126763,
+     "futureProjectCosts": 1426000,
+     "futureProjectRevenue": 680700,
+     "endingBalance": 1022898,
+     "surplus": 277598,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1022898,
+     "capitalExpenditures": 79028,
+     "adminCosts": 0,
+     "debtPrincipal": 16657,
+     "debtInterest": 13343,
+     "totalExpenditures": 109178,
+     "taxIncrement": 76014,
+     "debtProceeds": 0,
+     "totalRevenue": 96698,
+     "futureProjectCosts": 1316000,
+     "futureProjectRevenue": 433000,
+     "endingBalance": 1010418,
+     "surplus": 127418,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1010418,
+     "capitalExpenditures": 64505,
+     "adminCosts": 0,
+     "debtPrincipal": 23550,
+     "debtInterest": 8535,
+     "totalExpenditures": 96740,
+     "taxIncrement": 93831,
+     "debtProceeds": 0,
+     "totalRevenue": 113763,
+     "futureProjectCosts": 1221000,
+     "futureProjectRevenue": 271000,
+     "endingBalance": 1027441,
+     "surplus": 77441,
+     "worksheetIncrement": 93831,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 19462
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 36855
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 34592
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2922
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1027441,
+     "capitalExpenditures": 79748,
+     "adminCosts": 0,
+     "debtPrincipal": 24699,
+     "debtInterest": 7570,
+     "totalExpenditures": 114824,
+     "taxIncrement": 62721,
+     "debtProceeds": 0,
+     "totalRevenue": 78255,
+     "futureProjectCosts": 1098560,
+     "futureProjectRevenue": 290300,
+     "endingBalance": 990872,
+     "surplus": 182612,
+     "worksheetIncrement": 62721,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 12435
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 22019
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 26364
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1903
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-008",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2002-08-05",
+   "terminationDate": "2029-08-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 7444100,
+     "baseValue": 0,
+     "increment": 7444100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 8132000,
+     "baseValue": 0,
+     "increment": 8132000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 11485200,
+     "baseValue": 0,
+     "increment": 11485200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 13195300,
+     "baseValue": 0,
+     "increment": 13195300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 13276800,
+     "baseValue": 0,
+     "increment": 13276800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 13896700,
+     "baseValue": 0,
+     "increment": 13896700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 15908000,
+     "baseValue": 0,
+     "increment": 15908000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 502266,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 338009,
+     "debtInterest": 31157,
+     "totalExpenditures": 369316,
+     "taxIncrement": 159425,
+     "debtProceeds": 0,
+     "totalRevenue": 161730,
+     "futureProjectCosts": 943500,
+     "futureProjectRevenue": 1749000,
+     "endingBalance": 294680,
+     "surplus": 1100180,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 294681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 380739,
+     "debtInterest": 22316,
+     "totalExpenditures": 403437,
+     "taxIncrement": 172540,
+     "debtProceeds": 0,
+     "totalRevenue": 174478,
+     "futureProjectCosts": 2070000,
+     "futureProjectRevenue": 2005000,
+     "endingBalance": 65722,
+     "surplus": 722,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 65722,
+     "capitalExpenditures": 3965,
+     "adminCosts": 0,
+     "debtPrincipal": 83525,
+     "debtInterest": 12428,
+     "totalExpenditures": 104938,
+     "taxIncrement": 186452,
+     "debtProceeds": 0,
+     "totalRevenue": 186452,
+     "futureProjectCosts": 1965000,
+     "futureProjectRevenue": 1819000,
+     "endingBalance": 147236,
+     "surplus": 1236,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 147236,
+     "capitalExpenditures": 8191,
+     "adminCosts": 0,
+     "debtPrincipal": 86488,
+     "debtInterest": 8073,
+     "totalExpenditures": 183676,
+     "taxIncrement": 180462,
+     "debtProceeds": 0,
+     "totalRevenue": 192462,
+     "futureProjectCosts": 1782000,
+     "futureProjectRevenue": 1650000,
+     "endingBalance": 156022,
+     "surplus": 24022,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 156022,
+     "capitalExpenditures": 109597,
+     "adminCosts": 0,
+     "debtPrincipal": 89515,
+     "debtInterest": 7294,
+     "totalExpenditures": 286556,
+     "taxIncrement": 189866,
+     "debtProceeds": 0,
+     "totalRevenue": 194366,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1520000,
+     "endingBalance": 63832,
+     "surplus": 83832,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 63832,
+     "capitalExpenditures": 123369,
+     "adminCosts": 0,
+     "debtPrincipal": 92649,
+     "debtInterest": 4933,
+     "totalExpenditures": 302151,
+     "taxIncrement": 227159,
+     "debtProceeds": 0,
+     "totalRevenue": 227159,
+     "futureProjectCosts": 1200000,
+     "futureProjectRevenue": 1295000,
+     "endingBalance": -11160,
+     "surplus": 83840,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -11160,
+     "capitalExpenditures": 117017,
+     "adminCosts": 0,
+     "debtPrincipal": 45957,
+     "debtInterest": 1833,
+     "totalExpenditures": 248369,
+     "taxIncrement": 243146,
+     "debtProceeds": 0,
+     "totalRevenue": 243146,
+     "futureProjectCosts": 950000,
+     "futureProjectRevenue": 1175000,
+     "endingBalance": -16383,
+     "surplus": 208617,
+     "worksheetIncrement": 243146,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 50433
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 95503
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 89638
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 7572
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -16383,
+     "capitalExpenditures": 127694,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 209094,
+     "taxIncrement": 238202,
+     "debtProceeds": 0,
+     "totalRevenue": 238595,
+     "futureProjectCosts": 1416900,
+     "futureProjectRevenue": 1100000,
+     "endingBalance": 13118,
+     "surplus": -303782,
+     "worksheetIncrement": 238202,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 47224
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 83625
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 100124
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 7229
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-009",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2003-07-28",
+   "terminationDate": "2026-07-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 9387000,
+     "baseValue": 10800,
+     "increment": 9376200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 9455200,
+     "baseValue": 10800,
+     "increment": 9444400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 9427500,
+     "baseValue": 10800,
+     "increment": 9416700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 9702900,
+     "baseValue": 10800,
+     "increment": 9692100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 9737100,
+     "baseValue": 10800,
+     "increment": 9726300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 10526300,
+     "baseValue": 10800,
+     "increment": 10515500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 10849700,
+     "baseValue": 10800,
+     "increment": 10838900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 62693,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 221666,
+     "taxIncrement": 237619,
+     "debtProceeds": 0,
+     "totalRevenue": 241213,
+     "futureProjectCosts": 1905000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 82240,
+     "surplus": 77240,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 82240,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 228146,
+     "taxIncrement": 243379,
+     "debtProceeds": 0,
+     "totalRevenue": 248214,
+     "futureProjectCosts": 1677000,
+     "futureProjectRevenue": 1680000,
+     "endingBalance": 102308,
+     "surplus": 105308,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 102309,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 222912,
+     "taxIncrement": 237338,
+     "debtProceeds": 0,
+     "totalRevenue": 241019,
+     "futureProjectCosts": 1444000,
+     "futureProjectRevenue": 1439000,
+     "endingBalance": 120416,
+     "surplus": 115416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 120416,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 213006,
+     "taxIncrement": 227301,
+     "debtProceeds": 0,
+     "totalRevenue": 229828,
+     "futureProjectCosts": 1070000,
+     "futureProjectRevenue": 1150000,
+     "endingBalance": 137238,
+     "surplus": 217238,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 137238,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 207773,
+     "taxIncrement": 220509,
+     "debtProceeds": 0,
+     "totalRevenue": 224190,
+     "futureProjectCosts": 862000,
+     "futureProjectRevenue": 882032,
+     "endingBalance": 153655,
+     "surplus": 173687,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 153655,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 176616,
+     "taxIncrement": 186248,
+     "debtProceeds": 0,
+     "totalRevenue": 189929,
+     "futureProjectCosts": 687000,
+     "futureProjectRevenue": 692032,
+     "endingBalance": 166968,
+     "surplus": 172000,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 166968,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 169870,
+     "taxIncrement": 178594,
+     "debtProceeds": 0,
+     "totalRevenue": 182275,
+     "futureProjectCosts": 517000,
+     "futureProjectRevenue": 525000,
+     "endingBalance": 179373,
+     "surplus": 187373,
+     "worksheetIncrement": 178594,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 37044
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 70148
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 65841
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 5561
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 179373,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 245367,
+     "taxIncrement": 174502,
+     "debtProceeds": 0,
+     "totalRevenue": 182651,
+     "futureProjectCosts": 347500,
+     "futureProjectRevenue": 340000,
+     "endingBalance": 116657,
+     "surplus": 109157,
+     "worksheetIncrement": 174502,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 34595
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 61262
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 73349
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 5296
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-010",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2014-08-25",
+   "terminationDate": "2041-08-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 2185000,
+     "baseValue": 2070700,
+     "increment": 114300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 2297800,
+     "baseValue": 2070700,
+     "increment": 227100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 2619400,
+     "baseValue": 2070700,
+     "increment": 548700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 3005200,
+     "baseValue": 2070700,
+     "increment": 934500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 8003600,
+     "baseValue": 2044500,
+     "increment": 5959100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 7063200,
+     "baseValue": 2044500,
+     "increment": 5018700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 6442800,
+     "baseValue": 2044500,
+     "increment": 4398300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -179103,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 17891,
+     "debtInterest": 10485,
+     "totalExpenditures": 62015,
+     "taxIncrement": 56145,
+     "debtProceeds": 0,
+     "totalRevenue": 68152,
+     "futureProjectCosts": 1674000,
+     "futureProjectRevenue": 1290875,
+     "endingBalance": -172966,
+     "surplus": -556091,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -172965,
+     "capitalExpenditures": 4030,
+     "adminCosts": 0,
+     "debtPrincipal": 18428,
+     "debtInterest": 9012,
+     "totalExpenditures": 54620,
+     "taxIncrement": 54661,
+     "debtProceeds": 0,
+     "totalRevenue": 82458,
+     "futureProjectCosts": 1620000,
+     "futureProjectRevenue": 1232000,
+     "endingBalance": -145127,
+     "surplus": -533127,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -145127,
+     "capitalExpenditures": 1604,
+     "adminCosts": 0,
+     "debtPrincipal": 145418,
+     "debtInterest": 8485,
+     "totalExpenditures": 178657,
+     "taxIncrement": 53077,
+     "debtProceeds": 125000,
+     "totalRevenue": 205677,
+     "futureProjectCosts": 1441000,
+     "futureProjectRevenue": 1027000,
+     "endingBalance": -118107,
+     "surplus": -532107,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -118107,
+     "capitalExpenditures": 3900,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 8955,
+     "totalExpenditures": 56127,
+     "taxIncrement": 2771,
+     "debtProceeds": 0,
+     "totalRevenue": 30296,
+     "futureProjectCosts": 1375000,
+     "futureProjectRevenue": 1024000,
+     "endingBalance": -143938,
+     "surplus": -494938,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -143939,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 7535,
+     "totalExpenditures": 51862,
+     "taxIncrement": 5302,
+     "debtProceeds": 0,
+     "totalRevenue": 32902,
+     "futureProjectCosts": 1325000,
+     "futureProjectRevenue": 1015000,
+     "endingBalance": -162899,
+     "surplus": -472899,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -162899,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 7298,
+     "totalExpenditures": 51623,
+     "taxIncrement": 10852,
+     "debtProceeds": 0,
+     "totalRevenue": 38452,
+     "futureProjectCosts": 1274000,
+     "futureProjectRevenue": 977000,
+     "endingBalance": -176070,
+     "surplus": -473070,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -176070,
+     "capitalExpenditures": 41381,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 8185,
+     "totalExpenditures": 96727,
+     "taxIncrement": 17220,
+     "debtProceeds": 0,
+     "totalRevenue": 44820,
+     "futureProjectCosts": 1177000,
+     "futureProjectRevenue": 932000,
+     "endingBalance": -227977,
+     "surplus": -472977,
+     "worksheetIncrement": 17220,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 3572
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 6764
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 6348
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 536
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -227977,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 5064,
+     "totalExpenditures": 50589,
+     "taxIncrement": 106914,
+     "debtProceeds": 0,
+     "totalRevenue": 136177,
+     "futureProjectCosts": 171700,
+     "futureProjectRevenue": 1277500,
+     "endingBalance": -142389,
+     "surplus": 963411,
+     "worksheetIncrement": 106914,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 21196
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 37534
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 44939
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3245
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-011",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2016-09-06",
+   "terminationDate": "2043-09-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 1999500,
+     "baseValue": 860400,
+     "increment": 1139100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 2010100,
+     "baseValue": 860400,
+     "increment": 1149700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 2355600,
+     "baseValue": 860400,
+     "increment": 1495200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 2703000,
+     "baseValue": 860400,
+     "increment": 1842600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 2545000,
+     "baseValue": 832800,
+     "increment": 1712200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 3353500,
+     "baseValue": 832800,
+     "increment": 2520700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 3787800,
+     "baseValue": 832800,
+     "increment": 2955000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -9546,
+     "capitalExpenditures": 400,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 550,
+     "taxIncrement": 15914,
+     "debtProceeds": 0,
+     "totalRevenue": 15914,
+     "futureProjectCosts": 1242500,
+     "futureProjectRevenue": 2057086,
+     "endingBalance": 5818,
+     "surplus": 820404,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5817,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7072,
+     "taxIncrement": 6923,
+     "debtProceeds": 0,
+     "totalRevenue": 7000,
+     "futureProjectCosts": 1235000,
+     "futureProjectRevenue": 2050000,
+     "endingBalance": 5745,
+     "surplus": 820745,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 5745,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47391,
+     "taxIncrement": 31116,
+     "debtProceeds": 0,
+     "totalRevenue": 47241,
+     "futureProjectCosts": 1188000,
+     "futureProjectRevenue": 2002000,
+     "endingBalance": 5595,
+     "surplus": 819595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 5595,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60855,
+     "taxIncrement": 27615,
+     "debtProceeds": 0,
+     "totalRevenue": 59788,
+     "futureProjectCosts": 1130000,
+     "futureProjectRevenue": 1942000,
+     "endingBalance": 4528,
+     "surplus": 816528,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4527,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43118,
+     "taxIncrement": 26843,
+     "debtProceeds": 0,
+     "totalRevenue": 42968,
+     "futureProjectCosts": 1085000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 4377,
+     "surplus": 819377,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4378,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 46898,
+     "taxIncrement": 29573,
+     "debtProceeds": 0,
+     "totalRevenue": 45698,
+     "futureProjectCosts": 1038000,
+     "futureProjectRevenue": 1854000,
+     "endingBalance": 3178,
+     "surplus": 819178,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3178,
+     "capitalExpenditures": 18646,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 49118,
+     "taxIncrement": 33953,
+     "debtProceeds": 0,
+     "totalRevenue": 50078,
+     "futureProjectCosts": 989000,
+     "futureProjectRevenue": 1804000,
+     "endingBalance": 4138,
+     "surplus": 819138,
+     "worksheetIncrement": 33953,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 7043
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 13336
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 12517
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1057
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 4138,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1400,
+     "taxIncrement": 30719,
+     "debtProceeds": 0,
+     "totalRevenue": 48743,
+     "futureProjectCosts": 76750,
+     "futureProjectRevenue": 1102000,
+     "endingBalance": 51481,
+     "surplus": 1076731,
+     "worksheetIncrement": 30719,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 6090
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 10785
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 12912
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 932
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-012",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2018-09-04",
+   "terminationDate": "2045-09-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 1276200,
+     "baseValue": 380900,
+     "increment": 895300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 4696100,
+     "baseValue": 380900,
+     "increment": 4315200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 7967400,
+     "baseValue": 2732100,
+     "increment": 5235300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 9029200,
+     "baseValue": 2732100,
+     "increment": 6297100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 5391100,
+     "baseValue": 2424500,
+     "increment": 2966600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 8628300,
+     "baseValue": 3138200,
+     "increment": 5490100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 8908100,
+     "baseValue": 3138200,
+     "increment": 5769900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -5340,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 266786,
+     "taxIncrement": 0,
+     "debtProceeds": 750000,
+     "totalRevenue": 750000,
+     "futureProjectCosts": 1230000,
+     "futureProjectRevenue": 1514575,
+     "endingBalance": 477874,
+     "surplus": 762449,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 477875,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 20905,
+     "totalExpenditures": 782173,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 250000,
+     "futureProjectCosts": 1525000,
+     "futureProjectRevenue": 2020000,
+     "endingBalance": -54298,
+     "surplus": 440702,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -54299,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 750000,
+     "debtInterest": 40057,
+     "totalExpenditures": 795271,
+     "taxIncrement": 21704,
+     "debtProceeds": 759130,
+     "totalRevenue": 780834,
+     "futureProjectCosts": 1525000,
+     "futureProjectRevenue": 2000000,
+     "endingBalance": -68736,
+     "surplus": 406264,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -68735,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 30803,
+     "totalExpenditures": 30953,
+     "taxIncrement": 100752,
+     "debtProceeds": 0,
+     "totalRevenue": 100752,
+     "futureProjectCosts": 1494000,
+     "futureProjectRevenue": 1900000,
+     "endingBalance": 1064,
+     "surplus": 407064,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1063,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25000,
+     "debtInterest": 23020,
+     "totalExpenditures": 49220,
+     "taxIncrement": 103546,
+     "debtProceeds": 0,
+     "totalRevenue": 103546,
+     "futureProjectCosts": 1445000,
+     "futureProjectRevenue": 1797000,
+     "endingBalance": 55389,
+     "surplus": 407389,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 55389,
+     "capitalExpenditures": 122712,
+     "adminCosts": 0,
+     "debtPrincipal": 30000,
+     "debtInterest": 22195,
+     "totalExpenditures": 182355,
+     "taxIncrement": 116035,
+     "debtProceeds": 330000,
+     "totalRevenue": 446035,
+     "futureProjectCosts": 1593000,
+     "futureProjectRevenue": 1681000,
+     "endingBalance": 319069,
+     "surplus": 407069,
+     "worksheetIncrement": 116035,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 24068
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 45576
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 42778
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 3613
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 433814,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 29199,
+     "totalExpenditures": 217599,
+     "taxIncrement": 53224,
+     "debtProceeds": 0,
+     "totalRevenue": 82633,
+     "futureProjectCosts": 1768630,
+     "futureProjectRevenue": 2247000,
+     "endingBalance": 298848,
+     "surplus": 777218,
+     "worksheetIncrement": 53224,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 10552
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 18685
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 22372
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1615
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-013",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2020-02-03",
+   "terminationDate": "2041-02-03",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 6035100,
+     "baseValue": 5660100,
+     "increment": 375000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6931200,
+     "baseValue": 5660100,
+     "increment": 1271100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 8117400,
+     "baseValue": 5660100,
+     "increment": 2457300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 7969500,
+     "baseValue": 5501200,
+     "increment": 2468300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 9037300,
+     "baseValue": 5501200,
+     "increment": 3536100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 233494,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 250000,
+     "debtInterest": 7389,
+     "totalExpenditures": 257539,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 734000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": -24045,
+     "surplus": -258045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -24045,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 463,
+     "totalExpenditures": 613,
+     "taxIncrement": 8756,
+     "debtProceeds": 0,
+     "totalRevenue": 8756,
+     "futureProjectCosts": 475000,
+     "futureProjectRevenue": 491000,
+     "endingBalance": -15902,
+     "surplus": 98,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -15903,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 25140,
+     "debtProceeds": 0,
+     "totalRevenue": 25140,
+     "futureProjectCosts": 474850,
+     "futureProjectRevenue": 466000,
+     "endingBalance": 9087,
+     "surplus": 237,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 9087,
+     "capitalExpenditures": 373,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1518,
+     "taxIncrement": 45280,
+     "debtProceeds": 0,
+     "totalRevenue": 45280,
+     "futureProjectCosts": 473350,
+     "futureProjectRevenue": 421000,
+     "endingBalance": 52849,
+     "surplus": 499,
+     "worksheetIncrement": 45280,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 9392
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 17785
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 16693
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1410
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 52849,
+     "capitalExpenditures": 30000,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 32807,
+     "taxIncrement": 44284,
+     "debtProceeds": 0,
+     "totalRevenue": 46733,
+     "futureProjectCosts": 11000,
+     "futureProjectRevenue": 59493,
+     "endingBalance": 66775,
+     "surplus": 115268,
+     "worksheetIncrement": 44284,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 8779
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 15547
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 18614
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1344
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36286-014",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2021-05-17",
+   "terminationDate": "2044-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 8065600,
+     "baseValue": 7570200,
+     "increment": 495400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 9269300,
+     "baseValue": 7570200,
+     "increment": 1699100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 9000600,
+     "baseValue": 7355800,
+     "increment": 1644800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 11700900,
+     "baseValue": 7355800,
+     "increment": 4345100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 12795200,
+     "baseValue": 7355800,
+     "increment": 5439400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -1030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 78,
+     "totalExpenditures": 1651,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 800000,
+     "futureProjectRevenue": 1240000,
+     "endingBalance": -2681,
+     "surplus": 437319,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -2681,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1022,
+     "taxIncrement": 9798,
+     "debtProceeds": 0,
+     "totalRevenue": 9798,
+     "futureProjectCosts": 799000,
+     "futureProjectRevenue": 1230000,
+     "endingBalance": 6095,
+     "surplus": 437095,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6095,
+     "capitalExpenditures": 102880,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 103030,
+     "taxIncrement": 31309,
+     "debtProceeds": 200000,
+     "totalRevenue": 231309,
+     "futureProjectCosts": 896000,
+     "futureProjectRevenue": 1199000,
+     "endingBalance": 134374,
+     "surplus": 437374,
+     "worksheetIncrement": 31309,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 6494
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 12298
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 11542
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 975
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 144630,
+     "capitalExpenditures": 65536,
+     "adminCosts": 0,
+     "debtPrincipal": 10000,
+     "debtInterest": 2764,
+     "totalExpenditures": 96787,
+     "taxIncrement": 29510,
+     "debtProceeds": 0,
+     "totalRevenue": 36136,
+     "futureProjectCosts": 953800,
+     "futureProjectRevenue": 1532000,
+     "endingBalance": 83979,
+     "surplus": 662179,
+     "worksheetIncrement": 29510,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 5850
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 10360
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 12404
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 896
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-015",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2021-07-19",
+   "terminationDate": "2048-07-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 95200,
+     "baseValue": 80400,
+     "increment": 14800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 109800,
+     "baseValue": 80400,
+     "increment": 29400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 80500,
+     "baseValue": 80400,
+     "increment": 100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 138600,
+     "baseValue": 80400,
+     "increment": 58200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 120300,
+     "baseValue": 80400,
+     "increment": 39900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -2256,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 141,
+     "totalExpenditures": 4560,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1365000,
+     "futureProjectRevenue": 2690000,
+     "endingBalance": -6816,
+     "surplus": 1318184,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -6817,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 222,
+     "totalExpenditures": 1088,
+     "taxIncrement": 293,
+     "debtProceeds": 0,
+     "totalRevenue": 293,
+     "futureProjectCosts": 1364000,
+     "futureProjectRevenue": 2689700,
+     "endingBalance": -7612,
+     "surplus": 1318088,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -7612,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 216,
+     "totalExpenditures": 366,
+     "taxIncrement": 542,
+     "debtProceeds": 0,
+     "totalRevenue": 542,
+     "futureProjectCosts": 1363650,
+     "futureProjectRevenue": 2689200,
+     "endingBalance": -7436,
+     "surplus": 1318114,
+     "worksheetIncrement": 542,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 112
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 213
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 200
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 17
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -7436,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 264,
+     "totalExpenditures": 1664,
+     "taxIncrement": 2,
+     "debtProceeds": 0,
+     "totalRevenue": 2,
+     "futureProjectCosts": 1400000,
+     "futureProjectRevenue": 2690000,
+     "endingBalance": -9098,
+     "surplus": 1280902,
+     "worksheetIncrement": 2,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 0
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 1
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 1
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 0
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36286-016",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2021-09-27",
+   "terminationDate": "2048-09-27",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 273800,
+     "baseValue": 231200,
+     "increment": 42600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 315600,
+     "baseValue": 231200,
+     "increment": 84400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 231500,
+     "baseValue": 231200,
+     "increment": 300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 235300,
+     "baseValue": 231200,
+     "increment": 4100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -1030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 81,
+     "totalExpenditures": 4540,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3650000,
+     "futureProjectRevenue": 6300000,
+     "endingBalance": -5570,
+     "surplus": 2644430,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -5570,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 176,
+     "totalExpenditures": 2342,
+     "taxIncrement": 843,
+     "debtProceeds": 0,
+     "totalRevenue": 843,
+     "futureProjectCosts": 3648000,
+     "futureProjectRevenue": 6299200,
+     "endingBalance": -7069,
+     "surplus": 2644131,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -7069,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 170,
+     "totalExpenditures": 320,
+     "taxIncrement": 1555,
+     "debtProceeds": 0,
+     "totalRevenue": 1555,
+     "futureProjectCosts": 3647700,
+     "futureProjectRevenue": 6297700,
+     "endingBalance": -5834,
+     "surplus": 2644166,
+     "worksheetIncrement": 1555,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 323
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 611
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 573
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 48
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -5834,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 216,
+     "totalExpenditures": 1616,
+     "taxIncrement": 5,
+     "debtProceeds": 0,
+     "totalRevenue": 5,
+     "futureProjectCosts": 6500,
+     "futureProjectRevenue": 66,
+     "endingBalance": -7445,
+     "surplus": -13879,
+     "worksheetIncrement": 5,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 1
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 2
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 2
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 0
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "36286-017",
+   "coMuniCode": "36286",
+   "municipality": "TWO RIVERS",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2022-09-06",
+   "terminationDate": "2049-09-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 220900,
+     "baseValue": 150600,
+     "increment": 70300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 154500,
+     "baseValue": 150600,
+     "increment": 3900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 291700,
+     "baseValue": 150600,
+     "increment": 141100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 249000,
+     "baseValue": 150600,
+     "increment": 98400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -1030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 35,
+     "totalExpenditures": 4468,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1806000,
+     "futureProjectRevenue": 3338773,
+     "endingBalance": -5498,
+     "surplus": 1527275,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -5498,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 131,
+     "totalExpenditures": 281,
+     "taxIncrement": 1295,
+     "debtProceeds": 0,
+     "totalRevenue": 1295,
+     "futureProjectCosts": 1805750,
+     "futureProjectRevenue": 3337473,
+     "endingBalance": -4484,
+     "surplus": 1527239,
+     "worksheetIncrement": 1295,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 269
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 509
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 477
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 40
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -4484,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 174,
+     "totalExpenditures": 1574,
+     "taxIncrement": 70,
+     "debtProceeds": 0,
+     "totalRevenue": 70,
+     "futureProjectCosts": 1800000,
+     "futureProjectRevenue": 3338773,
+     "endingBalance": -5988,
+     "surplus": 1532785,
+     "worksheetIncrement": 70,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 14
+      },
+      {
+       "kind": "municipal",
+       "name": "TWO RIVERS",
+       "amount": 25
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TWO RIVERS",
+       "amount": 29
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36186-002",
+   "coMuniCode": "36186",
+   "municipality": "VALDERS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2017-08-14",
+   "terminationDate": "2037-08-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 3836900,
+     "baseValue": 3330200,
+     "increment": 506700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 4852400,
+     "baseValue": 3330200,
+     "increment": 1522200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 6432000,
+     "baseValue": 3330200,
+     "increment": 3101800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 6088700,
+     "baseValue": 3330200,
+     "increment": 2758500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 6966800,
+     "baseValue": 2901900,
+     "increment": 4064900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 7756800,
+     "baseValue": 2901900,
+     "increment": 4854900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 8711600,
+     "baseValue": 2901900,
+     "increment": 5809700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 88268,
+     "capitalExpenditures": 166396,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 215604,
+     "taxIncrement": 0,
+     "debtProceeds": 117203,
+     "totalRevenue": 117498,
+     "futureProjectCosts": 765000,
+     "futureProjectRevenue": 789000,
+     "endingBalance": -9838,
+     "surplus": 14162,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -9838,
+     "capitalExpenditures": 649062,
+     "adminCosts": 1423,
+     "debtPrincipal": 52472,
+     "debtInterest": 8281,
+     "totalExpenditures": 750538,
+     "taxIncrement": 0,
+     "debtProceeds": 750000,
+     "totalRevenue": 813050,
+     "futureProjectCosts": 1475000,
+     "futureProjectRevenue": 1734280,
+     "endingBalance": 52674,
+     "surplus": 311954,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 52674,
+     "capitalExpenditures": 0,
+     "adminCosts": 834,
+     "debtPrincipal": 35946,
+     "debtInterest": 46357,
+     "totalExpenditures": 85824,
+     "taxIncrement": 1653,
+     "debtProceeds": 0,
+     "totalRevenue": 7859,
+     "futureProjectCosts": 1439054,
+     "futureProjectRevenue": 1732627,
+     "endingBalance": -25291,
+     "surplus": 268282,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -25291,
+     "capitalExpenditures": 0,
+     "adminCosts": 1107,
+     "debtPrincipal": 34492,
+     "debtInterest": 40858,
+     "totalExpenditures": 76934,
+     "taxIncrement": 10500,
+     "debtProceeds": 0,
+     "totalRevenue": 42443,
+     "futureProjectCosts": 1252198,
+     "futureProjectRevenue": 1358349,
+     "endingBalance": -59782,
+     "surplus": 46369,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -59782,
+     "capitalExpenditures": 0,
+     "adminCosts": 928,
+     "debtPrincipal": 37907,
+     "debtInterest": 38234,
+     "totalExpenditures": 77544,
+     "taxIncrement": 29702,
+     "debtProceeds": 0,
+     "totalRevenue": 39794,
+     "futureProjectCosts": 1129894,
+     "futureProjectRevenue": 1337005,
+     "endingBalance": -97532,
+     "surplus": 109579,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -97532,
+     "capitalExpenditures": 4758,
+     "adminCosts": 700,
+     "debtPrincipal": 14776,
+     "debtInterest": 25224,
+     "totalExpenditures": 46177,
+     "taxIncrement": 55923,
+     "debtProceeds": 0,
+     "totalRevenue": 58982,
+     "futureProjectCosts": 1154085,
+     "futureProjectRevenue": 1337012,
+     "endingBalance": -84727,
+     "surplus": 98200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -84727,
+     "capitalExpenditures": 0,
+     "adminCosts": 720,
+     "debtPrincipal": 15359,
+     "debtInterest": 24641,
+     "totalExpenditures": 41442,
+     "taxIncrement": 45677,
+     "debtProceeds": 0,
+     "totalRevenue": 54415,
+     "futureProjectCosts": 1099394,
+     "futureProjectRevenue": 1239060,
+     "endingBalance": -71754,
+     "surplus": 67912,
+     "worksheetIncrement": 45677,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 11190
+      },
+      {
+       "kind": "municipal",
+       "name": "VALDERS",
+       "amount": 12853
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VALDERS AREA",
+       "amount": 20051
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1583
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -71755,
+     "capitalExpenditures": 0,
+     "adminCosts": 854,
+     "debtPrincipal": 30885,
+     "debtInterest": 24115,
+     "totalExpenditures": 56606,
+     "taxIncrement": 62895,
+     "debtProceeds": 0,
+     "totalRevenue": 69315,
+     "futureProjectCosts": 1055516,
+     "futureProjectRevenue": 1176000,
+     "endingBalance": -59046,
+     "surplus": 61438,
+     "worksheetIncrement": 62895,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 15396
+      },
+      {
+       "kind": "municipal",
+       "name": "VALDERS",
+       "amount": 17196
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VALDERS AREA",
+       "amount": 28090
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 2213
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "36186-003",
+   "coMuniCode": "36186",
+   "municipality": "VALDERS",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 5126500,
+     "baseValue": 3055700,
+     "increment": 2070800
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "36191-002",
+   "coMuniCode": "36191",
+   "municipality": "WHITELAW",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "MANITOWOC",
+   "createdDate": "2010-08-02",
+   "terminationDate": "2030-08-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 3792800,
+     "baseValue": 2290100,
+     "increment": 1502700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 3983100,
+     "baseValue": 2290100,
+     "increment": 1693000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 4896300,
+     "baseValue": 2290100,
+     "increment": 2606200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 5465900,
+     "baseValue": 2290100,
+     "increment": 3175800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 5209600,
+     "baseValue": 2290100,
+     "increment": 2919500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 6961800,
+     "baseValue": 2290100,
+     "increment": 4671700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 11903700,
+     "baseValue": 2290100,
+     "increment": 9613600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -207880,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 31227,
+     "debtInterest": 13828,
+     "totalExpenditures": 45356,
+     "taxIncrement": 20072,
+     "debtProceeds": 0,
+     "totalRevenue": 49207,
+     "futureProjectCosts": 528001,
+     "futureProjectRevenue": 339501,
+     "endingBalance": -204029,
+     "surplus": -392529,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -204029,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 38916,
+     "debtInterest": 23638,
+     "totalExpenditures": 64373,
+     "taxIncrement": 22877,
+     "debtProceeds": 0,
+     "totalRevenue": 34455,
+     "futureProjectCosts": 476146,
+     "futureProjectRevenue": 315144,
+     "endingBalance": -233947,
+     "surplus": -394949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -233947,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41644,
+     "debtInterest": 19885,
+     "totalExpenditures": 61830,
+     "taxIncrement": 25779,
+     "debtProceeds": 0,
+     "totalRevenue": 37988,
+     "futureProjectCosts": 429444,
+     "futureProjectRevenue": 300260,
+     "endingBalance": -257789,
+     "surplus": -386973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -257789,
+     "capitalExpenditures": 1908,
+     "adminCosts": 0,
+     "debtPrincipal": 42397,
+     "debtInterest": 14263,
+     "totalExpenditures": 58568,
+     "taxIncrement": 27921,
+     "debtProceeds": 0,
+     "totalRevenue": 39709,
+     "futureProjectCosts": 394864,
+     "futureProjectRevenue": 265725,
+     "endingBalance": -276648,
+     "surplus": -405787,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -276648,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 43154,
+     "debtInterest": 12856,
+     "totalExpenditures": 56010,
+     "taxIncrement": 29525,
+     "debtProceeds": 0,
+     "totalRevenue": 41313,
+     "futureProjectCosts": 366085,
+     "futureProjectRevenue": 330080,
+     "endingBalance": -291345,
+     "surplus": -327350,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -291345,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 199937,
+     "debtInterest": 13672,
+     "totalExpenditures": 213609,
+     "taxIncrement": 41260,
+     "debtProceeds": 175500,
+     "totalRevenue": 272645,
+     "futureProjectCosts": 360000,
+     "futureProjectRevenue": 440000,
+     "endingBalance": -232309,
+     "surplus": -152309,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -232309,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 32973,
+     "debtInterest": 10411,
+     "totalExpenditures": 44034,
+     "taxIncrement": 43294,
+     "debtProceeds": 0,
+     "totalRevenue": 43294,
+     "futureProjectCosts": 300000,
+     "futureProjectRevenue": 400000,
+     "endingBalance": -233049,
+     "surplus": -133049,
+     "worksheetIncrement": 43294,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 12883
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITELAW",
+       "amount": 5505
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VALDERS AREA",
+       "amount": 23084
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1822
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -233049,
+     "capitalExpenditures": 0,
+     "adminCosts": 650,
+     "debtPrincipal": 30529,
+     "debtInterest": 12855,
+     "totalExpenditures": 44034,
+     "taxIncrement": 37593,
+     "debtProceeds": 0,
+     "totalRevenue": 37982,
+     "futureProjectCosts": 283290,
+     "futureProjectRevenue": 470552,
+     "endingBalance": -239101,
+     "surplus": -51839,
+     "worksheetIncrement": 37593,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "MANITOWOC",
+       "amount": 11058
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITELAW",
+       "amount": 4771
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF VALDERS AREA",
+       "amount": 20174
+      },
+      {
+       "kind": "technical",
+       "name": "LAKESHORE TECHNICAL COLLEGE CLEV",
+       "amount": 1590
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

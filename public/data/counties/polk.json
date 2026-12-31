@@ -1,0 +1,5728 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "POLK",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "48201-005",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1992-09-28",
+   "terminationDate": "2019-04-03",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1075507,
+     "capitalExpenditures": 27000,
+     "adminCosts": 530,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30507,
+     "taxIncrement": 170225,
+     "debtProceeds": 0,
+     "totalRevenue": 171158,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1216158,
+     "surplus": 1216158,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48201-006",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2004-05-05",
+   "terminationDate": "2038-05-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 26588200,
+     "baseValue": 14440900,
+     "increment": 12147300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 26435800,
+     "baseValue": 14440900,
+     "increment": 11994900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 33144800,
+     "baseValue": 21098500,
+     "increment": 12046300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 34962600,
+     "baseValue": 21098500,
+     "increment": 13864100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 35132600,
+     "baseValue": 19643000,
+     "increment": 15489600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 35205000,
+     "baseValue": 19643000,
+     "increment": 15562000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 35618600,
+     "baseValue": 19643000,
+     "increment": 15975600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -123491,
+     "capitalExpenditures": 114104,
+     "adminCosts": 860,
+     "debtPrincipal": 82322,
+     "debtInterest": 10164,
+     "totalExpenditures": 207450,
+     "taxIncrement": 276234,
+     "debtProceeds": 0,
+     "totalRevenue": 333168,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2227,
+     "surplus": 2227,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 109767,
+     "adminCosts": 0,
+     "debtPrincipal": 84134,
+     "debtInterest": 0,
+     "totalExpenditures": 201547,
+     "taxIncrement": 255206,
+     "debtProceeds": 0,
+     "totalRevenue": 261918,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60371,
+     "surplus": 60371,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 62599,
+     "capitalExpenditures": 0,
+     "adminCosts": 8051,
+     "debtPrincipal": 47455,
+     "debtInterest": 4118,
+     "totalExpenditures": 160000,
+     "taxIncrement": 271650,
+     "debtProceeds": 0,
+     "totalRevenue": 278362,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 180961,
+     "surplus": 180961,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 180955,
+     "capitalExpenditures": 110549,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 3100,
+     "totalExpenditures": 158649,
+     "taxIncrement": 253302,
+     "debtProceeds": 0,
+     "totalRevenue": 260014,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 282320,
+     "surplus": 282320,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 282320,
+     "capitalExpenditures": 3902861,
+     "adminCosts": 0,
+     "debtPrincipal": 45000,
+     "debtInterest": 24466,
+     "totalExpenditures": 4101356,
+     "taxIncrement": 249697,
+     "debtProceeds": 2000000,
+     "totalRevenue": 2441183,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1377853,
+     "surplus": -1377853,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1377853,
+     "capitalExpenditures": 39963,
+     "adminCosts": 600,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134981,
+     "taxIncrement": 232723,
+     "debtProceeds": 0,
+     "totalRevenue": 250661,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1262173,
+     "surplus": -1262173,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1513800,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 142000,
+     "debtInterest": 38010,
+     "totalExpenditures": 261428,
+     "taxIncrement": 250143,
+     "debtProceeds": 0,
+     "totalRevenue": 529537,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1245691,
+     "surplus": -1245691,
+     "worksheetIncrement": 250074,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 40862
+      },
+      {
+       "kind": "special",
+       "name": "APPLE RIVER PRO & REHAB DISTRICT",
+       "amount": 70
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 3932
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 105424
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 96366
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3489
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1245691,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 146000,
+     "debtInterest": 34986,
+     "totalExpenditures": 242436,
+     "taxIncrement": 278762,
+     "debtProceeds": 0,
+     "totalRevenue": 550360,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -937767,
+     "surplus": -937767,
+     "worksheetIncrement": 278680,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 42049
+      },
+      {
+       "kind": "special",
+       "name": "APPLE RIVER PRO & REHAB DISTRICT",
+       "amount": 77
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 4136
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 114787
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 113999
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3714
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48201-007",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2010-09-30",
+   "terminationDate": "2030-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 5795500,
+     "baseValue": 3318500,
+     "increment": 2477000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 5828200,
+     "baseValue": 3318500,
+     "increment": 2509700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 6074100,
+     "baseValue": 3318500,
+     "increment": 2755600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 7147100,
+     "baseValue": 3318500,
+     "increment": 3828600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 6333600,
+     "baseValue": 3318500,
+     "increment": 3015100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 6396500,
+     "baseValue": 3318500,
+     "increment": 3078000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 6714000,
+     "baseValue": 3318500,
+     "increment": 3395500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 27983,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4107,
+     "taxIncrement": 51785,
+     "debtProceeds": 0,
+     "totalRevenue": 51896,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 75772,
+     "surplus": 75772,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 8535,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8535,
+     "taxIncrement": 50066,
+     "debtProceeds": 0,
+     "totalRevenue": 50180,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 41645,
+     "surplus": 41645,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 86418,
+     "capitalExpenditures": 0,
+     "adminCosts": 3493,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18993,
+     "taxIncrement": 51022,
+     "debtProceeds": 0,
+     "totalRevenue": 51136,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 118561,
+     "surplus": 118561,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 118561,
+     "capitalExpenditures": 15084,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15084,
+     "taxIncrement": 51652,
+     "debtProceeds": 0,
+     "totalRevenue": 51766,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 155243,
+     "surplus": 155243,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 155242,
+     "capitalExpenditures": 0,
+     "adminCosts": 16000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 207486,
+     "taxIncrement": 52244,
+     "debtProceeds": 0,
+     "totalRevenue": 52244,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 16000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18592,
+     "taxIncrement": 53235,
+     "debtProceeds": 0,
+     "totalRevenue": 53235,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 34643,
+     "surplus": 34643,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 34643,
+     "capitalExpenditures": 0,
+     "adminCosts": 16000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 179333,
+     "taxIncrement": 69078,
+     "debtProceeds": 0,
+     "totalRevenue": 69192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -75498,
+     "surplus": -75498,
+     "worksheetIncrement": 69046,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 11286
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 1093
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 29119
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 26617
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 963
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -75498,
+     "capitalExpenditures": 0,
+     "adminCosts": 4025,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 16175,
+     "taxIncrement": 54262,
+     "debtProceeds": 0,
+     "totalRevenue": 73304,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18369,
+     "surplus": -18369,
+     "worksheetIncrement": 54236,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 8186
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 810
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 22348
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 22195
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 723
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48201-008",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2016-06-09",
+   "terminationDate": "2036-06-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2016,
+     "currentValue": 12721900,
+     "baseValue": 11186200,
+     "increment": 1535700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2016,
+     "currentValue": 13871000,
+     "baseValue": 11186200,
+     "increment": 2684800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2016,
+     "currentValue": 14223700,
+     "baseValue": 11186200,
+     "increment": 3037500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2016,
+     "currentValue": 14507800,
+     "baseValue": 11186200,
+     "increment": 3321600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2016,
+     "currentValue": 15773800,
+     "baseValue": 10050700,
+     "increment": 5723100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2016,
+     "currentValue": 15927500,
+     "baseValue": 10050700,
+     "increment": 5876800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2016,
+     "currentValue": 16513400,
+     "baseValue": 10050700,
+     "increment": 6462700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -17264,
+     "capitalExpenditures": 0,
+     "adminCosts": 2500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11787,
+     "taxIncrement": 6939,
+     "debtProceeds": 0,
+     "totalRevenue": 6939,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -22112,
+     "surplus": -22112,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 17106,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17106,
+     "taxIncrement": 2061,
+     "debtProceeds": 0,
+     "totalRevenue": 2061,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15045,
+     "surplus": -15045,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -37157,
+     "capitalExpenditures": 97714,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 97714,
+     "taxIncrement": 10638,
+     "debtProceeds": 0,
+     "totalRevenue": 10638,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -124233,
+     "surplus": -124233,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -124233,
+     "capitalExpenditures": 106373,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 106373,
+     "taxIncrement": 32023,
+     "debtProceeds": 0,
+     "totalRevenue": 32023,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -198583,
+     "surplus": -198583,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -198583,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 55889,
+     "debtProceeds": 0,
+     "totalRevenue": 55889,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -142694,
+     "surplus": -142694,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -142694,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22425,
+     "taxIncrement": 58682,
+     "debtProceeds": 0,
+     "totalRevenue": 59340,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -105779,
+     "surplus": -105779,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -105779,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9887,
+     "taxIncrement": 59930,
+     "debtProceeds": 0,
+     "totalRevenue": 60473,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -55193,
+     "surplus": -55193,
+     "worksheetIncrement": 59902,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 9792
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 948
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 25262
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 23092
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 836
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -55193,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28499,
+     "taxIncrement": 102996,
+     "debtProceeds": 0,
+     "totalRevenue": 123165,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39473,
+     "surplus": 39473,
+     "worksheetIncrement": 102947,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 15539
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 1537
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 42419
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 42128
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1373
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48201-009",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2019-09-04",
+   "terminationDate": "2046-09-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 29871400,
+     "baseValue": 28362900,
+     "increment": 1508500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 34598700,
+     "baseValue": 28362900,
+     "increment": 6235800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 34560000,
+     "baseValue": 28362900,
+     "increment": 6197100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 37698100,
+     "baseValue": 28362900,
+     "increment": 9335200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 40992900,
+     "baseValue": 27286400,
+     "increment": 13706500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 42458400,
+     "baseValue": 27286400,
+     "increment": 15172000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 44300500,
+     "baseValue": 27286400,
+     "increment": 17014100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -13100,
+     "capitalExpenditures": 0,
+     "adminCosts": 6198,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6198,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19298,
+     "surplus": -19298,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -19298,
+     "capitalExpenditures": 779,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 779,
+     "taxIncrement": 31456,
+     "debtProceeds": 0,
+     "totalRevenue": 31456,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 11379,
+     "surplus": 11379,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 11379,
+     "capitalExpenditures": 0,
+     "adminCosts": 5000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5000,
+     "taxIncrement": 129810,
+     "debtProceeds": 0,
+     "totalRevenue": 129810,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 136189,
+     "surplus": 136189,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 136189,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7305,
+     "taxIncrement": 119722,
+     "debtProceeds": 0,
+     "totalRevenue": 119722,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 248606,
+     "surplus": 248606,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 248606,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 189152,
+     "taxIncrement": 168430,
+     "debtProceeds": 0,
+     "totalRevenue": 168430,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 227884,
+     "surplus": 227884,
+     "worksheetIncrement": 168559,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 27485
+      },
+      {
+       "kind": "special",
+       "name": "APPLE RIVER PRO & REHAB DISTRICT",
+       "amount": 316
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 2551
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 70912
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 64819
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2347
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 227884,
+     "capitalExpenditures": 0,
+     "adminCosts": 5965,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 256115,
+     "taxIncrement": 246670,
+     "debtProceeds": 0,
+     "totalRevenue": 273318,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 245087,
+     "surplus": 245087,
+     "worksheetIncrement": 246824,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 37174
+      },
+      {
+       "kind": "special",
+       "name": "APPLE RIVER PRO & REHAB DISTRICT",
+       "amount": 388
+      },
+      {
+       "kind": "special",
+       "name": "AMERY LAKES PRO & REHAB DISTRICT",
+       "amount": 3561
+      },
+      {
+       "kind": "municipal",
+       "name": "AMERY",
+       "amount": 101481
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF AMERY",
+       "amount": 100783
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3283
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48201-010",
+   "coMuniCode": "48201",
+   "municipality": "AMERY",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2024-05-01",
+   "terminationDate": "2045-05-01",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 4078800,
+     "baseValue": 4037100,
+     "increment": 41700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 5505100,
+     "baseValue": 4037100,
+     "increment": 1468000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -28445,
+     "capitalExpenditures": 1027067,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1053717,
+     "taxIncrement": 0,
+     "debtProceeds": 578491,
+     "totalRevenue": 1041364,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -40798,
+     "surplus": -40798,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48106-002",
+   "coMuniCode": "48106",
+   "municipality": "BALSAM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1995-06-05",
+   "terminationDate": "2035-06-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 3238200,
+     "baseValue": 11800,
+     "increment": 3226400
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 3332100,
+     "baseValue": 11800,
+     "increment": 3320300
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 3427800,
+     "baseValue": 11800,
+     "increment": 3416000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1995,
+     "currentValue": 3602400,
+     "baseValue": 11800,
+     "increment": 3590600
+    },
+    {
+     "year": 2024,
+     "baseYear": 1995,
+     "currentValue": 3673300,
+     "baseValue": 11800,
+     "increment": 3661500
+    },
+    {
+     "year": 2025,
+     "baseYear": 1995,
+     "currentValue": 3928000,
+     "baseValue": 11800,
+     "increment": 3916200
+    },
+    {
+     "year": 2026,
+     "baseYear": 1995,
+     "currentValue": 4155500,
+     "baseValue": 11800,
+     "increment": 4143700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59900,
+     "taxIncrement": 59338,
+     "debtProceeds": 0,
+     "totalRevenue": 59900,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 48760,
+     "taxIncrement": 57282,
+     "debtProceeds": 0,
+     "totalRevenue": 57952,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9192,
+     "surplus": 9192,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 9192,
+     "capitalExpenditures": 0,
+     "adminCosts": 1008,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69242,
+     "taxIncrement": 58963,
+     "debtProceeds": 0,
+     "totalRevenue": 60050,
+     "futureProjectCosts": 60000,
+     "futureProjectRevenue": 60000,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1260,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58719,
+     "taxIncrement": 57214,
+     "debtProceeds": 0,
+     "totalRevenue": 58719,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55312,
+     "taxIncrement": 54225,
+     "debtProceeds": 0,
+     "totalRevenue": 55312,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 50433,
+     "taxIncrement": 49346,
+     "debtProceeds": 0,
+     "totalRevenue": 50433,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 48314,
+     "taxIncrement": 47227,
+     "debtProceeds": 0,
+     "totalRevenue": 48314,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 46717,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 10695
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 12532
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 23087
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 913
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 48095,
+     "taxIncrement": 45489,
+     "debtProceeds": 0,
+     "totalRevenue": 48095,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 44612,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 10711
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 12051
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 21832
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 895
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48106-003",
+   "coMuniCode": "48106",
+   "municipality": "BALSAM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2004-08-02",
+   "terminationDate": "2037-08-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 0,
+     "baseValue": 22300,
+     "increment": -22300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -607833,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 9930,
+     "totalExpenditures": 66077,
+     "taxIncrement": 22000,
+     "debtProceeds": 0,
+     "totalRevenue": 45126,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -628784,
+     "surplus": -628784,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -628784,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 8990,
+     "totalExpenditures": 65203,
+     "taxIncrement": 1436,
+     "debtProceeds": 0,
+     "totalRevenue": 24597,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -669390,
+     "surplus": -669390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -669390,
+     "capitalExpenditures": 0,
+     "adminCosts": 1257,
+     "debtPrincipal": 55000,
+     "debtInterest": 7890,
+     "totalExpenditures": 64147,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 112881,
+     "futureProjectCosts": 60000,
+     "futureProjectRevenue": 100000,
+     "endingBalance": -620656,
+     "surplus": -580656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -620656,
+     "capitalExpenditures": 0,
+     "adminCosts": 1510,
+     "debtPrincipal": 55000,
+     "debtInterest": 6680,
+     "totalExpenditures": 63225,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 98685,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -585196,
+     "surplus": -585196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -585196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 55000,
+     "debtInterest": 5388,
+     "totalExpenditures": 62142,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 103295,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -544043,
+     "surplus": -544043,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -544043,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60000,
+     "debtInterest": 3950,
+     "totalExpenditures": 65892,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 91694,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -518241,
+     "surplus": -518241,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -518241,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 65000,
+     "debtInterest": 1800,
+     "totalExpenditures": 69388,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 91011,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -496618,
+     "surplus": -496618,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -496618,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 35000,
+     "debtInterest": 490,
+     "totalExpenditures": 37367,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 141440,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -392545,
+     "surplus": -392545,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48106-005",
+   "coMuniCode": "48106",
+   "municipality": "BALSAM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "3S",
+   "tidTypeDesc": "Reh/Cons post-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2006-03-06",
+   "terminationDate": "2046-03-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 8749900,
+     "baseValue": 7735100,
+     "increment": 1014800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 9396400,
+     "baseValue": 7735100,
+     "increment": 1661300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 9625000,
+     "baseValue": 7735100,
+     "increment": 1889900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 9753200,
+     "baseValue": 7735100,
+     "increment": 2018100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 13466400,
+     "baseValue": 7735100,
+     "increment": 5731300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 14081300,
+     "baseValue": 7735100,
+     "increment": 6346200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 15265100,
+     "baseValue": 7735100,
+     "increment": 7530000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -119670,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1147,
+     "taxIncrement": 5807,
+     "debtProceeds": 0,
+     "totalRevenue": 64839,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -55978,
+     "surplus": -55978,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -55978,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 963,
+     "taxIncrement": 9028,
+     "debtProceeds": 0,
+     "totalRevenue": 56941,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1007,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22528,
+     "taxIncrement": 21794,
+     "debtProceeds": 0,
+     "totalRevenue": 22528,
+     "futureProjectCosts": 20000,
+     "futureProjectRevenue": 20000,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1260,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19360,
+     "taxIncrement": 17996,
+     "debtProceeds": 0,
+     "totalRevenue": 19360,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27865,
+     "taxIncrement": 27131,
+     "debtProceeds": 0,
+     "totalRevenue": 27865,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 6581,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28035,
+     "taxIncrement": 27301,
+     "debtProceeds": 0,
+     "totalRevenue": 28035,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 3100,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27278,
+     "taxIncrement": 26544,
+     "debtProceeds": 0,
+     "totalRevenue": 27278,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 26258,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 6011
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 7044
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 12976
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 513
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 73406,
+     "taxIncrement": 71204,
+     "debtProceeds": 0,
+     "totalRevenue": 73406,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 69830,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 16766
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 18863
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 34174
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1401
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48106-006",
+   "coMuniCode": "48106",
+   "municipality": "BALSAM LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2013-08-22",
+   "terminationDate": "2040-08-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 9629700,
+     "baseValue": 7793600,
+     "increment": 1836100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 10256600,
+     "baseValue": 7793600,
+     "increment": 2463000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 10951500,
+     "baseValue": 7793600,
+     "increment": 3157900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 11473000,
+     "baseValue": 7793600,
+     "increment": 3679400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 19051500,
+     "baseValue": 7793600,
+     "increment": 11257900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 18497500,
+     "baseValue": 7793600,
+     "increment": 10703900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 19828300,
+     "baseValue": 7793600,
+     "increment": 12034700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -278568,
+     "capitalExpenditures": 166458,
+     "adminCosts": 0,
+     "debtPrincipal": 19588,
+     "debtInterest": 4054,
+     "totalExpenditures": 191050,
+     "taxIncrement": 19900,
+     "debtProceeds": 0,
+     "totalRevenue": 19937,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -449681,
+     "surplus": -449681,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -449681,
+     "capitalExpenditures": 12553,
+     "adminCosts": 0,
+     "debtPrincipal": 20249,
+     "debtInterest": 3393,
+     "totalExpenditures": 37145,
+     "taxIncrement": 21684,
+     "debtProceeds": 0,
+     "totalRevenue": 56753,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -430073,
+     "surplus": -430073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -430073,
+     "capitalExpenditures": 857,
+     "adminCosts": 150,
+     "debtPrincipal": 20914,
+     "debtInterest": 2728,
+     "totalExpenditures": 24649,
+     "taxIncrement": 31663,
+     "debtProceeds": 0,
+     "totalRevenue": 32018,
+     "futureProjectCosts": 24000,
+     "futureProjectRevenue": 30000,
+     "endingBalance": -422704,
+     "surplus": -416704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -422704,
+     "capitalExpenditures": 0,
+     "adminCosts": 1260,
+     "debtPrincipal": 21613,
+     "debtInterest": 2030,
+     "totalExpenditures": 24903,
+     "taxIncrement": 32560,
+     "debtProceeds": 0,
+     "totalRevenue": 33202,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -414405,
+     "surplus": -414405,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -414405,
+     "capitalExpenditures": 18554,
+     "adminCosts": 0,
+     "debtPrincipal": 22321,
+     "debtInterest": 1913,
+     "totalExpenditures": 44292,
+     "taxIncrement": 40224,
+     "debtProceeds": 0,
+     "totalRevenue": 40579,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -418118,
+     "surplus": -418118,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -418118,
+     "capitalExpenditures": 88741,
+     "adminCosts": 0,
+     "debtPrincipal": 22911,
+     "debtInterest": 573,
+     "totalExpenditures": 113885,
+     "taxIncrement": 45618,
+     "debtProceeds": 0,
+     "totalRevenue": 45973,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -486030,
+     "surplus": -486030,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -486030,
+     "capitalExpenditures": 131726,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 134973,
+     "taxIncrement": 48395,
+     "debtProceeds": 0,
+     "totalRevenue": 151348,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -469655,
+     "surplus": -469655,
+     "worksheetIncrement": 49192,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 10666
+      },
+      {
+       "kind": "special",
+       "name": "BALSAM LAKE PRO & REHAB DISTRICT",
+       "amount": 1298
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 12497
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 23023
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 911
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -469655,
+     "capitalExpenditures": 16588,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18612,
+     "taxIncrement": 139865,
+     "debtProceeds": 0,
+     "totalRevenue": 147884,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -340383,
+     "surplus": -340383,
+     "worksheetIncrement": 142116,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 31787
+      },
+      {
+       "kind": "special",
+       "name": "BALSAM LAKE PRO & REHAB DISTRICT",
+       "amount": 4871
+      },
+      {
+       "kind": "municipal",
+       "name": "BALSAM LAKE",
+       "amount": 35762
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 64789
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2656
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48111-001",
+   "coMuniCode": "48111",
+   "municipality": "CENTURIA",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3S",
+   "tidTypeDesc": "Reh/Cons post-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1999-09-07",
+   "terminationDate": "2039-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 8585000,
+     "baseValue": 4683000,
+     "increment": 3902000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 9105900,
+     "baseValue": 4683000,
+     "increment": 4422900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 12042000,
+     "baseValue": 4683000,
+     "increment": 7359000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 12567500,
+     "baseValue": 4683000,
+     "increment": 7884500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 17486000,
+     "baseValue": 4526600,
+     "increment": 12959400
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 17463500,
+     "baseValue": 4526600,
+     "increment": 12936900
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 19831400,
+     "baseValue": 4526600,
+     "increment": 15304800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -505355,
+     "capitalExpenditures": 15618,
+     "adminCosts": 0,
+     "debtPrincipal": 93254,
+     "debtInterest": 21500,
+     "totalExpenditures": 142756,
+     "taxIncrement": 66471,
+     "debtProceeds": 0,
+     "totalRevenue": 67104,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -581007,
+     "surplus": -581007,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -581007,
+     "capitalExpenditures": 0,
+     "adminCosts": 26,
+     "debtPrincipal": 91485,
+     "debtInterest": 16852,
+     "totalExpenditures": 122859,
+     "taxIncrement": 73154,
+     "debtProceeds": 0,
+     "totalRevenue": 74081,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -629785,
+     "surplus": -629785,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -629785,
+     "capitalExpenditures": 0,
+     "adminCosts": 106,
+     "debtPrincipal": 96050,
+     "debtInterest": 12287,
+     "totalExpenditures": 125403,
+     "taxIncrement": 70760,
+     "debtProceeds": 0,
+     "totalRevenue": 72062,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -683126,
+     "surplus": -683126,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -683126,
+     "capitalExpenditures": 0,
+     "adminCosts": 216,
+     "debtPrincipal": 100971,
+     "debtInterest": 7377,
+     "totalExpenditures": 125351,
+     "taxIncrement": 78226,
+     "debtProceeds": 0,
+     "totalRevenue": 82904,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -725573,
+     "surplus": -725573,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -725573,
+     "capitalExpenditures": 0,
+     "adminCosts": 117,
+     "debtPrincipal": 32872,
+     "debtInterest": 2250,
+     "totalExpenditures": 52487,
+     "taxIncrement": 81978,
+     "debtProceeds": 0,
+     "totalRevenue": 83280,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -694780,
+     "surplus": -694780,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -694780,
+     "capitalExpenditures": 0,
+     "adminCosts": 230,
+     "debtPrincipal": 9986,
+     "debtInterest": 524,
+     "totalExpenditures": 28236,
+     "taxIncrement": 119814,
+     "debtProceeds": 0,
+     "totalRevenue": 121116,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -601900,
+     "surplus": -601900,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -601900,
+     "capitalExpenditures": 0,
+     "adminCosts": 133,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15024,
+     "taxIncrement": 105675,
+     "debtProceeds": 0,
+     "totalRevenue": 106977,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -509947,
+     "surplus": -509947,
+     "worksheetIncrement": 105675,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 23232
+      },
+      {
+       "kind": "municipal",
+       "name": "CENTURIA",
+       "amount": 30311
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 50149
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1983
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -509947,
+     "capitalExpenditures": 0,
+     "adminCosts": 152,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12830,
+     "taxIncrement": 161151,
+     "debtProceeds": 0,
+     "totalRevenue": 167321,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -355456,
+     "surplus": -355456,
+     "worksheetIncrement": 161151,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 37180
+      },
+      {
+       "kind": "municipal",
+       "name": "CENTURIA",
+       "amount": 45083
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 75782
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3106
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48112-002",
+   "coMuniCode": "48112",
+   "municipality": "CLAYTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4D",
+   "tidTypeDesc": "Industrial post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1999-08-24",
+   "terminationDate": "2032-08-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 1292000,
+     "baseValue": 68000,
+     "increment": 1224000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 1389300,
+     "baseValue": 16700,
+     "increment": 1372600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 2112800,
+     "baseValue": 16700,
+     "increment": 2096100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 2400300,
+     "baseValue": 16700,
+     "increment": 2383600
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 2462000,
+     "baseValue": 16700,
+     "increment": 2445300
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 2622600,
+     "baseValue": 16700,
+     "increment": 2605900
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 1945200,
+     "baseValue": 16700,
+     "increment": 1928500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -191292,
+     "capitalExpenditures": 0,
+     "adminCosts": 2041,
+     "debtPrincipal": 13899,
+     "debtInterest": 3624,
+     "totalExpenditures": 20464,
+     "taxIncrement": 26194,
+     "debtProceeds": 0,
+     "totalRevenue": 26305,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -185451,
+     "surplus": -185451,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -185451,
+     "capitalExpenditures": 0,
+     "adminCosts": 2547,
+     "debtPrincipal": 14322,
+     "debtInterest": 3202,
+     "totalExpenditures": 21021,
+     "taxIncrement": 25474,
+     "debtProceeds": 0,
+     "totalRevenue": 25621,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -180851,
+     "surplus": -180851,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -180851,
+     "capitalExpenditures": 0,
+     "adminCosts": 6766,
+     "debtPrincipal": 14751,
+     "debtInterest": 2774,
+     "totalExpenditures": 25291,
+     "taxIncrement": 24888,
+     "debtProceeds": 0,
+     "totalRevenue": 25003,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -181139,
+     "surplus": -181139,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -181139,
+     "capitalExpenditures": 0,
+     "adminCosts": 3990,
+     "debtPrincipal": 15208,
+     "debtInterest": 2317,
+     "totalExpenditures": 22565,
+     "taxIncrement": 26719,
+     "debtProceeds": 0,
+     "totalRevenue": 26833,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -176871,
+     "surplus": -176871,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -176871,
+     "capitalExpenditures": 0,
+     "adminCosts": 2975,
+     "debtPrincipal": 4717,
+     "debtInterest": 1853,
+     "totalExpenditures": 10645,
+     "taxIncrement": 27289,
+     "debtProceeds": 0,
+     "totalRevenue": 27404,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 160112,
+     "endingBalance": -160112,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -160111,
+     "capitalExpenditures": 0,
+     "adminCosts": 3925,
+     "debtPrincipal": 4717,
+     "debtInterest": 1853,
+     "totalExpenditures": 10645,
+     "taxIncrement": 43501,
+     "debtProceeds": 0,
+     "totalRevenue": 43616,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -127140,
+     "surplus": -127140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -127140,
+     "capitalExpenditures": 2300,
+     "adminCosts": 0,
+     "debtPrincipal": 4894,
+     "debtInterest": 1676,
+     "totalExpenditures": 8870,
+     "taxIncrement": 40995,
+     "debtProceeds": 0,
+     "totalRevenue": 41110,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -94900,
+     "surplus": -94900,
+     "worksheetIncrement": 43742,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 6972
+      },
+      {
+       "kind": "municipal",
+       "name": "CLAYTON",
+       "amount": 10096
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLAYTON",
+       "amount": 23365
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 562
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -94900,
+     "capitalExpenditures": 0,
+     "adminCosts": 1474,
+     "debtPrincipal": 5268,
+     "debtInterest": 1302,
+     "totalExpenditures": 8569,
+     "taxIncrement": 42070,
+     "debtProceeds": 0,
+     "totalRevenue": 49056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -54413,
+     "surplus": -54413,
+     "worksheetIncrement": 42070,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 7016
+      },
+      {
+       "kind": "municipal",
+       "name": "CLAYTON",
+       "amount": 10421
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLAYTON",
+       "amount": 24047
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 586
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48112-003",
+   "coMuniCode": "48112",
+   "municipality": "CLAYTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2020-08-03",
+   "terminationDate": "2040-08-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 1816500,
+     "baseValue": 1758100,
+     "increment": 58400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 2351600,
+     "baseValue": 1758100,
+     "increment": 593500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 2632300,
+     "baseValue": 1758100,
+     "increment": 874200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 2867000,
+     "baseValue": 1746200,
+     "increment": 1120800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 3008900,
+     "baseValue": 1746200,
+     "increment": 1262700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 3961800,
+     "baseValue": 1746200,
+     "increment": 2215600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 2478,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1550,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 928,
+     "surplus": 928,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 576,
+     "debtInterest": 979,
+     "totalExpenditures": 2805,
+     "taxIncrement": 1161,
+     "debtProceeds": 0,
+     "totalRevenue": 1161,
+     "futureProjectCosts": 4579129,
+     "futureProjectRevenue": 4579845,
+     "endingBalance": -716,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -715,
+     "capitalExpenditures": 0,
+     "adminCosts": 1100,
+     "debtPrincipal": 576,
+     "debtInterest": 979,
+     "totalExpenditures": 2805,
+     "taxIncrement": 58009,
+     "debtProceeds": 0,
+     "totalRevenue": 58009,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54489,
+     "surplus": 54489,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -54489,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 18790,
+     "debtProceeds": 0,
+     "totalRevenue": 18790,
+     "futureProjectCosts": 4621,
+     "futureProjectRevenue": 3770,
+     "endingBalance": -35699,
+     "surplus": -36550,
+     "worksheetIncrement": 16043,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 3196
+      },
+      {
+       "kind": "municipal",
+       "name": "CLAYTON",
+       "amount": 4627
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLAYTON",
+       "amount": 10709
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 258
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -35699,
+     "capitalExpenditures": 0,
+     "adminCosts": 5771,
+     "debtPrincipal": 830,
+     "debtInterest": 724,
+     "totalExpenditures": 7850,
+     "taxIncrement": 19283,
+     "debtProceeds": 0,
+     "totalRevenue": 79380,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 35831,
+     "surplus": 35831,
+     "worksheetIncrement": 19283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 3215
+      },
+      {
+       "kind": "municipal",
+       "name": "CLAYTON",
+       "amount": 4777
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLAYTON",
+       "amount": 11022
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 269
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48113-002",
+   "coMuniCode": "48113",
+   "municipality": "CLEAR LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1999-11-18",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 3553100,
+     "baseValue": 431100,
+     "increment": 3122000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -59599,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9386,
+     "taxIncrement": 48802,
+     "debtProceeds": 0,
+     "totalRevenue": 48994,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19991,
+     "surplus": -19991,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -19991,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1250,
+     "taxIncrement": 53454,
+     "debtProceeds": 0,
+     "totalRevenue": 54174,
+     "futureProjectCosts": 5000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 32933,
+     "surplus": 27933,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 32934,
+     "capitalExpenditures": 0,
+     "adminCosts": 269,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1574,
+     "taxIncrement": 59475,
+     "debtProceeds": 0,
+     "totalRevenue": 60419,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 91779,
+     "surplus": 91779,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48113-003",
+   "coMuniCode": "48113",
+   "municipality": "CLEAR LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2003-09-19",
+   "terminationDate": "2026-03-03",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 12334800,
+     "baseValue": 2113600,
+     "increment": 10221200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 12229300,
+     "baseValue": 2113600,
+     "increment": 10115700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 13298200,
+     "baseValue": 2113600,
+     "increment": 11184600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 14760000,
+     "baseValue": 2113600,
+     "increment": 12646400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 12835900,
+     "baseValue": 2113600,
+     "increment": 10722300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 13349100,
+     "baseValue": 2113600,
+     "increment": 11235500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 149015,
+     "capitalExpenditures": 469539,
+     "adminCosts": 0,
+     "debtPrincipal": 17500,
+     "debtInterest": 2800,
+     "totalExpenditures": 490989,
+     "taxIncrement": 63258,
+     "debtProceeds": 448690,
+     "totalRevenue": 544151,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 202177,
+     "surplus": 202177,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 202177,
+     "capitalExpenditures": 325205,
+     "adminCosts": 0,
+     "debtPrincipal": 335424,
+     "debtInterest": 22412,
+     "totalExpenditures": 684291,
+     "taxIncrement": 69083,
+     "debtProceeds": 544609,
+     "totalRevenue": 789508,
+     "futureProjectCosts": 307394,
+     "futureProjectRevenue": 0,
+     "endingBalance": 307394,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 307394,
+     "capitalExpenditures": 211961,
+     "adminCosts": 0,
+     "debtPrincipal": 81372,
+     "debtInterest": 22495,
+     "totalExpenditures": 317133,
+     "taxIncrement": 78490,
+     "debtProceeds": 0,
+     "totalRevenue": 173807,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 164068,
+     "surplus": 164068,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 164068,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 78412,
+     "debtInterest": 24886,
+     "totalExpenditures": 104630,
+     "taxIncrement": 210017,
+     "debtProceeds": 0,
+     "totalRevenue": 226635,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 286073,
+     "surplus": 286073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 286073,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80782,
+     "debtInterest": 21966,
+     "totalExpenditures": 104197,
+     "taxIncrement": 198311,
+     "debtProceeds": 0,
+     "totalRevenue": 200372,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 382248,
+     "surplus": 382248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 382248,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 65740,
+     "debtInterest": 18947,
+     "totalExpenditures": 86281,
+     "taxIncrement": 194145,
+     "debtProceeds": 0,
+     "totalRevenue": 196206,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 492173,
+     "surplus": 492173,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 492173,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 311900,
+     "debtInterest": 16425,
+     "totalExpenditures": 329971,
+     "taxIncrement": 185873,
+     "debtProceeds": 0,
+     "totalRevenue": 187934,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 350136,
+     "surplus": 350136,
+     "worksheetIncrement": 185873,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 37263
+      },
+      {
+       "kind": "municipal",
+       "name": "CLEAR LAKE",
+       "amount": 58703
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLEAR LAKE",
+       "amount": 86726
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3181
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 350136,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25842,
+     "debtInterest": 4345,
+     "totalExpenditures": 31938,
+     "taxIncrement": 170998,
+     "debtProceeds": 0,
+     "totalRevenue": 199232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 517430,
+     "surplus": 517430,
+     "worksheetIncrement": 170998,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 30762
+      },
+      {
+       "kind": "municipal",
+       "name": "CLEAR LAKE",
+       "amount": 55686
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CLEAR LAKE",
+       "amount": 81980
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2570
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48126-003",
+   "coMuniCode": "48126",
+   "municipality": "FREDERIC",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2007-04-09",
+   "terminationDate": "2034-04-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 2650700,
+     "baseValue": 1755300,
+     "increment": 895400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 2847700,
+     "baseValue": 1755300,
+     "increment": 1092400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 3065700,
+     "baseValue": 1755300,
+     "increment": 1310400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 3833300,
+     "baseValue": 1755300,
+     "increment": 2078000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 7335900,
+     "baseValue": 1755300,
+     "increment": 5580600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 1755300,
+     "baseValue": 1755300,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 2525900,
+     "baseValue": 1755300,
+     "increment": 770600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 254436,
+     "capitalExpenditures": 0,
+     "adminCosts": 2550,
+     "debtPrincipal": 12840,
+     "debtInterest": 2051,
+     "totalExpenditures": 17591,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 77,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 236922,
+     "surplus": 236922,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 236922,
+     "capitalExpenditures": 100000,
+     "adminCosts": 0,
+     "debtPrincipal": 13168,
+     "debtInterest": 1545,
+     "totalExpenditures": 117413,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 119509,
+     "surplus": 119509,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 119509,
+     "capitalExpenditures": 2699,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17413,
+     "taxIncrement": 90175,
+     "debtProceeds": 0,
+     "totalRevenue": 90175,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 192271,
+     "surplus": 192271,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 192271,
+     "capitalExpenditures": 3120,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18013,
+     "taxIncrement": 19589,
+     "debtProceeds": 0,
+     "totalRevenue": 19589,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 193847,
+     "surplus": 193847,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 193845,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 21985,
+     "debtProceeds": 0,
+     "totalRevenue": 21985,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 215680,
+     "surplus": 215680,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 193845,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7228,
+     "taxIncrement": 24071,
+     "debtProceeds": 0,
+     "totalRevenue": 24071,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 210688,
+     "surplus": 210688,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 215680,
+     "capitalExpenditures": 150,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 32379,
+     "debtProceeds": 0,
+     "totalRevenue": 32379,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 247909,
+     "surplus": 247909,
+     "worksheetIncrement": 32378,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 6123
+      },
+      {
+       "kind": "municipal",
+       "name": "FREDERIC",
+       "amount": 11230
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FREDERIC",
+       "amount": 14503
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 523
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 247909,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 80474,
+     "debtProceeds": 0,
+     "totalRevenue": 97316,
+     "futureProjectCosts": 526909,
+     "futureProjectRevenue": 181834,
+     "endingBalance": 345075,
+     "surplus": 0,
+     "worksheetIncrement": 80474,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 15145
+      },
+      {
+       "kind": "municipal",
+       "name": "FREDERIC",
+       "amount": 27845
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FREDERIC",
+       "amount": 36146
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1338
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48146-002",
+   "coMuniCode": "48146",
+   "municipality": "LUCK",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2002-09-04",
+   "terminationDate": "2036-09-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 8538400,
+     "baseValue": 5509600,
+     "increment": 3028800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 8741300,
+     "baseValue": 5509600,
+     "increment": 3231700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 9451700,
+     "baseValue": 5509600,
+     "increment": 3942100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 10766700,
+     "baseValue": 5509600,
+     "increment": 5257100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2002,
+     "currentValue": 19265200,
+     "baseValue": 5509600,
+     "increment": 13755600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2002,
+     "currentValue": 5509600,
+     "baseValue": 5509600,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2002,
+     "currentValue": 5509600,
+     "baseValue": 5509600,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 6303,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2250,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 340,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4393,
+     "surplus": 4393,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 4393,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1800,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 359,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2952,
+     "surplus": 2952,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2952,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1874,
+     "taxIncrement": 125465,
+     "debtProceeds": 0,
+     "totalRevenue": 125813,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 126891,
+     "surplus": 126891,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 126891,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 29961,
+     "debtInterest": 24824,
+     "totalExpenditures": 56536,
+     "taxIncrement": 58742,
+     "debtProceeds": 0,
+     "totalRevenue": 59090,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 129445,
+     "surplus": 129445,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 129445,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 30981,
+     "debtInterest": 23803,
+     "totalExpenditures": 60928,
+     "taxIncrement": 65194,
+     "debtProceeds": 0,
+     "totalRevenue": 65542,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 134059,
+     "surplus": 134059,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 134059,
+     "capitalExpenditures": 227544,
+     "adminCosts": 0,
+     "debtPrincipal": 32075,
+     "debtInterest": 22710,
+     "totalExpenditures": 284122,
+     "taxIncrement": 69679,
+     "debtProceeds": 155193,
+     "totalRevenue": 344813,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 194750,
+     "surplus": 194750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 194749,
+     "capitalExpenditures": 777450,
+     "adminCosts": 0,
+     "debtPrincipal": 33105,
+     "debtInterest": 55409,
+     "totalExpenditures": 868023,
+     "taxIncrement": 84431,
+     "debtProceeds": 186067,
+     "totalRevenue": 590074,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -83200,
+     "surplus": -83200,
+     "worksheetIncrement": 84431,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 15490
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 409
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 30259
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 36951
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1322
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -83200,
+     "capitalExpenditures": 430407,
+     "adminCosts": 0,
+     "debtPrincipal": 375354,
+     "debtInterest": 98269,
+     "totalExpenditures": 947006,
+     "taxIncrement": 224238,
+     "debtProceeds": 1655755,
+     "totalRevenue": 2045514,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1015308,
+     "surplus": 1015308,
+     "worksheetIncrement": 224238,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 39465
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 1110
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 82942
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 97424
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3297
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48146-003",
+   "coMuniCode": "48146",
+   "municipality": "LUCK",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2004-10-06",
+   "terminationDate": "2025-09-25",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 4481400,
+     "baseValue": 3522400,
+     "increment": 959000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 4781100,
+     "baseValue": 3522400,
+     "increment": 1258700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 5494700,
+     "baseValue": 3522400,
+     "increment": 1972300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 6467700,
+     "baseValue": 3522400,
+     "increment": 2945300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 13495400,
+     "baseValue": 3522400,
+     "increment": 9973000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 3522400,
+     "baseValue": 3522400,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 27168,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2250,
+     "taxIncrement": 2800,
+     "debtProceeds": 0,
+     "totalRevenue": 2800,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 27718,
+     "surplus": 27718,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 27718,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1800,
+     "taxIncrement": 9974,
+     "debtProceeds": 0,
+     "totalRevenue": 9974,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 35892,
+     "surplus": 35892,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 35892,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1874,
+     "taxIncrement": 16411,
+     "debtProceeds": 0,
+     "totalRevenue": 16411,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 50429,
+     "surplus": 50429,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 50429,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1751,
+     "taxIncrement": 18599,
+     "debtProceeds": 0,
+     "totalRevenue": 18599,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 67277,
+     "surplus": 67277,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 67277,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6144,
+     "taxIncrement": 25392,
+     "debtProceeds": 0,
+     "totalRevenue": 25392,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 86525,
+     "surplus": 86525,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 86525,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 121386,
+     "taxIncrement": 34861,
+     "debtProceeds": 0,
+     "totalRevenue": 34861,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 6156,
+     "debtInterest": 4587,
+     "totalExpenditures": 47303,
+     "taxIncrement": 47303,
+     "debtProceeds": 0,
+     "totalRevenue": 47303,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 47303,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 8678
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 229
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 16953
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 20702
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 741
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 6509,
+     "debtInterest": 4235,
+     "totalExpenditures": 12922,
+     "taxIncrement": 162576,
+     "debtProceeds": 0,
+     "totalRevenue": 162576,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 149654,
+     "surplus": 149654,
+     "worksheetIncrement": 162576,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 28612
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 805
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 60134
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 70634
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2391
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48146-004",
+   "coMuniCode": "48146",
+   "municipality": "LUCK",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2018-09-12",
+   "terminationDate": "2038-09-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 9213600,
+     "baseValue": 7693200,
+     "increment": 1520400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 9872700,
+     "baseValue": 7693200,
+     "increment": 2179500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 11116600,
+     "baseValue": 7693200,
+     "increment": 3423400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 12457000,
+     "baseValue": 7693200,
+     "increment": 4763800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 13894400,
+     "baseValue": 7421700,
+     "increment": 6472700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 9634500,
+     "baseValue": 7421700,
+     "increment": 2212800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 12660600,
+     "baseValue": 7421700,
+     "increment": 5238900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -8730,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8880,
+     "surplus": -8880,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -8880,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 37184,
+     "debtProceeds": 0,
+     "totalRevenue": 37184,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 28154,
+     "surplus": 28154,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 28154,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 9363,
+     "debtInterest": 7757,
+     "totalExpenditures": 17720,
+     "taxIncrement": 29487,
+     "debtProceeds": 0,
+     "totalRevenue": 29487,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 39921,
+     "surplus": 39921,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 39921,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 9682,
+     "debtInterest": 7438,
+     "totalExpenditures": 18765,
+     "taxIncrement": 43968,
+     "debtProceeds": 0,
+     "totalRevenue": 43968,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 65124,
+     "surplus": 65124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 65124,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10023,
+     "debtInterest": 7097,
+     "totalExpenditures": 18913,
+     "taxIncrement": 60510,
+     "debtProceeds": 0,
+     "totalRevenue": 60510,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 106721,
+     "surplus": 106721,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 106721,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10325,
+     "debtInterest": 6795,
+     "totalExpenditures": 19180,
+     "taxIncrement": 76509,
+     "debtProceeds": 0,
+     "totalRevenue": 76509,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 164050,
+     "surplus": 164050,
+     "worksheetIncrement": 76508,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 14037
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 370
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 27420
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 33484
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1198
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 164050,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10675,
+     "debtInterest": 6446,
+     "totalExpenditures": 19298,
+     "taxIncrement": 105515,
+     "debtProceeds": 0,
+     "totalRevenue": 105515,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 250267,
+     "surplus": 250267,
+     "worksheetIncrement": 105515,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 18570
+      },
+      {
+       "kind": "special",
+       "name": "BIG BUTTERNUT LAKE MGT. DISTRICT",
+       "amount": 522
+      },
+      {
+       "kind": "municipal",
+       "name": "LUCK",
+       "amount": 39028
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LUCK",
+       "amount": 45843
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1552
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48151-002",
+   "coMuniCode": "48151",
+   "municipality": "MILLTOWN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1994-05-09",
+   "terminationDate": "2021-04-15",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 4962300,
+     "baseValue": 22700,
+     "increment": 4939600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -234102,
+     "capitalExpenditures": 0,
+     "adminCosts": 911,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1061,
+     "taxIncrement": 133547,
+     "debtProceeds": 0,
+     "totalRevenue": 133743,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -101420,
+     "surplus": -101420,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -101420,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 136256,
+     "debtProceeds": 0,
+     "totalRevenue": 137623,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 35153,
+     "surplus": 35153,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 35153,
+     "capitalExpenditures": 0,
+     "adminCosts": 900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 126772,
+     "debtProceeds": 0,
+     "totalRevenue": 130585,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 164688,
+     "surplus": 164688,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48151-003",
+   "coMuniCode": "48151",
+   "municipality": "MILLTOWN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2004-07-12",
+   "terminationDate": "2031-07-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 847800,
+     "baseValue": 583200,
+     "increment": 264600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 1020500,
+     "baseValue": 583200,
+     "increment": 437300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 4707600,
+     "baseValue": 3546800,
+     "increment": 1160800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 6591500,
+     "baseValue": 3546800,
+     "increment": 3044700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 7195500,
+     "baseValue": 3546800,
+     "increment": 3648700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 7314700,
+     "baseValue": 3445200,
+     "increment": 3869500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 7706300,
+     "baseValue": 3445200,
+     "increment": 4261100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 47811,
+     "capitalExpenditures": 0,
+     "adminCosts": 411,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 561,
+     "taxIncrement": 6777,
+     "debtProceeds": 0,
+     "totalRevenue": 6803,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54053,
+     "surplus": 54053,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 54053,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 550,
+     "taxIncrement": 5966,
+     "debtProceeds": 0,
+     "totalRevenue": 6052,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59555,
+     "surplus": 59555,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 59555,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 550,
+     "taxIncrement": 5744,
+     "debtProceeds": 0,
+     "totalRevenue": 6042,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 65047,
+     "surplus": 65047,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 65047,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12217,
+     "taxIncrement": 6312,
+     "debtProceeds": 0,
+     "totalRevenue": 6823,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 59653,
+     "surplus": 59653,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 59653,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 900,
+     "taxIncrement": 9481,
+     "debtProceeds": 0,
+     "totalRevenue": 9779,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 68532,
+     "surplus": 68532,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 68532,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1462,
+     "taxIncrement": 21954,
+     "debtProceeds": 0,
+     "totalRevenue": 22252,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 89322,
+     "surplus": 89322,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 89322,
+     "capitalExpenditures": 69507,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 77988,
+     "taxIncrement": 49463,
+     "debtProceeds": 0,
+     "totalRevenue": 49761,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 61095,
+     "surplus": 61095,
+     "worksheetIncrement": 49463,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 8971
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 20361
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 19365
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 766
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 61095,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1313,
+     "taxIncrement": 55395,
+     "debtProceeds": 0,
+     "totalRevenue": 59636,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 119418,
+     "surplus": 119418,
+     "worksheetIncrement": 55395,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 10468
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 22716
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 21336
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 875
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48151-004",
+   "coMuniCode": "48151",
+   "municipality": "MILLTOWN",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2012-02-13",
+   "terminationDate": "2039-02-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 1680000,
+     "baseValue": 1027700,
+     "increment": 652300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 2023000,
+     "baseValue": 1027700,
+     "increment": 995300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 2206500,
+     "baseValue": 1027700,
+     "increment": 1178800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 3008400,
+     "baseValue": 1027700,
+     "increment": 1980700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 3345300,
+     "baseValue": 1027700,
+     "increment": 2317600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 3172300,
+     "baseValue": 887000,
+     "increment": 2285300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 3420600,
+     "baseValue": 887000,
+     "increment": 2533600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -36346,
+     "capitalExpenditures": 0,
+     "adminCosts": 412,
+     "debtPrincipal": 9675,
+     "debtInterest": 1710,
+     "totalExpenditures": 11947,
+     "taxIncrement": 15678,
+     "debtProceeds": 0,
+     "totalRevenue": 15690,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -32603,
+     "surplus": -32603,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -32603,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 9941,
+     "debtInterest": 1444,
+     "totalExpenditures": 11935,
+     "taxIncrement": 14035,
+     "debtProceeds": 0,
+     "totalRevenue": 14184,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -30354,
+     "surplus": -30354,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -30354,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 10211,
+     "debtInterest": 1174,
+     "totalExpenditures": 11935,
+     "taxIncrement": 14236,
+     "debtProceeds": 0,
+     "totalRevenue": 14248,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28041,
+     "surplus": -28041,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -28041,
+     "capitalExpenditures": 0,
+     "adminCosts": 137,
+     "debtPrincipal": 10495,
+     "debtInterest": 890,
+     "totalExpenditures": 12122,
+     "taxIncrement": 15562,
+     "debtProceeds": 0,
+     "totalRevenue": 15574,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -24589,
+     "surplus": -24589,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -24317,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 10784,
+     "debtInterest": 601,
+     "totalExpenditures": 12285,
+     "taxIncrement": 21578,
+     "debtProceeds": 0,
+     "totalRevenue": 21590,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15012,
+     "surplus": -15012,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -15012,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 11081,
+     "debtInterest": 305,
+     "totalExpenditures": 13256,
+     "taxIncrement": 22294,
+     "debtProceeds": 0,
+     "totalRevenue": 22306,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5962,
+     "surplus": -5962,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -5962,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1050,
+     "taxIncrement": 32178,
+     "debtProceeds": 0,
+     "totalRevenue": 32190,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 25178,
+     "surplus": 25178,
+     "worksheetIncrement": 32178,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 5836
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 13246
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 12598
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 498
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 25178,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1287,
+     "taxIncrement": 35186,
+     "debtProceeds": 0,
+     "totalRevenue": 36947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 60838,
+     "surplus": 60838,
+     "worksheetIncrement": 35186,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 6649
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 14429
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 13552
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 556
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48151-005",
+   "coMuniCode": "48151",
+   "municipality": "MILLTOWN",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2022-08-08",
+   "terminationDate": "2042-08-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 106500,
+     "baseValue": 75800,
+     "increment": 30700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 130500,
+     "baseValue": 75800,
+     "increment": 54700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 5854700,
+     "baseValue": 1858600,
+     "increment": 3996100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 7376700,
+     "baseValue": 1858600,
+     "increment": 5518100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -28337,
+     "capitalExpenditures": 29842,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31042,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -59379,
+     "surplus": -59379,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -59379,
+     "capitalExpenditures": 345994,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 447235,
+     "taxIncrement": 499,
+     "debtProceeds": 215283,
+     "totalRevenue": 314911,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -191703,
+     "surplus": -191703,
+     "worksheetIncrement": 499,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 91
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 205
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 195
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 8
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -191703,
+     "capitalExpenditures": 320294,
+     "adminCosts": 0,
+     "debtPrincipal": 21552,
+     "debtInterest": 24011,
+     "totalExpenditures": 393196,
+     "taxIncrement": 830,
+     "debtProceeds": 419421,
+     "totalRevenue": 553482,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -31417,
+     "surplus": -31417,
+     "worksheetIncrement": 830,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 157
+      },
+      {
+       "kind": "municipal",
+       "name": "MILLTOWN",
+       "amount": 340
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF UNITY (MILLTOWN)",
+       "amount": 320
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 13
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48165-001",
+   "coMuniCode": "48165",
+   "municipality": "OSCEOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1987-06-09",
+   "terminationDate": "2024-06-09",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 17000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 330211,
+     "taxIncrement": 319419,
+     "debtProceeds": 0,
+     "totalRevenue": 330211,
+     "futureProjectCosts": 649752,
+     "futureProjectRevenue": 649752,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 17000,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 325137,
+     "taxIncrement": 314084,
+     "debtProceeds": 0,
+     "totalRevenue": 325137,
+     "futureProjectCosts": 364701,
+     "futureProjectRevenue": 364701,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48165-002",
+   "coMuniCode": "48165",
+   "municipality": "OSCEOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1992-08-06",
+   "terminationDate": "2023-04-12",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1992,
+     "currentValue": 26939400,
+     "baseValue": 3751800,
+     "increment": 23187600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1992,
+     "currentValue": 29485300,
+     "baseValue": 3751800,
+     "increment": 25733500
+    },
+    {
+     "year": 2022,
+     "baseYear": 1992,
+     "currentValue": 28967700,
+     "baseValue": 3751800,
+     "increment": 25215900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 604891,
+     "capitalExpenditures": 0,
+     "adminCosts": 17000,
+     "debtPrincipal": 500000,
+     "debtInterest": 45130,
+     "totalExpenditures": 566352,
+     "taxIncrement": 361150,
+     "debtProceeds": 0,
+     "totalRevenue": 682976,
+     "futureProjectCosts": 2044037,
+     "futureProjectRevenue": 1322522,
+     "endingBalance": 721515,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 721515,
+     "capitalExpenditures": 0,
+     "adminCosts": 17000,
+     "debtPrincipal": 770026,
+     "debtInterest": 28646,
+     "totalExpenditures": 822461,
+     "taxIncrement": 354525,
+     "debtProceeds": 233000,
+     "totalRevenue": 921652,
+     "futureProjectCosts": 1458697,
+     "futureProjectRevenue": 637991,
+     "endingBalance": 820706,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 820705,
+     "capitalExpenditures": 0,
+     "adminCosts": 17564,
+     "debtPrincipal": 590000,
+     "debtInterest": 19912,
+     "totalExpenditures": 629226,
+     "taxIncrement": 521432,
+     "debtProceeds": 0,
+     "totalRevenue": 885872,
+     "futureProjectCosts": 1546204,
+     "futureProjectRevenue": 468853,
+     "endingBalance": 1077351,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1077351,
+     "capitalExpenditures": 0,
+     "adminCosts": 19000,
+     "debtPrincipal": 80000,
+     "debtInterest": 3600,
+     "totalExpenditures": 599041,
+     "taxIncrement": 469853,
+     "debtProceeds": 0,
+     "totalRevenue": 479440,
+     "futureProjectCosts": 1435949,
+     "futureProjectRevenue": 478199,
+     "endingBalance": 957750,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 959320,
+     "capitalExpenditures": 0,
+     "adminCosts": 43150,
+     "debtPrincipal": 80000,
+     "debtInterest": 1200,
+     "totalExpenditures": 125850,
+     "taxIncrement": 480362,
+     "debtProceeds": 0,
+     "totalRevenue": 500785,
+     "futureProjectCosts": 1743600,
+     "futureProjectRevenue": 409345,
+     "endingBalance": 1334255,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48165-003",
+   "coMuniCode": "48165",
+   "municipality": "OSCEOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2020-09-23",
+   "terminationDate": "2040-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 6789800,
+     "baseValue": 3276800,
+     "increment": 3513000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6894400,
+     "baseValue": 3276800,
+     "increment": 3617600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 6163100,
+     "baseValue": 3276800,
+     "increment": 2886300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 9035800,
+     "baseValue": 5092400,
+     "increment": 3943400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 12234800,
+     "baseValue": 5092400,
+     "increment": 7142400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 12863800,
+     "baseValue": 5092400,
+     "increment": 7771400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4221,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 9112939,
+     "futureProjectRevenue": 8997478,
+     "endingBalance": -4221,
+     "surplus": -119682,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 5221,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7371,
+     "taxIncrement": 65576,
+     "debtProceeds": 0,
+     "totalRevenue": 65576,
+     "futureProjectCosts": 8874705,
+     "futureProjectRevenue": 8948259,
+     "endingBalance": 58205,
+     "surplus": 131759,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 58206,
+     "capitalExpenditures": 28503,
+     "adminCosts": 750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29403,
+     "taxIncrement": 58009,
+     "debtProceeds": 0,
+     "totalRevenue": 58009,
+     "futureProjectCosts": 4700000,
+     "futureProjectRevenue": 4754510,
+     "endingBalance": 86812,
+     "surplus": 141322,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 86812,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2735,
+     "taxIncrement": 43085,
+     "debtProceeds": 0,
+     "totalRevenue": 43085,
+     "futureProjectCosts": 4100000,
+     "futureProjectRevenue": 4997210,
+     "endingBalance": 127162,
+     "surplus": 1024372,
+     "worksheetIncrement": 43085,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 8505
+      },
+      {
+       "kind": "municipal",
+       "name": "OSCEOLA",
+       "amount": 13831
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OSCEOLA",
+       "amount": 20023
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 726
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 127162,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2150,
+     "taxIncrement": 53713,
+     "debtProceeds": 0,
+     "totalRevenue": 53713,
+     "futureProjectCosts": 4058920,
+     "futureProjectRevenue": 4780284,
+     "endingBalance": 178725,
+     "surplus": 900089,
+     "worksheetIncrement": 53713,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 10702
+      },
+      {
+       "kind": "municipal",
+       "name": "OSCEOLA",
+       "amount": 19316
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OSCEOLA",
+       "amount": 22750
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 945
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48165-004",
+   "coMuniCode": "48165",
+   "municipality": "OSCEOLA",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2024-09-30",
+   "terminationDate": "2044-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 25043700,
+     "baseValue": 22269500,
+     "increment": 2774200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 26324700,
+     "baseValue": 22269500,
+     "increment": 4055200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -6082,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 15127,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 7395000,
+     "futureProjectRevenue": 8724813,
+     "endingBalance": -21209,
+     "surplus": 1308604,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48281-001",
+   "coMuniCode": "48281",
+   "municipality": "SAINT CROIX FALLS",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "1993-03-22",
+   "terminationDate": "2020-03-22",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 755819,
+     "capitalExpenditures": 112250,
+     "adminCosts": 0,
+     "debtPrincipal": 663000,
+     "debtInterest": 82198,
+     "totalExpenditures": 858228,
+     "taxIncrement": 1227409,
+     "debtProceeds": 0,
+     "totalRevenue": 1234422,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1132013,
+     "surplus": 1132013,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1132013,
+     "capitalExpenditures": 108850,
+     "adminCosts": 0,
+     "debtPrincipal": 667000,
+     "debtInterest": 63495,
+     "totalExpenditures": 862689,
+     "taxIncrement": 1242850,
+     "debtProceeds": 0,
+     "totalRevenue": 1257995,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1527319,
+     "surplus": 1527319,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "48281-002",
+   "coMuniCode": "48281",
+   "municipality": "SAINT CROIX FALLS",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "POLK",
+   "createdDate": "2023-09-26",
+   "terminationDate": "2050-09-26",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 825000,
+     "baseValue": 1080900,
+     "increment": -255900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 3371100,
+     "baseValue": 1080900,
+     "increment": 2290200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 2576300,
+     "baseValue": 1080900,
+     "increment": 1495400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -14454,
+     "capitalExpenditures": 11408,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12608,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27062,
+     "surplus": -27062,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -27062,
+     "capitalExpenditures": 15382,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 31170,
+     "taxIncrement": 0,
+     "debtProceeds": 445000,
+     "totalRevenue": 448226,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 389994,
+     "surplus": 389994,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "48168-003",
+   "coMuniCode": "48168",
+   "municipality": "TURTLE LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2008-11-17",
+   "terminationDate": "2031-11-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 17635700,
+     "baseValue": 4222500,
+     "increment": 13413200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 11916700,
+     "baseValue": 4222500,
+     "increment": 7694200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 14106700,
+     "baseValue": 4222500,
+     "increment": 9884200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 17888900,
+     "baseValue": 4222500,
+     "increment": 13666400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 17536500,
+     "baseValue": 4222500,
+     "increment": 13314000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 19263600,
+     "baseValue": 4222500,
+     "increment": 15041100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 19906100,
+     "baseValue": 4222500,
+     "increment": 15683600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 348939,
+     "capitalExpenditures": 332179,
+     "adminCosts": 147,
+     "debtPrincipal": 46763,
+     "debtInterest": 25451,
+     "totalExpenditures": 674558,
+     "taxIncrement": 481007,
+     "debtProceeds": 0,
+     "totalRevenue": 482584,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 156965,
+     "surplus": 156965,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 156965,
+     "capitalExpenditures": 188120,
+     "adminCosts": 4948,
+     "debtPrincipal": 48517,
+     "debtInterest": 23697,
+     "totalExpenditures": 296110,
+     "taxIncrement": 260945,
+     "debtProceeds": 0,
+     "totalRevenue": 376420,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 237275,
+     "surplus": 889775,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 237275,
+     "capitalExpenditures": 122773,
+     "adminCosts": 0,
+     "debtPrincipal": 50276,
+     "debtInterest": 21938,
+     "totalExpenditures": 209013,
+     "taxIncrement": 394564,
+     "debtProceeds": 0,
+     "totalRevenue": 539315,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 567577,
+     "surplus": 1220077,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 567577,
+     "capitalExpenditures": 460560,
+     "adminCosts": 0,
+     "debtPrincipal": 52222,
+     "debtInterest": 19992,
+     "totalExpenditures": 545983,
+     "taxIncrement": 297149,
+     "debtProceeds": 0,
+     "totalRevenue": 499621,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 521215,
+     "surplus": 1173715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 521215,
+     "capitalExpenditures": 8484,
+     "adminCosts": 0,
+     "debtPrincipal": 54180,
+     "debtInterest": 18034,
+     "totalExpenditures": 89513,
+     "taxIncrement": 157138,
+     "debtProceeds": 0,
+     "totalRevenue": 302048,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 733750,
+     "surplus": 1386250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 733749,
+     "capitalExpenditures": 320521,
+     "adminCosts": 0,
+     "debtPrincipal": 56212,
+     "debtInterest": 16002,
+     "totalExpenditures": 397639,
+     "taxIncrement": 166136,
+     "debtProceeds": 0,
+     "totalRevenue": 314743,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 650853,
+     "surplus": 1303353,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 650853,
+     "capitalExpenditures": 90765,
+     "adminCosts": 0,
+     "debtPrincipal": 58282,
+     "debtInterest": 13932,
+     "totalExpenditures": 169876,
+     "taxIncrement": 223012,
+     "debtProceeds": 1170000,
+     "totalRevenue": 1542054,
+     "futureProjectCosts": 1938142,
+     "futureProjectRevenue": 1872613,
+     "endingBalance": 2023031,
+     "surplus": 1957502,
+     "worksheetIncrement": 223012,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 79
+      },
+      {
+       "kind": "municipal",
+       "name": "TURTLE LAKE",
+       "amount": 96982
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TURTLE LAKE",
+       "amount": 82239
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3444
+      },
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 40268
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2023030,
+     "capitalExpenditures": 1109633,
+     "adminCosts": 0,
+     "debtPrincipal": 167153,
+     "debtInterest": 78022,
+     "totalExpenditures": 1361971,
+     "taxIncrement": 206052,
+     "debtProceeds": 0,
+     "totalRevenue": 364394,
+     "futureProjectCosts": 1590752,
+     "futureProjectRevenue": 1436715,
+     "endingBalance": 1025453,
+     "surplus": 871416,
+     "worksheetIncrement": 206052,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 103
+      },
+      {
+       "kind": "municipal",
+       "name": "TURTLE LAKE",
+       "amount": 86384
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TURTLE LAKE",
+       "amount": 80234
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3199
+      },
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 36132
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

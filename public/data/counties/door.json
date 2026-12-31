@@ -1,0 +1,2290 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "DOOR",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "15014-001A",
+   "coMuniCode": "15014",
+   "municipality": "GIBRALTAR",
+   "muniType": "TOWN",
+   "tidNumber": "001A",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2022-06-08",
+   "terminationDate": "2032-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 55580300,
+     "baseValue": 54250300,
+     "increment": 1330000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 70584700,
+     "baseValue": 54144800,
+     "increment": 16439900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 80838800,
+     "baseValue": 54144800,
+     "increment": 26694000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 94879800,
+     "baseValue": 54144800,
+     "increment": 40735000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -1843,
+     "capitalExpenditures": 267183,
+     "adminCosts": 4612,
+     "debtPrincipal": 65702,
+     "debtInterest": 1674,
+     "totalExpenditures": 339171,
+     "taxIncrement": 0,
+     "debtProceeds": 4200000,
+     "totalRevenue": 4221172,
+     "futureProjectCosts": 7494158,
+     "futureProjectRevenue": 3614000,
+     "endingBalance": 3880158,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3880159,
+     "capitalExpenditures": 2631604,
+     "adminCosts": 276,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2632030,
+     "taxIncrement": 11162,
+     "debtProceeds": 0,
+     "totalRevenue": 667875,
+     "futureProjectCosts": 4862128,
+     "futureProjectRevenue": 2946124,
+     "endingBalance": 1916004,
+     "surplus": 0,
+     "worksheetIncrement": 11161,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 3473
+      },
+      {
+       "kind": "municipal",
+       "name": "GIBRALTAR",
+       "amount": 3251
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 3639
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 799
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1916004,
+     "capitalExpenditures": 1541549,
+     "adminCosts": 0,
+     "debtPrincipal": 36681,
+     "debtInterest": 340747,
+     "totalExpenditures": 2115986,
+     "taxIncrement": 128081,
+     "debtProceeds": 0,
+     "totalRevenue": 1147748,
+     "futureProjectCosts": 5725564,
+     "futureProjectRevenue": 4911980,
+     "endingBalance": 947766,
+     "surplus": 134182,
+     "worksheetIncrement": 128082,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 39851
+      },
+      {
+       "kind": "municipal",
+       "name": "GIBRALTAR",
+       "amount": 36377
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 42596
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 9257
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15181-001",
+   "coMuniCode": "15181",
+   "municipality": "SISTER BAY",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2008-08-21",
+   "terminationDate": "2028-08-21",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 62020600,
+     "baseValue": 44718300,
+     "increment": 17302300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 102181800,
+     "baseValue": 44718300,
+     "increment": 57463500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 116602700,
+     "baseValue": 44718300,
+     "increment": 71884400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 122763900,
+     "baseValue": 44718300,
+     "increment": 78045600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 200307100,
+     "baseValue": 42846400,
+     "increment": 157460700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 168917900,
+     "baseValue": 42846400,
+     "increment": 126071500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 192406400,
+     "baseValue": 42846400,
+     "increment": 149560000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -66538,
+     "capitalExpenditures": 65699,
+     "adminCosts": 35849,
+     "debtPrincipal": 196826,
+     "debtInterest": 112929,
+     "totalExpenditures": 438891,
+     "taxIncrement": 123767,
+     "debtProceeds": 0,
+     "totalRevenue": 592071,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 86642,
+     "surplus": 86642,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 86642,
+     "capitalExpenditures": 170749,
+     "adminCosts": 33998,
+     "debtPrincipal": 686254,
+     "debtInterest": 106543,
+     "totalExpenditures": 1017264,
+     "taxIncrement": 160365,
+     "debtProceeds": 0,
+     "totalRevenue": 989288,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 58666,
+     "surplus": 58666,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 58666,
+     "capitalExpenditures": 0,
+     "adminCosts": 24763,
+     "debtPrincipal": 214331,
+     "debtInterest": 12789,
+     "totalExpenditures": 263824,
+     "taxIncrement": 230392,
+     "debtProceeds": 0,
+     "totalRevenue": 488780,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 283622,
+     "surplus": 283622,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 283622,
+     "capitalExpenditures": 0,
+     "adminCosts": 12145,
+     "debtPrincipal": 247146,
+     "debtInterest": 80063,
+     "totalExpenditures": 354408,
+     "taxIncrement": 241314,
+     "debtProceeds": 0,
+     "totalRevenue": 601240,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 530454,
+     "surplus": 530454,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 530454,
+     "capitalExpenditures": 1375410,
+     "adminCosts": 37171,
+     "debtPrincipal": 245000,
+     "debtInterest": 73050,
+     "totalExpenditures": 1872992,
+     "taxIncrement": 808089,
+     "debtProceeds": 0,
+     "totalRevenue": 1872514,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 529976,
+     "surplus": 529976,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 529976,
+     "capitalExpenditures": 683648,
+     "adminCosts": 61875,
+     "debtPrincipal": 0,
+     "debtInterest": 68050,
+     "totalExpenditures": 813756,
+     "taxIncrement": 886200,
+     "debtProceeds": 0,
+     "totalRevenue": 1063468,
+     "futureProjectCosts": 7538296,
+     "futureProjectRevenue": 8268312,
+     "endingBalance": 779688,
+     "surplus": 1509704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 827740,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 442568,
+     "taxIncrement": 824421,
+     "debtProceeds": 0,
+     "totalRevenue": 863396,
+     "futureProjectCosts": 7890608,
+     "futureProjectRevenue": 7044021,
+     "endingBalance": 1248568,
+     "surplus": 401981,
+     "worksheetIncrement": 824421,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 203773
+      },
+      {
+       "kind": "municipal",
+       "name": "SISTER BAY",
+       "amount": 360239
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 213535
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 46874
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1248568,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 57300,
+     "totalExpenditures": 1051637,
+     "taxIncrement": 1623127,
+     "debtProceeds": 0,
+     "totalRevenue": 1668477,
+     "futureProjectCosts": 6943158,
+     "futureProjectRevenue": 8126778,
+     "endingBalance": 1865408,
+     "surplus": 3049028,
+     "worksheetIncrement": 1623127,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 381697
+      },
+      {
+       "kind": "municipal",
+       "name": "SISTER BAY",
+       "amount": 744783
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 407982
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 88665
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15181-002",
+   "coMuniCode": "15181",
+   "municipality": "SISTER BAY",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2018-05-24",
+   "terminationDate": "2038-05-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 9665000,
+     "baseValue": 9649500,
+     "increment": 15500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 14103600,
+     "baseValue": 9649500,
+     "increment": 4454100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 14768200,
+     "baseValue": 9649500,
+     "increment": 5118700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 15874600,
+     "baseValue": 9649500,
+     "increment": 6225100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 21455200,
+     "baseValue": 9301500,
+     "increment": 12153700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 19137300,
+     "baseValue": 9301500,
+     "increment": 9835800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 22176100,
+     "baseValue": 9301500,
+     "increment": 12874600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -51804,
+     "capitalExpenditures": 0,
+     "adminCosts": 20713,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26785,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -78589,
+     "surplus": -78589,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -78589,
+     "capitalExpenditures": 0,
+     "adminCosts": 14036,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26795,
+     "taxIncrement": 4928,
+     "debtProceeds": 0,
+     "totalRevenue": 5014,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -100370,
+     "surplus": -100370,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -100370,
+     "capitalExpenditures": 0,
+     "adminCosts": 13174,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14211,
+     "taxIncrement": 216,
+     "debtProceeds": 0,
+     "totalRevenue": 256,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -114325,
+     "surplus": -114325,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -114325,
+     "capitalExpenditures": 0,
+     "adminCosts": 5994,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6838,
+     "taxIncrement": 62636,
+     "debtProceeds": 0,
+     "totalRevenue": 62747,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58416,
+     "surplus": -58416,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -58416,
+     "capitalExpenditures": 0,
+     "adminCosts": 9251,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9251,
+     "taxIncrement": 63104,
+     "debtProceeds": 0,
+     "totalRevenue": 63215,
+     "futureProjectCosts": 179080,
+     "futureProjectRevenue": 1262656,
+     "endingBalance": -4452,
+     "surplus": 1079124,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -4452,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24792,
+     "taxIncrement": 65758,
+     "debtProceeds": 0,
+     "totalRevenue": 65864,
+     "futureProjectCosts": 398892,
+     "futureProjectRevenue": 2036808,
+     "endingBalance": 36620,
+     "surplus": 1674536,
+     "worksheetIncrement": 65758,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 16253
+      },
+      {
+       "kind": "municipal",
+       "name": "SISTER BAY",
+       "amount": 28734
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 17032
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3739
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 36620,
+     "capitalExpenditures": 0,
+     "adminCosts": 7390,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 7540,
+     "taxIncrement": 125282,
+     "debtProceeds": 0,
+     "totalRevenue": 125388,
+     "futureProjectCosts": 374100,
+     "futureProjectRevenue": 1396497,
+     "endingBalance": 154468,
+     "surplus": 1176865,
+     "worksheetIncrement": 125282,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 29462
+      },
+      {
+       "kind": "municipal",
+       "name": "SISTER BAY",
+       "amount": 57486
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF GIBRALTAR AREA",
+       "amount": 31490
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 6844
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-001",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "1991-09-20",
+   "terminationDate": "2023-04-15",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1991,
+     "currentValue": 45965200,
+     "baseValue": 9634200,
+     "increment": 36331000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1991,
+     "currentValue": 46586200,
+     "baseValue": 9634200,
+     "increment": 36952000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1991,
+     "currentValue": 50629100,
+     "baseValue": 9634200,
+     "increment": 40994900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 252715,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 778596,
+     "taxIncrement": 778596,
+     "debtProceeds": 0,
+     "totalRevenue": 820653,
+     "futureProjectCosts": 7992138,
+     "futureProjectRevenue": 8294326,
+     "endingBalance": 294772,
+     "surplus": 596960,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 294773,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 799214,
+     "taxIncrement": 799214,
+     "debtProceeds": 0,
+     "totalRevenue": 856133,
+     "futureProjectCosts": 7277729,
+     "futureProjectRevenue": 7551628,
+     "endingBalance": 351692,
+     "surplus": 625591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 351692,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 808637,
+     "taxIncrement": 808637,
+     "debtProceeds": 0,
+     "totalRevenue": 858462,
+     "futureProjectCosts": 7106387,
+     "futureProjectRevenue": 7499844,
+     "endingBalance": 401517,
+     "surplus": 794974,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 401517,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 888298,
+     "taxIncrement": 888298,
+     "debtProceeds": 0,
+     "totalRevenue": 940601,
+     "futureProjectCosts": 6895620,
+     "futureProjectRevenue": 6441800,
+     "endingBalance": 453820,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 453820,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1349058,
+     "taxIncrement": 841255,
+     "debtProceeds": 0,
+     "totalRevenue": 895238,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "15281-002",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "1994-09-06",
+   "terminationDate": "2027-04-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 83481200,
+     "baseValue": 16123000,
+     "increment": 67358200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1994,
+     "currentValue": 58366600,
+     "baseValue": 16123000,
+     "increment": 42243600
+    },
+    {
+     "year": 2022,
+     "baseYear": 1994,
+     "currentValue": 85234500,
+     "baseValue": 16123000,
+     "increment": 69111500
+    },
+    {
+     "year": 2023,
+     "baseYear": 1994,
+     "currentValue": 100780500,
+     "baseValue": 16123000,
+     "increment": 84657500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1994,
+     "currentValue": 110018200,
+     "baseValue": 14128800,
+     "increment": 95889400
+    },
+    {
+     "year": 2025,
+     "baseYear": 1994,
+     "currentValue": 114667300,
+     "baseValue": 14128800,
+     "increment": 100538500
+    },
+    {
+     "year": 2026,
+     "baseYear": 1994,
+     "currentValue": 120631000,
+     "baseValue": 14128800,
+     "increment": 106502200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1353488,
+     "capitalExpenditures": 0,
+     "adminCosts": 362,
+     "debtPrincipal": 1087771,
+     "debtInterest": 390814,
+     "totalExpenditures": 1479271,
+     "taxIncrement": 1252320,
+     "debtProceeds": 0,
+     "totalRevenue": 1879870,
+     "futureProjectCosts": 18062610,
+     "futureProjectRevenue": 25093675,
+     "endingBalance": 1754087,
+     "surplus": 8785152,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1754087,
+     "capitalExpenditures": 0,
+     "adminCosts": 856,
+     "debtPrincipal": 1069659,
+     "debtInterest": 367279,
+     "totalExpenditures": 1439046,
+     "taxIncrement": 1284377,
+     "debtProceeds": 0,
+     "totalRevenue": 2181583,
+     "futureProjectCosts": 16627921,
+     "futureProjectRevenue": 23529759,
+     "endingBalance": 2496624,
+     "surplus": 9398462,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 2496624,
+     "capitalExpenditures": 0,
+     "adminCosts": 886,
+     "debtPrincipal": 3076601,
+     "debtInterest": 347230,
+     "totalExpenditures": 3538129,
+     "taxIncrement": 1321145,
+     "debtProceeds": 1993938,
+     "totalRevenue": 4196930,
+     "futureProjectCosts": 15158599,
+     "futureProjectRevenue": 26108309,
+     "endingBalance": 3155425,
+     "surplus": 14105135,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 3155425,
+     "capitalExpenditures": 0,
+     "adminCosts": 1082,
+     "debtPrincipal": 3643722,
+     "debtInterest": 330970,
+     "totalExpenditures": 3989918,
+     "taxIncrement": 1646918,
+     "debtProceeds": 2071409,
+     "totalRevenue": 4689524,
+     "futureProjectCosts": 13222625,
+     "futureProjectRevenue": 14310191,
+     "endingBalance": 3855031,
+     "surplus": 4942597,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3855031,
+     "capitalExpenditures": 0,
+     "adminCosts": 1607,
+     "debtPrincipal": 2210954,
+     "debtInterest": 271064,
+     "totalExpenditures": 2483775,
+     "taxIncrement": 961724,
+     "debtProceeds": 0,
+     "totalRevenue": 2431080,
+     "futureProjectCosts": 10910486,
+     "futureProjectRevenue": 13676091,
+     "endingBalance": 3802336,
+     "surplus": 6567941,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3802336,
+     "capitalExpenditures": 0,
+     "adminCosts": 2371,
+     "debtPrincipal": 1180000,
+     "debtInterest": 209884,
+     "totalExpenditures": 1392405,
+     "taxIncrement": 1388327,
+     "debtProceeds": 0,
+     "totalRevenue": 1672009,
+     "futureProjectCosts": 9465830,
+     "futureProjectRevenue": 13928619,
+     "endingBalance": 4081940,
+     "surplus": 8544729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 4081940,
+     "capitalExpenditures": 0,
+     "adminCosts": 4427,
+     "debtPrincipal": 1220000,
+     "debtInterest": 186039,
+     "totalExpenditures": 1410851,
+     "taxIncrement": 1422085,
+     "debtProceeds": 0,
+     "totalRevenue": 1735944,
+     "futureProjectCosts": 4403820,
+     "futureProjectRevenue": 4871111,
+     "endingBalance": 4407033,
+     "surplus": 4874324,
+     "worksheetIncrement": 1422084,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 220762
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 511197
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 639281
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 50845
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 4407034,
+     "capitalExpenditures": 0,
+     "adminCosts": 2163,
+     "debtPrincipal": 1255000,
+     "debtInterest": 155441,
+     "totalExpenditures": 1412837,
+     "taxIncrement": 1542852,
+     "debtProceeds": 0,
+     "totalRevenue": 1869804,
+     "futureProjectCosts": 6290227,
+     "futureProjectRevenue": 1602078,
+     "endingBalance": 4864001,
+     "surplus": 175852,
+     "worksheetIncrement": 1542851,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 232158
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 548773
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 707926
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 53995
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-003",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2008-09-24",
+   "terminationDate": "2027-04-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 3401200,
+     "baseValue": 916900,
+     "increment": 2484300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 3937000,
+     "baseValue": 916900,
+     "increment": 3020100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 4688000,
+     "baseValue": 916900,
+     "increment": 3771100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 5848400,
+     "baseValue": 916900,
+     "increment": 4931500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 6450700,
+     "baseValue": 820400,
+     "increment": 5630300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 7455100,
+     "baseValue": 820400,
+     "increment": 6634700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 5965900,
+     "baseValue": 820400,
+     "increment": 5145500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 805918,
+     "capitalExpenditures": 0,
+     "adminCosts": 231,
+     "debtPrincipal": 100000,
+     "debtInterest": 52488,
+     "totalExpenditures": 153987,
+     "taxIncrement": 40212,
+     "debtProceeds": 0,
+     "totalRevenue": 305182,
+     "futureProjectCosts": 1726670,
+     "futureProjectRevenue": 1020651,
+     "endingBalance": 957113,
+     "surplus": 251094,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 957113,
+     "capitalExpenditures": 1375,
+     "adminCosts": 1318,
+     "debtPrincipal": 60000,
+     "debtInterest": 49863,
+     "totalExpenditures": 112706,
+     "taxIncrement": 45199,
+     "debtProceeds": 0,
+     "totalRevenue": 71016,
+     "futureProjectCosts": 1617283,
+     "futureProjectRevenue": 985417,
+     "endingBalance": 915423,
+     "surplus": 283557,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 915422,
+     "capitalExpenditures": 6887,
+     "adminCosts": 667,
+     "debtPrincipal": 60000,
+     "debtInterest": 48287,
+     "totalExpenditures": 115991,
+     "taxIncrement": 47818,
+     "debtProceeds": 0,
+     "totalRevenue": 52395,
+     "futureProjectCosts": 1509470,
+     "futureProjectRevenue": 1120439,
+     "endingBalance": 851826,
+     "surplus": 462795,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 851826,
+     "capitalExpenditures": 8575,
+     "adminCosts": 541,
+     "debtPrincipal": 65000,
+     "debtInterest": 46713,
+     "totalExpenditures": 120979,
+     "taxIncrement": 60742,
+     "debtProceeds": 0,
+     "totalRevenue": 61235,
+     "futureProjectCosts": 1398233,
+     "futureProjectRevenue": 1169055,
+     "endingBalance": 792082,
+     "surplus": 562904,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 792082,
+     "capitalExpenditures": 0,
+     "adminCosts": 809,
+     "debtPrincipal": 70000,
+     "debtInterest": 44665,
+     "totalExpenditures": 115624,
+     "taxIncrement": 68756,
+     "debtProceeds": 0,
+     "totalRevenue": 81243,
+     "futureProjectCosts": 1284043,
+     "futureProjectRevenue": 1156872,
+     "endingBalance": 757701,
+     "surplus": 630530,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 757701,
+     "capitalExpenditures": 0,
+     "adminCosts": 727,
+     "debtPrincipal": 70000,
+     "debtInterest": 42460,
+     "totalExpenditures": 113337,
+     "taxIncrement": 75754,
+     "debtProceeds": 0,
+     "totalRevenue": 115261,
+     "futureProjectCosts": 1172058,
+     "futureProjectRevenue": 1194001,
+     "endingBalance": 759625,
+     "surplus": 781568,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 759625,
+     "capitalExpenditures": 0,
+     "adminCosts": 995,
+     "debtPrincipal": 75000,
+     "debtInterest": 39975,
+     "totalExpenditures": 116120,
+     "taxIncrement": 82840,
+     "debtProceeds": 0,
+     "totalRevenue": 124720,
+     "futureProjectCosts": 225676,
+     "futureProjectRevenue": 189817,
+     "endingBalance": 768225,
+     "surplus": 732366,
+     "worksheetIncrement": 82840,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 12860
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 29778
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 37240
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2962
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 768225,
+     "capitalExpenditures": 0,
+     "adminCosts": 1112,
+     "debtPrincipal": 75000,
+     "debtInterest": 37313,
+     "totalExpenditures": 113575,
+     "taxIncrement": 90591,
+     "debtProceeds": 0,
+     "totalRevenue": 125396,
+     "futureProjectCosts": 801578,
+     "futureProjectRevenue": 103108,
+     "endingBalance": 780046,
+     "surplus": 81576,
+     "worksheetIncrement": 90591,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 13632
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 32222
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 41567
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3170
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-004",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2013-03-19",
+   "terminationDate": "2040-03-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 6519100,
+     "baseValue": 415900,
+     "increment": 6103200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 4664400,
+     "baseValue": 415900,
+     "increment": 4248500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 6732200,
+     "baseValue": 415900,
+     "increment": 6316300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 7942600,
+     "baseValue": 415900,
+     "increment": 7526700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 8649100,
+     "baseValue": 407500,
+     "increment": 8241600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 8651200,
+     "baseValue": 407500,
+     "increment": 8243700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 2727900,
+     "baseValue": 407500,
+     "increment": 2320400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1583336,
+     "capitalExpenditures": 408,
+     "adminCosts": 17283,
+     "debtPrincipal": 0,
+     "debtInterest": 66775,
+     "totalExpenditures": 494679,
+     "taxIncrement": 46446,
+     "debtProceeds": 0,
+     "totalRevenue": 76297,
+     "futureProjectCosts": 21110682,
+     "futureProjectRevenue": 18922523,
+     "endingBalance": 1164954,
+     "surplus": -1023205,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 351216,
+     "capitalExpenditures": 0,
+     "adminCosts": 32859,
+     "debtPrincipal": 0,
+     "debtInterest": 66625,
+     "totalExpenditures": 304871,
+     "taxIncrement": 105843,
+     "debtProceeds": 0,
+     "totalRevenue": 133475,
+     "futureProjectCosts": 9192945,
+     "futureProjectRevenue": 7026296,
+     "endingBalance": 179820,
+     "surplus": -1986829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 993557,
+     "capitalExpenditures": 220695,
+     "adminCosts": 37523,
+     "debtPrincipal": 3315000,
+     "debtInterest": 98072,
+     "totalExpenditures": 4182588,
+     "taxIncrement": 129127,
+     "debtProceeds": 3415000,
+     "totalRevenue": 3687028,
+     "futureProjectCosts": 8914715,
+     "futureProjectRevenue": 6923811,
+     "endingBalance": 497997,
+     "surplus": -1492907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 497997,
+     "capitalExpenditures": 1116503,
+     "adminCosts": 15607,
+     "debtPrincipal": 150000,
+     "debtInterest": 61138,
+     "totalExpenditures": 1605709,
+     "taxIncrement": 149224,
+     "debtProceeds": 1000000,
+     "totalRevenue": 1594860,
+     "futureProjectCosts": 9711140,
+     "futureProjectRevenue": 5618642,
+     "endingBalance": 487148,
+     "surplus": -3605350,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 487148,
+     "capitalExpenditures": 138647,
+     "adminCosts": 24208,
+     "debtPrincipal": 150000,
+     "debtInterest": 80992,
+     "totalExpenditures": 536086,
+     "taxIncrement": 96722,
+     "debtProceeds": 0,
+     "totalRevenue": 603420,
+     "futureProjectCosts": 6115581,
+     "futureProjectRevenue": 3093188,
+     "endingBalance": 554482,
+     "surplus": -2467911,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 554482,
+     "capitalExpenditures": 18841,
+     "adminCosts": 11960,
+     "debtPrincipal": 150000,
+     "debtInterest": 78009,
+     "totalExpenditures": 539960,
+     "taxIncrement": 126883,
+     "debtProceeds": 0,
+     "totalRevenue": 754877,
+     "futureProjectCosts": 5668867,
+     "futureProjectRevenue": 2873786,
+     "endingBalance": 769399,
+     "surplus": -2025682,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 769399,
+     "capitalExpenditures": 293410,
+     "adminCosts": 9087,
+     "debtPrincipal": 155000,
+     "debtInterest": 76284,
+     "totalExpenditures": 686922,
+     "taxIncrement": 126434,
+     "debtProceeds": 0,
+     "totalRevenue": 383591,
+     "futureProjectCosts": 7761641,
+     "futureProjectRevenue": 5322426,
+     "endingBalance": 466068,
+     "surplus": -1973147,
+     "worksheetIncrement": 126434,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 19627
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 45449
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 56837
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4521
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 466068,
+     "capitalExpenditures": 119,
+     "adminCosts": 15068,
+     "debtPrincipal": 155000,
+     "debtInterest": 74347,
+     "totalExpenditures": 359557,
+     "taxIncrement": 132606,
+     "debtProceeds": 0,
+     "totalRevenue": 271272,
+     "futureProjectCosts": 7199930,
+     "futureProjectRevenue": 4794359,
+     "endingBalance": 377783,
+     "surplus": -2027788,
+     "worksheetIncrement": 132607,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 19954
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 47166
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 60845
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4641
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-005",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2021-09-07",
+   "terminationDate": "2041-09-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 480200,
+     "baseValue": 0,
+     "increment": 480200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 1744600,
+     "baseValue": 0,
+     "increment": 1744600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 5269800,
+     "baseValue": 0,
+     "increment": 5269800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 5273200,
+     "baseValue": 0,
+     "increment": 5273200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 6380200,
+     "baseValue": 0,
+     "increment": 6380200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -10604,
+     "capitalExpenditures": 187120,
+     "adminCosts": 4562,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 192460,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 770878,
+     "futureProjectRevenue": 1406155,
+     "endingBalance": -203064,
+     "surplus": 432213,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -203065,
+     "capitalExpenditures": 71640,
+     "adminCosts": 2655,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 274645,
+     "taxIncrement": 9646,
+     "debtProceeds": 0,
+     "totalRevenue": 10012,
+     "futureProjectCosts": 696527,
+     "futureProjectRevenue": 1243261,
+     "endingBalance": -467698,
+     "surplus": 79036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -467698,
+     "capitalExpenditures": 0,
+     "adminCosts": 1699,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4349,
+     "taxIncrement": 29306,
+     "debtProceeds": 0,
+     "totalRevenue": 472047,
+     "futureProjectCosts": 676060,
+     "futureProjectRevenue": 814465,
+     "endingBalance": 0,
+     "surplus": 138405,
+     "worksheetIncrement": 29306,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 4549
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 10535
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 13174
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1048
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -441051,
+     "capitalExpenditures": 84500,
+     "adminCosts": 7321,
+     "debtPrincipal": 0,
+     "debtInterest": 49721,
+     "totalExpenditures": 141692,
+     "taxIncrement": 84790,
+     "debtProceeds": 0,
+     "totalRevenue": 582744,
+     "futureProjectCosts": 797808,
+     "futureProjectRevenue": 846297,
+     "endingBalance": 1,
+     "surplus": 48490,
+     "worksheetIncrement": 84791,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 12759
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 30159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 38905
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 2967
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-006",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2022-04-19",
+   "terminationDate": "2043-04-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 7262400,
+     "baseValue": 4254900,
+     "increment": 3007500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 11254600,
+     "baseValue": 4231600,
+     "increment": 7023000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 14338600,
+     "baseValue": 5227200,
+     "increment": 9111400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 28794200,
+     "baseValue": 11938800,
+     "increment": 16855400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -81721,
+     "capitalExpenditures": 276038,
+     "adminCosts": 23992,
+     "debtPrincipal": 0,
+     "debtInterest": 4907,
+     "totalExpenditures": 333117,
+     "taxIncrement": 0,
+     "debtProceeds": 772270,
+     "totalRevenue": 779997,
+     "futureProjectCosts": 870080,
+     "futureProjectRevenue": 2483459,
+     "endingBalance": 365159,
+     "surplus": 1978538,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 365159,
+     "capitalExpenditures": 243438,
+     "adminCosts": 19469,
+     "debtPrincipal": 0,
+     "debtInterest": 37515,
+     "totalExpenditures": 395894,
+     "taxIncrement": 50520,
+     "debtProceeds": 0,
+     "totalRevenue": 101209,
+     "futureProjectCosts": 3969070,
+     "futureProjectRevenue": 3935390,
+     "endingBalance": 70474,
+     "surplus": 36794,
+     "worksheetIncrement": 50520,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 7843
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 18160
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 22711
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 1806
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 70474,
+     "capitalExpenditures": 204912,
+     "adminCosts": 28014,
+     "debtPrincipal": 0,
+     "debtInterest": 33859,
+     "totalExpenditures": 360791,
+     "taxIncrement": 112999,
+     "debtProceeds": 0,
+     "totalRevenue": 119474,
+     "futureProjectCosts": 6135633,
+     "futureProjectRevenue": 6910030,
+     "endingBalance": -170843,
+     "surplus": 603554,
+     "worksheetIncrement": 112999,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 17003
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 40192
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 51849
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3955
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-007",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2022-05-17",
+   "terminationDate": "2042-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 386700,
+     "baseValue": 174500,
+     "increment": 212200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 8283900,
+     "baseValue": 174500,
+     "increment": 8109400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 23291100,
+     "baseValue": 174500,
+     "increment": 23116600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 9379700,
+     "baseValue": 174500,
+     "increment": 9205200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -14636,
+     "capitalExpenditures": 0,
+     "adminCosts": 2328,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3005,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2679752,
+     "futureProjectRevenue": 3062032,
+     "endingBalance": -17641,
+     "surplus": 364639,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -17641,
+     "capitalExpenditures": 0,
+     "adminCosts": 1104,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3444,
+     "taxIncrement": 3771,
+     "debtProceeds": 0,
+     "totalRevenue": 3864,
+     "futureProjectCosts": 2917184,
+     "futureProjectRevenue": 2885806,
+     "endingBalance": -17221,
+     "surplus": -48599,
+     "worksheetIncrement": 3771,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 553
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 1281
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOUTHERN DOOR COUNTY",
+       "amount": 1809
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 128
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -17220,
+     "capitalExpenditures": 0,
+     "adminCosts": 3765,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 87538,
+     "taxIncrement": 131714,
+     "debtProceeds": 0,
+     "totalRevenue": 133908,
+     "futureProjectCosts": 2615802,
+     "futureProjectRevenue": 2909587,
+     "endingBalance": 29150,
+     "surplus": 322935,
+     "worksheetIncrement": 131713,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 19634
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 46410
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOUTHERN DOOR COUNTY",
+       "amount": 61104
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 4566
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-008",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2023-04-04",
+   "terminationDate": "2044-04-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 2364900,
+     "baseValue": 1608100,
+     "increment": 756800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 5517000,
+     "baseValue": 1608100,
+     "increment": 3908900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 4104800,
+     "baseValue": 1608100,
+     "increment": 2496700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -39218,
+     "capitalExpenditures": 18894,
+     "adminCosts": 3189,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 23886,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1126842,
+     "futureProjectRevenue": 1246003,
+     "endingBalance": -63104,
+     "surplus": 56057,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -63104,
+     "capitalExpenditures": 0,
+     "adminCosts": 8858,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 69098,
+     "taxIncrement": 12177,
+     "debtProceeds": 0,
+     "totalRevenue": 12565,
+     "futureProjectCosts": 958685,
+     "futureProjectRevenue": 1130869,
+     "endingBalance": -119637,
+     "surplus": 52547,
+     "worksheetIncrement": 12177,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 1832
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 4331
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF STURGEON BAY",
+       "amount": 5588
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 426
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-009",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2023-10-03",
+   "terminationDate": "2044-10-03",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 255700,
+     "baseValue": 222800,
+     "increment": 32900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 1991000,
+     "baseValue": 222800,
+     "increment": 1768200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -20836,
+     "capitalExpenditures": 8112,
+     "adminCosts": 4566,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12828,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4000,
+     "futureProjectRevenue": 45780,
+     "endingBalance": -33664,
+     "surplus": 8116,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-010",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2023-09-19",
+   "terminationDate": "2043-09-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 7463400,
+     "baseValue": 2109800,
+     "increment": 5353600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 9872400,
+     "baseValue": 2109800,
+     "increment": 7762600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 16496000,
+     "baseValue": 2109800,
+     "increment": 14386200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -47476,
+     "capitalExpenditures": 776838,
+     "adminCosts": 15678,
+     "debtPrincipal": 0,
+     "debtInterest": 9849,
+     "totalExpenditures": 809564,
+     "taxIncrement": 0,
+     "debtProceeds": 1083499,
+     "totalRevenue": 1115206,
+     "futureProjectCosts": 1180612,
+     "futureProjectRevenue": 1638106,
+     "endingBalance": 258166,
+     "surplus": 715660,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 258166,
+     "capitalExpenditures": 198803,
+     "adminCosts": 24985,
+     "debtPrincipal": 0,
+     "debtInterest": 50860,
+     "totalExpenditures": 279827,
+     "taxIncrement": 86954,
+     "debtProceeds": 0,
+     "totalRevenue": 142073,
+     "futureProjectCosts": 1198234,
+     "futureProjectRevenue": 1662074,
+     "endingBalance": 120412,
+     "surplus": 584252,
+     "worksheetIncrement": 86953,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "DOOR",
+       "amount": 12962
+      },
+      {
+       "kind": "municipal",
+       "name": "STURGEON BAY",
+       "amount": 30639
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SOUTHERN DOOR COUNTY",
+       "amount": 40339
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHEAST WISCONSIN TECH COLLEGE GNBY",
+       "amount": 3014
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "15281-011",
+   "coMuniCode": "15281",
+   "municipality": "STURGEON BAY",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "DOOR",
+   "createdDate": "2024-09-30",
+   "terminationDate": "2044-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 366900,
+     "baseValue": 452900,
+     "increment": -86000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 9279900,
+     "baseValue": 452900,
+     "increment": 8827000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -11050,
+     "capitalExpenditures": 0,
+     "adminCosts": 20567,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22498,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 520,
+     "futureProjectCosts": 7868528,
+     "futureProjectRevenue": 7964026,
+     "endingBalance": -33028,
+     "surplus": 62470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

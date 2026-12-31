@@ -1,0 +1,3052 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "LAFAYETTE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "33101-003",
+   "coMuniCode": "33101",
+   "municipality": "ARGYLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2012-05-02",
+   "terminationDate": "2039-05-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2012,
+     "currentValue": 1891200,
+     "baseValue": 1751500,
+     "increment": 139700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2012,
+     "currentValue": 1926500,
+     "baseValue": 1751500,
+     "increment": 175000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2012,
+     "currentValue": 2943200,
+     "baseValue": 1751500,
+     "increment": 1191700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2012,
+     "currentValue": 3120600,
+     "baseValue": 1751500,
+     "increment": 1369100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2012,
+     "currentValue": 3948300,
+     "baseValue": 1751500,
+     "increment": 2196800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2012,
+     "currentValue": 5703100,
+     "baseValue": 1751500,
+     "increment": 3951600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2012,
+     "currentValue": 6900300,
+     "baseValue": 1751500,
+     "increment": 5148800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -104510,
+     "capitalExpenditures": 0,
+     "adminCosts": 467,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 47027,
+     "taxIncrement": 565,
+     "debtProceeds": 0,
+     "totalRevenue": 954,
+     "futureProjectCosts": 2060062,
+     "futureProjectRevenue": 21874,
+     "endingBalance": -150583,
+     "surplus": -2188771,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -150583,
+     "capitalExpenditures": 0,
+     "adminCosts": 690,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 272838,
+     "taxIncrement": 0,
+     "debtProceeds": 291647,
+     "totalRevenue": 292624,
+     "futureProjectCosts": 2134321,
+     "futureProjectRevenue": 12676,
+     "endingBalance": -130797,
+     "surplus": -2252442,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -130797,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 38101,
+     "debtInterest": 8267,
+     "totalExpenditures": 53491,
+     "taxIncrement": 244,
+     "debtProceeds": 0,
+     "totalRevenue": 3791,
+     "futureProjectCosts": 2014101,
+     "futureProjectRevenue": 129447,
+     "endingBalance": -180497,
+     "surplus": -2065151,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -180499,
+     "capitalExpenditures": 254860,
+     "adminCosts": 0,
+     "debtPrincipal": 39245,
+     "debtInterest": 7483,
+     "totalExpenditures": 335239,
+     "taxIncrement": 3267,
+     "debtProceeds": 0,
+     "totalRevenue": 267357,
+     "futureProjectCosts": 1678862,
+     "futureProjectRevenue": 187452,
+     "endingBalance": -248381,
+     "surplus": -1739791,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -248381,
+     "capitalExpenditures": 1623,
+     "adminCosts": 0,
+     "debtPrincipal": 40406,
+     "debtInterest": 6322,
+     "totalExpenditures": 150256,
+     "taxIncrement": 3723,
+     "debtProceeds": 97425,
+     "totalRevenue": 131085,
+     "futureProjectCosts": 1602817,
+     "futureProjectRevenue": 518534,
+     "endingBalance": -267552,
+     "surplus": -1351835,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -267552,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 59762,
+     "debtInterest": 8588,
+     "totalExpenditures": 78575,
+     "taxIncrement": 26956,
+     "debtProceeds": 0,
+     "totalRevenue": 30503,
+     "futureProjectCosts": 1524242,
+     "futureProjectRevenue": 523168,
+     "endingBalance": -315624,
+     "surplus": -1316698,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -315624,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 61611,
+     "debtInterest": 6740,
+     "totalExpenditures": 232454,
+     "taxIncrement": 29151,
+     "debtProceeds": 0,
+     "totalRevenue": 291118,
+     "futureProjectCosts": 1443830,
+     "futureProjectRevenue": 687667,
+     "endingBalance": -256960,
+     "surplus": -1013123,
+     "worksheetIncrement": 29151,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 8265
+      },
+      {
+       "kind": "municipal",
+       "name": "ARGYLE",
+       "amount": 7082
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ARGYLE",
+       "amount": 12536
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1268
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -256961,
+     "capitalExpenditures": 0,
+     "adminCosts": 4601,
+     "debtPrincipal": 63545,
+     "debtInterest": 4805,
+     "totalExpenditures": 180405,
+     "taxIncrement": 41775,
+     "debtProceeds": 0,
+     "totalRevenue": 145899,
+     "futureProjectCosts": 1109676,
+     "futureProjectRevenue": 1095668,
+     "endingBalance": -291467,
+     "surplus": -305475,
+     "worksheetIncrement": 41775,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 11584
+      },
+      {
+       "kind": "municipal",
+       "name": "ARGYLE",
+       "amount": 10087
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ARGYLE",
+       "amount": 18242
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1862
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33106-001",
+   "coMuniCode": "33106",
+   "municipality": "BELMONT",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2003-12-17",
+   "terminationDate": "2029-12-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 5982700,
+     "baseValue": 56000,
+     "increment": 5926700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 7745000,
+     "baseValue": 56000,
+     "increment": 7689000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 8693500,
+     "baseValue": 56000,
+     "increment": 8637500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 8401500,
+     "baseValue": 56000,
+     "increment": 8345500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 8669000,
+     "baseValue": 56000,
+     "increment": 8613000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 12892600,
+     "baseValue": 56000,
+     "increment": 12836600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 11954800,
+     "baseValue": 56000,
+     "increment": 11898800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -919231,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 60000,
+     "debtInterest": 8980,
+     "totalExpenditures": 72588,
+     "taxIncrement": 146889,
+     "debtProceeds": 0,
+     "totalRevenue": 148009,
+     "futureProjectCosts": 1409837,
+     "futureProjectRevenue": 1304574,
+     "endingBalance": -843810,
+     "surplus": -949073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -843810,
+     "capitalExpenditures": 180654,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 7933,
+     "totalExpenditures": 242978,
+     "taxIncrement": 153658,
+     "debtProceeds": 0,
+     "totalRevenue": 155398,
+     "futureProjectCosts": 363252,
+     "futureProjectRevenue": 1246220,
+     "endingBalance": -931390,
+     "surplus": -48422,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -931390,
+     "capitalExpenditures": 239068,
+     "adminCosts": 2500,
+     "debtPrincipal": 0,
+     "debtInterest": 7206,
+     "totalExpenditures": 354424,
+     "taxIncrement": 156534,
+     "debtProceeds": 150000,
+     "totalRevenue": 308218,
+     "futureProjectCosts": 12221,
+     "futureProjectRevenue": 838949,
+     "endingBalance": -977596,
+     "surplus": -150868,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -977596,
+     "capitalExpenditures": 0,
+     "adminCosts": 2922,
+     "debtPrincipal": 28550,
+     "debtInterest": 10543,
+     "totalExpenditures": 42165,
+     "taxIncrement": 121978,
+     "debtProceeds": 0,
+     "totalRevenue": 123606,
+     "futureProjectCosts": 140684,
+     "futureProjectRevenue": 850918,
+     "endingBalance": -896155,
+     "surplus": -185921,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -896155,
+     "capitalExpenditures": 0,
+     "adminCosts": 7261,
+     "debtPrincipal": 29264,
+     "debtInterest": 9405,
+     "totalExpenditures": 46080,
+     "taxIncrement": 163573,
+     "debtProceeds": 0,
+     "totalRevenue": 165257,
+     "futureProjectCosts": 105752,
+     "futureProjectRevenue": 644657,
+     "endingBalance": -776978,
+     "surplus": -238073,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -776978,
+     "capitalExpenditures": 0,
+     "adminCosts": 4450,
+     "debtPrincipal": 29983,
+     "debtInterest": 3233,
+     "totalExpenditures": 37816,
+     "taxIncrement": 155936,
+     "debtProceeds": 0,
+     "totalRevenue": 157620,
+     "futureProjectCosts": 71561,
+     "futureProjectRevenue": 439807,
+     "endingBalance": -657174,
+     "surplus": -288928,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -657172,
+     "capitalExpenditures": 0,
+     "adminCosts": 1756,
+     "debtPrincipal": 30741,
+     "debtInterest": 1559,
+     "totalExpenditures": 34206,
+     "taxIncrement": 142765,
+     "debtProceeds": 0,
+     "totalRevenue": 143302,
+     "futureProjectCosts": 38461,
+     "futureProjectRevenue": 321870,
+     "endingBalance": -548076,
+     "surplus": -264667,
+     "worksheetIncrement": 142765,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 50383
+      },
+      {
+       "kind": "municipal",
+       "name": "BELMONT",
+       "amount": 30467
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BELMONT COMMUNITY",
+       "amount": 54186
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 7729
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -548076,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 31436,
+     "debtInterest": 773,
+     "totalExpenditures": 44091,
+     "taxIncrement": 159071,
+     "debtProceeds": 0,
+     "totalRevenue": 162566,
+     "futureProjectCosts": 12750,
+     "futureProjectRevenue": 1114896,
+     "endingBalance": -429601,
+     "surplus": 672545,
+     "worksheetIncrement": 159071,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 47712
+      },
+      {
+       "kind": "municipal",
+       "name": "BELMONT",
+       "amount": 31945
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BELMONT COMMUNITY",
+       "amount": 72112
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 7302
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33106-002",
+   "coMuniCode": "33106",
+   "municipality": "BELMONT",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": null,
+   "terminationDate": null,
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2026,
+     "baseYear": 2025,
+     "currentValue": 2633900,
+     "baseValue": 2616300,
+     "increment": 17600
+    }
+   ],
+   "financials": [],
+   "status": "active"
+  },
+  {
+   "id": "33108-001",
+   "coMuniCode": "33108",
+   "municipality": "BLANCHARDVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 5485800,
+     "baseValue": 4838100,
+     "increment": 647700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 6407100,
+     "baseValue": 4838100,
+     "increment": 1569000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -41331,
+     "capitalExpenditures": 51010,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 67809,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1637,
+     "futureProjectCosts": 17734362,
+     "futureProjectRevenue": 18187512,
+     "endingBalance": -107503,
+     "surplus": 345647,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33211-002",
+   "coMuniCode": "33211",
+   "municipality": "CUBA CITY",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": true,
+   "filesUnderCounty": "GRANT",
+   "createdDate": "1999-07-13",
+   "terminationDate": "2023-05-04",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 2287900,
+     "baseValue": 66700,
+     "increment": 2221200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 2233100,
+     "baseValue": 66700,
+     "increment": 2166400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 2233100,
+     "baseValue": 66700,
+     "increment": 2166400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 2233100,
+     "baseValue": 66700,
+     "increment": 2166400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -729274,
+     "capitalExpenditures": 2050,
+     "adminCosts": 0,
+     "debtPrincipal": 68942,
+     "debtInterest": 26623,
+     "totalExpenditures": 97615,
+     "taxIncrement": 218004,
+     "debtProceeds": 0,
+     "totalRevenue": 218422,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -608467,
+     "surplus": -608467,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -608467,
+     "capitalExpenditures": 2400,
+     "adminCosts": 0,
+     "debtPrincipal": 67999,
+     "debtInterest": 6176,
+     "totalExpenditures": 76575,
+     "taxIncrement": 224562,
+     "debtProceeds": 0,
+     "totalRevenue": 226155,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -458887,
+     "surplus": -458887,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -475026,
+     "capitalExpenditures": 0,
+     "adminCosts": 1576,
+     "debtPrincipal": 69474,
+     "debtInterest": 4700,
+     "totalExpenditures": 75900,
+     "taxIncrement": 236131,
+     "debtProceeds": 0,
+     "totalRevenue": 241726,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -309200,
+     "surplus": -309200,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -324638,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 13423,
+     "totalExpenditures": 15273,
+     "taxIncrement": 248932,
+     "debtProceeds": 0,
+     "totalRevenue": 258528,
+     "futureProjectCosts": 18500,
+     "futureProjectRevenue": 249000,
+     "endingBalance": -81383,
+     "surplus": 149117,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -152415,
+     "capitalExpenditures": 0,
+     "adminCosts": 1898,
+     "debtPrincipal": 72552,
+     "debtInterest": 4146,
+     "totalExpenditures": 78746,
+     "taxIncrement": 219221,
+     "debtProceeds": 0,
+     "totalRevenue": 224387,
+     "futureProjectCosts": 225000,
+     "futureProjectRevenue": 225000,
+     "endingBalance": -6774,
+     "surplus": -6774,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -6774,
+     "capitalExpenditures": 237310,
+     "adminCosts": 1850,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 239310,
+     "taxIncrement": 246815,
+     "debtProceeds": 0,
+     "totalRevenue": 252410,
+     "futureProjectCosts": 6326,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6326,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "33211-004",
+   "coMuniCode": "33211",
+   "municipality": "CUBA CITY",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "GRANT",
+   "createdDate": "2019-01-24",
+   "terminationDate": "2040-01-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 2417300,
+     "baseValue": 2233100,
+     "increment": 184200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 2837700,
+     "baseValue": 2233100,
+     "increment": 604600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 3210800,
+     "baseValue": 2233100,
+     "increment": 977700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 3465600,
+     "baseValue": 2233100,
+     "increment": 1232500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 3673900,
+     "baseValue": 2233100,
+     "increment": 1440800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 3816700,
+     "baseValue": 2233100,
+     "increment": 1583600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 3864200,
+     "baseValue": 2233100,
+     "increment": 1631100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -6569,
+     "capitalExpenditures": 19562,
+     "adminCosts": 6522,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26234,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -32803,
+     "surplus": -32803,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -32803,
+     "capitalExpenditures": 246025,
+     "adminCosts": 5605,
+     "debtPrincipal": 0,
+     "debtInterest": 1047,
+     "totalExpenditures": 266407,
+     "taxIncrement": 64250,
+     "debtProceeds": 155000,
+     "totalRevenue": 219250,
+     "futureProjectCosts": 3000000,
+     "futureProjectRevenue": 4000000,
+     "endingBalance": -79960,
+     "surplus": 920040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -146632,
+     "capitalExpenditures": 2836391,
+     "adminCosts": 0,
+     "debtPrincipal": 30031,
+     "debtInterest": 15175,
+     "totalExpenditures": 2907035,
+     "taxIncrement": 99511,
+     "debtProceeds": 1220000,
+     "totalRevenue": 1903300,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 100000,
+     "endingBalance": -1150367,
+     "surplus": -2050367,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1039319,
+     "capitalExpenditures": 819567,
+     "adminCosts": 1850,
+     "debtPrincipal": 195471,
+     "debtInterest": 106433,
+     "totalExpenditures": 1151781,
+     "taxIncrement": 154039,
+     "debtProceeds": 0,
+     "totalRevenue": 234053,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 800000,
+     "endingBalance": 121591,
+     "surplus": -78409,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 121591,
+     "capitalExpenditures": 1639833,
+     "adminCosts": 1850,
+     "debtPrincipal": 200223,
+     "debtInterest": 143650,
+     "totalExpenditures": 2013581,
+     "taxIncrement": 186683,
+     "debtProceeds": 0,
+     "totalRevenue": 380817,
+     "futureProjectCosts": 8900000,
+     "futureProjectRevenue": 10634693,
+     "endingBalance": -1511173,
+     "surplus": 223520,
+     "worksheetIncrement": 186683,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GRANT",
+       "amount": 26306
+      },
+      {
+       "kind": "municipal",
+       "name": "CUBA CITY",
+       "amount": 53351
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUBA CITY",
+       "amount": 90963
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 8622
+      },
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 7441
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1511173,
+     "capitalExpenditures": 706757,
+     "adminCosts": 70,
+     "debtPrincipal": 205852,
+     "debtInterest": 121456,
+     "totalExpenditures": 1085026,
+     "taxIncrement": 208919,
+     "debtProceeds": 0,
+     "totalRevenue": 634954,
+     "futureProjectCosts": 5766766,
+     "futureProjectRevenue": 8699261,
+     "endingBalance": -1961245,
+     "surplus": 971250,
+     "worksheetIncrement": 208919,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "GRANT",
+       "amount": 29611
+      },
+      {
+       "kind": "municipal",
+       "name": "CUBA CITY",
+       "amount": 58441
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUBA CITY",
+       "amount": 103710
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 9429
+      },
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 7728
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33216-006",
+   "coMuniCode": "33216",
+   "municipality": "DARLINGTON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2002-10-22",
+   "terminationDate": "2024-03-21",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 32939700,
+     "baseValue": 4304900,
+     "increment": 28634800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 25103300,
+     "baseValue": 4304900,
+     "increment": 20798400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 31150900,
+     "baseValue": 4304900,
+     "increment": 26846000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 35366000,
+     "baseValue": 4304900,
+     "increment": 31061100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 719627,
+     "capitalExpenditures": 716796,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 717371,
+     "taxIncrement": 312394,
+     "debtProceeds": 750000,
+     "totalRevenue": 1078990,
+     "futureProjectCosts": 7086677,
+     "futureProjectRevenue": 6005431,
+     "endingBalance": 1081246,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1081246,
+     "capitalExpenditures": 1013404,
+     "adminCosts": 0,
+     "debtPrincipal": 65620,
+     "debtInterest": 22500,
+     "totalExpenditures": 1144524,
+     "taxIncrement": 756851,
+     "debtProceeds": 0,
+     "totalRevenue": 785477,
+     "futureProjectCosts": 5426017,
+     "futureProjectRevenue": 4703818,
+     "endingBalance": 722199,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 722199,
+     "capitalExpenditures": 8329,
+     "adminCosts": 0,
+     "debtPrincipal": 67264,
+     "debtInterest": 20856,
+     "totalExpenditures": 97499,
+     "taxIncrement": 930095,
+     "debtProceeds": 0,
+     "totalRevenue": 977090,
+     "futureProjectCosts": 4985897,
+     "futureProjectRevenue": 3384107,
+     "endingBalance": 1601790,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1601790,
+     "capitalExpenditures": 40000,
+     "adminCosts": 0,
+     "debtPrincipal": 69351,
+     "debtInterest": 18769,
+     "totalExpenditures": 1273723,
+     "taxIncrement": 880909,
+     "debtProceeds": 0,
+     "totalRevenue": 925186,
+     "futureProjectCosts": 4379368,
+     "futureProjectRevenue": 3126115,
+     "endingBalance": 1253253,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1253253,
+     "capitalExpenditures": 630179,
+     "adminCosts": 0,
+     "debtPrincipal": 71594,
+     "debtInterest": 16526,
+     "totalExpenditures": 1421149,
+     "taxIncrement": 576850,
+     "debtProceeds": 0,
+     "totalRevenue": 918956,
+     "futureProjectCosts": 1827676,
+     "futureProjectRevenue": 1076616,
+     "endingBalance": 751060,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 751060,
+     "capitalExpenditures": 120826,
+     "adminCosts": 41739,
+     "debtPrincipal": 476483,
+     "debtInterest": 11991,
+     "totalExpenditures": 1454659,
+     "taxIncrement": 681670,
+     "debtProceeds": 0,
+     "totalRevenue": 727957,
+     "futureProjectCosts": 759139,
+     "futureProjectRevenue": 734781,
+     "endingBalance": 24358,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "33216-007",
+   "coMuniCode": "33216",
+   "municipality": "DARLINGTON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2005-11-15",
+   "terminationDate": "2024-03-21",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 4041200,
+     "baseValue": 2186300,
+     "increment": 1854900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 5198700,
+     "baseValue": 2186300,
+     "increment": 3012400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 5580200,
+     "baseValue": 2186300,
+     "increment": 3393900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 6172000,
+     "baseValue": 2186300,
+     "increment": 3985700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 291960,
+     "capitalExpenditures": 73638,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 28363,
+     "totalExpenditures": 152576,
+     "taxIncrement": 98651,
+     "debtProceeds": 0,
+     "totalRevenue": 103925,
+     "futureProjectCosts": 7240633,
+     "futureProjectRevenue": 6997324,
+     "endingBalance": 243309,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 243309,
+     "capitalExpenditures": 19586,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 26438,
+     "totalExpenditures": 96274,
+     "taxIncrement": 96097,
+     "debtProceeds": 0,
+     "totalRevenue": 112974,
+     "futureProjectCosts": 7067921,
+     "futureProjectRevenue": 6807912,
+     "endingBalance": 260009,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 260009,
+     "capitalExpenditures": 69930,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 24513,
+     "totalExpenditures": 145493,
+     "taxIncrement": 96047,
+     "debtProceeds": 0,
+     "totalRevenue": 97872,
+     "futureProjectCosts": 3488337,
+     "futureProjectRevenue": 3275949,
+     "endingBalance": 212388,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 212388,
+     "capitalExpenditures": 1717134,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 22588,
+     "totalExpenditures": 1790400,
+     "taxIncrement": 57063,
+     "debtProceeds": 0,
+     "totalRevenue": 1198559,
+     "futureProjectCosts": 1625349,
+     "futureProjectRevenue": 2004802,
+     "endingBalance": -379453,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -379453,
+     "capitalExpenditures": 254789,
+     "adminCosts": 0,
+     "debtPrincipal": 75000,
+     "debtInterest": 20182,
+     "totalExpenditures": 356821,
+     "taxIncrement": 83542,
+     "debtProceeds": 0,
+     "totalRevenue": 785135,
+     "futureProjectCosts": 563956,
+     "futureProjectRevenue": 515095,
+     "endingBalance": 48861,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 48861,
+     "capitalExpenditures": 0,
+     "adminCosts": 6045,
+     "debtPrincipal": 475000,
+     "debtInterest": 13395,
+     "totalExpenditures": 538210,
+     "taxIncrement": 98719,
+     "debtProceeds": 0,
+     "totalRevenue": 500675,
+     "futureProjectCosts": 106128,
+     "futureProjectRevenue": 94802,
+     "endingBalance": 11326,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "33216-008",
+   "coMuniCode": "33216",
+   "municipality": "DARLINGTON",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2018-08-07",
+   "terminationDate": "2038-08-07",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 12400,
+     "baseValue": 22500,
+     "increment": -10100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 15300,
+     "baseValue": 22500,
+     "increment": -7200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 15800,
+     "baseValue": 22500,
+     "increment": -6700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 76000,
+     "baseValue": 19600,
+     "increment": 56400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 1059900,
+     "baseValue": 19600,
+     "increment": 1040300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 898600,
+     "baseValue": 19600,
+     "increment": 879000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 3423700,
+     "baseValue": 19600,
+     "increment": 3404100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -17868,
+     "capitalExpenditures": 22240,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26523,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 18856347,
+     "futureProjectRevenue": 18900738,
+     "endingBalance": -44391,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -44391,
+     "capitalExpenditures": 880201,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 930529,
+     "taxIncrement": 0,
+     "debtProceeds": 1040000,
+     "totalRevenue": 1472188,
+     "futureProjectCosts": 17694885,
+     "futureProjectRevenue": 17197617,
+     "endingBalance": 497268,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 497268,
+     "capitalExpenditures": 1058686,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 10327,
+     "totalExpenditures": 1069830,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 543807,
+     "futureProjectCosts": 17183267,
+     "futureProjectRevenue": 17212022,
+     "endingBalance": -28755,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -28755,
+     "capitalExpenditures": 87984,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15870,
+     "totalExpenditures": 123539,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 23926,
+     "futureProjectCosts": 17132797,
+     "futureProjectRevenue": 17261165,
+     "endingBalance": -128368,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -128368,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 15870,
+     "totalExpenditures": 46323,
+     "taxIncrement": 0,
+     "debtProceeds": 315000,
+     "totalRevenue": 360788,
+     "futureProjectCosts": 17082327,
+     "futureProjectRevenue": 16896230,
+     "endingBalance": 186097,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 186097,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 50000,
+     "debtInterest": 26590,
+     "totalExpenditures": 80466,
+     "taxIncrement": 1360,
+     "debtProceeds": 0,
+     "totalRevenue": 99277,
+     "futureProjectCosts": 16982007,
+     "futureProjectRevenue": 16777099,
+     "endingBalance": 204908,
+     "surplus": 0,
+     "worksheetIncrement": 1360,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 341
+      },
+      {
+       "kind": "municipal",
+       "name": "DARLINGTON",
+       "amount": 495
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DARLINGTON COMMUNITY",
+       "amount": 472
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 52
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 204908,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 80162,
+     "debtInterest": 26190,
+     "totalExpenditures": 133283,
+     "taxIncrement": 21557,
+     "debtProceeds": 0,
+     "totalRevenue": 70860,
+     "futureProjectCosts": 14771044,
+     "futureProjectRevenue": 14628559,
+     "endingBalance": 142485,
+     "surplus": 0,
+     "worksheetIncrement": 21557,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 5324
+      },
+      {
+       "kind": "municipal",
+       "name": "DARLINGTON",
+       "amount": 7989
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF DARLINGTON COMMUNITY",
+       "amount": 7362
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 882
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33131-001",
+   "coMuniCode": "33131",
+   "municipality": "GRATIOT",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2001-06-19",
+   "terminationDate": "2027-06-19",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 1439000,
+     "baseValue": 449900,
+     "increment": 989100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 1776600,
+     "baseValue": 449900,
+     "increment": 1326700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 1938500,
+     "baseValue": 449900,
+     "increment": 1488600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 2111900,
+     "baseValue": 449900,
+     "increment": 1662000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 2243100,
+     "baseValue": 449900,
+     "increment": 1793200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 1541800,
+     "baseValue": 449900,
+     "increment": 1091900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 2158100,
+     "baseValue": 449900,
+     "increment": 1708200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -240953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4320,
+     "totalExpenditures": 7808,
+     "taxIncrement": 27008,
+     "debtProceeds": 0,
+     "totalRevenue": 27536,
+     "futureProjectCosts": 261408,
+     "futureProjectRevenue": 243000,
+     "endingBalance": -221225,
+     "surplus": -239633,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -221225,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2637,
+     "totalExpenditures": 3785,
+     "taxIncrement": 26102,
+     "debtProceeds": 0,
+     "totalRevenue": 26773,
+     "futureProjectCosts": 233193,
+     "futureProjectRevenue": 208816,
+     "endingBalance": -198237,
+     "surplus": -222614,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -198237,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 139,
+     "totalExpenditures": 1788,
+     "taxIncrement": 25583,
+     "debtProceeds": 0,
+     "totalRevenue": 26151,
+     "futureProjectCosts": 195247,
+     "futureProjectRevenue": 179081,
+     "endingBalance": -173874,
+     "surplus": -190040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -173874,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 69,
+     "totalExpenditures": 1317,
+     "taxIncrement": 26888,
+     "debtProceeds": 0,
+     "totalRevenue": 27429,
+     "futureProjectCosts": 165923,
+     "futureProjectRevenue": 161328,
+     "endingBalance": -147762,
+     "surplus": -152357,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -147762,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3469,
+     "totalExpenditures": 4817,
+     "taxIncrement": 31692,
+     "debtProceeds": 0,
+     "totalRevenue": 32260,
+     "futureProjectCosts": 129057,
+     "futureProjectRevenue": 157590,
+     "endingBalance": -120319,
+     "surplus": -91786,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -120319,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3153,
+     "totalExpenditures": 5127,
+     "taxIncrement": 31518,
+     "debtProceeds": 0,
+     "totalRevenue": 32086,
+     "futureProjectCosts": 107938,
+     "futureProjectRevenue": 131644,
+     "endingBalance": -93360,
+     "surplus": -69654,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -93360,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1420,
+     "totalExpenditures": 3130,
+     "taxIncrement": 32911,
+     "debtProceeds": 0,
+     "totalRevenue": 33479,
+     "futureProjectCosts": 73956,
+     "futureProjectRevenue": 95922,
+     "endingBalance": -63011,
+     "surplus": -41045,
+     "worksheetIncrement": 32911,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 10360
+      },
+      {
+       "kind": "municipal",
+       "name": "GRATIOT",
+       "amount": 9516
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK HAWK (GRATIOT)",
+       "amount": 11496
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1539
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -63011,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 60,
+     "totalExpenditures": 3020,
+     "taxIncrement": 31974,
+     "debtProceeds": 0,
+     "totalRevenue": 32542,
+     "futureProjectCosts": 44856,
+     "futureProjectRevenue": 35396,
+     "endingBalance": -33489,
+     "surplus": -42949,
+     "worksheetIncrement": 31974,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 10989
+      },
+      {
+       "kind": "municipal",
+       "name": "GRATIOT",
+       "amount": 9051
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BLACK HAWK (GRATIOT)",
+       "amount": 10414
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1520
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33281-003",
+   "coMuniCode": "33281",
+   "municipality": "SHULLSBURG",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "1997-05-06",
+   "terminationDate": "2034-05-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 5543000,
+     "baseValue": 1480000,
+     "increment": 4063000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 5547400,
+     "baseValue": 1480000,
+     "increment": 4067400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 5984700,
+     "baseValue": 1480000,
+     "increment": 4504700
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 7162600,
+     "baseValue": 1480000,
+     "increment": 5682600
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 8169300,
+     "baseValue": 1311800,
+     "increment": 6857500
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 9281800,
+     "baseValue": 1311800,
+     "increment": 7970000
+    },
+    {
+     "year": 2026,
+     "baseYear": 1997,
+     "currentValue": 9540800,
+     "baseValue": 1311800,
+     "increment": 8229000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -735781,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2410,
+     "taxIncrement": 79993,
+     "debtProceeds": 0,
+     "totalRevenue": 102209,
+     "futureProjectCosts": 45000,
+     "futureProjectRevenue": 680982,
+     "endingBalance": -635982,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -635982,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3793,
+     "taxIncrement": 93355,
+     "debtProceeds": 0,
+     "totalRevenue": 123484,
+     "futureProjectCosts": 81250,
+     "futureProjectRevenue": 597541,
+     "endingBalance": -516291,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -516291,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 656,
+     "taxIncrement": 97511,
+     "debtProceeds": 0,
+     "totalRevenue": 125651,
+     "futureProjectCosts": 31250,
+     "futureProjectRevenue": 422546,
+     "endingBalance": -391296,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -391296,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2073,
+     "taxIncrement": 95841,
+     "debtProceeds": 0,
+     "totalRevenue": 121134,
+     "futureProjectCosts": 34650,
+     "futureProjectRevenue": 306885,
+     "endingBalance": -272235,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -272235,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 905,
+     "taxIncrement": 90949,
+     "debtProceeds": 0,
+     "totalRevenue": 116561,
+     "futureProjectCosts": 33725,
+     "futureProjectRevenue": 190304,
+     "endingBalance": -156579,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -156579,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4650,
+     "taxIncrement": 92197,
+     "debtProceeds": 0,
+     "totalRevenue": 108776,
+     "futureProjectCosts": 32350,
+     "futureProjectRevenue": 84803,
+     "endingBalance": -52453,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -52453,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 82006,
+     "totalExpenditures": 84836,
+     "taxIncrement": 111283,
+     "debtProceeds": 0,
+     "totalRevenue": 137289,
+     "futureProjectCosts": 1469968,
+     "futureProjectRevenue": 1469968,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 111283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 34307
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 37920
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 33793
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 5263
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 153255,
+     "totalExpenditures": 155647,
+     "taxIncrement": 125119,
+     "debtProceeds": 0,
+     "totalRevenue": 155647,
+     "futureProjectCosts": 1337480,
+     "futureProjectRevenue": 1285746,
+     "endingBalance": 0,
+     "surplus": -51734,
+     "worksheetIncrement": 125119,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 41066
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 37433
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 40806
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 5814
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33281-004",
+   "coMuniCode": "33281",
+   "municipality": "SHULLSBURG",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "1997-05-06",
+   "terminationDate": "2030-05-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 1137300,
+     "baseValue": 15000,
+     "increment": 1122300
+    },
+    {
+     "year": 2021,
+     "baseYear": 1997,
+     "currentValue": 1132400,
+     "baseValue": 15000,
+     "increment": 1117400
+    },
+    {
+     "year": 2022,
+     "baseYear": 1997,
+     "currentValue": 982300,
+     "baseValue": 15000,
+     "increment": 967300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1997,
+     "currentValue": 1409300,
+     "baseValue": 15000,
+     "increment": 1394300
+    },
+    {
+     "year": 2024,
+     "baseYear": 1997,
+     "currentValue": 1469900,
+     "baseValue": 15000,
+     "increment": 1454900
+    },
+    {
+     "year": 2025,
+     "baseYear": 1997,
+     "currentValue": 1703400,
+     "baseValue": 15000,
+     "increment": 1688400
+    },
+    {
+     "year": 2026,
+     "baseYear": 1997,
+     "currentValue": 1676100,
+     "baseValue": 15000,
+     "increment": 1661100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22523,
+     "taxIncrement": 22441,
+     "debtProceeds": 0,
+     "totalRevenue": 22523,
+     "futureProjectCosts": 332332,
+     "futureProjectRevenue": 332332,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26698,
+     "taxIncrement": 25564,
+     "debtProceeds": 0,
+     "totalRevenue": 26698,
+     "futureProjectCosts": 327192,
+     "futureProjectRevenue": 327192,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27523,
+     "taxIncrement": 27266,
+     "debtProceeds": 0,
+     "totalRevenue": 27523,
+     "futureProjectCosts": 291214,
+     "futureProjectRevenue": 291214,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26558,
+     "taxIncrement": 26474,
+     "debtProceeds": 0,
+     "totalRevenue": 26558,
+     "futureProjectCosts": 249860,
+     "futureProjectRevenue": 249860,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 25243,
+     "taxIncrement": 24986,
+     "debtProceeds": 0,
+     "totalRevenue": 25243,
+     "futureProjectCosts": 178173,
+     "futureProjectRevenue": 178173,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20055,
+     "taxIncrement": 19797,
+     "debtProceeds": 0,
+     "totalRevenue": 20055,
+     "futureProjectCosts": 218440,
+     "futureProjectRevenue": 218440,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27563,
+     "taxIncrement": 27305,
+     "debtProceeds": 0,
+     "totalRevenue": 27563,
+     "futureProjectCosts": 185815,
+     "futureProjectRevenue": 185815,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 27305,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 8418
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 9304
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 8292
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1291
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 27824,
+     "taxIncrement": 26545,
+     "debtProceeds": 0,
+     "totalRevenue": 27824,
+     "futureProjectCosts": 147366,
+     "futureProjectRevenue": 147366,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": 26545,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 8712
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 7942
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 8657
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 1234
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33281-005",
+   "coMuniCode": "33281",
+   "municipality": "SHULLSBURG",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2005-09-30",
+   "terminationDate": "2028-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 544100,
+     "baseValue": 161500,
+     "increment": 382600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 544400,
+     "baseValue": 161500,
+     "increment": 382900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 588300,
+     "baseValue": 161500,
+     "increment": 426800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 594900,
+     "baseValue": 161500,
+     "increment": 433400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 760800,
+     "baseValue": 161500,
+     "increment": 599300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 873000,
+     "baseValue": 161500,
+     "increment": 711500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 861600,
+     "baseValue": 161500,
+     "increment": 700100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -258302,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 410,
+     "taxIncrement": 6818,
+     "debtProceeds": 0,
+     "totalRevenue": 6818,
+     "futureProjectCosts": 17250,
+     "futureProjectRevenue": 94325,
+     "endingBalance": -251894,
+     "surplus": -174819,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -251894,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 417,
+     "taxIncrement": 8575,
+     "debtProceeds": 0,
+     "totalRevenue": 8894,
+     "futureProjectCosts": 17800,
+     "futureProjectRevenue": 90650,
+     "endingBalance": -243417,
+     "surplus": -170567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -243417,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 658,
+     "taxIncrement": 9065,
+     "debtProceeds": 0,
+     "totalRevenue": 9065,
+     "futureProjectCosts": 21800,
+     "futureProjectRevenue": 81225,
+     "endingBalance": -235010,
+     "surplus": -175585,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -235010,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 986,
+     "taxIncrement": 9025,
+     "debtProceeds": 0,
+     "totalRevenue": 9025,
+     "futureProjectCosts": 25200,
+     "futureProjectRevenue": 68496,
+     "endingBalance": -226971,
+     "surplus": -183675,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -226971,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 904,
+     "taxIncrement": 8562,
+     "debtProceeds": 0,
+     "totalRevenue": 8562,
+     "futureProjectCosts": 49200,
+     "futureProjectRevenue": 61145,
+     "endingBalance": -219313,
+     "surplus": -207368,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -219313,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4350,
+     "taxIncrement": 8735,
+     "debtProceeds": 0,
+     "totalRevenue": 8735,
+     "futureProjectCosts": 43000,
+     "futureProjectRevenue": 50922,
+     "endingBalance": -214928,
+     "surplus": -207006,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -214928,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 870,
+     "taxIncrement": 8487,
+     "debtProceeds": 0,
+     "totalRevenue": 8487,
+     "futureProjectCosts": 18900,
+     "futureProjectRevenue": 54675,
+     "endingBalance": -207311,
+     "surplus": -171536,
+     "worksheetIncrement": 8487,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 2616
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 2892
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 2577
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 402
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -207311,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 890,
+     "taxIncrement": 10935,
+     "debtProceeds": 0,
+     "totalRevenue": 10935,
+     "futureProjectCosts": 17250,
+     "futureProjectRevenue": 41400,
+     "endingBalance": -197266,
+     "surplus": -173116,
+     "worksheetIncrement": 10935,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 3589
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 3272
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 3566
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 508
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33281-006",
+   "coMuniCode": "33281",
+   "municipality": "SHULLSBURG",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2010-04-22",
+   "terminationDate": "2033-04-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 3075800,
+     "baseValue": 12400,
+     "increment": 3063400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 3134700,
+     "baseValue": 12400,
+     "increment": 3122300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 2791400,
+     "baseValue": 12400,
+     "increment": 2779000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 2715200,
+     "baseValue": 12400,
+     "increment": 2702800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 3535600,
+     "baseValue": 12400,
+     "increment": 3523200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 4744400,
+     "baseValue": 12400,
+     "increment": 4732000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 4585800,
+     "baseValue": 12400,
+     "increment": 4573400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 68196,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 40287,
+     "debtInterest": 19713,
+     "totalExpenditures": 62411,
+     "taxIncrement": 65548,
+     "debtProceeds": 0,
+     "totalRevenue": 66887,
+     "futureProjectCosts": 610063,
+     "futureProjectRevenue": 537391,
+     "endingBalance": 72672,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 72672,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 41879,
+     "debtInterest": 18121,
+     "totalExpenditures": 64611,
+     "taxIncrement": 69406,
+     "debtProceeds": 0,
+     "totalRevenue": 73844,
+     "futureProjectCosts": 576920,
+     "futureProjectRevenue": 495015,
+     "endingBalance": 81905,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 81905,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 44097,
+     "debtInterest": 15903,
+     "totalExpenditures": 61322,
+     "taxIncrement": 74234,
+     "debtProceeds": 0,
+     "totalRevenue": 83349,
+     "futureProjectCosts": 518894,
+     "futureProjectRevenue": 414962,
+     "endingBalance": 103932,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 103932,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 48821,
+     "debtInterest": 11179,
+     "totalExpenditures": 60667,
+     "taxIncrement": 72262,
+     "debtProceeds": 0,
+     "totalRevenue": 82454,
+     "futureProjectCosts": 460840,
+     "futureProjectRevenue": 335121,
+     "endingBalance": 125719,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 125719,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 57118,
+     "debtInterest": 2882,
+     "totalExpenditures": 60905,
+     "taxIncrement": 69816,
+     "debtProceeds": 0,
+     "totalRevenue": 77131,
+     "futureProjectCosts": 409836,
+     "futureProjectRevenue": 267891,
+     "endingBalance": 141945,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 141945,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25127,
+     "debtInterest": 5864,
+     "totalExpenditures": 35663,
+     "taxIncrement": 56877,
+     "debtProceeds": 0,
+     "totalRevenue": 64192,
+     "futureProjectCosts": 358282,
+     "futureProjectRevenue": 187808,
+     "endingBalance": 170474,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 170474,
+     "capitalExpenditures": 539854,
+     "adminCosts": 0,
+     "debtPrincipal": 45103,
+     "debtInterest": 5276,
+     "totalExpenditures": 592193,
+     "taxIncrement": 52929,
+     "debtProceeds": 0,
+     "totalRevenue": 60244,
+     "futureProjectCosts": 301803,
+     "futureProjectRevenue": 578547,
+     "endingBalance": -361475,
+     "surplus": -84731,
+     "worksheetIncrement": 52929,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 16317
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 18036
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 16073
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2503
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -361475,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 45909,
+     "debtInterest": 4470,
+     "totalExpenditures": 58383,
+     "taxIncrement": 64283,
+     "debtProceeds": 0,
+     "totalRevenue": 71674,
+     "futureProjectCosts": 258399,
+     "futureProjectRevenue": 550680,
+     "endingBalance": -348184,
+     "surplus": -55903,
+     "worksheetIncrement": 64283,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 21099
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 19232
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 20965
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2987
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "33281-007",
+   "coMuniCode": "33281",
+   "municipality": "SHULLSBURG",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LAFAYETTE",
+   "createdDate": "2010-09-30",
+   "terminationDate": "2033-09-30",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 3454100,
+     "baseValue": 1070300,
+     "increment": 2383800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 3443400,
+     "baseValue": 1070300,
+     "increment": 2373100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 3844700,
+     "baseValue": 1070300,
+     "increment": 2774400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 4138300,
+     "baseValue": 1070300,
+     "increment": 3068000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 3613500,
+     "baseValue": 913500,
+     "increment": 2700000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 3858900,
+     "baseValue": 913500,
+     "increment": 2945400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 4166900,
+     "baseValue": 913500,
+     "increment": 3253400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 234801,
+     "capitalExpenditures": 1165212,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1180720,
+     "taxIncrement": 91863,
+     "debtProceeds": 795519,
+     "totalRevenue": 896849,
+     "futureProjectCosts": 1366628,
+     "futureProjectRevenue": 984890,
+     "endingBalance": -49070,
+     "surplus": -430808,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -49070,
+     "capitalExpenditures": 76430,
+     "adminCosts": 0,
+     "debtPrincipal": 100807,
+     "debtInterest": 19612,
+     "totalExpenditures": 205405,
+     "taxIncrement": 45803,
+     "debtProceeds": 108912,
+     "totalRevenue": 182637,
+     "futureProjectCosts": 1007915,
+     "futureProjectRevenue": 782565,
+     "endingBalance": -71838,
+     "surplus": -297188,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -71838,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 82400,
+     "debtInterest": 19028,
+     "totalExpenditures": 113745,
+     "taxIncrement": 52171,
+     "debtProceeds": 0,
+     "totalRevenue": 103516,
+     "futureProjectCosts": 831308,
+     "futureProjectRevenue": 787234,
+     "endingBalance": -82067,
+     "surplus": -126141,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -82067,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 90082,
+     "debtInterest": 11346,
+     "totalExpenditures": 102344,
+     "taxIncrement": 56231,
+     "debtProceeds": 0,
+     "totalRevenue": 151932,
+     "futureProjectCosts": 713205,
+     "futureProjectRevenue": 689832,
+     "endingBalance": -32479,
+     "surplus": -55852,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -32479,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 91348,
+     "debtInterest": 10080,
+     "totalExpenditures": 102472,
+     "taxIncrement": 53064,
+     "debtProceeds": 0,
+     "totalRevenue": 110561,
+     "futureProjectCosts": 614076,
+     "futureProjectRevenue": 638466,
+     "endingBalance": -24390,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -24390,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 92922,
+     "debtInterest": 8506,
+     "totalExpenditures": 108782,
+     "taxIncrement": 56783,
+     "debtProceeds": 0,
+     "totalRevenue": 105055,
+     "futureProjectCosts": 506073,
+     "futureProjectRevenue": 534190,
+     "endingBalance": -28117,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -28117,
+     "capitalExpenditures": 4042,
+     "adminCosts": 0,
+     "debtPrincipal": 94487,
+     "debtInterest": 6941,
+     "totalExpenditures": 107451,
+     "taxIncrement": 60081,
+     "debtProceeds": 0,
+     "totalRevenue": 108350,
+     "futureProjectCosts": 402445,
+     "futureProjectRevenue": 429663,
+     "endingBalance": -27218,
+     "surplus": 0,
+     "worksheetIncrement": 60081,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 18522
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 20473
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 18245
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2841
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -27218,
+     "capitalExpenditures": 6602,
+     "adminCosts": 0,
+     "debtPrincipal": 96168,
+     "debtInterest": 5260,
+     "totalExpenditures": 109375,
+     "taxIncrement": 49263,
+     "debtProceeds": 0,
+     "totalRevenue": 110166,
+     "futureProjectCosts": 293892,
+     "futureProjectRevenue": 320319,
+     "endingBalance": -26427,
+     "surplus": 0,
+     "worksheetIncrement": 49263,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LAFAYETTE",
+       "amount": 16169
+      },
+      {
+       "kind": "municipal",
+       "name": "SHULLSBURG",
+       "amount": 14738
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF SHULLSBURG",
+       "amount": 16067
+      },
+      {
+       "kind": "technical",
+       "name": "SOUTHWEST WISCONSIN TECH COLLEGE FENN",
+       "amount": 2289
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

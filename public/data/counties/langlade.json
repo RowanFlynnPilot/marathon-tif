@@ -1,0 +1,1394 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "LANGLADE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "34201-003",
+   "coMuniCode": "34201",
+   "municipality": "ANTIGO",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "4S",
+   "tidTypeDesc": "Industrial post-95 SD",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "1999-09-22",
+   "terminationDate": "2023-09-13",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 8587600,
+     "baseValue": 5166000,
+     "increment": 3421600
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 8690800,
+     "baseValue": 5166000,
+     "increment": 3524800
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 9131300,
+     "baseValue": 5166000,
+     "increment": 3965300
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 10022000,
+     "baseValue": 5166000,
+     "increment": 4856000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 451479,
+     "capitalExpenditures": 0,
+     "adminCosts": 65,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 310539,
+     "taxIncrement": 35948,
+     "debtProceeds": 0,
+     "totalRevenue": 68817,
+     "futureProjectCosts": 1485710,
+     "futureProjectRevenue": 0,
+     "endingBalance": 209757,
+     "surplus": -1275953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 209757,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 207021,
+     "taxIncrement": 9157,
+     "debtProceeds": 0,
+     "totalRevenue": 195124,
+     "futureProjectCosts": 1489728,
+     "futureProjectRevenue": 4104000,
+     "endingBalance": 197860,
+     "surplus": 2812132,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 197859,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 5898,
+     "debtInterest": 303,
+     "totalExpenditures": 206851,
+     "taxIncrement": 44305,
+     "debtProceeds": 0,
+     "totalRevenue": 269541,
+     "futureProjectCosts": 1287139,
+     "futureProjectRevenue": 1050000,
+     "endingBalance": 260549,
+     "surplus": 23410,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 260549,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 4213,
+     "debtInterest": 126,
+     "totalExpenditures": 204997,
+     "taxIncrement": 85520,
+     "debtProceeds": 0,
+     "totalRevenue": 312753,
+     "futureProjectCosts": 1079339,
+     "futureProjectRevenue": 711034,
+     "endingBalance": 368305,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 368304,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 201363,
+     "taxIncrement": 84984,
+     "debtProceeds": 0,
+     "totalRevenue": 711700,
+     "futureProjectCosts": 879340,
+     "futureProjectRevenue": 379300,
+     "endingBalance": 878641,
+     "surplus": 378601,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 878641,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 400658,
+     "taxIncrement": 83650,
+     "debtProceeds": 0,
+     "totalRevenue": 299569,
+     "futureProjectCosts": 562839,
+     "futureProjectRevenue": 0,
+     "endingBalance": 777552,
+     "surplus": 214713,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "34201-004",
+   "coMuniCode": "34201",
+   "municipality": "ANTIGO",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "1999-09-22",
+   "terminationDate": "2032-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 27665100,
+     "baseValue": 18324000,
+     "increment": 9341100
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 26753200,
+     "baseValue": 18324000,
+     "increment": 8429200
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 29469400,
+     "baseValue": 18324000,
+     "increment": 11145400
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 32292500,
+     "baseValue": 18324000,
+     "increment": 13968500
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 25887900,
+     "baseValue": 16270800,
+     "increment": 9617100
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 37104500,
+     "baseValue": 16270800,
+     "increment": 20833700
+    },
+    {
+     "year": 2026,
+     "baseYear": 1999,
+     "currentValue": 34043200,
+     "baseValue": 16270800,
+     "increment": 17772400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 87074,
+     "capitalExpenditures": 0,
+     "adminCosts": 20,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60520,
+     "taxIncrement": 87156,
+     "debtProceeds": 0,
+     "totalRevenue": 131172,
+     "futureProjectCosts": 859662,
+     "futureProjectRevenue": 0,
+     "endingBalance": 157726,
+     "surplus": -701936,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 157725,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100650,
+     "taxIncrement": 109763,
+     "debtProceeds": 0,
+     "totalRevenue": 159056,
+     "futureProjectCosts": 1885815,
+     "futureProjectRevenue": 1200000,
+     "endingBalance": 216131,
+     "surplus": -469684,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 216130,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 246980,
+     "debtInterest": 39365,
+     "totalExpenditures": 286995,
+     "taxIncrement": 169668,
+     "debtProceeds": 0,
+     "totalRevenue": 220504,
+     "futureProjectCosts": 1122970,
+     "futureProjectRevenue": 879580,
+     "endingBalance": 149639,
+     "surplus": -93751,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 235984,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 238670,
+     "debtInterest": 32767,
+     "totalExpenditures": 272087,
+     "taxIncrement": 233511,
+     "debtProceeds": 0,
+     "totalRevenue": 286603,
+     "futureProjectCosts": 1934223,
+     "futureProjectRevenue": 690000,
+     "endingBalance": 250500,
+     "surplus": -993723,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 321929,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 256582,
+     "taxIncrement": 203527,
+     "debtProceeds": 0,
+     "totalRevenue": 256365,
+     "futureProjectCosts": 1902722,
+     "futureProjectRevenue": 705000,
+     "endingBalance": 321712,
+     "surplus": -876010,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 321711,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119158,
+     "taxIncrement": 234760,
+     "debtProceeds": 0,
+     "totalRevenue": 294246,
+     "futureProjectCosts": 1790072,
+     "futureProjectRevenue": 1920000,
+     "endingBalance": 496799,
+     "surplus": 626727,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 496798,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 18000,
+     "totalExpenditures": 419170,
+     "taxIncrement": 287936,
+     "debtProceeds": 0,
+     "totalRevenue": 348253,
+     "futureProjectCosts": 1604285,
+     "futureProjectRevenue": 1722000,
+     "endingBalance": 425881,
+     "surplus": 543596,
+     "worksheetIncrement": 287725,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 69084
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 1895
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 114544
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 86820
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 15593
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 425881,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 100000,
+     "debtInterest": 14000,
+     "totalExpenditures": 414676,
+     "taxIncrement": 187341,
+     "debtProceeds": 0,
+     "totalRevenue": 301174,
+     "futureProjectCosts": 1002886,
+     "futureProjectRevenue": 1200000,
+     "endingBalance": 312379,
+     "surplus": 509493,
+     "worksheetIncrement": 187335,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 44102
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 1047
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 62978
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 68845
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10369
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "34201-005",
+   "coMuniCode": "34201",
+   "municipality": "ANTIGO",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "2001-06-13",
+   "terminationDate": "2035-06-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 12994500,
+     "baseValue": 9304200,
+     "increment": 3690300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 12327700,
+     "baseValue": 9304200,
+     "increment": 3023500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 11355400,
+     "baseValue": 9304200,
+     "increment": 2051200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 13603800,
+     "baseValue": 9304200,
+     "increment": 4299600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 13822100,
+     "baseValue": 8854800,
+     "increment": 4967300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 22290700,
+     "baseValue": 8854800,
+     "increment": 13435900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 19794500,
+     "baseValue": 8854800,
+     "increment": 10939700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 71010,
+     "capitalExpenditures": 0,
+     "adminCosts": 20,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30520,
+     "taxIncrement": 75061,
+     "debtProceeds": 0,
+     "totalRevenue": 80783,
+     "futureProjectCosts": 1536693,
+     "futureProjectRevenue": 0,
+     "endingBalance": 121273,
+     "surplus": -1415420,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 121273,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 153380,
+     "taxIncrement": 84302,
+     "debtProceeds": 0,
+     "totalRevenue": 91083,
+     "futureProjectCosts": 1383963,
+     "futureProjectRevenue": 1926000,
+     "endingBalance": 58976,
+     "surplus": 601013,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 58975,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 48816,
+     "debtInterest": 2511,
+     "totalExpenditures": 51977,
+     "taxIncrement": 101196,
+     "debtProceeds": 0,
+     "totalRevenue": 108200,
+     "futureProjectCosts": 1303872,
+     "futureProjectRevenue": 1296000,
+     "endingBalance": 115198,
+     "surplus": 107326,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 115199,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 34868,
+     "debtInterest": 1046,
+     "totalExpenditures": 37161,
+     "taxIncrement": 92191,
+     "debtProceeds": 0,
+     "totalRevenue": 99191,
+     "futureProjectCosts": 1296722,
+     "futureProjectRevenue": 1119493,
+     "endingBalance": 177229,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 177229,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150659,
+     "taxIncrement": 73075,
+     "debtProceeds": 0,
+     "totalRevenue": 80101,
+     "futureProjectCosts": 1146722,
+     "futureProjectRevenue": 975000,
+     "endingBalance": 106671,
+     "surplus": -65051,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 106670,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100685,
+     "taxIncrement": 43174,
+     "debtProceeds": 0,
+     "totalRevenue": 50860,
+     "futureProjectCosts": 999322,
+     "futureProjectRevenue": 1100000,
+     "endingBalance": 56845,
+     "surplus": 157523,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 56845,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 100670,
+     "taxIncrement": 88433,
+     "debtProceeds": 0,
+     "totalRevenue": 296030,
+     "futureProjectCosts": 896722,
+     "futureProjectRevenue": 700000,
+     "endingBalance": 252205,
+     "surplus": 55483,
+     "worksheetIncrement": 88564,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 21218
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 582
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 35180
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 26664
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 4789
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 252205,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200676,
+     "taxIncrement": 96965,
+     "debtProceeds": 0,
+     "totalRevenue": 310029,
+     "futureProjectCosts": 696722,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 361558,
+     "surplus": 64836,
+     "worksheetIncrement": 96760,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 22827
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 542
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 32596
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 35633
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 5367
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "34201-006",
+   "coMuniCode": "34201",
+   "municipality": "ANTIGO",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "2008-06-25",
+   "terminationDate": "2039-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 8456400,
+     "baseValue": 629800,
+     "increment": 7826600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 8067100,
+     "baseValue": 629800,
+     "increment": 7437300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 8783300,
+     "baseValue": 629800,
+     "increment": 8153500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 9921800,
+     "baseValue": 629800,
+     "increment": 9292000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 8209300,
+     "baseValue": 628400,
+     "increment": 7580900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 12927800,
+     "baseValue": 628400,
+     "increment": 12299400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 11182800,
+     "baseValue": 628400,
+     "increment": 10554400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 53114,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30500,
+     "taxIncrement": 137328,
+     "debtProceeds": 0,
+     "totalRevenue": 137338,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 159952,
+     "surplus": 159952,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 159953,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150650,
+     "taxIncrement": 183131,
+     "debtProceeds": 0,
+     "totalRevenue": 184864,
+     "futureProjectCosts": 3384000,
+     "futureProjectRevenue": 3402000,
+     "endingBalance": 194167,
+     "surplus": 212167,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 194167,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200650,
+     "taxIncrement": 188296,
+     "debtProceeds": 0,
+     "totalRevenue": 193004,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 1883450,
+     "endingBalance": 186521,
+     "surplus": 69971,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 186521,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 201438,
+     "taxIncrement": 195300,
+     "debtProceeds": 0,
+     "totalRevenue": 199009,
+     "futureProjectCosts": 711034,
+     "futureProjectRevenue": 800000,
+     "endingBalance": 184092,
+     "surplus": 273058,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 184093,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200659,
+     "taxIncrement": 179710,
+     "debtProceeds": 0,
+     "totalRevenue": 182546,
+     "futureProjectCosts": 200650,
+     "futureProjectRevenue": 179000,
+     "endingBalance": 165980,
+     "surplus": 144330,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 165980,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 202863,
+     "taxIncrement": 171618,
+     "debtProceeds": 0,
+     "totalRevenue": 177837,
+     "futureProjectCosts": 878250,
+     "futureProjectRevenue": 885000,
+     "endingBalance": 140954,
+     "surplus": 147704,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 140955,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 212570,
+     "taxIncrement": 191722,
+     "debtProceeds": 0,
+     "totalRevenue": 197086,
+     "futureProjectCosts": 700000,
+     "futureProjectRevenue": 575000,
+     "endingBalance": 125471,
+     "surplus": 471,
+     "worksheetIncrement": 191398,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 46000
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 1262
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 76269
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 57808
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 10383
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 125471,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200676,
+     "taxIncrement": 147802,
+     "debtProceeds": 0,
+     "totalRevenue": 152251,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 77046,
+     "surplus": 77046,
+     "worksheetIncrement": 147671,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 34795
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 826
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 49686
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 54315
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 8180
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "34201-007",
+   "coMuniCode": "34201",
+   "municipality": "ANTIGO",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "2010-09-22",
+   "terminationDate": "2036-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 14053100,
+     "baseValue": 14344800,
+     "increment": -291700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 13951700,
+     "baseValue": 14344800,
+     "increment": -393100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 14657600,
+     "baseValue": 14344800,
+     "increment": 312800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 16274500,
+     "baseValue": 14344800,
+     "increment": 1929700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 14582900,
+     "baseValue": 12583900,
+     "increment": 1999000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 18453200,
+     "baseValue": 12583900,
+     "increment": 5869300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 18013300,
+     "baseValue": 12583900,
+     "increment": 5429400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 9867,
+     "capitalExpenditures": 0,
+     "adminCosts": 132,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 14803,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1967,
+     "futureProjectCosts": 2588000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2969,
+     "surplus": -2590969,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2902,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3600,
+     "taxIncrement": 0,
+     "debtProceeds": 1100000,
+     "totalRevenue": 1103851,
+     "futureProjectCosts": 2709730,
+     "futureProjectRevenue": 1158000,
+     "endingBalance": 1097349,
+     "surplus": -454381,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 355231,
+     "capitalExpenditures": 312006,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 397865,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 22798,
+     "futureProjectCosts": 1673245,
+     "futureProjectRevenue": 2232925,
+     "endingBalance": -19836,
+     "surplus": 539844,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -19836,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 72055,
+     "debtInterest": 26172,
+     "totalExpenditures": 98885,
+     "taxIncrement": 0,
+     "debtProceeds": 19575,
+     "totalRevenue": 24075,
+     "futureProjectCosts": 1597000,
+     "futureProjectRevenue": 1691646,
+     "endingBalance": -94646,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3582,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 659,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2015,
+     "futureProjectCosts": 1649000,
+     "futureProjectRevenue": 200000,
+     "endingBalance": 4938,
+     "surplus": -1444062,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 4938,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 73500,
+     "debtInterest": 22785,
+     "totalExpenditures": 96943,
+     "taxIncrement": 6476,
+     "debtProceeds": 0,
+     "totalRevenue": 149576,
+     "futureProjectCosts": 913320,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 57571,
+     "surplus": -355749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 31071,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 73500,
+     "debtInterest": 21315,
+     "totalExpenditures": 95485,
+     "taxIncrement": 39618,
+     "debtProceeds": 0,
+     "totalRevenue": 136448,
+     "futureProjectCosts": 1649000,
+     "futureProjectRevenue": 1580000,
+     "endingBalance": 72034,
+     "surplus": 3034,
+     "worksheetIncrement": 39748,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 9506
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 261
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 15760
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 11946
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2145
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 72034,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 73500,
+     "debtInterest": 18375,
+     "totalExpenditures": 92551,
+     "taxIncrement": 38596,
+     "debtProceeds": 0,
+     "totalRevenue": 98584,
+     "futureProjectCosts": 1247529,
+     "futureProjectRevenue": 1200000,
+     "endingBalance": 78067,
+     "surplus": 30538,
+     "worksheetIncrement": 38939,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 9086
+      },
+      {
+       "kind": "special",
+       "name": "ANTIGO LAKE PRO & REHAB DISTRICT",
+       "amount": 216
+      },
+      {
+       "kind": "municipal",
+       "name": "ANTIGO",
+       "amount": 12975
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ANTIGO",
+       "amount": 14183
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 2136
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "34191-002",
+   "coMuniCode": "34191",
+   "municipality": "WHITE LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LANGLADE",
+   "createdDate": "2021-09-14",
+   "terminationDate": "2041-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 2504300,
+     "baseValue": 2332900,
+     "increment": 171400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 3255000,
+     "baseValue": 2543800,
+     "increment": 711200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 3945000,
+     "baseValue": 2543800,
+     "increment": 1401200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 4319700,
+     "baseValue": 2543800,
+     "increment": 1775900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 4832800,
+     "baseValue": 2543800,
+     "increment": 2289000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -13000,
+     "capitalExpenditures": 6409,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6409,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19409,
+     "surplus": -19409,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -19409,
+     "capitalExpenditures": 4429,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4429,
+     "taxIncrement": 3928,
+     "debtProceeds": 0,
+     "totalRevenue": 3928,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -19910,
+     "surplus": -19910,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -19910,
+     "capitalExpenditures": 4383,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8111,
+     "taxIncrement": 14700,
+     "debtProceeds": 0,
+     "totalRevenue": 14700,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -13321,
+     "surplus": -13321,
+     "worksheetIncrement": 14700,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 3515
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITE LAKE",
+       "amount": 3386
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITE LAKE",
+       "amount": 7006
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 793
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -13321,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 504,
+     "taxIncrement": 27528,
+     "debtProceeds": 0,
+     "totalRevenue": 27528,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 13703,
+     "surplus": 13703,
+     "worksheetIncrement": 27158,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LANGLADE",
+       "amount": 6513
+      },
+      {
+       "kind": "municipal",
+       "name": "WHITE LAKE",
+       "amount": 6215
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WHITE LAKE",
+       "amount": 13269
+      },
+      {
+       "kind": "technical",
+       "name": "NORTH CENTRAL TECHNICAL COLLEGE WAUS",
+       "amount": 1531
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

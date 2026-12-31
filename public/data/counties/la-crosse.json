@@ -1,0 +1,4859 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "LA CROSSE",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "32106-001",
+   "coMuniCode": "32106",
+   "municipality": "BANGOR",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2008-09-10",
+   "terminationDate": "2041-09-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 388300,
+     "baseValue": 484800,
+     "increment": -96500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 397000,
+     "baseValue": 484800,
+     "increment": -87800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 2285400,
+     "baseValue": 484800,
+     "increment": 1800600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 2705800,
+     "baseValue": 397000,
+     "increment": 2308800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 2671200,
+     "baseValue": 397000,
+     "increment": 2274200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 6186600,
+     "baseValue": 393000,
+     "increment": 5793600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 6497600,
+     "baseValue": 393000,
+     "increment": 6104600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -26071,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1280,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27351,
+     "surplus": -27351,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -27351,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 675,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28026,
+     "surplus": -28026,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -28026,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 60229,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 50000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -38255,
+     "surplus": -38255,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -38255,
+     "capitalExpenditures": 45882,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51760,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -90015,
+     "surplus": -90015,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -90015,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5033,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2850,
+     "futureProjectRevenue": 615158,
+     "endingBalance": -95048,
+     "surplus": 517260,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -95048,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 17323,
+     "taxIncrement": 32377,
+     "debtProceeds": 0,
+     "totalRevenue": 32377,
+     "futureProjectCosts": 206853,
+     "futureProjectRevenue": 713413,
+     "endingBalance": -79994,
+     "surplus": 426566,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -79994,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19340,
+     "taxIncrement": 39634,
+     "debtProceeds": 0,
+     "totalRevenue": 39634,
+     "futureProjectCosts": 165062,
+     "futureProjectRevenue": 653943,
+     "endingBalance": -59700,
+     "surplus": 429181,
+     "worksheetIncrement": 39634,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 6428
+      },
+      {
+       "kind": "municipal",
+       "name": "BANGOR",
+       "amount": 8863
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 21985
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2358
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -59700,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2542,
+     "totalExpenditures": 19268,
+     "taxIncrement": 38467,
+     "debtProceeds": 0,
+     "totalRevenue": 39643,
+     "futureProjectCosts": 136032,
+     "futureProjectRevenue": 1472334,
+     "endingBalance": -39325,
+     "surplus": 1296977,
+     "worksheetIncrement": 38467,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 5992
+      },
+      {
+       "kind": "municipal",
+       "name": "BANGOR",
+       "amount": 8954
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 21331
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2190
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32106-002",
+   "coMuniCode": "32106",
+   "municipality": "BANGOR",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2015-09-22",
+   "terminationDate": "2035-09-22",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 2408300,
+     "baseValue": 620500,
+     "increment": 1787800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 2664400,
+     "baseValue": 620500,
+     "increment": 2043900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 2656700,
+     "baseValue": 620500,
+     "increment": 2036200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 3155700,
+     "baseValue": 620500,
+     "increment": 2535200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 3183300,
+     "baseValue": 620500,
+     "increment": 2562800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 4893500,
+     "baseValue": 618700,
+     "increment": 4274800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 4455200,
+     "baseValue": 618700,
+     "increment": 3836500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -369205,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15527,
+     "debtInterest": 6143,
+     "totalExpenditures": 22620,
+     "taxIncrement": 33867,
+     "debtProceeds": 0,
+     "totalRevenue": 33867,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -357958,
+     "surplus": -357958,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -357959,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 15834,
+     "debtInterest": 5836,
+     "totalExpenditures": 22345,
+     "taxIncrement": 32555,
+     "debtProceeds": 0,
+     "totalRevenue": 32555,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -347749,
+     "surplus": -347749,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -347749,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4968,
+     "totalExpenditures": 22370,
+     "taxIncrement": 35490,
+     "debtProceeds": 0,
+     "totalRevenue": 35490,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -334629,
+     "surplus": -334629,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -334629,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 4693,
+     "totalExpenditures": 22395,
+     "taxIncrement": 36027,
+     "debtProceeds": 0,
+     "totalRevenue": 36027,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -320997,
+     "surplus": -320997,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -320998,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 17471,
+     "debtInterest": 4199,
+     "totalExpenditures": 22251,
+     "taxIncrement": 39054,
+     "debtProceeds": 0,
+     "totalRevenue": 39054,
+     "futureProjectCosts": 110045,
+     "futureProjectRevenue": 475970,
+     "endingBalance": -304195,
+     "surplus": 61730,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -304195,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18203,
+     "debtInterest": 3467,
+     "totalExpenditures": 22420,
+     "taxIncrement": 36613,
+     "debtProceeds": 0,
+     "totalRevenue": 36613,
+     "futureProjectCosts": 105425,
+     "futureProjectRevenue": 522247,
+     "endingBalance": -290002,
+     "surplus": 126820,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -290002,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 18842,
+     "debtInterest": 2829,
+     "totalExpenditures": 23805,
+     "taxIncrement": 43521,
+     "debtProceeds": 0,
+     "totalRevenue": 43521,
+     "futureProjectCosts": 83004,
+     "futureProjectRevenue": 478726,
+     "endingBalance": -270286,
+     "surplus": 125436,
+     "worksheetIncrement": 43521,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 7058
+      },
+      {
+       "kind": "municipal",
+       "name": "BANGOR",
+       "amount": 9732
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 24141
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2590
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -270286,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19525,
+     "debtInterest": 16304,
+     "totalExpenditures": 36979,
+     "taxIncrement": 43349,
+     "debtProceeds": 0,
+     "totalRevenue": 43664,
+     "futureProjectCosts": 60584,
+     "futureProjectRevenue": 673452,
+     "endingBalance": -263601,
+     "surplus": 349267,
+     "worksheetIncrement": 43349,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 6752
+      },
+      {
+       "kind": "municipal",
+       "name": "BANGOR",
+       "amount": 10090
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 24039
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 2468
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32136-002",
+   "coMuniCode": "32136",
+   "municipality": "HOLMEN",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2008-12-11",
+   "terminationDate": "2034-12-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 36103100,
+     "baseValue": 2647000,
+     "increment": 33456100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 57695300,
+     "baseValue": 2647000,
+     "increment": 55048300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 82656000,
+     "baseValue": 2647000,
+     "increment": 80009000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 121941500,
+     "baseValue": 2647000,
+     "increment": 119294500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 127414400,
+     "baseValue": 2647000,
+     "increment": 124767400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 184607000,
+     "baseValue": 2647000,
+     "increment": 181960000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 190022300,
+     "baseValue": 2647000,
+     "increment": 187375300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1847255,
+     "capitalExpenditures": 245757,
+     "adminCosts": 14944,
+     "debtPrincipal": 95000,
+     "debtInterest": 142800,
+     "totalExpenditures": 721938,
+     "taxIncrement": 125657,
+     "debtProceeds": 0,
+     "totalRevenue": 126168,
+     "futureProjectCosts": 1645981,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2443025,
+     "surplus": -4089006,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -2443025,
+     "capitalExpenditures": 1659993,
+     "adminCosts": 15910,
+     "debtPrincipal": 95000,
+     "debtInterest": 199770,
+     "totalExpenditures": 2109131,
+     "taxIncrement": 197546,
+     "debtProceeds": 0,
+     "totalRevenue": 198802,
+     "futureProjectCosts": 1533681,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4353354,
+     "surplus": -5887035,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -4353354,
+     "capitalExpenditures": 659468,
+     "adminCosts": 19001,
+     "debtPrincipal": 95000,
+     "debtInterest": 157551,
+     "totalExpenditures": 1072319,
+     "taxIncrement": 247228,
+     "debtProceeds": 0,
+     "totalRevenue": 308233,
+     "futureProjectCosts": 1421381,
+     "futureProjectRevenue": 0,
+     "endingBalance": -5117440,
+     "surplus": -6538821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -5117440,
+     "capitalExpenditures": 56525,
+     "adminCosts": 21600,
+     "debtPrincipal": 95000,
+     "debtInterest": 133203,
+     "totalExpenditures": 373532,
+     "taxIncrement": 667033,
+     "debtProceeds": 0,
+     "totalRevenue": 667512,
+     "futureProjectCosts": 1309081,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4823460,
+     "surplus": -6132541,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -4823460,
+     "capitalExpenditures": 6657,
+     "adminCosts": 22175,
+     "debtPrincipal": 105000,
+     "debtInterest": 263954,
+     "totalExpenditures": 630344,
+     "taxIncrement": 981987,
+     "debtProceeds": 0,
+     "totalRevenue": 982466,
+     "futureProjectCosts": 1184859,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4471338,
+     "surplus": -5656197,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -4471338,
+     "capitalExpenditures": 5835317,
+     "adminCosts": 31299,
+     "debtPrincipal": 110000,
+     "debtInterest": 297141,
+     "totalExpenditures": 7130872,
+     "taxIncrement": 1475147,
+     "debtProceeds": 5715668,
+     "totalRevenue": 7247643,
+     "futureProjectCosts": 6771305,
+     "futureProjectRevenue": 0,
+     "endingBalance": -4354567,
+     "surplus": -11125872,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -4354567,
+     "capitalExpenditures": 1767462,
+     "adminCosts": 25471,
+     "debtPrincipal": 525000,
+     "debtInterest": 492929,
+     "totalExpenditures": 3049885,
+     "taxIncrement": 1973706,
+     "debtProceeds": 1358332,
+     "totalRevenue": 3417045,
+     "futureProjectCosts": 7585416,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3987407,
+     "surplus": -11572823,
+     "worksheetIncrement": 1973706,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 332143
+      },
+      {
+       "kind": "municipal",
+       "name": "HOLMEN",
+       "amount": 692384
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 827322
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 121857
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -3987407,
+     "capitalExpenditures": 0,
+     "adminCosts": 27432,
+     "debtPrincipal": 601000,
+     "debtInterest": 619045,
+     "totalExpenditures": 1486470,
+     "taxIncrement": 2005454,
+     "debtProceeds": 0,
+     "totalRevenue": 2155751,
+     "futureProjectCosts": 6965194,
+     "futureProjectRevenue": 0,
+     "endingBalance": -3318126,
+     "surplus": -10283320,
+     "worksheetIncrement": 2005454,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 328711
+      },
+      {
+       "kind": "municipal",
+       "name": "HOLMEN",
+       "amount": 690717
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 865886
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 120140
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32136-003",
+   "coMuniCode": "32136",
+   "municipality": "HOLMEN",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2014-11-13",
+   "terminationDate": "2034-11-13",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 91972100,
+     "baseValue": 37362300,
+     "increment": 54609800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 97114400,
+     "baseValue": 37362300,
+     "increment": 59752100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 113058800,
+     "baseValue": 37362300,
+     "increment": 75696500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 130030800,
+     "baseValue": 37362300,
+     "increment": 92668500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 146185800,
+     "baseValue": 37362300,
+     "increment": 108823500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 139522500,
+     "baseValue": 37362300,
+     "increment": 102160200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 161096000,
+     "baseValue": 37362300,
+     "increment": 123733700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1083550,
+     "capitalExpenditures": 816976,
+     "adminCosts": 27292,
+     "debtPrincipal": 0,
+     "debtInterest": 46822,
+     "totalExpenditures": 892225,
+     "taxIncrement": 326061,
+     "debtProceeds": 0,
+     "totalRevenue": 609192,
+     "futureProjectCosts": 3555517,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1366583,
+     "surplus": -4922100,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1366583,
+     "capitalExpenditures": 313240,
+     "adminCosts": 17511,
+     "debtPrincipal": 0,
+     "debtInterest": 36254,
+     "totalExpenditures": 468156,
+     "taxIncrement": 864458,
+     "debtProceeds": 0,
+     "totalRevenue": 875996,
+     "futureProjectCosts": 3378705,
+     "futureProjectRevenue": 0,
+     "endingBalance": -958743,
+     "surplus": -4337448,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -958743,
+     "capitalExpenditures": 4631573,
+     "adminCosts": 22977,
+     "debtPrincipal": 0,
+     "debtInterest": 3845,
+     "totalExpenditures": 4949645,
+     "taxIncrement": 889202,
+     "debtProceeds": 5309613,
+     "totalRevenue": 6513776,
+     "futureProjectCosts": 8116893,
+     "futureProjectRevenue": 0,
+     "endingBalance": 605388,
+     "surplus": -7511505,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 605388,
+     "capitalExpenditures": 243842,
+     "adminCosts": 22323,
+     "debtPrincipal": 405000,
+     "debtInterest": 257250,
+     "totalExpenditures": 1073161,
+     "taxIncrement": 1088787,
+     "debtProceeds": 0,
+     "totalRevenue": 1117508,
+     "futureProjectCosts": 7530081,
+     "futureProjectRevenue": 0,
+     "endingBalance": 649735,
+     "surplus": -6880346,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 649735,
+     "capitalExpenditures": 1152338,
+     "adminCosts": 22537,
+     "debtPrincipal": 255000,
+     "debtInterest": 155300,
+     "totalExpenditures": 1690226,
+     "taxIncrement": 1065896,
+     "debtProceeds": 0,
+     "totalRevenue": 1088559,
+     "futureProjectCosts": 7086402,
+     "futureProjectRevenue": 0,
+     "endingBalance": 48068,
+     "surplus": -7038334,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 48068,
+     "capitalExpenditures": 51970,
+     "adminCosts": 24161,
+     "debtPrincipal": 260000,
+     "debtInterest": 145100,
+     "totalExpenditures": 594241,
+     "taxIncrement": 1395636,
+     "debtProceeds": 0,
+     "totalRevenue": 1467155,
+     "futureProjectCosts": 6637722,
+     "futureProjectRevenue": 0,
+     "endingBalance": 920982,
+     "surplus": -5716740,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 920982,
+     "capitalExpenditures": 0,
+     "adminCosts": 25832,
+     "debtPrincipal": 270000,
+     "debtInterest": 134700,
+     "totalExpenditures": 533455,
+     "taxIncrement": 1533184,
+     "debtProceeds": 0,
+     "totalRevenue": 1667281,
+     "futureProjectCosts": 6174042,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2054808,
+     "surplus": -4119234,
+     "worksheetIncrement": 1533184,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 258010
+      },
+      {
+       "kind": "municipal",
+       "name": "HOLMEN",
+       "amount": 537847
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 642668
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 94659
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2054808,
+     "capitalExpenditures": 463565,
+     "adminCosts": 27793,
+     "debtPrincipal": 280000,
+     "debtInterest": 123900,
+     "totalExpenditures": 998253,
+     "taxIncrement": 1749179,
+     "debtProceeds": 0,
+     "totalRevenue": 1991266,
+     "futureProjectCosts": 5700363,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3047821,
+     "surplus": -2652542,
+     "worksheetIncrement": 1749179,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 286705
+      },
+      {
+       "kind": "municipal",
+       "name": "HOLMEN",
+       "amount": 602451
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 755235
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 104788
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-006",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "1994-04-14",
+   "terminationDate": "2022-02-11",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1994,
+     "currentValue": 106118200,
+     "baseValue": 33709800,
+     "increment": 72408400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 141374,
+     "capitalExpenditures": 3204,
+     "adminCosts": 0,
+     "debtPrincipal": 1949400,
+     "debtInterest": 56920,
+     "totalExpenditures": 2009524,
+     "taxIncrement": 1778774,
+     "debtProceeds": 0,
+     "totalRevenue": 2168165,
+     "futureProjectCosts": 3727207,
+     "futureProjectRevenue": 3427192,
+     "endingBalance": 300015,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 300015,
+     "capitalExpenditures": 347,
+     "adminCosts": 7882,
+     "debtPrincipal": 1949400,
+     "debtInterest": 50600,
+     "totalExpenditures": 2008229,
+     "taxIncrement": 1710862,
+     "debtProceeds": 0,
+     "totalRevenue": 1761765,
+     "futureProjectCosts": 1720887,
+     "futureProjectRevenue": 0,
+     "endingBalance": 53551,
+     "surplus": -1667336,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 53551,
+     "capitalExpenditures": 0,
+     "adminCosts": 8143,
+     "debtPrincipal": 1047803,
+     "debtInterest": 27197,
+     "totalExpenditures": 1083143,
+     "taxIncrement": 1619417,
+     "debtProceeds": 0,
+     "totalRevenue": 1676402,
+     "futureProjectCosts": 646810,
+     "futureProjectRevenue": 0,
+     "endingBalance": 646810,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "32246-007",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "1997-08-14",
+   "terminationDate": "2020-05-14",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1997,
+     "currentValue": 28670500,
+     "baseValue": 15000800,
+     "increment": 13669700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 482310,
+     "capitalExpenditures": 386302,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 107,
+     "totalExpenditures": 386409,
+     "taxIncrement": 372028,
+     "debtProceeds": 0,
+     "totalRevenue": 388755,
+     "futureProjectCosts": 428,
+     "futureProjectRevenue": 0,
+     "endingBalance": 484656,
+     "surplus": 484228,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 484656,
+     "capitalExpenditures": 448669,
+     "adminCosts": 3238,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 451907,
+     "taxIncrement": 291678,
+     "debtProceeds": 0,
+     "totalRevenue": 342945,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 375694,
+     "surplus": 375694,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 375694,
+     "capitalExpenditures": 50530,
+     "adminCosts": 14916,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 678513,
+     "taxIncrement": 296020,
+     "debtProceeds": 0,
+     "totalRevenue": 302819,
+     "futureProjectCosts": 326395,
+     "futureProjectRevenue": 326395,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "32246-009",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "1999-06-10",
+   "terminationDate": "2022-06-10",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 990287,
+     "capitalExpenditures": 1045141,
+     "adminCosts": 0,
+     "debtPrincipal": 2040,
+     "debtInterest": 79,
+     "totalExpenditures": 1047260,
+     "taxIncrement": 488303,
+     "debtProceeds": 0,
+     "totalRevenue": 642407,
+     "futureProjectCosts": 53,
+     "futureProjectRevenue": 0,
+     "endingBalance": 585434,
+     "surplus": 585381,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "32246-010",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2003-06-12",
+   "terminationDate": "2030-06-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 12949400,
+     "baseValue": 2540100,
+     "increment": 10409300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 15429800,
+     "baseValue": 2540100,
+     "increment": 12889700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 16371200,
+     "baseValue": 2540100,
+     "increment": 13831100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 14529100,
+     "baseValue": 2540100,
+     "increment": 11989000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 18664100,
+     "baseValue": 2062600,
+     "increment": 16601500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 17981800,
+     "baseValue": 2062600,
+     "increment": 15919200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 21275000,
+     "baseValue": 2062600,
+     "increment": 19212400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -230713,
+     "capitalExpenditures": 3297,
+     "adminCosts": 0,
+     "debtPrincipal": 5848,
+     "debtInterest": 5629,
+     "totalExpenditures": 14774,
+     "taxIncrement": 55526,
+     "debtProceeds": 0,
+     "totalRevenue": 60365,
+     "futureProjectCosts": 1709075,
+     "futureProjectRevenue": 1894197,
+     "endingBalance": -185122,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -185122,
+     "capitalExpenditures": 347,
+     "adminCosts": 3238,
+     "debtPrincipal": 5848,
+     "debtInterest": 4663,
+     "totalExpenditures": 14096,
+     "taxIncrement": 76663,
+     "debtProceeds": 0,
+     "totalRevenue": 81619,
+     "futureProjectCosts": 1688901,
+     "futureProjectRevenue": 0,
+     "endingBalance": -117599,
+     "surplus": -1806500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -117599,
+     "capitalExpenditures": 200000,
+     "adminCosts": 9554,
+     "debtPrincipal": 5848,
+     "debtInterest": 1154,
+     "totalExpenditures": 216556,
+     "taxIncrement": 170133,
+     "debtProceeds": 0,
+     "totalRevenue": 175345,
+     "futureProjectCosts": 705720,
+     "futureProjectRevenue": 0,
+     "endingBalance": -158810,
+     "surplus": -864530,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -158810,
+     "capitalExpenditures": 318978,
+     "adminCosts": 16992,
+     "debtPrincipal": 6000,
+     "debtInterest": 120,
+     "totalExpenditures": 342090,
+     "taxIncrement": 248546,
+     "debtProceeds": 0,
+     "totalRevenue": 254092,
+     "futureProjectCosts": 830728,
+     "futureProjectRevenue": 0,
+     "endingBalance": -246808,
+     "surplus": -1077536,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -246808,
+     "capitalExpenditures": 118978,
+     "adminCosts": 25030,
+     "debtPrincipal": 2901,
+     "debtInterest": 3207,
+     "totalExpenditures": 150116,
+     "taxIncrement": 301342,
+     "debtProceeds": 0,
+     "totalRevenue": 308040,
+     "futureProjectCosts": 727256,
+     "futureProjectRevenue": 0,
+     "endingBalance": -88884,
+     "surplus": -816140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -88884,
+     "capitalExpenditures": 218917,
+     "adminCosts": 25130,
+     "debtPrincipal": 0,
+     "debtInterest": 10164,
+     "totalExpenditures": 254211,
+     "taxIncrement": 271620,
+     "debtProceeds": 0,
+     "totalRevenue": 285059,
+     "futureProjectCosts": 605069,
+     "futureProjectRevenue": 0,
+     "endingBalance": -58036,
+     "surplus": -663105,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -58036,
+     "capitalExpenditures": 193725,
+     "adminCosts": 26268,
+     "debtPrincipal": 0,
+     "debtInterest": 10570,
+     "totalExpenditures": 230563,
+     "taxIncrement": 237641,
+     "debtProceeds": 0,
+     "totalRevenue": 252216,
+     "futureProjectCosts": 482884,
+     "futureProjectRevenue": 0,
+     "endingBalance": -36383,
+     "surplus": -519267,
+     "worksheetIncrement": 237641,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 30317
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 99861
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 95216
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 12247
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -36383,
+     "capitalExpenditures": 388887,
+     "adminCosts": 6867,
+     "debtPrincipal": 0,
+     "debtInterest": 8671,
+     "totalExpenditures": 523403,
+     "taxIncrement": 315721,
+     "debtProceeds": 0,
+     "totalRevenue": 326506,
+     "futureProjectCosts": 357491,
+     "futureProjectRevenue": 0,
+     "endingBalance": -233280,
+     "surplus": -590771,
+     "worksheetIncrement": 315721,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 39481
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 139914
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 120340
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 15986
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-011",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2004-10-12",
+   "terminationDate": "2031-10-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 302991100,
+     "baseValue": 132955800,
+     "increment": 170035300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 334785000,
+     "baseValue": 132955800,
+     "increment": 201829200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 289488700,
+     "baseValue": 132955800,
+     "increment": 156532900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 370560300,
+     "baseValue": 132955800,
+     "increment": 237604500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 347416500,
+     "baseValue": 119726700,
+     "increment": 227689800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 356224200,
+     "baseValue": 119726700,
+     "increment": 236497500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 310710200,
+     "baseValue": 119726700,
+     "increment": 190983500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1713858,
+     "capitalExpenditures": 1689130,
+     "adminCosts": 0,
+     "debtPrincipal": 2436750,
+     "debtInterest": 152567,
+     "totalExpenditures": 4278447,
+     "taxIncrement": 3955043,
+     "debtProceeds": 3000,
+     "totalRevenue": 4451339,
+     "futureProjectCosts": 31480817,
+     "futureProjectRevenue": 33021783,
+     "endingBalance": -1540966,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1540966,
+     "capitalExpenditures": 930808,
+     "adminCosts": 20779,
+     "debtPrincipal": 1999150,
+     "debtInterest": 105391,
+     "totalExpenditures": 3876484,
+     "taxIncrement": 4027333,
+     "debtProceeds": 81507,
+     "totalRevenue": 4635685,
+     "futureProjectCosts": 28207624,
+     "futureProjectRevenue": 0,
+     "endingBalance": -781765,
+     "surplus": -28989389,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -781765,
+     "capitalExpenditures": 592964,
+     "adminCosts": 26251,
+     "debtPrincipal": 2252646,
+     "debtInterest": 70351,
+     "totalExpenditures": 3293807,
+     "taxIncrement": 3781743,
+     "debtProceeds": 0,
+     "totalRevenue": 4827416,
+     "futureProjectCosts": 25355411,
+     "futureProjectRevenue": 0,
+     "endingBalance": 751844,
+     "surplus": -24603567,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 751844,
+     "capitalExpenditures": 729948,
+     "adminCosts": 396130,
+     "debtPrincipal": 1382551,
+     "debtInterest": 37070,
+     "totalExpenditures": 3679007,
+     "taxIncrement": 4059977,
+     "debtProceeds": 0,
+     "totalRevenue": 4634143,
+     "futureProjectCosts": 22618823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1706980,
+     "surplus": -20911843,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1706980,
+     "capitalExpenditures": 2181386,
+     "adminCosts": 62907,
+     "debtPrincipal": 1864260,
+     "debtInterest": 79502,
+     "totalExpenditures": 4802126,
+     "taxIncrement": 4718465,
+     "debtProceeds": 0,
+     "totalRevenue": 5311267,
+     "futureProjectCosts": 20689711,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2216121,
+     "surplus": -18473590,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 2216121,
+     "capitalExpenditures": 2577303,
+     "adminCosts": 147436,
+     "debtPrincipal": 1919101,
+     "debtInterest": 100450,
+     "totalExpenditures": 5255144,
+     "taxIncrement": 3074050,
+     "debtProceeds": 0,
+     "totalRevenue": 3774045,
+     "futureProjectCosts": 18078910,
+     "futureProjectRevenue": 0,
+     "endingBalance": 735022,
+     "surplus": -17343888,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 735022,
+     "capitalExpenditures": 482185,
+     "adminCosts": 111635,
+     "debtPrincipal": 1802006,
+     "debtInterest": 104467,
+     "totalExpenditures": 4430014,
+     "taxIncrement": 4709693,
+     "debtProceeds": 0,
+     "totalRevenue": 5438315,
+     "futureProjectCosts": 15845204,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1743323,
+     "surplus": -14101881,
+     "worksheetIncrement": 4709693,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 600831
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 1979106
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 1887049
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 242707
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1743323,
+     "capitalExpenditures": 796460,
+     "adminCosts": 192120,
+     "debtPrincipal": 2250838,
+     "debtInterest": 85700,
+     "totalExpenditures": 3661705,
+     "taxIncrement": 4330124,
+     "debtProceeds": 0,
+     "totalRevenue": 5565595,
+     "futureProjectCosts": 13170591,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3647213,
+     "surplus": -9523378,
+     "worksheetIncrement": 4330123,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 541480
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 1918925
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 1650473
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 219246
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-012",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "012",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2005-07-14",
+   "terminationDate": "2032-07-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 42064000,
+     "baseValue": 19363800,
+     "increment": 22700200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 45154800,
+     "baseValue": 19363800,
+     "increment": 25791000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 42362600,
+     "baseValue": 19363800,
+     "increment": 22998800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 48857200,
+     "baseValue": 19363800,
+     "increment": 29493400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 47879600,
+     "baseValue": 16765200,
+     "increment": 31114400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 48768000,
+     "baseValue": 16765200,
+     "increment": 32002800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 50282400,
+     "baseValue": 16765200,
+     "increment": 33517200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -24198,
+     "capitalExpenditures": 134441,
+     "adminCosts": 0,
+     "debtPrincipal": 584820,
+     "debtInterest": 21868,
+     "totalExpenditures": 741129,
+     "taxIncrement": 680842,
+     "debtProceeds": 242706,
+     "totalRevenue": 932811,
+     "futureProjectCosts": 7108647,
+     "futureProjectRevenue": 6941163,
+     "endingBalance": 167484,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 167484,
+     "capitalExpenditures": 1000231,
+     "adminCosts": 3388,
+     "debtPrincipal": 584820,
+     "debtInterest": 19953,
+     "totalExpenditures": 1608392,
+     "taxIncrement": 620383,
+     "debtProceeds": 748500,
+     "totalRevenue": 1378371,
+     "futureProjectCosts": 6629394,
+     "futureProjectRevenue": 0,
+     "endingBalance": -62537,
+     "surplus": -6691931,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -62537,
+     "capitalExpenditures": 40565,
+     "adminCosts": 9552,
+     "debtPrincipal": 584820,
+     "debtInterest": 16240,
+     "totalExpenditures": 651177,
+     "taxIncrement": 519397,
+     "debtProceeds": 0,
+     "totalRevenue": 531191,
+     "futureProjectCosts": 4996284,
+     "futureProjectRevenue": 0,
+     "endingBalance": -182523,
+     "surplus": -5178807,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -182523,
+     "capitalExpenditures": 64280,
+     "adminCosts": 16992,
+     "debtPrincipal": 459097,
+     "debtInterest": 12043,
+     "totalExpenditures": 552412,
+     "taxIncrement": 542019,
+     "debtProceeds": 0,
+     "totalRevenue": 554472,
+     "futureProjectCosts": 4525144,
+     "futureProjectRevenue": 0,
+     "endingBalance": -180463,
+     "surplus": -4705607,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -180463,
+     "capitalExpenditures": 28060,
+     "adminCosts": 25030,
+     "debtPrincipal": 523862,
+     "debtInterest": 35544,
+     "totalExpenditures": 612496,
+     "taxIncrement": 602955,
+     "debtProceeds": 0,
+     "totalRevenue": 615686,
+     "futureProjectCosts": 3985809,
+     "futureProjectRevenue": 0,
+     "endingBalance": -177273,
+     "surplus": -4163082,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -177273,
+     "capitalExpenditures": 82667,
+     "adminCosts": 22969,
+     "debtPrincipal": 525774,
+     "debtInterest": 40993,
+     "totalExpenditures": 672403,
+     "taxIncrement": 451659,
+     "debtProceeds": 0,
+     "totalRevenue": 467044,
+     "futureProjectCosts": 3426402,
+     "futureProjectRevenue": 0,
+     "endingBalance": -382632,
+     "surplus": -3809034,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -382632,
+     "capitalExpenditures": 786,
+     "adminCosts": 26685,
+     "debtPrincipal": 352214,
+     "debtInterest": 34983,
+     "totalExpenditures": 414668,
+     "taxIncrement": 584605,
+     "debtProceeds": 0,
+     "totalRevenue": 602213,
+     "futureProjectCosts": 3046996,
+     "futureProjectRevenue": 0,
+     "endingBalance": -195087,
+     "surplus": -3242083,
+     "worksheetIncrement": 584605,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 74580
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 245662
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 234236
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 30127
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -195087,
+     "capitalExpenditures": 0,
+     "adminCosts": 12425,
+     "debtPrincipal": 524940,
+     "debtInterest": 35248,
+     "totalExpenditures": 572613,
+     "taxIncrement": 591723,
+     "debtProceeds": 0,
+     "totalRevenue": 665638,
+     "futureProjectCosts": 3029581,
+     "futureProjectRevenue": 0,
+     "endingBalance": -102062,
+     "surplus": -3131643,
+     "worksheetIncrement": 591723,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 73995
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 262226
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 225541
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 29961
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-013",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "013",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2006-05-11",
+   "terminationDate": "2029-05-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 178228800,
+     "baseValue": 53698400,
+     "increment": 124530400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 212712100,
+     "baseValue": 53725800,
+     "increment": 158986300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 192722700,
+     "baseValue": 53725800,
+     "increment": 138996900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 221304700,
+     "baseValue": 53725800,
+     "increment": 167578900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 188243500,
+     "baseValue": 44039800,
+     "increment": 144203700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 204775100,
+     "baseValue": 44039800,
+     "increment": 160735300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 173140100,
+     "baseValue": 44039800,
+     "increment": 129100300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 76696,
+     "capitalExpenditures": 292849,
+     "adminCosts": 0,
+     "debtPrincipal": 731025,
+     "debtInterest": 31564,
+     "totalExpenditures": 1055438,
+     "taxIncrement": 1255745,
+     "debtProceeds": 800,
+     "totalRevenue": 1495761,
+     "futureProjectCosts": 1306838,
+     "futureProjectRevenue": 789819,
+     "endingBalance": 517019,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 517019,
+     "capitalExpenditures": 102152,
+     "adminCosts": 17374,
+     "debtPrincipal": 216290,
+     "debtInterest": 17174,
+     "totalExpenditures": 1552043,
+     "taxIncrement": 1413872,
+     "debtProceeds": 0,
+     "totalRevenue": 1659003,
+     "futureProjectCosts": 1082800,
+     "futureProjectRevenue": 0,
+     "endingBalance": 623979,
+     "surplus": -458821,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 623979,
+     "capitalExpenditures": 468671,
+     "adminCosts": 45101,
+     "debtPrincipal": 0,
+     "debtInterest": 3317,
+     "totalExpenditures": 754342,
+     "taxIncrement": 1730827,
+     "debtProceeds": 0,
+     "totalRevenue": 1958286,
+     "futureProjectCosts": 327017,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1827923,
+     "surplus": 1500906,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 1827923,
+     "capitalExpenditures": 681912,
+     "adminCosts": 63298,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1318859,
+     "taxIncrement": 2973445,
+     "debtProceeds": 4235000,
+     "totalRevenue": 7484270,
+     "futureProjectCosts": 4901164,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7993334,
+     "surplus": 3092170,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 7993334,
+     "capitalExpenditures": 1127160,
+     "adminCosts": 63491,
+     "debtPrincipal": 0,
+     "debtInterest": 100398,
+     "totalExpenditures": 2476609,
+     "taxIncrement": 3716862,
+     "debtProceeds": 0,
+     "totalRevenue": 4042802,
+     "futureProjectCosts": 4550767,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9559527,
+     "surplus": 5008760,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 9559527,
+     "capitalExpenditures": 106499,
+     "adminCosts": 44695,
+     "debtPrincipal": 0,
+     "debtInterest": 71148,
+     "totalExpenditures": 3982649,
+     "taxIncrement": 2729672,
+     "debtProceeds": 0,
+     "totalRevenue": 3256968,
+     "futureProjectCosts": 4479619,
+     "futureProjectRevenue": 0,
+     "endingBalance": 8833846,
+     "surplus": 4354227,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 8833846,
+     "capitalExpenditures": 330711,
+     "adminCosts": 29991,
+     "debtPrincipal": 2105000,
+     "debtInterest": 53466,
+     "totalExpenditures": 5526368,
+     "taxIncrement": 3321676,
+     "debtProceeds": 0,
+     "totalRevenue": 3861185,
+     "futureProjectCosts": 2183676,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7168663,
+     "surplus": 4984987,
+     "worksheetIncrement": 3321676,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 423757
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 1395834
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 1330907
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 171178
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 7168663,
+     "capitalExpenditures": 363364,
+     "adminCosts": 55726,
+     "debtPrincipal": 0,
+     "debtInterest": 35784,
+     "totalExpenditures": 4869890,
+     "taxIncrement": 2742415,
+     "debtProceeds": 0,
+     "totalRevenue": 4113277,
+     "futureProjectCosts": 2147892,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6412050,
+     "surplus": 4264158,
+     "worksheetIncrement": 2742414,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 342938
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 1215321
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 1045300
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 138856
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-014",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "014",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2006-08-24",
+   "terminationDate": "2026-08-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2006,
+     "currentValue": 121076100,
+     "baseValue": 60747300,
+     "increment": 60328800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2006,
+     "currentValue": 133070500,
+     "baseValue": 60747300,
+     "increment": 72323200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2006,
+     "currentValue": 131851200,
+     "baseValue": 60747300,
+     "increment": 71103900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2006,
+     "currentValue": 137093900,
+     "baseValue": 60747300,
+     "increment": 76346600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2006,
+     "currentValue": 136941700,
+     "baseValue": 52685300,
+     "increment": 84256400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2006,
+     "currentValue": 148327700,
+     "baseValue": 52685300,
+     "increment": 95642400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2006,
+     "currentValue": 145167000,
+     "baseValue": 52685300,
+     "increment": 92481700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 5306971,
+     "capitalExpenditures": 2156552,
+     "adminCosts": 0,
+     "debtPrincipal": 25170,
+     "debtInterest": 653,
+     "totalExpenditures": 3331944,
+     "taxIncrement": 1397350,
+     "debtProceeds": 600000,
+     "totalRevenue": 3129291,
+     "futureProjectCosts": 13696456,
+     "futureProjectRevenue": 8592138,
+     "endingBalance": 5104318,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 5087651,
+     "capitalExpenditures": 1506733,
+     "adminCosts": 126487,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2766733,
+     "taxIncrement": 1588262,
+     "debtProceeds": 1845,
+     "totalRevenue": 2726811,
+     "futureProjectCosts": 12562943,
+     "futureProjectRevenue": 0,
+     "endingBalance": 5047729,
+     "surplus": -7515214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 5047729,
+     "capitalExpenditures": 2736889,
+     "adminCosts": 62769,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2825855,
+     "taxIncrement": 1477480,
+     "debtProceeds": 0,
+     "totalRevenue": 3825255,
+     "futureProjectCosts": 7830823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 6047129,
+     "surplus": -1783694,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 6047129,
+     "capitalExpenditures": 2569239,
+     "adminCosts": 737935,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4341318,
+     "taxIncrement": 1440486,
+     "debtProceeds": 0,
+     "totalRevenue": 2563356,
+     "futureProjectCosts": 6715823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4269167,
+     "surplus": -2446656,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 4269167,
+     "capitalExpenditures": 922297,
+     "adminCosts": 237720,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3379254,
+     "taxIncrement": 1987917,
+     "debtProceeds": 0,
+     "totalRevenue": 2809539,
+     "futureProjectCosts": 5600823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 3699452,
+     "surplus": -1901371,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3699452,
+     "capitalExpenditures": 17770,
+     "adminCosts": 134083,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3656209,
+     "taxIncrement": 1619509,
+     "debtProceeds": 0,
+     "totalRevenue": 2512748,
+     "futureProjectCosts": 4485823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2555991,
+     "surplus": -1929832,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 2555991,
+     "capitalExpenditures": 38000,
+     "adminCosts": 177799,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4189380,
+     "taxIncrement": 1748649,
+     "debtProceeds": 0,
+     "totalRevenue": 2600755,
+     "futureProjectCosts": 3370823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 967366,
+     "surplus": -2403457,
+     "worksheetIncrement": 1513309,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 223081
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 734817
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 700637
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 90114
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 967366,
+     "capitalExpenditures": 9000,
+     "adminCosts": 227766,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2683627,
+     "taxIncrement": 1602358,
+     "debtProceeds": 0,
+     "totalRevenue": 2903542,
+     "futureProjectCosts": 2153823,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1187281,
+     "surplus": -966542,
+     "worksheetIncrement": 1602358,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 200374
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 710096
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 610756
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 81132
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-015",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "015",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2013-08-08",
+   "terminationDate": "2033-08-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2013,
+     "currentValue": 99860600,
+     "baseValue": 62802000,
+     "increment": 37058600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2013,
+     "currentValue": 102177200,
+     "baseValue": 62802000,
+     "increment": 39375200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2013,
+     "currentValue": 105626200,
+     "baseValue": 62802000,
+     "increment": 42824200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2013,
+     "currentValue": 125509900,
+     "baseValue": 62802000,
+     "increment": 62707900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2013,
+     "currentValue": 111029100,
+     "baseValue": 45892700,
+     "increment": 65136400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2013,
+     "currentValue": 114940600,
+     "baseValue": 45892700,
+     "increment": 69047900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2013,
+     "currentValue": 118679000,
+     "baseValue": 45892700,
+     "increment": 72786300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1349348,
+     "capitalExpenditures": 153563,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 290789,
+     "taxIncrement": 787667,
+     "debtProceeds": 0,
+     "totalRevenue": 863082,
+     "futureProjectCosts": 6511051,
+     "futureProjectRevenue": 4589410,
+     "endingBalance": 1921641,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1921641,
+     "capitalExpenditures": 1014348,
+     "adminCosts": 11398,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1275685,
+     "taxIncrement": 780687,
+     "debtProceeds": 16435,
+     "totalRevenue": 874362,
+     "futureProjectCosts": 6261112,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1520318,
+     "surplus": -4740794,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 1520318,
+     "capitalExpenditures": 2233408,
+     "adminCosts": 25188,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2532672,
+     "taxIncrement": 820696,
+     "debtProceeds": 0,
+     "totalRevenue": 1078182,
+     "futureProjectCosts": 4675000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 65828,
+     "surplus": -4609172,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 65828,
+     "capitalExpenditures": 610220,
+     "adminCosts": 108900,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1153211,
+     "taxIncrement": 884858,
+     "debtProceeds": 0,
+     "totalRevenue": 984579,
+     "futureProjectCosts": 4400000,
+     "futureProjectRevenue": 0,
+     "endingBalance": -102804,
+     "surplus": -4502804,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -102804,
+     "capitalExpenditures": 91348,
+     "adminCosts": 25135,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 364703,
+     "taxIncrement": 920533,
+     "debtProceeds": 0,
+     "totalRevenue": 1071649,
+     "futureProjectCosts": 4125000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 604142,
+     "surplus": -3520858,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 604142,
+     "capitalExpenditures": 12449,
+     "adminCosts": 79663,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 345213,
+     "taxIncrement": 840997,
+     "debtProceeds": 0,
+     "totalRevenue": 967306,
+     "futureProjectCosts": 3850000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1226235,
+     "surplus": -2623765,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1226235,
+     "capitalExpenditures": 245990,
+     "adminCosts": 47475,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2132327,
+     "taxIncrement": 1242969,
+     "debtProceeds": 0,
+     "totalRevenue": 1411494,
+     "futureProjectCosts": 3575000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 505402,
+     "surplus": -3069598,
+     "worksheetIncrement": 1242969,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 158569
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 522320
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 498025
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 64055
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 505402,
+     "capitalExpenditures": 250295,
+     "adminCosts": 25455,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 630982,
+     "taxIncrement": 1238741,
+     "debtProceeds": 0,
+     "totalRevenue": 1776887,
+     "futureProjectCosts": 3042000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1651307,
+     "surplus": -1390693,
+     "worksheetIncrement": 1238741,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 154904
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 548957
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 472159
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 62721
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-016",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "016",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2014-06-12",
+   "terminationDate": "2034-06-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 29062800,
+     "baseValue": 18087300,
+     "increment": 10975500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 32644000,
+     "baseValue": 18087300,
+     "increment": 14556700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 32177900,
+     "baseValue": 18087300,
+     "increment": 14090600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 57922400,
+     "baseValue": 18087300,
+     "increment": 39835100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 55773700,
+     "baseValue": 16717400,
+     "increment": 39056300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 61183600,
+     "baseValue": 16717400,
+     "increment": 44466200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 46809700,
+     "baseValue": 16717400,
+     "increment": 30092300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -106536,
+     "capitalExpenditures": 61403,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2777,
+     "totalExpenditures": 64180,
+     "taxIncrement": 140408,
+     "debtProceeds": 0,
+     "totalRevenue": 142460,
+     "futureProjectCosts": 954251,
+     "futureProjectRevenue": 982507,
+     "endingBalance": -28256,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -28256,
+     "capitalExpenditures": 175545,
+     "adminCosts": 5490,
+     "debtPrincipal": 0,
+     "debtInterest": 2879,
+     "totalExpenditures": 283914,
+     "taxIncrement": 179299,
+     "debtProceeds": 0,
+     "totalRevenue": 181401,
+     "futureProjectCosts": 853015,
+     "futureProjectRevenue": 0,
+     "endingBalance": -130769,
+     "surplus": -983784,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -130769,
+     "capitalExpenditures": 64355,
+     "adminCosts": 18501,
+     "debtPrincipal": 0,
+     "debtInterest": 639,
+     "totalExpenditures": 83495,
+     "taxIncrement": 169231,
+     "debtProceeds": 0,
+     "totalRevenue": 171823,
+     "futureProjectCosts": 8951,
+     "futureProjectRevenue": 0,
+     "endingBalance": -42441,
+     "surplus": -51392,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -42441,
+     "capitalExpenditures": 311007,
+     "adminCosts": 16992,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 327999,
+     "taxIncrement": 262065,
+     "debtProceeds": 0,
+     "totalRevenue": 1070192,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 699752,
+     "surplus": 699752,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 699752,
+     "capitalExpenditures": 511022,
+     "adminCosts": 25030,
+     "debtPrincipal": 339596,
+     "debtInterest": 0,
+     "totalExpenditures": 875648,
+     "taxIncrement": 340314,
+     "debtProceeds": 0,
+     "totalRevenue": 350250,
+     "futureProjectCosts": 470839,
+     "futureProjectRevenue": 0,
+     "endingBalance": 174354,
+     "surplus": -296485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 174354,
+     "capitalExpenditures": 33859,
+     "adminCosts": 25171,
+     "debtPrincipal": 356850,
+     "debtInterest": 9150,
+     "totalExpenditures": 425030,
+     "taxIncrement": 276716,
+     "debtProceeds": 0,
+     "totalRevenue": 442219,
+     "futureProjectCosts": 4052839,
+     "futureProjectRevenue": 0,
+     "endingBalance": 191543,
+     "surplus": -3861296,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 191543,
+     "capitalExpenditures": 0,
+     "adminCosts": 26931,
+     "debtPrincipal": 98143,
+     "debtInterest": 3435,
+     "totalExpenditures": 877367,
+     "taxIncrement": 789594,
+     "debtProceeds": 0,
+     "totalRevenue": 819555,
+     "futureProjectCosts": 3539400,
+     "futureProjectRevenue": 0,
+     "endingBalance": 133731,
+     "surplus": -3405669,
+     "worksheetIncrement": 789594,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 100731
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 331803
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 316369
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 40691
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 133731,
+     "capitalExpenditures": 204515,
+     "adminCosts": 15447,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 499271,
+     "taxIncrement": 742759,
+     "debtProceeds": 0,
+     "totalRevenue": 834256,
+     "futureProjectCosts": 2701300,
+     "futureProjectRevenue": 0,
+     "endingBalance": 468716,
+     "surplus": -2232584,
+     "worksheetIncrement": 742759,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 92882
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 329159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 283110
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 37608
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-017",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "017",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2015-09-29",
+   "terminationDate": "2035-09-29",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 88537400,
+     "baseValue": 11744600,
+     "increment": 76792800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 102065200,
+     "baseValue": 11744600,
+     "increment": 90320600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 88339200,
+     "baseValue": 11744600,
+     "increment": 76594600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 118784800,
+     "baseValue": 11744600,
+     "increment": 107040200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 105029800,
+     "baseValue": 13038100,
+     "increment": 91991700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 105146400,
+     "baseValue": 13038100,
+     "increment": 92108300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 81602900,
+     "baseValue": 13038100,
+     "increment": 68564800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 222043,
+     "capitalExpenditures": 10400,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 213,
+     "totalExpenditures": 1084737,
+     "taxIncrement": 890228,
+     "debtProceeds": 0,
+     "totalRevenue": 907210,
+     "futureProjectCosts": 20367479,
+     "futureProjectRevenue": 20322963,
+     "endingBalance": 44516,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 44516,
+     "capitalExpenditures": 595968,
+     "adminCosts": 10539,
+     "debtPrincipal": 1045334,
+     "debtInterest": 28133,
+     "totalExpenditures": 1679974,
+     "taxIncrement": 1174360,
+     "debtProceeds": 0,
+     "totalRevenue": 1194475,
+     "futureProjectCosts": 19291599,
+     "futureProjectRevenue": 0,
+     "endingBalance": -440983,
+     "surplus": -19732582,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -440983,
+     "capitalExpenditures": 52783,
+     "adminCosts": 46069,
+     "debtPrincipal": 590000,
+     "debtInterest": 485281,
+     "totalExpenditures": 1174133,
+     "taxIncrement": 1582741,
+     "debtProceeds": 590000,
+     "totalRevenue": 2196274,
+     "futureProjectCosts": 13572360,
+     "futureProjectRevenue": 0,
+     "endingBalance": 581158,
+     "surplus": -12991202,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 581158,
+     "capitalExpenditures": 379212,
+     "adminCosts": 41453,
+     "debtPrincipal": 1168147,
+     "debtInterest": 30321,
+     "totalExpenditures": 1619133,
+     "taxIncrement": 1833602,
+     "debtProceeds": 0,
+     "totalRevenue": 1934379,
+     "futureProjectCosts": 12723328,
+     "futureProjectRevenue": 0,
+     "endingBalance": 896404,
+     "surplus": -11826924,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 896404,
+     "capitalExpenditures": 241974,
+     "adminCosts": 26533,
+     "debtPrincipal": 1166493,
+     "debtInterest": 38825,
+     "totalExpenditures": 1519632,
+     "taxIncrement": 2111561,
+     "debtProceeds": 0,
+     "totalRevenue": 2228915,
+     "futureProjectCosts": 11733009,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1605687,
+     "surplus": -10127322,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1605687,
+     "capitalExpenditures": 397811,
+     "adminCosts": 35941,
+     "debtPrincipal": 1169149,
+     "debtInterest": 35969,
+     "totalExpenditures": 1638870,
+     "taxIncrement": 1504193,
+     "debtProceeds": 0,
+     "totalRevenue": 1615514,
+     "futureProjectCosts": 10787891,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1582331,
+     "surplus": -9205560,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1582331,
+     "capitalExpenditures": 23309,
+     "adminCosts": 28529,
+     "debtPrincipal": 1170885,
+     "debtInterest": 33033,
+     "totalExpenditures": 2255756,
+     "taxIncrement": 2121704,
+     "debtProceeds": 0,
+     "totalRevenue": 2252593,
+     "futureProjectCosts": 9583972,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1579168,
+     "surplus": -8004804,
+     "worksheetIncrement": 2121704,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 270672
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 891582
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 850111
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 109339
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1579168,
+     "capitalExpenditures": 26653,
+     "adminCosts": 35734,
+     "debtPrincipal": 1176627,
+     "debtInterest": 0,
+     "totalExpenditures": 1426139,
+     "taxIncrement": 1731408,
+     "debtProceeds": 0,
+     "totalRevenue": 2092571,
+     "futureProjectCosts": 14297854,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2245600,
+     "surplus": -12052254,
+     "worksheetIncrement": 1749465,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 216512
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 767286
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 659944
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 87666
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-018",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "018",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2020-07-09",
+   "terminationDate": "2047-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 7463000,
+     "baseValue": 6846400,
+     "increment": 616600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 6224400,
+     "baseValue": 6846400,
+     "increment": -622000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 7445900,
+     "baseValue": 6846400,
+     "increment": 599500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 11188800,
+     "baseValue": 6788600,
+     "increment": 4400200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 11669200,
+     "baseValue": 6788600,
+     "increment": 4880600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 23673800,
+     "baseValue": 6788600,
+     "increment": 16885200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 110081,
+     "adminCosts": 9861,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 119942,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 514706,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 394764,
+     "surplus": 394764,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 394764,
+     "capitalExpenditures": 1571658,
+     "adminCosts": 469,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1572127,
+     "taxIncrement": 14415,
+     "debtProceeds": 0,
+     "totalRevenue": 1162609,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -14754,
+     "surplus": -14754,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -14754,
+     "capitalExpenditures": 6305638,
+     "adminCosts": 81486,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6387124,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 6421845,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 19967,
+     "surplus": 19967,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 19967,
+     "capitalExpenditures": 10651022,
+     "adminCosts": 80497,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 10731519,
+     "taxIncrement": 11883,
+     "debtProceeds": 0,
+     "totalRevenue": 10705548,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -6004,
+     "surplus": -6004,
+     "worksheetIncrement": 11883,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 1516
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 4994
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 4761
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 612
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -6004,
+     "capitalExpenditures": 5786303,
+     "adminCosts": 82173,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5920408,
+     "taxIncrement": 83681,
+     "debtProceeds": 0,
+     "totalRevenue": 6068084,
+     "futureProjectCosts": 5226709,
+     "futureProjectRevenue": 0,
+     "endingBalance": 141672,
+     "surplus": -5085037,
+     "worksheetIncrement": 83681,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 10464
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 37084
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 31896
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 4237
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-019",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "019",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2020-07-09",
+   "terminationDate": "2047-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 4528700,
+     "baseValue": 5061100,
+     "increment": -532400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 4458600,
+     "baseValue": 5061100,
+     "increment": -602500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 4220400,
+     "baseValue": 5061100,
+     "increment": -840700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 4469800,
+     "baseValue": 5061100,
+     "increment": -591300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 3889300,
+     "baseValue": 5061100,
+     "increment": -1171800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 3889300,
+     "baseValue": 5061100,
+     "increment": -1171800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 9860,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9860,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10001,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 141,
+     "surplus": 141,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 141,
+     "capitalExpenditures": 470,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 470,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -329,
+     "surplus": -329,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -329,
+     "capitalExpenditures": 0,
+     "adminCosts": 486,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 486,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -815,
+     "surplus": -815,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -815,
+     "capitalExpenditures": 0,
+     "adminCosts": 483,
+     "debtPrincipal": 0,
+     "debtInterest": 522,
+     "totalExpenditures": 1005,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 258,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1562,
+     "surplus": -1562,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1562,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 429,
+     "totalExpenditures": 929,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 294,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2197,
+     "surplus": -2197,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-020",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "020",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2020-07-09",
+   "terminationDate": "2047-07-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 16153500,
+     "baseValue": 15187600,
+     "increment": 965900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 15514200,
+     "baseValue": 15187600,
+     "increment": 326600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 15127600,
+     "baseValue": 15187600,
+     "increment": -60000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 14022300,
+     "baseValue": 14003400,
+     "increment": 18900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 13422100,
+     "baseValue": 13422100,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 12750800,
+     "baseValue": 13422100,
+     "increment": -671300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 9860,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9860,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 10001,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 141,
+     "surplus": 141,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 141,
+     "capitalExpenditures": 470,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 470,
+     "taxIncrement": 22581,
+     "debtProceeds": 0,
+     "totalRevenue": 22907,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 22578,
+     "surplus": 22578,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 22578,
+     "capitalExpenditures": 0,
+     "adminCosts": 486,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 486,
+     "taxIncrement": 6414,
+     "debtProceeds": 0,
+     "totalRevenue": 7454,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 29546,
+     "surplus": 29546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 29546,
+     "capitalExpenditures": 0,
+     "adminCosts": 9483,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9483,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 1151,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21214,
+     "surplus": 21214,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 21214,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 500,
+     "taxIncrement": 359,
+     "debtProceeds": 0,
+     "totalRevenue": 1124,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 21838,
+     "surplus": 21838,
+     "worksheetIncrement": 359,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 45
+      },
+      {
+       "kind": "municipal",
+       "name": "LA CROSSE",
+       "amount": 159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LA CROSSE",
+       "amount": 137
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 18
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32246-021",
+   "coMuniCode": "32246",
+   "municipality": "LA CROSSE",
+   "muniType": "CITY",
+   "tidNumber": "021",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2023-07-24",
+   "terminationDate": "2050-07-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 0,
+     "baseValue": 0,
+     "increment": 0
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1484,
+     "debtPrincipal": 0,
+     "debtInterest": 522,
+     "totalExpenditures": 2006,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 253,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1753,
+     "surplus": -1753,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1753,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 429,
+     "totalExpenditures": 929,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 287,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2395,
+     "surplus": -2395,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32265-005",
+   "coMuniCode": "32265",
+   "municipality": "ONALASKA",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2019-02-12",
+   "terminationDate": "2047-02-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 3115300,
+     "baseValue": 0,
+     "increment": 3115300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 12429800,
+     "baseValue": 0,
+     "increment": 12429800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 13983700,
+     "baseValue": 0,
+     "increment": 13983700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 17168600,
+     "baseValue": 0,
+     "increment": 17168600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 17760100,
+     "baseValue": 0,
+     "increment": 17760100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 18340500,
+     "baseValue": 0,
+     "increment": 18340500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 21286000,
+     "baseValue": 0,
+     "increment": 21286000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 16872,
+     "adminCosts": 1330,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 268202,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 251000,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 58470,
+     "endingBalance": -17202,
+     "surplus": 41268,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -17202,
+     "capitalExpenditures": 0,
+     "adminCosts": 1800,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 51500,
+     "taxIncrement": 58470,
+     "debtProceeds": 0,
+     "totalRevenue": 58470,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 229097,
+     "endingBalance": -10232,
+     "surplus": 218865,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -10232,
+     "capitalExpenditures": 0,
+     "adminCosts": 1802,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 200105,
+     "taxIncrement": 229097,
+     "debtProceeds": 0,
+     "totalRevenue": 229097,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 235562,
+     "endingBalance": 18760,
+     "surplus": 254322,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 18760,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 201952,
+     "taxIncrement": 235562,
+     "debtProceeds": 0,
+     "totalRevenue": 235562,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 322241,
+     "endingBalance": 52370,
+     "surplus": 374611,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 52370,
+     "capitalExpenditures": 0,
+     "adminCosts": 1833,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 244284,
+     "taxIncrement": 285236,
+     "debtProceeds": 0,
+     "totalRevenue": 285236,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 279185,
+     "endingBalance": 93322,
+     "surplus": 372507,
+     "worksheetIncrement": 285236,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 47801
+      },
+      {
+       "kind": "municipal",
+       "name": "ONALASKA",
+       "amount": 73209
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ONALASKA",
+       "amount": 146689
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 17537
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 93322,
+     "capitalExpenditures": 0,
+     "adminCosts": 1750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 252553,
+     "taxIncrement": 242245,
+     "debtProceeds": 0,
+     "totalRevenue": 242245,
+     "futureProjectCosts": 253804,
+     "futureProjectRevenue": 279963,
+     "endingBalance": 83014,
+     "surplus": 109173,
+     "worksheetIncrement": 279250,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 40590
+      },
+      {
+       "kind": "municipal",
+       "name": "ONALASKA",
+       "amount": 61616
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF ONALASKA",
+       "amount": 125204
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 14835
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32265-006",
+   "coMuniCode": "32265",
+   "municipality": "ONALASKA",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2020-09-08",
+   "terminationDate": "2040-09-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 16156200,
+     "baseValue": 15535100,
+     "increment": 621100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 18084100,
+     "baseValue": 15535100,
+     "increment": 2549000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 25614400,
+     "baseValue": 15535100,
+     "increment": 10079300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 36212300,
+     "baseValue": 13813900,
+     "increment": 22398400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 39185500,
+     "baseValue": 13813900,
+     "increment": 25371600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 49074500,
+     "baseValue": 13813900,
+     "increment": 35260600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 22318,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 13928,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -8390,
+     "surplus": -8390,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -8390,
+     "capitalExpenditures": 0,
+     "adminCosts": 1650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 49925,
+     "endingBalance": -10040,
+     "surplus": 39885,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -10040,
+     "capitalExpenditures": 0,
+     "adminCosts": 1725,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1725,
+     "taxIncrement": 49925,
+     "debtProceeds": 0,
+     "totalRevenue": 49925,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 114234,
+     "endingBalance": 38160,
+     "surplus": 152394,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 38160,
+     "capitalExpenditures": 0,
+     "adminCosts": 24445,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24445,
+     "taxIncrement": 151239,
+     "debtProceeds": 0,
+     "totalRevenue": 151239,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 325670,
+     "endingBalance": 164954,
+     "surplus": 490624,
+     "worksheetIncrement": 151239,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 28063
+      },
+      {
+       "kind": "municipal",
+       "name": "ONALASKA",
+       "amount": 42979
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 69901
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10296
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 164954,
+     "capitalExpenditures": 94000,
+     "adminCosts": 529,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 171334,
+     "taxIncrement": 362610,
+     "debtProceeds": 0,
+     "totalRevenue": 362610,
+     "futureProjectCosts": 425000,
+     "futureProjectRevenue": 359041,
+     "endingBalance": 356230,
+     "surplus": 290271,
+     "worksheetIncrement": 325602,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 65718
+      },
+      {
+       "kind": "municipal",
+       "name": "ONALASKA",
+       "amount": 99760
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF HOLMEN",
+       "amount": 173113
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 24019
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32176-001",
+   "coMuniCode": "32176",
+   "municipality": "ROCKLAND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2010-04-27",
+   "terminationDate": "2030-04-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 6469300,
+     "baseValue": 1176300,
+     "increment": 5293000
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 7414300,
+     "baseValue": 1176300,
+     "increment": 6238000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 8214800,
+     "baseValue": 1176300,
+     "increment": 7038500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 9184900,
+     "baseValue": 1176300,
+     "increment": 8008600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 13698000,
+     "baseValue": 1176300,
+     "increment": 12521700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 7228200,
+     "baseValue": 1176300,
+     "increment": 6051900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 11974900,
+     "baseValue": 1176300,
+     "increment": 10798600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 36793,
+     "capitalExpenditures": 556641,
+     "adminCosts": 1798,
+     "debtPrincipal": 21616,
+     "debtInterest": 3951,
+     "totalExpenditures": 649491,
+     "taxIncrement": 98105,
+     "debtProceeds": 500000,
+     "totalRevenue": 608481,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": -4217,
+     "surplus": -4217,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -4217,
+     "capitalExpenditures": 168819,
+     "adminCosts": 1649,
+     "debtPrincipal": 22250,
+     "debtInterest": 9638,
+     "totalExpenditures": 216403,
+     "taxIncrement": 128828,
+     "debtProceeds": 115445,
+     "totalRevenue": 249656,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 29036,
+     "surplus": 29036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 29036,
+     "capitalExpenditures": 149003,
+     "adminCosts": 0,
+     "debtPrincipal": 107650,
+     "debtInterest": 24172,
+     "totalExpenditures": 286176,
+     "taxIncrement": 131378,
+     "debtProceeds": 149003,
+     "totalRevenue": 285737,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 28597,
+     "surplus": 28597,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 28597,
+     "capitalExpenditures": 20750,
+     "adminCosts": 0,
+     "debtPrincipal": 113174,
+     "debtInterest": 6738,
+     "totalExpenditures": 140812,
+     "taxIncrement": 142653,
+     "debtProceeds": 0,
+     "totalRevenue": 147674,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 35459,
+     "surplus": 35459,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 35459,
+     "capitalExpenditures": 2000,
+     "adminCosts": 0,
+     "debtPrincipal": 138464,
+     "debtInterest": 18148,
+     "totalExpenditures": 158762,
+     "taxIncrement": 155521,
+     "debtProceeds": 0,
+     "totalRevenue": 160888,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 350000,
+     "endingBalance": 37585,
+     "surplus": 37585,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 37585,
+     "capitalExpenditures": 41230,
+     "adminCosts": 0,
+     "debtPrincipal": 92390,
+     "debtInterest": 13865,
+     "totalExpenditures": 147635,
+     "taxIncrement": 162729,
+     "debtProceeds": 0,
+     "totalRevenue": 168209,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 400000,
+     "endingBalance": 58159,
+     "surplus": 58159,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 58159,
+     "capitalExpenditures": 287849,
+     "adminCosts": 667,
+     "debtPrincipal": 111589,
+     "debtInterest": 17721,
+     "totalExpenditures": 417976,
+     "taxIncrement": 180139,
+     "debtProceeds": 400000,
+     "totalRevenue": 580706,
+     "futureProjectCosts": 794024,
+     "futureProjectRevenue": 1589865,
+     "endingBalance": 220889,
+     "surplus": 1016730,
+     "worksheetIncrement": 180139,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 22298
+      },
+      {
+       "kind": "municipal",
+       "name": "ROCKLAND",
+       "amount": 35658
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 99786
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 10704
+      },
+      {
+       "kind": "county",
+       "name": "MONROE",
+       "amount": 11693
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 220889,
+     "capitalExpenditures": 195117,
+     "adminCosts": 0,
+     "debtPrincipal": 169820,
+     "debtInterest": 28653,
+     "totalExpenditures": 393590,
+     "taxIncrement": 249200,
+     "debtProceeds": 0,
+     "totalRevenue": 260789,
+     "futureProjectCosts": 594233,
+     "futureProjectRevenue": 1322542,
+     "endingBalance": 88088,
+     "surplus": 816397,
+     "worksheetIncrement": 249200,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 32990
+      },
+      {
+       "kind": "municipal",
+       "name": "ROCKLAND",
+       "amount": 47101
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BANGOR",
+       "amount": 143027
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 14683
+      },
+      {
+       "kind": "county",
+       "name": "MONROE",
+       "amount": 11399
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "32191-001",
+   "coMuniCode": "32191",
+   "municipality": "WEST SALEM",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2006-11-21",
+   "terminationDate": "2026-11-21",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 21188000,
+     "baseValue": 4910800,
+     "increment": 16277200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 27109400,
+     "baseValue": 4910800,
+     "increment": 22198600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 31806800,
+     "baseValue": 4910800,
+     "increment": 26896000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 38741200,
+     "baseValue": 4910800,
+     "increment": 33830400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 33914100,
+     "baseValue": 4910800,
+     "increment": 29003300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1220478,
+     "capitalExpenditures": 19999,
+     "adminCosts": 11798,
+     "debtPrincipal": 0,
+     "debtInterest": 24983,
+     "totalExpenditures": 56780,
+     "taxIncrement": 157807,
+     "debtProceeds": 0,
+     "totalRevenue": 163607,
+     "futureProjectCosts": 99100,
+     "futureProjectRevenue": 1212751,
+     "endingBalance": -1113651,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1113651,
+     "capitalExpenditures": 165182,
+     "adminCosts": 29567,
+     "debtPrincipal": 0,
+     "debtInterest": 21180,
+     "totalExpenditures": 215929,
+     "taxIncrement": 192669,
+     "debtProceeds": 0,
+     "totalRevenue": 222668,
+     "futureProjectCosts": 73500,
+     "futureProjectRevenue": 1180412,
+     "endingBalance": -1106912,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1106912,
+     "capitalExpenditures": 0,
+     "adminCosts": 7990,
+     "debtPrincipal": 0,
+     "debtInterest": 17981,
+     "totalExpenditures": 284628,
+     "taxIncrement": 258657,
+     "debtProceeds": 0,
+     "totalRevenue": 258657,
+     "futureProjectCosts": 420000,
+     "futureProjectRevenue": 1555000,
+     "endingBalance": -1132883,
+     "surplus": 2117,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -157132,
+     "capitalExpenditures": 0,
+     "adminCosts": 64355,
+     "debtPrincipal": 0,
+     "debtInterest": 11890,
+     "totalExpenditures": 360896,
+     "taxIncrement": 300144,
+     "debtProceeds": 0,
+     "totalRevenue": 300144,
+     "futureProjectCosts": 609334,
+     "futureProjectRevenue": 1557764,
+     "endingBalance": -217884,
+     "surplus": 730546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -217884,
+     "capitalExpenditures": 296339,
+     "adminCosts": 29500,
+     "debtPrincipal": 0,
+     "debtInterest": 3632,
+     "totalExpenditures": 769761,
+     "taxIncrement": 389441,
+     "debtProceeds": 265000,
+     "totalRevenue": 654441,
+     "futureProjectCosts": 270000,
+     "futureProjectRevenue": 1660000,
+     "endingBalance": -333204,
+     "surplus": 1056796,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -333204,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 98234,
+     "debtInterest": 8406,
+     "totalExpenditures": 106790,
+     "taxIncrement": 408626,
+     "debtProceeds": 0,
+     "totalRevenue": 408626,
+     "futureProjectCosts": 158920,
+     "futureProjectRevenue": 410000,
+     "endingBalance": -31368,
+     "surplus": 219712,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -31370,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 53040,
+     "debtInterest": 4141,
+     "totalExpenditures": 57331,
+     "taxIncrement": 520360,
+     "debtProceeds": 0,
+     "totalRevenue": 520360,
+     "futureProjectCosts": 105880,
+     "futureProjectRevenue": 0,
+     "endingBalance": 431659,
+     "surplus": 325779,
+     "worksheetIncrement": 520359,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 94192
+      },
+      {
+       "kind": "special",
+       "name": "LAKE NESHONOC PROT & REHAB DISTRICT",
+       "amount": 17727
+      },
+      {
+       "kind": "municipal",
+       "name": "WEST SALEM",
+       "amount": 116674
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEST SALEM",
+       "amount": 257210
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 34557
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "32191-002",
+   "coMuniCode": "32191",
+   "municipality": "WEST SALEM",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "LA CROSSE",
+   "createdDate": "2022-01-04",
+   "terminationDate": "2043-01-04",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 19679000,
+     "baseValue": 21050100,
+     "increment": -1371100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 32818800,
+     "baseValue": 21050100,
+     "increment": 11768700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 56282500,
+     "baseValue": 17038200,
+     "increment": 39244300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 74347400,
+     "baseValue": 17038200,
+     "increment": 57309200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -23974,
+     "capitalExpenditures": 339587,
+     "adminCosts": 70010,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 409597,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 378633,
+     "futureProjectCosts": 11580000,
+     "futureProjectRevenue": 12064749,
+     "endingBalance": -54938,
+     "surplus": 429811,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -54938,
+     "capitalExpenditures": 2124247,
+     "adminCosts": 19408,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2193855,
+     "taxIncrement": 0,
+     "debtProceeds": 2792731,
+     "totalRevenue": 2981653,
+     "futureProjectCosts": 2550000,
+     "futureProjectRevenue": 0,
+     "endingBalance": 732860,
+     "surplus": -1817140,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 732860,
+     "capitalExpenditures": 189991,
+     "adminCosts": 8893,
+     "debtPrincipal": 0,
+     "debtInterest": 128108,
+     "totalExpenditures": 326992,
+     "taxIncrement": 191305,
+     "debtProceeds": 0,
+     "totalRevenue": 445232,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 851100,
+     "surplus": 851100,
+     "worksheetIncrement": 190412,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "LA CROSSE",
+       "amount": 31151
+      },
+      {
+       "kind": "special",
+       "name": "LAKE NESHONOC PROT & REHAB DISTRICT",
+       "amount": 6239
+      },
+      {
+       "kind": "municipal",
+       "name": "WEST SALEM",
+       "amount": 39384
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WEST SALEM",
+       "amount": 103146
+      },
+      {
+       "kind": "technical",
+       "name": "WESTERN TECHNICAL COLLEGE LACR",
+       "amount": 11385
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

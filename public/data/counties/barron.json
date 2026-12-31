@@ -1,0 +1,4383 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "BARRON",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "03101-001",
+   "coMuniCode": "03101",
+   "municipality": "ALMENA",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "1990-09-24",
+   "terminationDate": "2020-09-24",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1990,
+     "currentValue": 7513500,
+     "baseValue": 288300,
+     "increment": 7225200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -632201,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 39513,
+     "totalExpenditures": 40013,
+     "taxIncrement": 135445,
+     "debtProceeds": 0,
+     "totalRevenue": 135445,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -536769,
+     "surplus": -536769,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -536769,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 33548,
+     "totalExpenditures": 34048,
+     "taxIncrement": 130147,
+     "debtProceeds": 0,
+     "totalRevenue": 130147,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -440670,
+     "surplus": -440670,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -440670,
+     "capitalExpenditures": 0,
+     "adminCosts": 570,
+     "debtPrincipal": 0,
+     "debtInterest": 27542,
+     "totalExpenditures": 28112,
+     "taxIncrement": 134007,
+     "debtProceeds": 0,
+     "totalRevenue": 140817,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -327965,
+     "surplus": -327965,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03101-002",
+   "coMuniCode": "03101",
+   "municipality": "ALMENA",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "1992-09-22",
+   "terminationDate": "2019-09-22",
+   "lastReportYear": 2019,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 294435,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 500,
+     "taxIncrement": 12056,
+     "debtProceeds": 0,
+     "totalRevenue": 12056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 305991,
+     "surplus": 305991,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 305991,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 284494,
+     "taxIncrement": 30425,
+     "debtProceeds": 0,
+     "totalRevenue": 30425,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 51922,
+     "surplus": 51922,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03206-002",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2000-09-29",
+   "terminationDate": "2024-04-11",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2000,
+     "currentValue": 3569200,
+     "baseValue": 1991400,
+     "increment": 1577800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2000,
+     "currentValue": 3846000,
+     "baseValue": 1991400,
+     "increment": 1854600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2000,
+     "currentValue": 4642600,
+     "baseValue": 1991400,
+     "increment": 2651200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2000,
+     "currentValue": 5266700,
+     "baseValue": 1991400,
+     "increment": 3275300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39439,
+     "taxIncrement": 39197,
+     "debtProceeds": 0,
+     "totalRevenue": 39439,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 38259,
+     "taxIncrement": 36898,
+     "debtProceeds": 0,
+     "totalRevenue": 38259,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 38623,
+     "taxIncrement": 36490,
+     "debtProceeds": 0,
+     "totalRevenue": 38623,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 43193,
+     "taxIncrement": 40289,
+     "debtProceeds": 0,
+     "totalRevenue": 43193,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 46775,
+     "taxIncrement": 44642,
+     "debtProceeds": 0,
+     "totalRevenue": 46775,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 58316,
+     "taxIncrement": 56183,
+     "debtProceeds": 0,
+     "totalRevenue": 58316,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03206-003",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "6S",
+   "tidTypeDesc": "Mixed-Use SD",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2005-05-11",
+   "terminationDate": "2024-04-11",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 11827100,
+     "baseValue": 9825400,
+     "increment": 2001700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 13208400,
+     "baseValue": 9825400,
+     "increment": 3383000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 14684000,
+     "baseValue": 9825400,
+     "increment": 4858600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 17161300,
+     "baseValue": 9825400,
+     "increment": 7335900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -155232,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 102738,
+     "debtInterest": 24418,
+     "totalExpenditures": 127306,
+     "taxIncrement": 11847,
+     "debtProceeds": 0,
+     "totalRevenue": 51313,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -231225,
+     "surplus": -231225,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -231225,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105754,
+     "debtInterest": 21403,
+     "totalExpenditures": 127307,
+     "taxIncrement": 34007,
+     "debtProceeds": 0,
+     "totalRevenue": 72457,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -286075,
+     "surplus": -286075,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -286075,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 105346,
+     "debtInterest": 21811,
+     "totalExpenditures": 127307,
+     "taxIncrement": 30430,
+     "debtProceeds": 0,
+     "totalRevenue": 69121,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -344261,
+     "surplus": -344261,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -344261,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 94000,
+     "debtInterest": 5693,
+     "totalExpenditures": 99843,
+     "taxIncrement": 51301,
+     "debtProceeds": 0,
+     "totalRevenue": 79032,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -365072,
+     "surplus": -365072,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -365071,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 118000,
+     "debtInterest": 6232,
+     "totalExpenditures": 124382,
+     "taxIncrement": 81432,
+     "debtProceeds": 0,
+     "totalRevenue": 222800,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -266653,
+     "surplus": -266653,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -266653,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 126000,
+     "debtInterest": 3789,
+     "totalExpenditures": 129939,
+     "taxIncrement": 102961,
+     "debtProceeds": 0,
+     "totalRevenue": 279732,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -116860,
+     "surplus": -116860,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03206-004",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2007-06-12",
+   "terminationDate": "2045-05-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 15272400,
+     "baseValue": 12527200,
+     "increment": 2745200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 16995600,
+     "baseValue": 12527200,
+     "increment": 4468400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 18720700,
+     "baseValue": 12527200,
+     "increment": 6193500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 21147500,
+     "baseValue": 12527200,
+     "increment": 8620300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 17733900,
+     "baseValue": 12527200,
+     "increment": 5206700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 18407900,
+     "baseValue": 11215000,
+     "increment": 7192900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 20815300,
+     "baseValue": 11215000,
+     "increment": 9600300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -197788,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19009,
+     "taxIncrement": 60855,
+     "debtProceeds": 0,
+     "totalRevenue": 65503,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -151294,
+     "surplus": -151294,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -151294,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18809,
+     "taxIncrement": 52744,
+     "debtProceeds": 0,
+     "totalRevenue": 59550,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -110553,
+     "surplus": -110553,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -110553,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 18890,
+     "taxIncrement": 44730,
+     "debtProceeds": 0,
+     "totalRevenue": 53376,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -76067,
+     "surplus": -76067,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -76067,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20196,
+     "taxIncrement": 70371,
+     "debtProceeds": 0,
+     "totalRevenue": 96263,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 0,
+     "capitalExpenditures": 21680,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 116204,
+     "taxIncrement": 107559,
+     "debtProceeds": 0,
+     "totalRevenue": 116204,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 21502,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 139895,
+     "taxIncrement": 131249,
+     "debtProceeds": 0,
+     "totalRevenue": 139895,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 171534,
+     "taxIncrement": 167211,
+     "debtProceeds": 0,
+     "totalRevenue": 175857,
+     "futureProjectCosts": 184323,
+     "futureProjectRevenue": 180000,
+     "endingBalance": 4323,
+     "surplus": 0,
+     "worksheetIncrement": 167211,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 29391
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 66278
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 69374
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 2168
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 4324,
+     "capitalExpenditures": 0,
+     "adminCosts": 232,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 232,
+     "taxIncrement": 93437,
+     "debtProceeds": 0,
+     "totalRevenue": 105324,
+     "futureProjectCosts": 350000,
+     "futureProjectRevenue": 250000,
+     "endingBalance": 109416,
+     "surplus": 9416,
+     "worksheetIncrement": 93437,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 16386
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 35884
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 39919
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1248
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03206-005",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2010-06-08",
+   "terminationDate": "2030-06-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 7097500,
+     "baseValue": 5696200,
+     "increment": 1401300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 7952900,
+     "baseValue": 5696200,
+     "increment": 2256700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 8540300,
+     "baseValue": 5696200,
+     "increment": 2844100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 9675200,
+     "baseValue": 5696200,
+     "increment": 3979000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 8578100,
+     "baseValue": 5696200,
+     "increment": 2881900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 7447900,
+     "baseValue": 5430700,
+     "increment": 2017200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 8943000,
+     "baseValue": 5430700,
+     "increment": 3512300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 30249,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 43902,
+     "debtProceeds": 0,
+     "totalRevenue": 45033,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 75132,
+     "surplus": 75132,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 75132,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 36148,
+     "debtProceeds": 0,
+     "totalRevenue": 37306,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 112288,
+     "surplus": 112288,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 112288,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 24252,
+     "debtProceeds": 0,
+     "totalRevenue": 47255,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 159393,
+     "surplus": 159393,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 159393,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 35991,
+     "debtProceeds": 0,
+     "totalRevenue": 73053,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 232296,
+     "surplus": 232296,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 232296,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 54321,
+     "debtProceeds": 0,
+     "totalRevenue": 77324,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 309470,
+     "surplus": 309470,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 309470,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 60271,
+     "debtProceeds": 0,
+     "totalRevenue": 83275,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 392595,
+     "surplus": 392595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 392595,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 77182,
+     "debtProceeds": 0,
+     "totalRevenue": 100185,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 492630,
+     "surplus": 492630,
+     "worksheetIncrement": 77182,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 13566
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 30593
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 32022
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1001
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 492630,
+     "capitalExpenditures": 0,
+     "adminCosts": 12455,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 12455,
+     "taxIncrement": 51717,
+     "debtProceeds": 0,
+     "totalRevenue": 92939,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 450000,
+     "endingBalance": 573114,
+     "surplus": 23114,
+     "worksheetIncrement": 51717,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 9070
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 19861
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 22095
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 691
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03206-006",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2015-09-24",
+   "terminationDate": "2035-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 7557000,
+     "baseValue": 4803300,
+     "increment": 2753700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 8307700,
+     "baseValue": 4803300,
+     "increment": 3504400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 9236200,
+     "baseValue": 4803300,
+     "increment": 4432900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 10459100,
+     "baseValue": 4803300,
+     "increment": 5655800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 10154100,
+     "baseValue": 4451400,
+     "increment": 5702700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 12043800,
+     "baseValue": 4451400,
+     "increment": 7592400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 12714200,
+     "baseValue": 4451400,
+     "increment": 8262800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -187202,
+     "capitalExpenditures": 0,
+     "adminCosts": 1117,
+     "debtPrincipal": 45244,
+     "debtInterest": 31632,
+     "totalExpenditures": 78143,
+     "taxIncrement": 51419,
+     "debtProceeds": 0,
+     "totalRevenue": 58515,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -206830,
+     "surplus": -206830,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -206830,
+     "capitalExpenditures": 408,
+     "adminCosts": 0,
+     "debtPrincipal": 39006,
+     "debtInterest": 22230,
+     "totalExpenditures": 63039,
+     "taxIncrement": 56762,
+     "debtProceeds": 0,
+     "totalRevenue": 61169,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -208700,
+     "surplus": -208700,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -208700,
+     "capitalExpenditures": 0,
+     "adminCosts": 316,
+     "debtPrincipal": 687113,
+     "debtInterest": 22864,
+     "totalExpenditures": 710443,
+     "taxIncrement": 53305,
+     "debtProceeds": 673000,
+     "totalRevenue": 737325,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -181818,
+     "surplus": -181818,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -181818,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 43000,
+     "debtInterest": 8645,
+     "totalExpenditures": 51795,
+     "taxIncrement": 70639,
+     "debtProceeds": 0,
+     "totalRevenue": 88272,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -145341,
+     "surplus": -145341,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 43773,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 40000,
+     "debtInterest": 11451,
+     "totalExpenditures": 51601,
+     "taxIncrement": 84354,
+     "debtProceeds": 0,
+     "totalRevenue": 95374,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 87546,
+     "surplus": 87546,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -101568,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 41000,
+     "debtInterest": 10643,
+     "totalExpenditures": 51793,
+     "taxIncrement": 93940,
+     "debtProceeds": 0,
+     "totalRevenue": 104961,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -48400,
+     "surplus": -48400,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -48400,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 41000,
+     "debtInterest": 10026,
+     "totalExpenditures": 51176,
+     "taxIncrement": 109708,
+     "debtProceeds": 0,
+     "totalRevenue": 120728,
+     "futureProjectCosts": 600000,
+     "futureProjectRevenue": 600000,
+     "endingBalance": 21152,
+     "surplus": 21152,
+     "worksheetIncrement": 109708,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 19283
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 43485
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 45517
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1423
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 21151,
+     "capitalExpenditures": 0,
+     "adminCosts": 231,
+     "debtPrincipal": 41000,
+     "debtInterest": 10601,
+     "totalExpenditures": 51832,
+     "taxIncrement": 102338,
+     "debtProceeds": 0,
+     "totalRevenue": 122405,
+     "futureProjectCosts": 500000,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 91724,
+     "surplus": 91724,
+     "worksheetIncrement": 102337,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 17948
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 39302
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 43721
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 1367
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03206-007",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2022-08-11",
+   "terminationDate": "2049-08-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2023,
+     "baseYear": 2022,
+     "currentValue": 4201900,
+     "baseValue": 3708900,
+     "increment": 493000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2022,
+     "currentValue": 6853600,
+     "baseValue": 3703100,
+     "increment": 3150500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2022,
+     "currentValue": 8773100,
+     "baseValue": 3703100,
+     "increment": 5070000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2022,
+     "currentValue": 8881800,
+     "baseValue": 3703100,
+     "increment": 5178700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2023,
+     "beginningBalance": -1000,
+     "capitalExpenditures": 0,
+     "adminCosts": 1150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -2150,
+     "surplus": -2150,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -2150,
+     "capitalExpenditures": 2173418,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 12348,
+     "totalExpenditures": 2185916,
+     "taxIncrement": 9563,
+     "debtProceeds": 0,
+     "totalRevenue": 1039292,
+     "futureProjectCosts": 2000000,
+     "futureProjectRevenue": 3200000,
+     "endingBalance": -1148774,
+     "surplus": 51226,
+     "worksheetIncrement": 9563,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 1681
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 3790
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 3968
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 124
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1148774,
+     "capitalExpenditures": 90746,
+     "adminCosts": 231,
+     "debtPrincipal": 0,
+     "debtInterest": 30521,
+     "totalExpenditures": 121498,
+     "taxIncrement": 56537,
+     "debtProceeds": 900000,
+     "totalRevenue": 1356537,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1500000,
+     "endingBalance": 86265,
+     "surplus": 86265,
+     "worksheetIncrement": 56537,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 9915
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 21713
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 24154
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 755
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03206-008",
+   "coMuniCode": "03206",
+   "municipality": "BARRON",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2023-05-09",
+   "terminationDate": "2044-05-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 8285400,
+     "baseValue": 5886600,
+     "increment": 2398800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 12813300,
+     "baseValue": 5886600,
+     "increment": 6926700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 12600000,
+     "baseValue": 5886600,
+     "increment": 6713400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 17895,
+     "debtPrincipal": 94406,
+     "debtInterest": 15142,
+     "totalExpenditures": 427443,
+     "taxIncrement": 0,
+     "debtProceeds": 300000,
+     "totalRevenue": 300000,
+     "futureProjectCosts": 400000,
+     "futureProjectRevenue": 530000,
+     "endingBalance": -127443,
+     "surplus": 2557,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -127443,
+     "capitalExpenditures": 0,
+     "adminCosts": 657,
+     "debtPrincipal": 99995,
+     "debtInterest": 9553,
+     "totalExpenditures": 110205,
+     "taxIncrement": 43048,
+     "debtProceeds": 0,
+     "totalRevenue": 96458,
+     "futureProjectCosts": 1000000,
+     "futureProjectRevenue": 1300000,
+     "endingBalance": -141190,
+     "surplus": 158810,
+     "worksheetIncrement": 43048,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 7550
+      },
+      {
+       "kind": "municipal",
+       "name": "BARRON",
+       "amount": 16532
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 18391
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 575
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03111-001",
+   "coMuniCode": "03111",
+   "municipality": "CAMERON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2005-08-08",
+   "terminationDate": "2028-08-08",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 22364200,
+     "baseValue": 2317500,
+     "increment": 20046700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 25828600,
+     "baseValue": 2317500,
+     "increment": 23511100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 24104000,
+     "baseValue": 2317500,
+     "increment": 21786500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 25618100,
+     "baseValue": 2317500,
+     "increment": 23300600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 29261600,
+     "baseValue": 2317500,
+     "increment": 26944100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 24328400,
+     "baseValue": 2317500,
+     "increment": 22010900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -64374,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 95000,
+     "debtInterest": 15874,
+     "totalExpenditures": 111774,
+     "taxIncrement": 317699,
+     "debtProceeds": 0,
+     "totalRevenue": 318196,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 142048,
+     "surplus": 142048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 142048,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 14725,
+     "totalExpenditures": 189677,
+     "taxIncrement": 292081,
+     "debtProceeds": 0,
+     "totalRevenue": 298602,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 250973,
+     "surplus": 250973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 250973,
+     "capitalExpenditures": 1283392,
+     "adminCosts": 0,
+     "debtPrincipal": 95000,
+     "debtInterest": 12075,
+     "totalExpenditures": 1390617,
+     "taxIncrement": 342000,
+     "debtProceeds": 1645000,
+     "totalRevenue": 2024657,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 885013,
+     "surplus": 885013,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 885013,
+     "capitalExpenditures": 99858,
+     "adminCosts": 0,
+     "debtPrincipal": 295000,
+     "debtInterest": 56916,
+     "totalExpenditures": 453074,
+     "taxIncrement": 401998,
+     "debtProceeds": 0,
+     "totalRevenue": 421519,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 853458,
+     "surplus": 853458,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 838349,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 275000,
+     "debtInterest": 37125,
+     "totalExpenditures": 314825,
+     "taxIncrement": 457035,
+     "debtProceeds": 0,
+     "totalRevenue": 470056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 993580,
+     "surplus": 993580,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 993580,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 270000,
+     "debtInterest": 31625,
+     "totalExpenditures": 303489,
+     "taxIncrement": 362727,
+     "debtProceeds": 0,
+     "totalRevenue": 381208,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1071299,
+     "surplus": 1071299,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1071299,
+     "capitalExpenditures": 0,
+     "adminCosts": 874,
+     "debtPrincipal": 280000,
+     "debtInterest": 26438,
+     "totalExpenditures": 363637,
+     "taxIncrement": 384713,
+     "debtProceeds": 0,
+     "totalRevenue": 397734,
+     "futureProjectCosts": 1200000,
+     "futureProjectRevenue": 940000,
+     "endingBalance": 1105396,
+     "surplus": 845396,
+     "worksheetIncrement": 384713,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 79443
+      },
+      {
+       "kind": "municipal",
+       "name": "CAMERON",
+       "amount": 94476
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CAMERON",
+       "amount": 204933
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5861
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 1105396,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 285000,
+     "debtInterest": 21310,
+     "totalExpenditures": 312389,
+     "taxIncrement": 434916,
+     "debtProceeds": 0,
+     "totalRevenue": 472241,
+     "futureProjectCosts": 867000,
+     "futureProjectRevenue": 361703,
+     "endingBalance": 1265248,
+     "surplus": 759951,
+     "worksheetIncrement": 434916,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 84798
+      },
+      {
+       "kind": "municipal",
+       "name": "CAMERON",
+       "amount": 130459
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CAMERON",
+       "amount": 213200
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 6459
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03211-002",
+   "coMuniCode": "03211",
+   "municipality": "CHETEK",
+   "muniType": "CITY",
+   "tidNumber": "002",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "1997-05-13",
+   "terminationDate": "2019-04-15",
+   "lastReportYear": 2018,
+   "values": [],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 25232,
+     "capitalExpenditures": 0,
+     "adminCosts": 500,
+     "debtPrincipal": 238005,
+     "debtInterest": 7883,
+     "totalExpenditures": 248931,
+     "taxIncrement": 308362,
+     "debtProceeds": 0,
+     "totalRevenue": 311912,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 88213,
+     "surplus": 88213,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03211-003",
+   "coMuniCode": "03211",
+   "municipality": "CHETEK",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "5",
+   "tidTypeDesc": "Industrial Post-04",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2007-04-26",
+   "terminationDate": "2027-04-26",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 221000,
+     "baseValue": 222800,
+     "increment": -1800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 122400,
+     "baseValue": 222800,
+     "increment": -100400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 120700,
+     "baseValue": 222800,
+     "increment": -102100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 120700,
+     "baseValue": 222800,
+     "increment": -102100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -61919,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4600,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -66519,
+     "surplus": -66519,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -66519,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 66669,
+     "endingBalance": -66669,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 465,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -465,
+     "surplus": -465,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 465,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -465,
+     "surplus": -465,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -67664,
+     "capitalExpenditures": 376,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 376,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -68040,
+     "surplus": -68040,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -68040,
+     "capitalExpenditures": 0,
+     "adminCosts": 4500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4650,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 72690,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03211-004",
+   "coMuniCode": "03211",
+   "municipality": "CHETEK",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2019-10-08",
+   "terminationDate": "2040-10-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 4137700,
+     "baseValue": 3677800,
+     "increment": 459900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 3717800,
+     "baseValue": 3677800,
+     "increment": 40000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 6216700,
+     "baseValue": 3677800,
+     "increment": 2538900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 6914600,
+     "baseValue": 3677800,
+     "increment": 3236800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 8543900,
+     "baseValue": 3677800,
+     "increment": 4866100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 10996800,
+     "baseValue": 3623400,
+     "increment": 7373400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 37302,
+     "taxIncrement": 9149,
+     "debtProceeds": 0,
+     "totalRevenue": 9149,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28153,
+     "surplus": -28153,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -37137,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 586,
+     "taxIncrement": 9148,
+     "debtProceeds": 0,
+     "totalRevenue": 9148,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -28575,
+     "surplus": -28575,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 68040,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4777,
+     "taxIncrement": 43056,
+     "debtProceeds": 0,
+     "totalRevenue": 122725,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 185988,
+     "surplus": 185988,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -32300,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6428,
+     "taxIncrement": 43056,
+     "debtProceeds": 0,
+     "totalRevenue": 43056,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 4328,
+     "surplus": 4328,
+     "worksheetIncrement": 43056,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 8656
+      },
+      {
+       "kind": "municipal",
+       "name": "CHETEK",
+       "amount": 16425
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHETEK-WEYERHAEUSER AREA",
+       "amount": 17336
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 639
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 4328,
+     "capitalExpenditures": 22466,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 24887,
+     "taxIncrement": 50016,
+     "debtProceeds": 0,
+     "totalRevenue": 50016,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 29457,
+     "surplus": 29457,
+     "worksheetIncrement": 50015,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 10187
+      },
+      {
+       "kind": "municipal",
+       "name": "CHETEK",
+       "amount": 17551
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CHETEK-WEYERHAEUSER AREA",
+       "amount": 21502
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 776
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03212-007",
+   "coMuniCode": "03212",
+   "municipality": "CUMBERLAND",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "1995-09-13",
+   "terminationDate": "2023-04-06",
+   "lastReportYear": 2022,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 14313200,
+     "baseValue": 1006400,
+     "increment": 13306800
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 16269400,
+     "baseValue": 1006400,
+     "increment": 15263000
+    },
+    {
+     "year": 2022,
+     "baseYear": 1995,
+     "currentValue": 21059800,
+     "baseValue": 1006400,
+     "increment": 20053400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 441951,
+     "capitalExpenditures": 239772,
+     "adminCosts": 0,
+     "debtPrincipal": 269000,
+     "debtInterest": 56821,
+     "totalExpenditures": 570693,
+     "taxIncrement": 467419,
+     "debtProceeds": 0,
+     "totalRevenue": 475762,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 347020,
+     "surplus": 347020,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 347770,
+     "capitalExpenditures": 22599,
+     "adminCosts": 0,
+     "debtPrincipal": 282000,
+     "debtInterest": 45335,
+     "totalExpenditures": 352468,
+     "taxIncrement": 487628,
+     "debtProceeds": 30842,
+     "totalRevenue": 528142,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 523444,
+     "surplus": 523444,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 523444,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 315842,
+     "debtInterest": 0,
+     "totalExpenditures": 356840,
+     "taxIncrement": 543636,
+     "debtProceeds": 30000,
+     "totalRevenue": 578663,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 745267,
+     "surplus": 745267,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 745267,
+     "capitalExpenditures": 0,
+     "adminCosts": 3355,
+     "debtPrincipal": 294000,
+     "debtInterest": 0,
+     "totalExpenditures": 340705,
+     "taxIncrement": 311041,
+     "debtProceeds": 0,
+     "totalRevenue": 314261,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 718823,
+     "surplus": 718823,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 728345,
+     "capitalExpenditures": 0,
+     "adminCosts": 9980,
+     "debtPrincipal": 600000,
+     "debtInterest": 18797,
+     "totalExpenditures": 628927,
+     "taxIncrement": 326195,
+     "debtProceeds": 0,
+     "totalRevenue": 329442,
+     "futureProjectCosts": 428860,
+     "futureProjectRevenue": 0,
+     "endingBalance": 428860,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03212-008",
+   "coMuniCode": "03212",
+   "municipality": "CUMBERLAND",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2017-04-05",
+   "terminationDate": "2038-04-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 1377100,
+     "baseValue": 477500,
+     "increment": 899600
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 3036800,
+     "baseValue": 477500,
+     "increment": 2559300
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 3011500,
+     "baseValue": 477500,
+     "increment": 2534000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 3297900,
+     "baseValue": 477500,
+     "increment": 2820400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 3220700,
+     "baseValue": 477500,
+     "increment": 2743200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 3708200,
+     "baseValue": 477500,
+     "increment": 3230700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 4059400,
+     "baseValue": 477500,
+     "increment": 3581900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -10750,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -10750,
+     "surplus": -10750,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -11500,
+     "capitalExpenditures": 139190,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 141423,
+     "taxIncrement": 15375,
+     "debtProceeds": 0,
+     "totalRevenue": 15375,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -137548,
+     "surplus": -137548,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -137548,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 30264,
+     "debtProceeds": 0,
+     "totalRevenue": 30264,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -107434,
+     "surplus": -107434,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -107433,
+     "capitalExpenditures": 0,
+     "adminCosts": 4650,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4650,
+     "taxIncrement": 21028,
+     "debtProceeds": 0,
+     "totalRevenue": 21028,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -91055,
+     "surplus": -91055,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -91056,
+     "capitalExpenditures": 0,
+     "adminCosts": 1350,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1500,
+     "taxIncrement": 54696,
+     "debtProceeds": 0,
+     "totalRevenue": 54696,
+     "futureProjectCosts": 7317777,
+     "futureProjectRevenue": 7355637,
+     "endingBalance": -37860,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -37859,
+     "capitalExpenditures": 0,
+     "adminCosts": 1350,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1500,
+     "taxIncrement": 45970,
+     "debtProceeds": 0,
+     "totalRevenue": 45970,
+     "futureProjectCosts": 480000,
+     "futureProjectRevenue": 738976,
+     "endingBalance": 6611,
+     "surplus": 265587,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 6612,
+     "capitalExpenditures": 0,
+     "adminCosts": 2150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2150,
+     "taxIncrement": 45806,
+     "debtProceeds": 0,
+     "totalRevenue": 45816,
+     "futureProjectCosts": 1553386,
+     "futureProjectRevenue": 1578871,
+     "endingBalance": 50278,
+     "surplus": 75763,
+     "worksheetIncrement": 46186,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 9537
+      },
+      {
+       "kind": "special",
+       "name": "BEAVER DAM LAKE MANAGEMENT DISTRICT",
+       "amount": 1386
+      },
+      {
+       "kind": "municipal",
+       "name": "CUMBERLAND",
+       "amount": 16633
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUMBERLAND",
+       "amount": 17546
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 704
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 50277,
+     "capitalExpenditures": 0,
+     "adminCosts": 4862,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4862,
+     "taxIncrement": 47250,
+     "debtProceeds": 0,
+     "totalRevenue": 51610,
+     "futureProjectCosts": 1500000,
+     "futureProjectRevenue": 1600000,
+     "endingBalance": 97025,
+     "surplus": 197025,
+     "worksheetIncrement": 47645,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 8562
+      },
+      {
+       "kind": "special",
+       "name": "BEAVER DAM LAKE MANAGEMENT DISTRICT",
+       "amount": 1277
+      },
+      {
+       "kind": "municipal",
+       "name": "CUMBERLAND",
+       "amount": 16106
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUMBERLAND",
+       "amount": 20653
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 652
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03212-009",
+   "coMuniCode": "03212",
+   "municipality": "CUMBERLAND",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2018-06-05",
+   "terminationDate": "2038-06-05",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2018,
+     "currentValue": 11576800,
+     "baseValue": 6412300,
+     "increment": 5164500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2018,
+     "currentValue": 15730000,
+     "baseValue": 6412300,
+     "increment": 9317700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2018,
+     "currentValue": 24190600,
+     "baseValue": 6412300,
+     "increment": 17778300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2018,
+     "currentValue": 28944800,
+     "baseValue": 7238700,
+     "increment": 21706100
+    },
+    {
+     "year": 2024,
+     "baseYear": 2018,
+     "currentValue": 34087900,
+     "baseValue": 6993300,
+     "increment": 27094600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2018,
+     "currentValue": 42110800,
+     "baseValue": 6993300,
+     "increment": 35117500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2018,
+     "currentValue": 49393500,
+     "baseValue": 6993300,
+     "increment": 42400200
+    }
+   ],
+   "financials": [
+    {
+     "year": 2019,
+     "beginningBalance": -18275,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2233,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20508,
+     "surplus": -20508,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -20508,
+     "capitalExpenditures": 1492397,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1507547,
+     "taxIncrement": 545,
+     "debtProceeds": 1272613,
+     "totalRevenue": 1273158,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -254897,
+     "surplus": -254897,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -254897,
+     "capitalExpenditures": 2263520,
+     "adminCosts": 150,
+     "debtPrincipal": 2000000,
+     "debtInterest": 0,
+     "totalExpenditures": 4264843,
+     "taxIncrement": 120718,
+     "debtProceeds": 4727387,
+     "totalRevenue": 4848105,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 328365,
+     "surplus": 328365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 290020,
+     "capitalExpenditures": 386239,
+     "adminCosts": 1627,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 388016,
+     "taxIncrement": 199135,
+     "debtProceeds": 0,
+     "totalRevenue": 208080,
+     "futureProjectCosts": 2991027,
+     "futureProjectRevenue": 2880943,
+     "endingBalance": 110084,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 63673,
+     "capitalExpenditures": 929468,
+     "adminCosts": 6431,
+     "debtPrincipal": 0,
+     "debtInterest": 48260,
+     "totalExpenditures": 984309,
+     "taxIncrement": 322523,
+     "debtProceeds": 0,
+     "totalRevenue": 322523,
+     "futureProjectCosts": 7575263,
+     "futureProjectRevenue": 8126550,
+     "endingBalance": -598113,
+     "surplus": -46826,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -598113,
+     "capitalExpenditures": 654413,
+     "adminCosts": 69876,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 772682,
+     "taxIncrement": 352527,
+     "debtProceeds": 0,
+     "totalRevenue": 352527,
+     "futureProjectCosts": 7372601,
+     "futureProjectRevenue": 8434708,
+     "endingBalance": -1018268,
+     "surplus": 43839,
+     "worksheetIncrement": 352146,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 74087
+      },
+      {
+       "kind": "special",
+       "name": "BEAVER DAM LAKE MANAGEMENT DISTRICT",
+       "amount": 7462
+      },
+      {
+       "kind": "municipal",
+       "name": "CUMBERLAND",
+       "amount": 129208
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUMBERLAND",
+       "amount": 136304
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5466
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1018271,
+     "capitalExpenditures": 340974,
+     "adminCosts": 82588,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 471823,
+     "taxIncrement": 466691,
+     "debtProceeds": 0,
+     "totalRevenue": 486747,
+     "futureProjectCosts": 160000,
+     "futureProjectRevenue": 1250000,
+     "endingBalance": -1003347,
+     "surplus": 86653,
+     "worksheetIncrement": 466296,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 85344
+      },
+      {
+       "kind": "special",
+       "name": "BEAVER DAM LAKE MANAGEMENT DISTRICT",
+       "amount": 8437
+      },
+      {
+       "kind": "municipal",
+       "name": "CUMBERLAND",
+       "amount": 160541
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF CUMBERLAND",
+       "amount": 205869
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 6500
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03116-002",
+   "coMuniCode": "03116",
+   "municipality": "DALLAS",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "2D",
+   "tidTypeDesc": "Blight post-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2001-06-11",
+   "terminationDate": "2038-06-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 1063600,
+     "baseValue": 29900,
+     "increment": 1033700
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 1903900,
+     "baseValue": 29900,
+     "increment": 1874000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 1705400,
+     "baseValue": 29900,
+     "increment": 1675500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 2212600,
+     "baseValue": 29900,
+     "increment": 2182700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 2408200,
+     "baseValue": 29900,
+     "increment": 2378300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2001,
+     "currentValue": 2286400,
+     "baseValue": 29900,
+     "increment": 2256500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2001,
+     "currentValue": 3211200,
+     "baseValue": 29900,
+     "increment": 3181300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -221731,
+     "capitalExpenditures": 2251,
+     "adminCosts": 0,
+     "debtPrincipal": 16074,
+     "debtInterest": 3926,
+     "totalExpenditures": 22251,
+     "taxIncrement": 22284,
+     "debtProceeds": 0,
+     "totalRevenue": 22284,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -221698,
+     "surplus": -221698,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -221698,
+     "capitalExpenditures": 2358,
+     "adminCosts": 0,
+     "debtPrincipal": 16466,
+     "debtInterest": 3534,
+     "totalExpenditures": 22358,
+     "taxIncrement": 22367,
+     "debtProceeds": 0,
+     "totalRevenue": 22393,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -221663,
+     "surplus": -221663,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -221663,
+     "capitalExpenditures": 616,
+     "adminCosts": 0,
+     "debtPrincipal": 17053,
+     "debtInterest": 2947,
+     "totalExpenditures": 20616,
+     "taxIncrement": 25223,
+     "debtProceeds": 0,
+     "totalRevenue": 25223,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -217056,
+     "surplus": -217056,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -217056,
+     "capitalExpenditures": 0,
+     "adminCosts": 4700,
+     "debtPrincipal": 17497,
+     "debtInterest": 2503,
+     "totalExpenditures": 24700,
+     "taxIncrement": 20265,
+     "debtProceeds": 0,
+     "totalRevenue": 20265,
+     "futureProjectCosts": 70000,
+     "futureProjectRevenue": 344505,
+     "endingBalance": -221491,
+     "surplus": 53014,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -221491,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 18035,
+     "debtInterest": 1965,
+     "totalExpenditures": 20150,
+     "taxIncrement": 34531,
+     "debtProceeds": 0,
+     "totalRevenue": 34531,
+     "futureProjectCosts": 70000,
+     "futureProjectRevenue": 278000,
+     "endingBalance": -207110,
+     "surplus": 890,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -207110,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 18628,
+     "debtInterest": 1372,
+     "totalExpenditures": 20150,
+     "taxIncrement": 26061,
+     "debtProceeds": 0,
+     "totalRevenue": 32954,
+     "futureProjectCosts": 45000,
+     "futureProjectRevenue": 239306,
+     "endingBalance": -194306,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -194306,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 19198,
+     "debtInterest": 802,
+     "totalExpenditures": 20400,
+     "taxIncrement": 30830,
+     "debtProceeds": 0,
+     "totalRevenue": 36701,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 200000,
+     "endingBalance": -178005,
+     "surplus": 11995,
+     "worksheetIncrement": 30830,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 7762
+      },
+      {
+       "kind": "municipal",
+       "name": "DALLAS",
+       "amount": 4953
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 17566
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 549
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -178005,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 6474,
+     "debtInterest": 199,
+     "totalExpenditures": 6823,
+     "taxIncrement": 31813,
+     "debtProceeds": 0,
+     "totalRevenue": 36691,
+     "futureProjectCosts": 10000,
+     "futureProjectRevenue": 168000,
+     "endingBalance": -148137,
+     "surplus": 9863,
+     "worksheetIncrement": 31813,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 7811
+      },
+      {
+       "kind": "municipal",
+       "name": "DALLAS",
+       "amount": 5198
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF BARRON AREA",
+       "amount": 18234
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 570
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03171-001",
+   "coMuniCode": "03171",
+   "municipality": "PRAIRIE FARM",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2002-09-30",
+   "terminationDate": "2023-11-13",
+   "lastReportYear": 2023,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2002,
+     "currentValue": 4813200,
+     "baseValue": 3258400,
+     "increment": 1554800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2002,
+     "currentValue": 5387000,
+     "baseValue": 3258400,
+     "increment": 2128600
+    },
+    {
+     "year": 2022,
+     "baseYear": 2002,
+     "currentValue": 4828300,
+     "baseValue": 3258400,
+     "increment": 1569900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2002,
+     "currentValue": 7136800,
+     "baseValue": 3258400,
+     "increment": 3878400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 56619,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 16730,
+     "debtProceeds": 0,
+     "totalRevenue": 17497,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 73966,
+     "surplus": 73966,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 77123,
+     "capitalExpenditures": 10989,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11139,
+     "taxIncrement": 16460,
+     "debtProceeds": 0,
+     "totalRevenue": 17830,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 83814,
+     "surplus": 83814,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 83814,
+     "capitalExpenditures": 39121,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 39271,
+     "taxIncrement": 21780,
+     "debtProceeds": 0,
+     "totalRevenue": 22453,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 66996,
+     "surplus": 66996,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 66996,
+     "capitalExpenditures": 4155,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4305,
+     "taxIncrement": 25999,
+     "debtProceeds": 0,
+     "totalRevenue": 26684,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 89375,
+     "surplus": 89375,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 89375,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 150,
+     "taxIncrement": 32767,
+     "debtProceeds": 0,
+     "totalRevenue": 33338,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 122563,
+     "surplus": 122563,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 85116,
+     "capitalExpenditures": 108133,
+     "adminCosts": 150,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 108283,
+     "taxIncrement": 22595,
+     "debtProceeds": 0,
+     "totalRevenue": 24280,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1113,
+     "surplus": 1113,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03276-003",
+   "coMuniCode": "03276",
+   "municipality": "RICE LAKE",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2001-03-27",
+   "terminationDate": "2025-03-26",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2001,
+     "currentValue": 39813200,
+     "baseValue": 21358700,
+     "increment": 18454500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2001,
+     "currentValue": 40237100,
+     "baseValue": 21358700,
+     "increment": 18878400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2001,
+     "currentValue": 43861800,
+     "baseValue": 21358700,
+     "increment": 22503100
+    },
+    {
+     "year": 2023,
+     "baseYear": 2001,
+     "currentValue": 46691200,
+     "baseValue": 21358700,
+     "increment": 25332500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2001,
+     "currentValue": 52918300,
+     "baseValue": 19685200,
+     "increment": 33233100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 1753970,
+     "capitalExpenditures": 2254729,
+     "adminCosts": 1984,
+     "debtPrincipal": 110000,
+     "debtInterest": 28619,
+     "totalExpenditures": 2428966,
+     "taxIncrement": 271400,
+     "debtProceeds": 0,
+     "totalRevenue": 339561,
+     "futureProjectCosts": 2056872,
+     "futureProjectRevenue": 5485145,
+     "endingBalance": -335435,
+     "surplus": 3092838,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -335434,
+     "capitalExpenditures": 335365,
+     "adminCosts": 29501,
+     "debtPrincipal": 110000,
+     "debtInterest": 27925,
+     "totalExpenditures": 541009,
+     "taxIncrement": 469106,
+     "debtProceeds": 0,
+     "totalRevenue": 803983,
+     "futureProjectCosts": 1639136,
+     "futureProjectRevenue": 4996187,
+     "endingBalance": -72460,
+     "surplus": 3284591,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -72460,
+     "capitalExpenditures": 5067,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 25819,
+     "totalExpenditures": 183104,
+     "taxIncrement": 424028,
+     "debtProceeds": 0,
+     "totalRevenue": 476098,
+     "futureProjectCosts": 1325125,
+     "futureProjectRevenue": 4488140,
+     "endingBalance": 220534,
+     "surplus": 3383549,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 221769,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 115000,
+     "debtInterest": 23425,
+     "totalExpenditures": 177391,
+     "taxIncrement": 442846,
+     "debtProceeds": 0,
+     "totalRevenue": 477355,
+     "futureProjectCosts": 1443875,
+     "futureProjectRevenue": 1452699,
+     "endingBalance": 521733,
+     "surplus": 530557,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 518184,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 21124,
+     "totalExpenditures": 184124,
+     "taxIncrement": 431924,
+     "debtProceeds": 0,
+     "totalRevenue": 448047,
+     "futureProjectCosts": 1146030,
+     "futureProjectRevenue": 1043012,
+     "endingBalance": 782107,
+     "surplus": 679089,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 794568,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 120000,
+     "debtInterest": 18726,
+     "totalExpenditures": 191225,
+     "taxIncrement": 490338,
+     "debtProceeds": 0,
+     "totalRevenue": 540982,
+     "futureProjectCosts": 1745746,
+     "futureProjectRevenue": 1103913,
+     "endingBalance": 1144325,
+     "surplus": 502492,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1296806,
+     "capitalExpenditures": 0,
+     "adminCosts": 77,
+     "debtPrincipal": 125000,
+     "debtInterest": 16325,
+     "totalExpenditures": 720534,
+     "taxIncrement": 544346,
+     "debtProceeds": 0,
+     "totalRevenue": 557695,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 693018,
+     "endingBalance": 1133967,
+     "surplus": 1826985,
+     "worksheetIncrement": 479728,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 98005
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 5885
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 196446
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 236779
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 7231
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "03276-004",
+   "coMuniCode": "03276",
+   "municipality": "RICE LAKE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2007-03-27",
+   "terminationDate": "2027-03-27",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2007,
+     "currentValue": 34075400,
+     "baseValue": 3937100,
+     "increment": 30138300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2007,
+     "currentValue": 39045800,
+     "baseValue": 3937100,
+     "increment": 35108700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2007,
+     "currentValue": 53616100,
+     "baseValue": 3937100,
+     "increment": 49679000
+    },
+    {
+     "year": 2023,
+     "baseYear": 2007,
+     "currentValue": 66613900,
+     "baseValue": 3937100,
+     "increment": 62676800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2007,
+     "currentValue": 63421400,
+     "baseValue": 3937100,
+     "increment": 59484300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2007,
+     "currentValue": 71791800,
+     "baseValue": 3937100,
+     "increment": 67854700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2007,
+     "currentValue": 73189800,
+     "baseValue": 3937100,
+     "increment": 69252700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 981627,
+     "capitalExpenditures": 767328,
+     "adminCosts": 2524,
+     "debtPrincipal": 125000,
+     "debtInterest": 86894,
+     "totalExpenditures": 981746,
+     "taxIncrement": 195049,
+     "debtProceeds": 0,
+     "totalRevenue": 329407,
+     "futureProjectCosts": 4153639,
+     "futureProjectRevenue": 7660181,
+     "endingBalance": 329288,
+     "surplus": 3835830,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 329288,
+     "capitalExpenditures": 17672,
+     "adminCosts": 12616,
+     "debtPrincipal": 125000,
+     "debtInterest": 83863,
+     "totalExpenditures": 239151,
+     "taxIncrement": 441648,
+     "debtProceeds": 0,
+     "totalRevenue": 493327,
+     "futureProjectCosts": 3487414,
+     "futureProjectRevenue": 6358787,
+     "endingBalance": 583464,
+     "surplus": 3454837,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 583464,
+     "capitalExpenditures": 2888,
+     "adminCosts": 0,
+     "debtPrincipal": 300000,
+     "debtInterest": 78863,
+     "totalExpenditures": 509835,
+     "taxIncrement": 588721,
+     "debtProceeds": 0,
+     "totalRevenue": 750215,
+     "futureProjectCosts": 3244291,
+     "futureProjectRevenue": 6218070,
+     "endingBalance": 823844,
+     "surplus": 3797623,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 813961,
+     "capitalExpenditures": 41442,
+     "adminCosts": 0,
+     "debtPrincipal": 310000,
+     "debtInterest": 61212,
+     "totalExpenditures": 842981,
+     "taxIncrement": 723218,
+     "debtProceeds": 0,
+     "totalRevenue": 1057428,
+     "futureProjectCosts": 3183701,
+     "futureProjectRevenue": 5260180,
+     "endingBalance": 1028408,
+     "surplus": 3104887,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1034221,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 325000,
+     "debtInterest": 53713,
+     "totalExpenditures": 628272,
+     "taxIncrement": 803264,
+     "debtProceeds": 0,
+     "totalRevenue": 829309,
+     "futureProjectCosts": 2577102,
+     "futureProjectRevenue": 7437893,
+     "endingBalance": 1235258,
+     "surplus": 6096049,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 1251283,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 330000,
+     "debtInterest": 45762,
+     "totalExpenditures": 678183,
+     "taxIncrement": 1082496,
+     "debtProceeds": 0,
+     "totalRevenue": 1143328,
+     "futureProjectCosts": 1916938,
+     "futureProjectRevenue": 5604706,
+     "endingBalance": 1716428,
+     "surplus": 5404196,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 1665139,
+     "capitalExpenditures": 0,
+     "adminCosts": 56,
+     "debtPrincipal": 335000,
+     "debtInterest": 37713,
+     "totalExpenditures": 437630,
+     "taxIncrement": 1600757,
+     "debtProceeds": 0,
+     "totalRevenue": 1691067,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 2918576,
+     "surplus": 2918576,
+     "worksheetIncrement": 1186926,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 288202
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 17307
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 577688
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 696296
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 21264
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2084159,
+     "capitalExpenditures": 0,
+     "adminCosts": 701,
+     "debtPrincipal": 0,
+     "debtInterest": 29572,
+     "totalExpenditures": 434195,
+     "taxIncrement": 398428,
+     "debtProceeds": 0,
+     "totalRevenue": 449185,
+     "futureProjectCosts": 1233681,
+     "futureProjectRevenue": 500000,
+     "endingBalance": 2099149,
+     "surplus": 1365468,
+     "worksheetIncrement": 1083192,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 68860
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 4900
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 147425
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 171998
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 5245
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03276-005",
+   "coMuniCode": "03276",
+   "municipality": "RICE LAKE",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2019-09-24",
+   "terminationDate": "2039-09-24",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 50306200,
+     "baseValue": 49422700,
+     "increment": 883500
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 49452800,
+     "baseValue": 49422700,
+     "increment": 30100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 56989400,
+     "baseValue": 49422700,
+     "increment": 7566700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 64899500,
+     "baseValue": 49422700,
+     "increment": 15476800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 73126400,
+     "baseValue": 45270800,
+     "increment": 27855600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 73918500,
+     "baseValue": 45270800,
+     "increment": 28647700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 73499200,
+     "baseValue": 45270800,
+     "increment": 28228400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -18349,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 422,
+     "totalExpenditures": 422,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 3093000,
+     "futureProjectRevenue": 3195600,
+     "endingBalance": -18771,
+     "surplus": 83829,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -18657,
+     "capitalExpenditures": 23519,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 26236,
+     "taxIncrement": 21201,
+     "debtProceeds": 0,
+     "totalRevenue": 21201,
+     "futureProjectCosts": 6530531,
+     "futureProjectRevenue": 11299938,
+     "endingBalance": -23692,
+     "surplus": 4745715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -34910,
+     "capitalExpenditures": 12993,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 28139,
+     "taxIncrement": 689,
+     "debtProceeds": 0,
+     "totalRevenue": 689,
+     "futureProjectCosts": 3573250,
+     "futureProjectRevenue": 3861150,
+     "endingBalance": -62360,
+     "surplus": 225540,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -48734,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13707,
+     "taxIncrement": 164877,
+     "debtProceeds": 0,
+     "totalRevenue": 164877,
+     "futureProjectCosts": 5266919,
+     "futureProjectRevenue": 7528131,
+     "endingBalance": 102436,
+     "surplus": 2363648,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 234480,
+     "capitalExpenditures": 0,
+     "adminCosts": 1065,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 158302,
+     "taxIncrement": 293088,
+     "debtProceeds": 0,
+     "totalRevenue": 350116,
+     "futureProjectCosts": 25000,
+     "futureProjectRevenue": 346800,
+     "endingBalance": 426294,
+     "surplus": 748094,
+     "worksheetIncrement": 293088,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 52768
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 3169
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 105771
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 127487
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3893
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 337948,
+     "capitalExpenditures": 0,
+     "adminCosts": 7989,
+     "debtPrincipal": 65000,
+     "debtInterest": 47200,
+     "totalExpenditures": 123331,
+     "taxIncrement": 507243,
+     "debtProceeds": 0,
+     "totalRevenue": 509466,
+     "futureProjectCosts": 250000,
+     "futureProjectRevenue": 5000000,
+     "endingBalance": 724083,
+     "surplus": 5474083,
+     "worksheetIncrement": 507243,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 87666
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 6238
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 187689
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 218973
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 6677
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03276-006",
+   "coMuniCode": "03276",
+   "municipality": "RICE LAKE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2021-03-23",
+   "terminationDate": "2042-03-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 11784700,
+     "baseValue": 12109900,
+     "increment": -325200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 14007100,
+     "baseValue": 12109900,
+     "increment": 1897200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 33681500,
+     "baseValue": 11880000,
+     "increment": 21801500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 34225400,
+     "baseValue": 11880000,
+     "increment": 22345400
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 29024000,
+     "baseValue": 11880000,
+     "increment": 17144000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -34910,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 9917,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 59,
+     "futureProjectCosts": 6160905,
+     "futureProjectRevenue": 6252850,
+     "endingBalance": -44768,
+     "surplus": 47177,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -44769,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 19247,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 311090,
+     "futureProjectCosts": 3198365,
+     "futureProjectRevenue": 3800976,
+     "endingBalance": 247074,
+     "surplus": 849685,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -62585,
+     "capitalExpenditures": 0,
+     "adminCosts": 2,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 262803,
+     "taxIncrement": 35928,
+     "debtProceeds": 0,
+     "totalRevenue": 37627,
+     "futureProjectCosts": 166000,
+     "futureProjectRevenue": 257000,
+     "endingBalance": -287761,
+     "surplus": -196761,
+     "worksheetIncrement": 35928,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 6469
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 388
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 12966
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 15628
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 477
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 21642,
+     "capitalExpenditures": 0,
+     "adminCosts": 653,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 273613,
+     "taxIncrement": 526028,
+     "debtProceeds": 0,
+     "totalRevenue": 532198,
+     "futureProjectCosts": 4351460,
+     "futureProjectRevenue": 8000000,
+     "endingBalance": 280227,
+     "surplus": 3928767,
+     "worksheetIncrement": 396999,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 90913
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 6469
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 194640
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 227082
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 6924
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03276-007",
+   "coMuniCode": "03276",
+   "municipality": "RICE LAKE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2023-07-25",
+   "terminationDate": "2043-07-25",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 28107500,
+     "baseValue": 24415400,
+     "increment": 3692100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 30048600,
+     "baseValue": 24415400,
+     "increment": 5633200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 32670000,
+     "baseValue": 24415400,
+     "increment": 8254600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -36254,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2262,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 687,
+     "futureProjectCosts": 22500,
+     "futureProjectRevenue": 0,
+     "endingBalance": -37829,
+     "surplus": -60329,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -42696,
+     "capitalExpenditures": 0,
+     "adminCosts": 35,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 185,
+     "taxIncrement": 526030,
+     "debtProceeds": 0,
+     "totalRevenue": 526030,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 8000000,
+     "endingBalance": 483149,
+     "surplus": 8483149,
+     "worksheetIncrement": 67232,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 90913
+      },
+      {
+       "kind": "special",
+       "name": "RICE LAKE IMPROVEMENT DISTRICT",
+       "amount": 6469
+      },
+      {
+       "kind": "municipal",
+       "name": "RICE LAKE",
+       "amount": 194641
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RICE LAKE AREA",
+       "amount": 227083
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 6924
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "03186-003",
+   "coMuniCode": "03186",
+   "municipality": "TURTLE LAKE",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "BARRON",
+   "createdDate": "2008-11-17",
+   "terminationDate": "2031-11-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2009,
+     "currentValue": 123100,
+     "baseValue": 102700,
+     "increment": 20400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2009,
+     "currentValue": 137100,
+     "baseValue": 102700,
+     "increment": 34400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2009,
+     "currentValue": 113600,
+     "baseValue": 102700,
+     "increment": 10900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2009,
+     "currentValue": 126000,
+     "baseValue": 102700,
+     "increment": 23300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2009,
+     "currentValue": 135300,
+     "baseValue": 102700,
+     "increment": 32600
+    },
+    {
+     "year": 2025,
+     "baseYear": 2009,
+     "currentValue": 151200,
+     "baseValue": 102700,
+     "increment": 48500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2009,
+     "currentValue": 157200,
+     "baseValue": 102700,
+     "increment": 54500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 348939,
+     "capitalExpenditures": 332179,
+     "adminCosts": 147,
+     "debtPrincipal": 46763,
+     "debtInterest": 25451,
+     "totalExpenditures": 674558,
+     "taxIncrement": 481007,
+     "debtProceeds": 0,
+     "totalRevenue": 482584,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 156965,
+     "surplus": 156965,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 156965,
+     "capitalExpenditures": 188120,
+     "adminCosts": 4948,
+     "debtPrincipal": 48517,
+     "debtInterest": 23697,
+     "totalExpenditures": 296110,
+     "taxIncrement": 260945,
+     "debtProceeds": 0,
+     "totalRevenue": 376420,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 237275,
+     "surplus": 889775,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 237275,
+     "capitalExpenditures": 122773,
+     "adminCosts": 0,
+     "debtPrincipal": 50276,
+     "debtInterest": 21938,
+     "totalExpenditures": 209013,
+     "taxIncrement": 394564,
+     "debtProceeds": 0,
+     "totalRevenue": 539315,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 567577,
+     "surplus": 1220077,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 567577,
+     "capitalExpenditures": 460560,
+     "adminCosts": 0,
+     "debtPrincipal": 52222,
+     "debtInterest": 19992,
+     "totalExpenditures": 545983,
+     "taxIncrement": 297149,
+     "debtProceeds": 0,
+     "totalRevenue": 499621,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 521215,
+     "surplus": 1173715,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 521215,
+     "capitalExpenditures": 8484,
+     "adminCosts": 0,
+     "debtPrincipal": 54180,
+     "debtInterest": 18034,
+     "totalExpenditures": 89513,
+     "taxIncrement": 157138,
+     "debtProceeds": 0,
+     "totalRevenue": 302048,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 733750,
+     "surplus": 1386250,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 733749,
+     "capitalExpenditures": 320521,
+     "adminCosts": 0,
+     "debtPrincipal": 56212,
+     "debtInterest": 16002,
+     "totalExpenditures": 397639,
+     "taxIncrement": 166136,
+     "debtProceeds": 0,
+     "totalRevenue": 314743,
+     "futureProjectCosts": 4940000,
+     "futureProjectRevenue": 5592500,
+     "endingBalance": 650853,
+     "surplus": 1303353,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 650853,
+     "capitalExpenditures": 90765,
+     "adminCosts": 0,
+     "debtPrincipal": 58282,
+     "debtInterest": 13932,
+     "totalExpenditures": 169876,
+     "taxIncrement": 223012,
+     "debtProceeds": 1170000,
+     "totalRevenue": 1542054,
+     "futureProjectCosts": 1938142,
+     "futureProjectRevenue": 1872613,
+     "endingBalance": 2023031,
+     "surplus": 1957502,
+     "worksheetIncrement": 223012,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 79
+      },
+      {
+       "kind": "municipal",
+       "name": "TURTLE LAKE",
+       "amount": 96982
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TURTLE LAKE",
+       "amount": 82239
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3444
+      },
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 40268
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 2023030,
+     "capitalExpenditures": 1109633,
+     "adminCosts": 0,
+     "debtPrincipal": 167153,
+     "debtInterest": 78022,
+     "totalExpenditures": 1361971,
+     "taxIncrement": 206052,
+     "debtProceeds": 0,
+     "totalRevenue": 364394,
+     "futureProjectCosts": 1590752,
+     "futureProjectRevenue": 1436715,
+     "endingBalance": 1025453,
+     "surplus": 871416,
+     "worksheetIncrement": 206052,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "BARRON",
+       "amount": 103
+      },
+      {
+       "kind": "municipal",
+       "name": "TURTLE LAKE",
+       "amount": 86384
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF TURTLE LAKE",
+       "amount": 80234
+      },
+      {
+       "kind": "technical",
+       "name": "NORTHWOOD TECHNICAL COLLEGE",
+       "amount": 3199
+      },
+      {
+       "kind": "county",
+       "name": "POLK",
+       "amount": 36132
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}

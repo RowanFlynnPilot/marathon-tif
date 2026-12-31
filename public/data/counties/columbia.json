@@ -1,0 +1,4943 @@
+{
+ "generated": "2026-12-31T20:13:11+00:00",
+ "county": "COLUMBIA",
+ "valueYears": [
+  2020,
+  2026
+ ],
+ "reportYears": [
+  2018,
+  2026
+ ],
+ "unsplit": [],
+ "districts": [
+  {
+   "id": "11101-001",
+   "coMuniCode": "11101",
+   "municipality": "ARLINGTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "1999-07-26",
+   "terminationDate": "2025-07-26",
+   "lastReportYear": 2025,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1999,
+     "currentValue": 13373100,
+     "baseValue": 2502900,
+     "increment": 10870200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1999,
+     "currentValue": 14027600,
+     "baseValue": 2502900,
+     "increment": 11524700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1999,
+     "currentValue": 13687700,
+     "baseValue": 2502900,
+     "increment": 11184800
+    },
+    {
+     "year": 2023,
+     "baseYear": 1999,
+     "currentValue": 13400700,
+     "baseValue": 2502900,
+     "increment": 10897800
+    },
+    {
+     "year": 2024,
+     "baseYear": 1999,
+     "currentValue": 17300700,
+     "baseValue": 2502900,
+     "increment": 14797800
+    },
+    {
+     "year": 2025,
+     "baseYear": 1999,
+     "currentValue": 18254500,
+     "baseValue": 2502900,
+     "increment": 15751600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -1191083,
+     "capitalExpenditures": 0,
+     "adminCosts": 600,
+     "debtPrincipal": 130643,
+     "debtInterest": 0,
+     "totalExpenditures": 250562,
+     "taxIncrement": 128308,
+     "debtProceeds": 0,
+     "totalRevenue": 131967,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1309678,
+     "surplus": -1309678,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -1309678,
+     "capitalExpenditures": 0,
+     "adminCosts": 1005,
+     "debtPrincipal": 73143,
+     "debtInterest": 113171,
+     "totalExpenditures": 224963,
+     "taxIncrement": 157711,
+     "debtProceeds": 0,
+     "totalRevenue": 166925,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1367716,
+     "surplus": -1367716,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -1367716,
+     "capitalExpenditures": 0,
+     "adminCosts": 106,
+     "debtPrincipal": 73161,
+     "debtInterest": 111840,
+     "totalExpenditures": 230444,
+     "taxIncrement": 182586,
+     "debtProceeds": 0,
+     "totalRevenue": 195969,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1402191,
+     "surplus": -1402191,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1402191,
+     "capitalExpenditures": 0,
+     "adminCosts": 750,
+     "debtPrincipal": 77207,
+     "debtInterest": 107848,
+     "totalExpenditures": 253408,
+     "taxIncrement": 227380,
+     "debtProceeds": 0,
+     "totalRevenue": 241370,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1414229,
+     "surplus": -1414229,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -1414229,
+     "capitalExpenditures": 0,
+     "adminCosts": 1936,
+     "debtPrincipal": 81270,
+     "debtInterest": 51003,
+     "totalExpenditures": 200314,
+     "taxIncrement": 225586,
+     "debtProceeds": 0,
+     "totalRevenue": 235256,
+     "futureProjectCosts": 585907,
+     "futureProjectRevenue": 822220,
+     "endingBalance": -1379287,
+     "surplus": -1142974,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1379288,
+     "capitalExpenditures": 0,
+     "adminCosts": 2852,
+     "debtPrincipal": 81270,
+     "debtInterest": 70589,
+     "totalExpenditures": 207731,
+     "taxIncrement": 196172,
+     "debtProceeds": 0,
+     "totalRevenue": 205555,
+     "futureProjectCosts": 377000,
+     "futureProjectRevenue": 590000,
+     "endingBalance": -1381464,
+     "surplus": -1168464,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1381464,
+     "capitalExpenditures": 0,
+     "adminCosts": 2407,
+     "debtPrincipal": 0,
+     "debtInterest": 69073,
+     "totalExpenditures": 120981,
+     "taxIncrement": 184639,
+     "debtProceeds": 0,
+     "totalRevenue": 194022,
+     "futureProjectCosts": 240000,
+     "futureProjectRevenue": 400000,
+     "endingBalance": -1308423,
+     "surplus": -1148423,
+     "worksheetIncrement": 184639,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 39291
+      },
+      {
+       "kind": "municipal",
+       "name": "ARLINGTON",
+       "amount": 46035
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF POYNETTE",
+       "amount": 92101
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7212
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1308423,
+     "capitalExpenditures": 0,
+     "adminCosts": 850,
+     "debtPrincipal": 0,
+     "debtInterest": 65421,
+     "totalExpenditures": 148186,
+     "taxIncrement": 249386,
+     "debtProceeds": 0,
+     "totalRevenue": 264378,
+     "futureProjectCosts": 143227,
+     "futureProjectRevenue": 1335458,
+     "endingBalance": -1192231,
+     "surplus": 0,
+     "worksheetIncrement": 249386,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 49373
+      },
+      {
+       "kind": "municipal",
+       "name": "ARLINGTON",
+       "amount": 65598
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF POYNETTE",
+       "amount": 125035
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 9380
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "11101-003",
+   "coMuniCode": "11101",
+   "municipality": "ARLINGTON",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2023-10-09",
+   "terminationDate": "2044-10-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 4862000,
+     "baseValue": 1203800,
+     "increment": 3658200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 17623100,
+     "baseValue": 1203800,
+     "increment": 16419300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": -8000,
+     "capitalExpenditures": 0,
+     "adminCosts": 575,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 575,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 10467045,
+     "futureProjectRevenue": 10475620,
+     "endingBalance": -8575,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11211-003",
+   "coMuniCode": "11211",
+   "municipality": "COLUMBUS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "1995-06-20",
+   "terminationDate": "2022-06-20",
+   "lastReportYear": 2021,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 27481400,
+     "baseValue": 3581200,
+     "increment": 23900200
+    },
+    {
+     "year": 2021,
+     "baseYear": 1995,
+     "currentValue": 27504700,
+     "baseValue": 3581200,
+     "increment": 23923500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 86001,
+     "capitalExpenditures": 0,
+     "adminCosts": 47870,
+     "debtPrincipal": 70000,
+     "debtInterest": 47165,
+     "totalExpenditures": 442652,
+     "taxIncrement": 517605,
+     "debtProceeds": 0,
+     "totalRevenue": 530644,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 173993,
+     "surplus": 173993,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 173993,
+     "capitalExpenditures": 0,
+     "adminCosts": 45497,
+     "debtPrincipal": 240000,
+     "debtInterest": 38525,
+     "totalExpenditures": 582938,
+     "taxIncrement": 597915,
+     "debtProceeds": 0,
+     "totalRevenue": 617016,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 208071,
+     "surplus": 208071,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 208071,
+     "capitalExpenditures": 0,
+     "adminCosts": 44644,
+     "debtPrincipal": 80000,
+     "debtInterest": 21843,
+     "totalExpenditures": 397744,
+     "taxIncrement": 582922,
+     "debtProceeds": 0,
+     "totalRevenue": 597402,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 407729,
+     "surplus": 407729,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 407729,
+     "capitalExpenditures": 0,
+     "adminCosts": 37242,
+     "debtPrincipal": 85000,
+     "debtInterest": 17333,
+     "totalExpenditures": 318283,
+     "taxIncrement": 552324,
+     "debtProceeds": 0,
+     "totalRevenue": 571378,
+     "futureProjectCosts": 5489949,
+     "futureProjectRevenue": 4829125,
+     "endingBalance": 660824,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "11211-004",
+   "coMuniCode": "11211",
+   "municipality": "COLUMBUS",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2015-09-15",
+   "terminationDate": "2035-09-15",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 19728400,
+     "baseValue": 3124100,
+     "increment": 16604300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 19928800,
+     "baseValue": 3124100,
+     "increment": 16804700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 21363800,
+     "baseValue": 3124100,
+     "increment": 18239700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 26534000,
+     "baseValue": 3124100,
+     "increment": 23409900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 22781800,
+     "baseValue": 2995500,
+     "increment": 19786300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 23745000,
+     "baseValue": 2995500,
+     "increment": 20749500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 25834000,
+     "baseValue": 2995500,
+     "increment": 22838500
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 52208,
+     "capitalExpenditures": 954334,
+     "adminCosts": 12784,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 985983,
+     "taxIncrement": 60986,
+     "debtProceeds": 675000,
+     "totalRevenue": 1203724,
+     "futureProjectCosts": 4359000,
+     "futureProjectRevenue": 4359000,
+     "endingBalance": 269949,
+     "surplus": 269949,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 269949,
+     "capitalExpenditures": 22342,
+     "adminCosts": 22425,
+     "debtPrincipal": 40000,
+     "debtInterest": 54595,
+     "totalExpenditures": 200717,
+     "taxIncrement": 147315,
+     "debtProceeds": 0,
+     "totalRevenue": 340010,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 409242,
+     "surplus": 409242,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 409242,
+     "capitalExpenditures": 0,
+     "adminCosts": 32262,
+     "debtPrincipal": 40000,
+     "debtInterest": 49392,
+     "totalExpenditures": 592618,
+     "taxIncrement": 581509,
+     "debtProceeds": 0,
+     "totalRevenue": 585110,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 401734,
+     "surplus": 401734,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 401734,
+     "capitalExpenditures": 238863,
+     "adminCosts": 30729,
+     "debtPrincipal": 60000,
+     "debtInterest": 47793,
+     "totalExpenditures": 380400,
+     "taxIncrement": 383719,
+     "debtProceeds": 0,
+     "totalRevenue": 390789,
+     "futureProjectCosts": 1332462,
+     "futureProjectRevenue": 920339,
+     "endingBalance": 412123,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 412123,
+     "capitalExpenditures": 280788,
+     "adminCosts": 29144,
+     "debtPrincipal": 65000,
+     "debtInterest": 45864,
+     "totalExpenditures": 427321,
+     "taxIncrement": 372900,
+     "debtProceeds": 0,
+     "totalRevenue": 378240,
+     "futureProjectCosts": 905141,
+     "futureProjectRevenue": 542099,
+     "endingBalance": 363042,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 363042,
+     "capitalExpenditures": 249689,
+     "adminCosts": 15168,
+     "debtPrincipal": 65000,
+     "debtInterest": 44206,
+     "totalExpenditures": 380738,
+     "taxIncrement": 358448,
+     "debtProceeds": 0,
+     "totalRevenue": 378132,
+     "futureProjectCosts": 524403,
+     "futureProjectRevenue": 163967,
+     "endingBalance": 360436,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 360436,
+     "capitalExpenditures": 283380,
+     "adminCosts": 22565,
+     "debtPrincipal": 65000,
+     "debtInterest": 32023,
+     "totalExpenditures": 415172,
+     "taxIncrement": 413869,
+     "debtProceeds": 0,
+     "totalRevenue": 433041,
+     "futureProjectCosts": 2500000,
+     "futureProjectRevenue": 2121695,
+     "endingBalance": 378305,
+     "surplus": 0,
+     "worksheetIncrement": 413869,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 80887
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 145381
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 172109
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 15492
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 378305,
+     "capitalExpenditures": 218090,
+     "adminCosts": 18605,
+     "debtPrincipal": 65000,
+     "debtInterest": 40301,
+     "totalExpenditures": 374415,
+     "taxIncrement": 342713,
+     "debtProceeds": 0,
+     "totalRevenue": 424519,
+     "futureProjectCosts": 2485392,
+     "futureProjectRevenue": 2056983,
+     "endingBalance": 428409,
+     "surplus": 0,
+     "worksheetIncrement": 342713,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 63119
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 131172
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 135880
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 12542
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11211-005",
+   "coMuniCode": "11211",
+   "municipality": "COLUMBUS",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2019-09-17",
+   "terminationDate": "2039-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 5352000,
+     "baseValue": 4315600,
+     "increment": 1036400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 4032200,
+     "baseValue": 4315600,
+     "increment": -283400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 6275300,
+     "baseValue": 5379100,
+     "increment": 896200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 6588800,
+     "baseValue": 5379100,
+     "increment": 1209700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 6025400,
+     "baseValue": 4506000,
+     "increment": 1519400
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 6339000,
+     "baseValue": 4506000,
+     "increment": 1833000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 8250900,
+     "baseValue": 4506000,
+     "increment": 3744900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -17101,
+     "capitalExpenditures": 0,
+     "adminCosts": 210,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 210,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 1221672,
+     "futureProjectRevenue": 1925318,
+     "endingBalance": -17311,
+     "surplus": 686335,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -17311,
+     "capitalExpenditures": 0,
+     "adminCosts": 4413,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 25168,
+     "taxIncrement": 23951,
+     "debtProceeds": 0,
+     "totalRevenue": 23951,
+     "futureProjectCosts": 2179193,
+     "futureProjectRevenue": 2197721,
+     "endingBalance": -18528,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -18528,
+     "capitalExpenditures": 0,
+     "adminCosts": 4641,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 20995,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2158198,
+     "futureProjectRevenue": 2197721,
+     "endingBalance": -39523,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -39523,
+     "capitalExpenditures": 0,
+     "adminCosts": 15428,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 25741,
+     "taxIncrement": 17612,
+     "debtProceeds": 0,
+     "totalRevenue": 20888,
+     "futureProjectCosts": 2132457,
+     "futureProjectRevenue": 2176833,
+     "endingBalance": -44376,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -44376,
+     "capitalExpenditures": 0,
+     "adminCosts": 22565,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 34989,
+     "taxIncrement": 21387,
+     "debtProceeds": 0,
+     "totalRevenue": 21393,
+     "futureProjectCosts": 2097650,
+     "futureProjectRevenue": 2155622,
+     "endingBalance": -57972,
+     "surplus": 0,
+     "worksheetIncrement": 21387,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 4180
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 7513
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 8894
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 800
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -57790,
+     "capitalExpenditures": 0,
+     "adminCosts": 18605,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29406,
+     "taxIncrement": 26317,
+     "debtProceeds": 0,
+     "totalRevenue": 36569,
+     "futureProjectCosts": 2089678,
+     "futureProjectRevenue": 2140305,
+     "endingBalance": -50627,
+     "surplus": 0,
+     "worksheetIncrement": 26317,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 4847
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 10073
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 10434
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 963
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11211-006",
+   "coMuniCode": "11211",
+   "municipality": "COLUMBUS",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2021-06-08",
+   "terminationDate": "2048-06-08",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 15855300,
+     "baseValue": 14592500,
+     "increment": 1262800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 18206500,
+     "baseValue": 14592500,
+     "increment": 3614000
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 15279600,
+     "baseValue": 14041700,
+     "increment": 1237900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 23976900,
+     "baseValue": 14041700,
+     "increment": 9935200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 21480000,
+     "baseValue": 14041700,
+     "increment": 7438300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -21220,
+     "capitalExpenditures": 0,
+     "adminCosts": 7500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 13439,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2516341,
+     "futureProjectRevenue": 2551000,
+     "endingBalance": -34659,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -34659,
+     "capitalExpenditures": 0,
+     "adminCosts": 15498,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 70272,
+     "taxIncrement": 24817,
+     "debtProceeds": 0,
+     "totalRevenue": 26817,
+     "futureProjectCosts": 2446069,
+     "futureProjectRevenue": 2524183,
+     "endingBalance": -78114,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -78114,
+     "capitalExpenditures": 0,
+     "adminCosts": 22563,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 35979,
+     "taxIncrement": 63893,
+     "debtProceeds": 0,
+     "totalRevenue": 64009,
+     "futureProjectCosts": 2410090,
+     "futureProjectRevenue": 2460174,
+     "endingBalance": -50084,
+     "surplus": 0,
+     "worksheetIncrement": 63893,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 12487
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 22444
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 26570
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2392
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -50084,
+     "capitalExpenditures": 0,
+     "adminCosts": 18604,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 29148,
+     "taxIncrement": 21441,
+     "debtProceeds": 0,
+     "totalRevenue": 35638,
+     "futureProjectCosts": 2424536,
+     "futureProjectRevenue": 2468130,
+     "endingBalance": -43594,
+     "surplus": 0,
+     "worksheetIncrement": 21441,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 3949
+      },
+      {
+       "kind": "municipal",
+       "name": "COLUMBUS",
+       "amount": 8206
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF COLUMBUS",
+       "amount": 8501
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 785
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11211-007",
+   "coMuniCode": "11211",
+   "municipality": "COLUMBUS",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2024-09-17",
+   "terminationDate": "2044-09-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 4865900,
+     "baseValue": 3963700,
+     "increment": 902200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 6942800,
+     "baseValue": 3963700,
+     "increment": 2979100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 752059,
+     "capitalExpenditures": 669313,
+     "adminCosts": 18353,
+     "debtPrincipal": 0,
+     "debtInterest": 26986,
+     "totalExpenditures": 746423,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 841,
+     "futureProjectCosts": 16156821,
+     "futureProjectRevenue": 16150344,
+     "endingBalance": 6477,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11126-005",
+   "coMuniCode": "11126",
+   "municipality": "FALL RIVER",
+   "muniType": "VILLAGE",
+   "tidNumber": "005",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2020-03-11",
+   "terminationDate": "2041-03-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2021,
+     "baseYear": 2020,
+     "currentValue": 19289100,
+     "baseValue": 18910700,
+     "increment": 378400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2020,
+     "currentValue": 20123300,
+     "baseValue": 18910700,
+     "increment": 1212600
+    },
+    {
+     "year": 2023,
+     "baseYear": 2020,
+     "currentValue": 26831700,
+     "baseValue": 22763900,
+     "increment": 4067800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2020,
+     "currentValue": 26895400,
+     "baseValue": 21693100,
+     "increment": 5202300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2020,
+     "currentValue": 36818100,
+     "baseValue": 21693100,
+     "increment": 15125000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2020,
+     "currentValue": 37354900,
+     "baseValue": 21693100,
+     "increment": 15661800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2021,
+     "beginningBalance": -26637,
+     "capitalExpenditures": 220226,
+     "adminCosts": 12952,
+     "debtPrincipal": 0,
+     "debtInterest": 12842,
+     "totalExpenditures": 246020,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 20000,
+     "futureProjectCosts": 3153133,
+     "futureProjectRevenue": 0,
+     "endingBalance": -252657,
+     "surplus": -3405790,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -286975,
+     "capitalExpenditures": 17245,
+     "adminCosts": 35599,
+     "debtPrincipal": 28948,
+     "debtInterest": 14033,
+     "totalExpenditures": 95825,
+     "taxIncrement": 6496,
+     "debtProceeds": 0,
+     "totalRevenue": 301592,
+     "futureProjectCosts": 1232563,
+     "futureProjectRevenue": 1313771,
+     "endingBalance": -81208,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -81208,
+     "capitalExpenditures": 785197,
+     "adminCosts": 16553,
+     "debtPrincipal": 28948,
+     "debtInterest": 13197,
+     "totalExpenditures": 1511407,
+     "taxIncrement": 19097,
+     "debtProceeds": 1540000,
+     "totalRevenue": 1797211,
+     "futureProjectCosts": 3539710,
+     "futureProjectRevenue": 3335114,
+     "endingBalance": 204596,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 204596,
+     "capitalExpenditures": 11766,
+     "adminCosts": 9448,
+     "debtPrincipal": 28947,
+     "debtInterest": 91211,
+     "totalExpenditures": 141372,
+     "taxIncrement": 60694,
+     "debtProceeds": 0,
+     "totalRevenue": 364643,
+     "futureProjectCosts": 2867247,
+     "futureProjectRevenue": 2630417,
+     "endingBalance": 427867,
+     "surplus": 191037,
+     "worksheetIncrement": 60694,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 14666
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL RIVER",
+       "amount": 15346
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL RIVER",
+       "amount": 27990
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2692
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 427867,
+     "capitalExpenditures": 0,
+     "adminCosts": 9237,
+     "debtPrincipal": 53947,
+     "debtInterest": 73522,
+     "totalExpenditures": 136706,
+     "taxIncrement": 80926,
+     "debtProceeds": 0,
+     "totalRevenue": 232879,
+     "futureProjectCosts": 2724955,
+     "futureProjectRevenue": 3800128,
+     "endingBalance": 524040,
+     "surplus": 1599213,
+     "worksheetIncrement": 80926,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 17357
+      },
+      {
+       "kind": "municipal",
+       "name": "FALL RIVER",
+       "amount": 17725
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF FALL RIVER",
+       "amount": 42546
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3298
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11127-001",
+   "coMuniCode": "11127",
+   "municipality": "FRIESLAND",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1",
+   "tidTypeDesc": "Reg pre-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "1995-07-25",
+   "terminationDate": "2025-07-25",
+   "lastReportYear": 2020,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1995,
+     "currentValue": 7792600,
+     "baseValue": 2527700,
+     "increment": 5264900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -505212,
+     "capitalExpenditures": 0,
+     "adminCosts": 265,
+     "debtPrincipal": 0,
+     "debtInterest": 6170,
+     "totalExpenditures": 36585,
+     "taxIncrement": 123326,
+     "debtProceeds": 0,
+     "totalRevenue": 123741,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -418056,
+     "surplus": -418056,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -418056,
+     "capitalExpenditures": 0,
+     "adminCosts": 550,
+     "debtPrincipal": 0,
+     "debtInterest": 3112,
+     "totalExpenditures": 33812,
+     "taxIncrement": 102549,
+     "debtProceeds": 0,
+     "totalRevenue": 102549,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 349319,
+     "endingBalance": -349319,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -349319,
+     "capitalExpenditures": 0,
+     "adminCosts": 400,
+     "debtPrincipal": 0,
+     "debtInterest": 872,
+     "totalExpenditures": 1272,
+     "taxIncrement": 114186,
+     "debtProceeds": 0,
+     "totalRevenue": 279186,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 71405,
+     "endingBalance": -71405,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "11246-003",
+   "coMuniCode": "11246",
+   "municipality": "LODI",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2005-09-06",
+   "terminationDate": "2032-09-06",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 1291800,
+     "baseValue": 161000,
+     "increment": 1130800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 1212400,
+     "baseValue": 161000,
+     "increment": 1051400
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 1253500,
+     "baseValue": 161000,
+     "increment": 1092500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 1358200,
+     "baseValue": 161000,
+     "increment": 1197200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 1330000,
+     "baseValue": 161000,
+     "increment": 1169000
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 1278800,
+     "baseValue": 161000,
+     "increment": 1117800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 1285600,
+     "baseValue": 161000,
+     "increment": 1124600
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -21516,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 1355,
+     "taxIncrement": 25246,
+     "debtProceeds": 0,
+     "totalRevenue": 25381,
+     "futureProjectCosts": 7000,
+     "futureProjectRevenue": 327025,
+     "endingBalance": 2510,
+     "surplus": 322535,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 2510,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2299,
+     "totalExpenditures": 3303,
+     "taxIncrement": 22685,
+     "debtProceeds": 0,
+     "totalRevenue": 22823,
+     "futureProjectCosts": 163762,
+     "futureProjectRevenue": 428217,
+     "endingBalance": 22030,
+     "surplus": 286485,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 22030,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2783,
+     "totalExpenditures": 64423,
+     "taxIncrement": 21623,
+     "debtProceeds": 0,
+     "totalRevenue": 21761,
+     "futureProjectCosts": 163762,
+     "futureProjectRevenue": 502642,
+     "endingBalance": -20632,
+     "surplus": 318248,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -20632,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2783,
+     "totalExpenditures": 4727,
+     "taxIncrement": 26709,
+     "debtProceeds": 0,
+     "totalRevenue": 27288,
+     "futureProjectCosts": 101291,
+     "futureProjectRevenue": 298802,
+     "endingBalance": 1929,
+     "surplus": 199440,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 1929,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2783,
+     "totalExpenditures": 5599,
+     "taxIncrement": 24298,
+     "debtProceeds": 0,
+     "totalRevenue": 24742,
+     "futureProjectCosts": 189811,
+     "futureProjectRevenue": 270936,
+     "endingBalance": 21072,
+     "surplus": 102197,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 21072,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 8905,
+     "totalExpenditures": 11770,
+     "taxIncrement": 22355,
+     "debtProceeds": 0,
+     "totalRevenue": 22799,
+     "futureProjectCosts": 217029,
+     "futureProjectRevenue": 207375,
+     "endingBalance": 32101,
+     "surplus": 22447,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 32101,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5009,
+     "totalExpenditures": 7987,
+     "taxIncrement": 21887,
+     "debtProceeds": 0,
+     "totalRevenue": 22331,
+     "futureProjectCosts": 192100,
+     "futureProjectRevenue": 193399,
+     "endingBalance": 46445,
+     "surplus": 47744,
+     "worksheetIncrement": 21888,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 4137
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 6379
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 10579
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 792
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 46445,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 5194,
+     "totalExpenditures": 8071,
+     "taxIncrement": 19987,
+     "debtProceeds": 0,
+     "totalRevenue": 20938,
+     "futureProjectCosts": 180200,
+     "futureProjectRevenue": 140308,
+     "endingBalance": 59312,
+     "surplus": 19420,
+     "worksheetIncrement": 19987,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 3729
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 6069
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 9448
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 741
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11246-004",
+   "coMuniCode": "11246",
+   "municipality": "LODI",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2015-06-02",
+   "terminationDate": "2042-06-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 23135100,
+     "baseValue": 16032800,
+     "increment": 7102300
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 20432300,
+     "baseValue": 16032800,
+     "increment": 4399500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 19367500,
+     "baseValue": 16032800,
+     "increment": 3334700
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 23180700,
+     "baseValue": 16032800,
+     "increment": 7147900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 20973300,
+     "baseValue": 16032800,
+     "increment": 4940500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 20699400,
+     "baseValue": 16032800,
+     "increment": 4666600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 28176700,
+     "baseValue": 16032800,
+     "increment": 12143900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -209753,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1539,
+     "totalExpenditures": 652265,
+     "taxIncrement": 66274,
+     "debtProceeds": 650000,
+     "totalRevenue": 723122,
+     "futureProjectCosts": 990185,
+     "futureProjectRevenue": 1675213,
+     "endingBalance": -138896,
+     "surplus": 546132,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -138896,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 19409,
+     "debtInterest": 37128,
+     "totalExpenditures": 60539,
+     "taxIncrement": 33450,
+     "debtProceeds": 0,
+     "totalRevenue": 40463,
+     "futureProjectCosts": 1878516,
+     "futureProjectRevenue": 2587165,
+     "endingBalance": -158972,
+     "surplus": 549677,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -158972,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 24533,
+     "debtInterest": 32005,
+     "totalExpenditures": 75857,
+     "taxIncrement": 3886,
+     "debtProceeds": 0,
+     "totalRevenue": 10900,
+     "futureProjectCosts": 1882702,
+     "futureProjectRevenue": 3078367,
+     "endingBalance": -223929,
+     "surplus": 971736,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -223929,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 25584,
+     "debtInterest": 30953,
+     "totalExpenditures": 58354,
+     "taxIncrement": 167753,
+     "debtProceeds": 0,
+     "totalRevenue": 180317,
+     "futureProjectCosts": 1085993,
+     "futureProjectRevenue": 2422922,
+     "endingBalance": -101966,
+     "surplus": 1234963,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -101966,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 26607,
+     "debtInterest": 29931,
+     "totalExpenditures": 59354,
+     "taxIncrement": 101674,
+     "debtProceeds": 0,
+     "totalRevenue": 111978,
+     "futureProjectCosts": 1013255,
+     "futureProjectRevenue": 1678616,
+     "endingBalance": -49342,
+     "surplus": 616019,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -49342,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 27671,
+     "debtInterest": 45170,
+     "totalExpenditures": 75691,
+     "taxIncrement": 68236,
+     "debtProceeds": 0,
+     "totalRevenue": 78540,
+     "futureProjectCosts": 774274,
+     "futureProjectRevenue": 2427535,
+     "endingBalance": -46493,
+     "surplus": 1606768,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -46493,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 28720,
+     "debtInterest": 33187,
+     "totalExpenditures": 64790,
+     "taxIncrement": 130679,
+     "debtProceeds": 0,
+     "totalRevenue": 140983,
+     "futureProjectCosts": 712735,
+     "futureProjectRevenue": 2648135,
+     "endingBalance": 29700,
+     "surplus": 1965100,
+     "worksheetIncrement": 130680,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 24698
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 38088
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 63163
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4730
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 29700,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 29927,
+     "debtInterest": 32427,
+     "totalExpenditures": 65331,
+     "taxIncrement": 84470,
+     "debtProceeds": 0,
+     "totalRevenue": 141197,
+     "futureProjectCosts": 657909,
+     "futureProjectRevenue": 2200322,
+     "endingBalance": 105566,
+     "surplus": 1647979,
+     "worksheetIncrement": 84470,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 15760
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 25647
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 39931
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3132
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11246-005",
+   "coMuniCode": "11246",
+   "municipality": "LODI",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2015-06-02",
+   "terminationDate": "2042-06-02",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2015,
+     "currentValue": 15104200,
+     "baseValue": 12622800,
+     "increment": 2481400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2015,
+     "currentValue": 14880000,
+     "baseValue": 12622800,
+     "increment": 2257200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2015,
+     "currentValue": 15245200,
+     "baseValue": 12622800,
+     "increment": 2622400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2015,
+     "currentValue": 17131000,
+     "baseValue": 12622800,
+     "increment": 4508200
+    },
+    {
+     "year": 2024,
+     "baseYear": 2015,
+     "currentValue": 16605100,
+     "baseValue": 12622800,
+     "increment": 3982300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2015,
+     "currentValue": 16601500,
+     "baseValue": 12622800,
+     "increment": 3978700
+    },
+    {
+     "year": 2026,
+     "baseYear": 2015,
+     "currentValue": 24653800,
+     "baseValue": 12622800,
+     "increment": 12031000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -73200,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 802,
+     "totalExpenditures": 1591,
+     "taxIncrement": 20255,
+     "debtProceeds": 0,
+     "totalRevenue": 24271,
+     "futureProjectCosts": 22350,
+     "futureProjectRevenue": 782092,
+     "endingBalance": -50520,
+     "surplus": 709222,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -50520,
+     "capitalExpenditures": 22394,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1242,
+     "totalExpenditures": 26452,
+     "taxIncrement": 28817,
+     "debtProceeds": 0,
+     "totalRevenue": 32227,
+     "futureProjectCosts": 119642,
+     "futureProjectRevenue": 271033,
+     "endingBalance": -44745,
+     "surplus": 106646,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -44745,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1241,
+     "totalExpenditures": 5722,
+     "taxIncrement": 12230,
+     "debtProceeds": 0,
+     "totalRevenue": 15639,
+     "futureProjectCosts": 153331,
+     "futureProjectRevenue": 1190561,
+     "endingBalance": -34828,
+     "surplus": 1002402,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -34828,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1241,
+     "totalExpenditures": 3057,
+     "taxIncrement": 58610,
+     "debtProceeds": 0,
+     "totalRevenue": 68098,
+     "futureProjectCosts": 252291,
+     "futureProjectRevenue": 1381446,
+     "endingBalance": 30213,
+     "surplus": 1159368,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 30213,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 1241,
+     "totalExpenditures": 4058,
+     "taxIncrement": 52165,
+     "debtProceeds": 0,
+     "totalRevenue": 59169,
+     "futureProjectCosts": 137290,
+     "futureProjectRevenue": 1275860,
+     "endingBalance": 85324,
+     "surplus": 1223894,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 85324,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 3704,
+     "totalExpenditures": 6554,
+     "taxIncrement": 53660,
+     "debtProceeds": 0,
+     "totalRevenue": 60664,
+     "futureProjectCosts": 124800,
+     "futureProjectRevenue": 1510592,
+     "endingBalance": 139434,
+     "surplus": 1525226,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 139434,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2234,
+     "totalExpenditures": 5117,
+     "taxIncrement": 82420,
+     "debtProceeds": 0,
+     "totalRevenue": 89424,
+     "futureProjectCosts": 127300,
+     "futureProjectRevenue": 1738616,
+     "endingBalance": 223741,
+     "surplus": 1835057,
+     "worksheetIncrement": 82420,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 15577
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 24022
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 39837
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2984
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 223740,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 2316,
+     "totalExpenditures": 11611,
+     "taxIncrement": 68087,
+     "debtProceeds": 0,
+     "totalRevenue": 84768,
+     "futureProjectCosts": 6081820,
+     "futureProjectRevenue": 9296885,
+     "endingBalance": 296897,
+     "surplus": 3511962,
+     "worksheetIncrement": 68087,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 12704
+      },
+      {
+       "kind": "municipal",
+       "name": "LODI",
+       "amount": 20673
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF LODI",
+       "amount": 32186
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2524
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11171-002",
+   "coMuniCode": "11171",
+   "municipality": "PARDEEVILLE",
+   "muniType": "VILLAGE",
+   "tidNumber": "002",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2021-08-17",
+   "terminationDate": "2041-08-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 13374000,
+     "baseValue": 12030100,
+     "increment": 1343900
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 14775700,
+     "baseValue": 12030100,
+     "increment": 2745600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 24771000,
+     "baseValue": 17676500,
+     "increment": 7094500
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 38172700,
+     "baseValue": 17676500,
+     "increment": 20496200
+    },
+    {
+     "year": 2026,
+     "baseYear": 2021,
+     "currentValue": 49266300,
+     "baseValue": 17676500,
+     "increment": 31589800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -106117,
+     "capitalExpenditures": 652486,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 748932,
+     "taxIncrement": 0,
+     "debtProceeds": 4030000,
+     "totalRevenue": 4058136,
+     "futureProjectCosts": 15440171,
+     "futureProjectRevenue": 12722069,
+     "endingBalance": 3203087,
+     "surplus": 484985,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3203087,
+     "capitalExpenditures": 4025109,
+     "adminCosts": 0,
+     "debtPrincipal": 15000,
+     "debtInterest": 208221,
+     "totalExpenditures": 4302405,
+     "taxIncrement": 23011,
+     "debtProceeds": 0,
+     "totalRevenue": 334680,
+     "futureProjectCosts": 11694436,
+     "futureProjectRevenue": 12459074,
+     "endingBalance": -764638,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -764638,
+     "capitalExpenditures": 573341,
+     "adminCosts": 0,
+     "debtPrincipal": 20000,
+     "debtInterest": 149018,
+     "totalExpenditures": 874262,
+     "taxIncrement": 42732,
+     "debtProceeds": 490000,
+     "totalRevenue": 740744,
+     "futureProjectCosts": 6490962,
+     "futureProjectRevenue": 7389118,
+     "endingBalance": -898156,
+     "surplus": 0,
+     "worksheetIncrement": 42731,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 9487
+      },
+      {
+       "kind": "special",
+       "name": "PARDEEVILLE LAKES MANAGEMENT DISTRICT",
+       "amount": 141
+      },
+      {
+       "kind": "municipal",
+       "name": "PARDEEVILLE",
+       "amount": 12959
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PARDEEVILLE AREA",
+       "amount": 18328
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1817
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -898156,
+     "capitalExpenditures": 6234,
+     "adminCosts": 0,
+     "debtPrincipal": 125000,
+     "debtInterest": 165962,
+     "totalExpenditures": 326542,
+     "taxIncrement": 107723,
+     "debtProceeds": 0,
+     "totalRevenue": 402882,
+     "futureProjectCosts": 6139201,
+     "futureProjectRevenue": 6961017,
+     "endingBalance": -821816,
+     "surplus": 0,
+     "worksheetIncrement": 107723,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 22632
+      },
+      {
+       "kind": "special",
+       "name": "PARDEEVILLE LAKES MANAGEMENT DISTRICT",
+       "amount": 329
+      },
+      {
+       "kind": "municipal",
+       "name": "PARDEEVILLE",
+       "amount": 38069
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PARDEEVILLE AREA",
+       "amount": 42196
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4497
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-004",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "004",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2003-07-31",
+   "terminationDate": "2029-07-31",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2003,
+     "currentValue": 1034000,
+     "baseValue": 211900,
+     "increment": 822100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2003,
+     "currentValue": 2841700,
+     "baseValue": 211900,
+     "increment": 2629800
+    },
+    {
+     "year": 2022,
+     "baseYear": 2003,
+     "currentValue": 4080400,
+     "baseValue": 211900,
+     "increment": 3868500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2003,
+     "currentValue": 5264200,
+     "baseValue": 211900,
+     "increment": 5052300
+    },
+    {
+     "year": 2024,
+     "baseYear": 2003,
+     "currentValue": 6341000,
+     "baseValue": 211900,
+     "increment": 6129100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2003,
+     "currentValue": 8608700,
+     "baseValue": 211900,
+     "increment": 8396800
+    },
+    {
+     "year": 2026,
+     "baseYear": 2003,
+     "currentValue": 8172700,
+     "baseValue": 211900,
+     "increment": 7960800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -647830,
+     "capitalExpenditures": 0,
+     "adminCosts": 1770,
+     "debtPrincipal": 100000,
+     "debtInterest": 38965,
+     "totalExpenditures": 146814,
+     "taxIncrement": 14673,
+     "debtProceeds": 0,
+     "totalRevenue": 14673,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -779971,
+     "surplus": -779971,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -779773,
+     "capitalExpenditures": 0,
+     "adminCosts": 1462,
+     "debtPrincipal": 115000,
+     "debtInterest": 37273,
+     "totalExpenditures": 178499,
+     "taxIncrement": 14912,
+     "debtProceeds": 175000,
+     "totalRevenue": 468659,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -489613,
+     "surplus": -489613,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -489613,
+     "capitalExpenditures": 544739,
+     "adminCosts": 1554,
+     "debtPrincipal": 145000,
+     "debtInterest": 35863,
+     "totalExpenditures": 729696,
+     "taxIncrement": 13709,
+     "debtProceeds": 0,
+     "totalRevenue": 141446,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1077863,
+     "surplus": -1077863,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -1077863,
+     "capitalExpenditures": 38620,
+     "adminCosts": 1596,
+     "debtPrincipal": 125000,
+     "debtInterest": 30734,
+     "totalExpenditures": 203523,
+     "taxIncrement": 18607,
+     "debtProceeds": 0,
+     "totalRevenue": 441791,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -839595,
+     "surplus": -839595,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -839595,
+     "capitalExpenditures": 324273,
+     "adminCosts": 1664,
+     "debtPrincipal": 125000,
+     "debtInterest": 25685,
+     "totalExpenditures": 486915,
+     "taxIncrement": 57170,
+     "debtProceeds": 0,
+     "totalRevenue": 86474,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1240036,
+     "surplus": -1240036,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -1240036,
+     "capitalExpenditures": 0,
+     "adminCosts": 1711,
+     "debtPrincipal": 60000,
+     "debtInterest": 22270,
+     "totalExpenditures": 87767,
+     "taxIncrement": 74668,
+     "debtProceeds": 0,
+     "totalRevenue": 108850,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1218953,
+     "surplus": -1218953,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -1218953,
+     "capitalExpenditures": 1219,
+     "adminCosts": 1607,
+     "debtPrincipal": 60000,
+     "debtInterest": 20505,
+     "totalExpenditures": 102394,
+     "taxIncrement": 92930,
+     "debtProceeds": 0,
+     "totalRevenue": 126180,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1195167,
+     "surplus": -1195167,
+     "worksheetIncrement": 92930,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 17457
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 38218
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 33912
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3343
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -1195167,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 200000,
+     "debtInterest": 16430,
+     "totalExpenditures": 236358,
+     "taxIncrement": 134499,
+     "debtProceeds": 0,
+     "totalRevenue": 226396,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -1205129,
+     "surplus": -1205129,
+     "worksheetIncrement": 134499,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 19552
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 61740
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 49322
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3885
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-005",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "005",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2004-02-12",
+   "terminationDate": "2031-02-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2004,
+     "currentValue": 6135300,
+     "baseValue": 1261500,
+     "increment": 4873800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2004,
+     "currentValue": 5870200,
+     "baseValue": 1261500,
+     "increment": 4608700
+    },
+    {
+     "year": 2022,
+     "baseYear": 2004,
+     "currentValue": 6983000,
+     "baseValue": 1261500,
+     "increment": 5721500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2004,
+     "currentValue": 7877400,
+     "baseValue": 1261500,
+     "increment": 6615900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2004,
+     "currentValue": 8752800,
+     "baseValue": 1258100,
+     "increment": 7494700
+    },
+    {
+     "year": 2025,
+     "baseYear": 2004,
+     "currentValue": 9372100,
+     "baseValue": 1258100,
+     "increment": 8114000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2004,
+     "currentValue": 9432800,
+     "baseValue": 1258100,
+     "increment": 8174700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -421819,
+     "capitalExpenditures": 0,
+     "adminCosts": 1770,
+     "debtPrincipal": 140000,
+     "debtInterest": 23619,
+     "totalExpenditures": 172036,
+     "taxIncrement": 94489,
+     "debtProceeds": 0,
+     "totalRevenue": 94489,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -499366,
+     "surplus": -499366,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -499366,
+     "capitalExpenditures": 0,
+     "adminCosts": 1462,
+     "debtPrincipal": 145000,
+     "debtInterest": 20913,
+     "totalExpenditures": 170646,
+     "taxIncrement": 110591,
+     "debtProceeds": 0,
+     "totalRevenue": 148715,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -521297,
+     "surplus": -521297,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -521297,
+     "capitalExpenditures": 0,
+     "adminCosts": 1554,
+     "debtPrincipal": 150000,
+     "debtInterest": 17806,
+     "totalExpenditures": 171907,
+     "taxIncrement": 110436,
+     "debtProceeds": 0,
+     "totalRevenue": 147947,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -545257,
+     "surplus": -545257,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -545257,
+     "capitalExpenditures": 0,
+     "adminCosts": 1595,
+     "debtPrincipal": 155000,
+     "debtInterest": 14368,
+     "totalExpenditures": 173452,
+     "taxIncrement": 110312,
+     "debtProceeds": 0,
+     "totalRevenue": 147822,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -570887,
+     "surplus": -570887,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -570887,
+     "capitalExpenditures": 0,
+     "adminCosts": 1664,
+     "debtPrincipal": 0,
+     "debtInterest": 10505,
+     "totalExpenditures": 174705,
+     "taxIncrement": 100191,
+     "debtProceeds": 0,
+     "totalRevenue": 137703,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -607889,
+     "surplus": -607889,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -607889,
+     "capitalExpenditures": 0,
+     "adminCosts": 1711,
+     "debtPrincipal": 165000,
+     "debtInterest": 6238,
+     "totalExpenditures": 175910,
+     "taxIncrement": 110434,
+     "debtProceeds": 0,
+     "totalRevenue": 110434,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -673365,
+     "surplus": -673365,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -673365,
+     "capitalExpenditures": 0,
+     "adminCosts": 1607,
+     "debtPrincipal": 135000,
+     "debtInterest": 2025,
+     "totalExpenditures": 141235,
+     "taxIncrement": 121690,
+     "debtProceeds": 0,
+     "totalRevenue": 121690,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -692910,
+     "surplus": -692910,
+     "worksheetIncrement": 121690,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 22860
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 50046
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 44406
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4378
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -692910,
+     "capitalExpenditures": 0,
+     "adminCosts": 2015,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5848,
+     "taxIncrement": 164466,
+     "debtProceeds": 0,
+     "totalRevenue": 164501,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -534257,
+     "surplus": -534257,
+     "worksheetIncrement": 164466,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 23908
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 75496
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 60311
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 4751
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-006",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "006",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2008-04-10",
+   "terminationDate": "2035-04-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2008,
+     "currentValue": 13437100,
+     "baseValue": 13785500,
+     "increment": -348400
+    },
+    {
+     "year": 2021,
+     "baseYear": 2008,
+     "currentValue": 13265400,
+     "baseValue": 13785500,
+     "increment": -520100
+    },
+    {
+     "year": 2022,
+     "baseYear": 2008,
+     "currentValue": 14680800,
+     "baseValue": 13785500,
+     "increment": 895300
+    },
+    {
+     "year": 2023,
+     "baseYear": 2008,
+     "currentValue": 16329300,
+     "baseValue": 13785500,
+     "increment": 2543800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2008,
+     "currentValue": 19338700,
+     "baseValue": 13314500,
+     "increment": 6024200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2008,
+     "currentValue": 20393100,
+     "baseValue": 13314500,
+     "increment": 7078600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2008,
+     "currentValue": 20330500,
+     "baseValue": 13314500,
+     "increment": 7016000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -67365,
+     "capitalExpenditures": 26254,
+     "adminCosts": 885,
+     "debtPrincipal": 4633,
+     "debtInterest": 1611,
+     "totalExpenditures": 34643,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 3371,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -98637,
+     "surplus": -98637,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -98637,
+     "capitalExpenditures": 27076,
+     "adminCosts": 731,
+     "debtPrincipal": 4632,
+     "debtInterest": 3124,
+     "totalExpenditures": 38909,
+     "taxIncrement": 0,
+     "debtProceeds": 55000,
+     "totalRevenue": 59016,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -78530,
+     "surplus": -78530,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -78530,
+     "capitalExpenditures": 66215,
+     "adminCosts": 777,
+     "debtPrincipal": 9633,
+     "debtInterest": 1086,
+     "totalExpenditures": 79705,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 46683,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -111552,
+     "surplus": -111552,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -111552,
+     "capitalExpenditures": 336450,
+     "adminCosts": 798,
+     "debtPrincipal": 10967,
+     "debtInterest": 4673,
+     "totalExpenditures": 366624,
+     "taxIncrement": 0,
+     "debtProceeds": 421365,
+     "totalRevenue": 488163,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 9987,
+     "surplus": 9987,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 9987,
+     "capitalExpenditures": 64975,
+     "adminCosts": 832,
+     "debtPrincipal": 35967,
+     "debtInterest": 16849,
+     "totalExpenditures": 120280,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 3452,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -106841,
+     "surplus": -106841,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -106841,
+     "capitalExpenditures": 20326,
+     "adminCosts": 856,
+     "debtPrincipal": 35967,
+     "debtInterest": 11580,
+     "totalExpenditures": 75842,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 20733,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -161950,
+     "surplus": -161950,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -161950,
+     "capitalExpenditures": 18970,
+     "adminCosts": 1072,
+     "debtPrincipal": 35967,
+     "debtInterest": 11432,
+     "totalExpenditures": 70148,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 50242,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -181856,
+     "surplus": -181856,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -181856,
+     "capitalExpenditures": 161687,
+     "adminCosts": 2015,
+     "debtPrincipal": 35967,
+     "debtInterest": 10122,
+     "totalExpenditures": 214146,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 150034,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -245968,
+     "surplus": -245968,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-007",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "007",
+   "tidType": "3",
+   "tidTypeDesc": "Reh/Cons post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2010-09-23",
+   "terminationDate": "2037-09-23",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2010,
+     "currentValue": 24356700,
+     "baseValue": 20589600,
+     "increment": 3767100
+    },
+    {
+     "year": 2021,
+     "baseYear": 2010,
+     "currentValue": 24108600,
+     "baseValue": 20589600,
+     "increment": 3519000
+    },
+    {
+     "year": 2022,
+     "baseYear": 2010,
+     "currentValue": 28563800,
+     "baseValue": 20589600,
+     "increment": 7974200
+    },
+    {
+     "year": 2023,
+     "baseYear": 2010,
+     "currentValue": 31318500,
+     "baseValue": 20589600,
+     "increment": 10728900
+    },
+    {
+     "year": 2024,
+     "baseYear": 2010,
+     "currentValue": 32362200,
+     "baseValue": 19073400,
+     "increment": 13288800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2010,
+     "currentValue": 34581400,
+     "baseValue": 19073400,
+     "increment": 15508000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2010,
+     "currentValue": 36212300,
+     "baseValue": 19073400,
+     "increment": 17138900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 129839,
+     "capitalExpenditures": 44626,
+     "adminCosts": 2655,
+     "debtPrincipal": 65367,
+     "debtInterest": 11065,
+     "totalExpenditures": 130352,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 2026,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 1513,
+     "surplus": 1513,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 1513,
+     "capitalExpenditures": 63657,
+     "adminCosts": 731,
+     "debtPrincipal": 60367,
+     "debtInterest": 8529,
+     "totalExpenditures": 138864,
+     "taxIncrement": 54053,
+     "debtProceeds": 95000,
+     "totalRevenue": 152397,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 15046,
+     "surplus": 15046,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 15046,
+     "capitalExpenditures": 124386,
+     "adminCosts": 777,
+     "debtPrincipal": 70367,
+     "debtInterest": 11839,
+     "totalExpenditures": 210591,
+     "taxIncrement": 69729,
+     "debtProceeds": 0,
+     "totalRevenue": 159322,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -36223,
+     "surplus": -36223,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -36223,
+     "capitalExpenditures": 591689,
+     "adminCosts": 797,
+     "debtPrincipal": 14033,
+     "debtInterest": 9240,
+     "totalExpenditures": 647089,
+     "taxIncrement": 85263,
+     "debtProceeds": 855253,
+     "totalRevenue": 976868,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 293556,
+     "surplus": 293556,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 293556,
+     "capitalExpenditures": 134218,
+     "adminCosts": 832,
+     "debtPrincipal": 64033,
+     "debtInterest": 42540,
+     "totalExpenditures": 243974,
+     "taxIncrement": 76501,
+     "debtProceeds": 0,
+     "totalRevenue": 79680,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 129262,
+     "surplus": 129262,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 129262,
+     "capitalExpenditures": 0,
+     "adminCosts": 856,
+     "debtPrincipal": 94033,
+     "debtInterest": 31648,
+     "totalExpenditures": 129226,
+     "taxIncrement": 153914,
+     "debtProceeds": 0,
+     "totalRevenue": 164865,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 164901,
+     "surplus": 164901,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 164901,
+     "capitalExpenditures": 0,
+     "adminCosts": 1072,
+     "debtPrincipal": 94033,
+     "debtInterest": 27474,
+     "totalExpenditures": 125433,
+     "taxIncrement": 197343,
+     "debtProceeds": 0,
+     "totalRevenue": 209866,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 249334,
+     "surplus": 249334,
+     "worksheetIncrement": 197343,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 37071
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 81159
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 72013
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 7100
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 249334,
+     "capitalExpenditures": 0,
+     "adminCosts": 2015,
+     "debtPrincipal": 99033,
+     "debtInterest": 24305,
+     "totalExpenditures": 129374,
+     "taxIncrement": 291613,
+     "debtProceeds": 0,
+     "totalRevenue": 343491,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 463451,
+     "surplus": 463451,
+     "worksheetIncrement": 291614,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 42392
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 133862
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 106936
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 8423
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-008",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "008",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2014-06-12",
+   "terminationDate": "2034-06-12",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2014,
+     "currentValue": 3161600,
+     "baseValue": 654400,
+     "increment": 2507200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2014,
+     "currentValue": 3159300,
+     "baseValue": 654400,
+     "increment": 2504900
+    },
+    {
+     "year": 2022,
+     "baseYear": 2014,
+     "currentValue": 3279200,
+     "baseValue": 654400,
+     "increment": 2624800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2014,
+     "currentValue": 3839200,
+     "baseValue": 654400,
+     "increment": 3184800
+    },
+    {
+     "year": 2024,
+     "baseYear": 2014,
+     "currentValue": 3639000,
+     "baseValue": 567800,
+     "increment": 3071200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2014,
+     "currentValue": 3865400,
+     "baseValue": 567800,
+     "increment": 3297600
+    },
+    {
+     "year": 2026,
+     "baseYear": 2014,
+     "currentValue": 3992900,
+     "baseValue": 567800,
+     "increment": 3425100
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 50932,
+     "capitalExpenditures": 8678,
+     "adminCosts": 1770,
+     "debtPrincipal": 35000,
+     "debtInterest": 12188,
+     "totalExpenditures": 63686,
+     "taxIncrement": 63765,
+     "debtProceeds": 0,
+     "totalRevenue": 67578,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 54824,
+     "surplus": 54824,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 54824,
+     "capitalExpenditures": 0,
+     "adminCosts": 731,
+     "debtPrincipal": 35000,
+     "debtInterest": 11488,
+     "totalExpenditures": 49936,
+     "taxIncrement": 62314,
+     "debtProceeds": 0,
+     "totalRevenue": 76874,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 81762,
+     "surplus": 81762,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 81762,
+     "capitalExpenditures": 0,
+     "adminCosts": 777,
+     "debtPrincipal": 35000,
+     "debtInterest": 10788,
+     "totalExpenditures": 49143,
+     "taxIncrement": 56616,
+     "debtProceeds": 0,
+     "totalRevenue": 63624,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 96243,
+     "surplus": 96243,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 96243,
+     "capitalExpenditures": 0,
+     "adminCosts": 798,
+     "debtPrincipal": 35000,
+     "debtInterest": 10088,
+     "totalExpenditures": 47669,
+     "taxIncrement": 56747,
+     "debtProceeds": 0,
+     "totalRevenue": 64099,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 112673,
+     "surplus": 112673,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 112673,
+     "capitalExpenditures": 0,
+     "adminCosts": 832,
+     "debtPrincipal": 35000,
+     "debtInterest": 9388,
+     "totalExpenditures": 47038,
+     "taxIncrement": 54455,
+     "debtProceeds": 0,
+     "totalRevenue": 60106,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 125741,
+     "surplus": 125741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 125741,
+     "capitalExpenditures": 0,
+     "adminCosts": 856,
+     "debtPrincipal": 40000,
+     "debtInterest": 8638,
+     "totalExpenditures": 51567,
+     "taxIncrement": 50663,
+     "debtProceeds": 0,
+     "totalRevenue": 62326,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 136500,
+     "surplus": 136500,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 136500,
+     "capitalExpenditures": 0,
+     "adminCosts": 536,
+     "debtPrincipal": 40000,
+     "debtInterest": 7838,
+     "totalExpenditures": 51126,
+     "taxIncrement": 58580,
+     "debtProceeds": 0,
+     "totalRevenue": 69662,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 155036,
+     "surplus": 155036,
+     "worksheetIncrement": 58580,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 11004
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 24091
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 21377
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2108
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 155036,
+     "capitalExpenditures": 0,
+     "adminCosts": 1070,
+     "debtPrincipal": 40000,
+     "debtInterest": 7038,
+     "totalExpenditures": 54141,
+     "taxIncrement": 67395,
+     "debtProceeds": 0,
+     "totalRevenue": 87381,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 188276,
+     "surplus": 188276,
+     "worksheetIncrement": 67395,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 9797
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 30937
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 24714
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1947
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-009",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "009",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2017-09-14",
+   "terminationDate": "2037-09-14",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 28500,
+     "baseValue": 28700,
+     "increment": -200
+    },
+    {
+     "year": 2021,
+     "baseYear": 2017,
+     "currentValue": 28500,
+     "baseValue": 28700,
+     "increment": -200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2017,
+     "currentValue": 29200,
+     "baseValue": 28700,
+     "increment": 500
+    },
+    {
+     "year": 2023,
+     "baseYear": 2017,
+     "currentValue": 3170600,
+     "baseValue": 1614200,
+     "increment": 1556400
+    },
+    {
+     "year": 2024,
+     "baseYear": 2017,
+     "currentValue": 3912400,
+     "baseValue": 1614200,
+     "increment": 2298200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2017,
+     "currentValue": 8321500,
+     "baseValue": 1614200,
+     "increment": 6707300
+    },
+    {
+     "year": 2026,
+     "baseYear": 2017,
+     "currentValue": 13391600,
+     "baseValue": 1614200,
+     "increment": 11777400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -15335,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 198,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 44,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -15489,
+     "surplus": -15489,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -15489,
+     "capitalExpenditures": 0,
+     "adminCosts": 1096,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2559,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18048,
+     "surplus": -18048,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -18048,
+     "capitalExpenditures": 0,
+     "adminCosts": 1165,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2778,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -20826,
+     "surplus": -20826,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -20826,
+     "capitalExpenditures": 0,
+     "adminCosts": 1196,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3294,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -24120,
+     "surplus": -24120,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -24120,
+     "capitalExpenditures": 0,
+     "adminCosts": 2248,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 41465,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 23861,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -41724,
+     "surplus": -41724,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -41724,
+     "capitalExpenditures": 0,
+     "adminCosts": 1283,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 37621,
+     "taxIncrement": 10,
+     "debtProceeds": 0,
+     "totalRevenue": 27636,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -51709,
+     "surplus": -51709,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": -51709,
+     "capitalExpenditures": 0,
+     "adminCosts": 2143,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 8047,
+     "taxIncrement": 28628,
+     "debtProceeds": 0,
+     "totalRevenue": 28753,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -31003,
+     "surplus": -31003,
+     "worksheetIncrement": 28628,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 5378
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 11773
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 10447
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1030
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -31003,
+     "capitalExpenditures": 0,
+     "adminCosts": 6071,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 11472,
+     "taxIncrement": 50432,
+     "debtProceeds": 0,
+     "totalRevenue": 53407,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 10932,
+     "surplus": 10932,
+     "worksheetIncrement": 50432,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 7331
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 23150
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 18494
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 1457
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-010",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "010",
+   "tidType": "2",
+   "tidTypeDesc": "Blight post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2018-10-11",
+   "terminationDate": "2046-10-11",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2019,
+     "currentValue": 1500000,
+     "baseValue": 910100,
+     "increment": 589900
+    },
+    {
+     "year": 2021,
+     "baseYear": 2019,
+     "currentValue": 1974300,
+     "baseValue": 910100,
+     "increment": 1064200
+    },
+    {
+     "year": 2022,
+     "baseYear": 2019,
+     "currentValue": 3593900,
+     "baseValue": 910100,
+     "increment": 2683800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2019,
+     "currentValue": 4559700,
+     "baseValue": 910100,
+     "increment": 3649600
+    },
+    {
+     "year": 2024,
+     "baseYear": 2019,
+     "currentValue": 4631900,
+     "baseValue": 910100,
+     "increment": 3721800
+    },
+    {
+     "year": 2025,
+     "baseYear": 2019,
+     "currentValue": 5046100,
+     "baseValue": 910100,
+     "increment": 4136000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2019,
+     "currentValue": 4843900,
+     "baseValue": 910100,
+     "increment": 3933800
+    }
+   ],
+   "financials": [
+    {
+     "year": 2020,
+     "beginningBalance": -17588,
+     "capitalExpenditures": 0,
+     "adminCosts": 1165,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 5148,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -22736,
+     "surplus": -22736,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -22736,
+     "capitalExpenditures": 0,
+     "adminCosts": 3144,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3294,
+     "taxIncrement": 13351,
+     "debtProceeds": 0,
+     "totalRevenue": 13351,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -12679,
+     "surplus": -12679,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -12679,
+     "capitalExpenditures": 0,
+     "adminCosts": 2431,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3387,
+     "taxIncrement": 23135,
+     "debtProceeds": 0,
+     "totalRevenue": 23135,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 7069,
+     "surplus": 7069,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 7070,
+     "capitalExpenditures": 0,
+     "adminCosts": 2699,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3750,
+     "taxIncrement": 51801,
+     "debtProceeds": 0,
+     "totalRevenue": 51801,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 55121,
+     "surplus": 55121,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 55121,
+     "capitalExpenditures": 0,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 4103,
+     "taxIncrement": 67129,
+     "debtProceeds": 0,
+     "totalRevenue": 69750,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 120768,
+     "surplus": 120768,
+     "worksheetIncrement": 67129,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 12610
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 27607
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 24497
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2415
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 120768,
+     "capitalExpenditures": 0,
+     "adminCosts": 4070,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 6402,
+     "taxIncrement": 81672,
+     "debtProceeds": 0,
+     "totalRevenue": 95522,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 209888,
+     "surplus": 209888,
+     "worksheetIncrement": 81672,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 11873
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 37491
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 29949
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2359
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11271-011",
+   "coMuniCode": "11271",
+   "municipality": "PORTAGE",
+   "muniType": "CITY",
+   "tidNumber": "011",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2023-09-28",
+   "terminationDate": "2043-09-28",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 9975500,
+     "baseValue": 9860200,
+     "increment": 115300
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 11685700,
+     "baseValue": 9860200,
+     "increment": 1825500
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 14426600,
+     "baseValue": 9860200,
+     "increment": 4566400
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -19994,
+     "capitalExpenditures": 330908,
+     "adminCosts": 1500,
+     "debtPrincipal": 0,
+     "debtInterest": 4681,
+     "totalExpenditures": 345287,
+     "taxIncrement": 0,
+     "debtProceeds": 8354,
+     "totalRevenue": 346675,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -18606,
+     "surplus": -18606,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": -18606,
+     "capitalExpenditures": 0,
+     "adminCosts": 6193,
+     "debtPrincipal": 0,
+     "debtInterest": 17420,
+     "totalExpenditures": 27076,
+     "taxIncrement": 2530,
+     "debtProceeds": 0,
+     "totalRevenue": 18463,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -27219,
+     "surplus": -27219,
+     "worksheetIncrement": 2530,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 368
+      },
+      {
+       "kind": "municipal",
+       "name": "PORTAGE",
+       "amount": 1161
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF PORTAGE COMMUNITY",
+       "amount": 928
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 73
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11172-004",
+   "coMuniCode": "11172",
+   "municipality": "POYNETTE",
+   "muniType": "VILLAGE",
+   "tidNumber": "004",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2022-10-10",
+   "terminationDate": "2043-10-10",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2024,
+     "baseYear": 2023,
+     "currentValue": 35174900,
+     "baseValue": 29180700,
+     "increment": 5994200
+    },
+    {
+     "year": 2025,
+     "baseYear": 2023,
+     "currentValue": 52347700,
+     "baseValue": 29180700,
+     "increment": 23167000
+    },
+    {
+     "year": 2026,
+     "baseYear": 2023,
+     "currentValue": 67953600,
+     "baseValue": 29180700,
+     "increment": 38772900
+    }
+   ],
+   "financials": [
+    {
+     "year": 2024,
+     "beginningBalance": -7801,
+     "capitalExpenditures": 0,
+     "adminCosts": 4576,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 110825,
+     "taxIncrement": 0,
+     "debtProceeds": 3390000,
+     "totalRevenue": 3480413,
+     "futureProjectCosts": 1959014,
+     "futureProjectRevenue": 112503,
+     "endingBalance": 3361787,
+     "surplus": 1515276,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 3369589,
+     "capitalExpenditures": 0,
+     "adminCosts": 3750,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 102570,
+     "taxIncrement": 112502,
+     "debtProceeds": 0,
+     "totalRevenue": 112502,
+     "futureProjectCosts": 1609500,
+     "futureProjectRevenue": 415894,
+     "endingBalance": 3379521,
+     "surplus": 2185915,
+     "worksheetIncrement": 112503,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 19121
+      },
+      {
+       "kind": "municipal",
+       "name": "POYNETTE",
+       "amount": 38933
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF POYNETTE",
+       "amount": 50648
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 3800
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11176-003",
+   "coMuniCode": "11176",
+   "municipality": "RANDOLPH",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "6",
+   "tidTypeDesc": "Mixed-Use",
+   "crossCounty": true,
+   "filesUnderCounty": "DODGE",
+   "createdDate": "2024-09-09",
+   "terminationDate": "2044-09-09",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2025,
+     "baseYear": 2024,
+     "currentValue": 1175700,
+     "baseValue": 1207600,
+     "increment": -31900
+    },
+    {
+     "year": 2026,
+     "baseYear": 2024,
+     "currentValue": 1304600,
+     "baseValue": 1207600,
+     "increment": 97000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2025,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 30234,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 2224852,
+     "futureProjectRevenue": 2246179,
+     "endingBalance": -30234,
+     "surplus": -8907,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    }
+   ],
+   "status": "active"
+  },
+  {
+   "id": "11177-001",
+   "coMuniCode": "11177",
+   "municipality": "RIO",
+   "muniType": "VILLAGE",
+   "tidNumber": "001",
+   "tidType": "1D",
+   "tidTypeDesc": "Reg pre-95 D",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "1988-09-20",
+   "terminationDate": "2025-09-20",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1988,
+     "currentValue": 3150400,
+     "baseValue": 551400,
+     "increment": 2599000
+    },
+    {
+     "year": 2021,
+     "baseYear": 1988,
+     "currentValue": 3243100,
+     "baseValue": 551400,
+     "increment": 2691700
+    },
+    {
+     "year": 2022,
+     "baseYear": 1988,
+     "currentValue": 3157500,
+     "baseValue": 551400,
+     "increment": 2606100
+    },
+    {
+     "year": 2023,
+     "baseYear": 1988,
+     "currentValue": 4312800,
+     "baseValue": 551400,
+     "increment": 3761400
+    },
+    {
+     "year": 2024,
+     "baseYear": 1988,
+     "currentValue": 4298700,
+     "baseValue": 530000,
+     "increment": 3768700
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -529237,
+     "capitalExpenditures": 13713,
+     "adminCosts": 213,
+     "debtPrincipal": 30750,
+     "debtInterest": 42372,
+     "totalExpenditures": 87048,
+     "taxIncrement": 60145,
+     "debtProceeds": 0,
+     "totalRevenue": 235790,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -380495,
+     "surplus": -380495,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -380495,
+     "capitalExpenditures": 13762,
+     "adminCosts": 213,
+     "debtPrincipal": 30750,
+     "debtInterest": 38497,
+     "totalExpenditures": 83222,
+     "taxIncrement": 59395,
+     "debtProceeds": 0,
+     "totalRevenue": 232744,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -230973,
+     "surplus": -230973,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -230973,
+     "capitalExpenditures": 14220,
+     "adminCosts": 213,
+     "debtPrincipal": 30750,
+     "debtInterest": 37659,
+     "totalExpenditures": 82842,
+     "taxIncrement": 60136,
+     "debtProceeds": 0,
+     "totalRevenue": 201074,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -112741,
+     "surplus": -112741,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": -112741,
+     "capitalExpenditures": 14958,
+     "adminCosts": 150,
+     "debtPrincipal": 487707,
+     "debtInterest": 31459,
+     "totalExpenditures": 534274,
+     "taxIncrement": 59660,
+     "debtProceeds": 0,
+     "totalRevenue": 635983,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": -11032,
+     "surplus": -11032,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": -7947,
+     "capitalExpenditures": 15621,
+     "adminCosts": 150,
+     "debtPrincipal": 55053,
+     "debtInterest": 21189,
+     "totalExpenditures": 92013,
+     "taxIncrement": 61523,
+     "debtProceeds": 0,
+     "totalRevenue": 99960,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 0,
+     "capitalExpenditures": 12483,
+     "adminCosts": 150,
+     "debtPrincipal": 53434,
+     "debtInterest": 21185,
+     "totalExpenditures": 87252,
+     "taxIncrement": 54702,
+     "debtProceeds": 0,
+     "totalRevenue": 87252,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 0,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 0,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 51814,
+     "debtInterest": 2845,
+     "totalExpenditures": 55925,
+     "taxIncrement": 74162,
+     "debtProceeds": 0,
+     "totalRevenue": 75109,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 19184,
+     "surplus": 19184,
+     "worksheetIncrement": 71269,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 13524
+      },
+      {
+       "kind": "municipal",
+       "name": "RIO",
+       "amount": 19984
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIO COMMUNITY",
+       "amount": 38064
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 2590
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "11177-003",
+   "coMuniCode": "11177",
+   "municipality": "RIO",
+   "muniType": "VILLAGE",
+   "tidNumber": "003",
+   "tidType": "4",
+   "tidTypeDesc": "Industrial post-95",
+   "crossCounty": false,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "1996-06-20",
+   "terminationDate": "2025-09-20",
+   "lastReportYear": 2024,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 1996,
+     "currentValue": 7392800,
+     "baseValue": 1268100,
+     "increment": 6124700
+    },
+    {
+     "year": 2021,
+     "baseYear": 1996,
+     "currentValue": 10561000,
+     "baseValue": 1268100,
+     "increment": 9292900
+    },
+    {
+     "year": 2022,
+     "baseYear": 1996,
+     "currentValue": 10524100,
+     "baseValue": 1268100,
+     "increment": 9256000
+    },
+    {
+     "year": 2023,
+     "baseYear": 1996,
+     "currentValue": 15366700,
+     "baseValue": 1268100,
+     "increment": 14098600
+    },
+    {
+     "year": 2024,
+     "baseYear": 1996,
+     "currentValue": 14931900,
+     "baseValue": 1225900,
+     "increment": 13706000
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 365916,
+     "capitalExpenditures": 0,
+     "adminCosts": 213,
+     "debtPrincipal": 18750,
+     "debtInterest": 14441,
+     "totalExpenditures": 205934,
+     "taxIncrement": 197173,
+     "debtProceeds": 0,
+     "totalRevenue": 205934,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 365916,
+     "surplus": 365916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 365916,
+     "capitalExpenditures": 0,
+     "adminCosts": 213,
+     "debtPrincipal": 18750,
+     "debtInterest": 14109,
+     "totalExpenditures": 201984,
+     "taxIncrement": 191154,
+     "debtProceeds": 0,
+     "totalRevenue": 201984,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 365916,
+     "surplus": 365916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 365916,
+     "capitalExpenditures": 0,
+     "adminCosts": 213,
+     "debtPrincipal": 18750,
+     "debtInterest": 13376,
+     "totalExpenditures": 167118,
+     "taxIncrement": 135989,
+     "debtProceeds": 0,
+     "totalRevenue": 167118,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 365916,
+     "surplus": 365916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 365916,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 298028,
+     "debtInterest": 8718,
+     "totalExpenditures": 429642,
+     "taxIncrement": 140592,
+     "debtProceeds": 0,
+     "totalRevenue": 429642,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 365916,
+     "surplus": 365916,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 365916,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 34326,
+     "debtInterest": 2246,
+     "totalExpenditures": 66437,
+     "taxIncrement": 212405,
+     "debtProceeds": 0,
+     "totalRevenue": 223601,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 523080,
+     "surplus": 523080,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 523080,
+     "capitalExpenditures": 0,
+     "adminCosts": 150,
+     "debtPrincipal": 33317,
+     "debtInterest": 2019,
+     "totalExpenditures": 59070,
+     "taxIncrement": 182323,
+     "debtProceeds": 0,
+     "totalRevenue": 196149,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 660159,
+     "surplus": 660159,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 660159,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 32308,
+     "debtInterest": 1773,
+     "totalExpenditures": 34231,
+     "taxIncrement": 264241,
+     "debtProceeds": 0,
+     "totalRevenue": 268597,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 894525,
+     "surplus": 894525,
+     "worksheetIncrement": 267134,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 48187
+      },
+      {
+       "kind": "municipal",
+       "name": "RIO",
+       "amount": 71203
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF RIO COMMUNITY",
+       "amount": 135622
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 9229
+      }
+     ]
+    }
+   ],
+   "status": "terminated"
+  },
+  {
+   "id": "11291-003",
+   "coMuniCode": "11291",
+   "municipality": "WISCONSIN DELLS",
+   "muniType": "CITY",
+   "tidNumber": "003",
+   "tidType": "99",
+   "tidTypeDesc": "Legis Exception",
+   "crossCounty": true,
+   "filesUnderCounty": "COLUMBIA",
+   "createdDate": "2005-05-17",
+   "terminationDate": "2045-05-17",
+   "lastReportYear": 2026,
+   "values": [
+    {
+     "year": 2020,
+     "baseYear": 2005,
+     "currentValue": 20246200,
+     "baseValue": 15355400,
+     "increment": 4890800
+    },
+    {
+     "year": 2021,
+     "baseYear": 2005,
+     "currentValue": 33136900,
+     "baseValue": 15355400,
+     "increment": 17781500
+    },
+    {
+     "year": 2022,
+     "baseYear": 2005,
+     "currentValue": 42873200,
+     "baseValue": 15355400,
+     "increment": 27517800
+    },
+    {
+     "year": 2023,
+     "baseYear": 2005,
+     "currentValue": 47021100,
+     "baseValue": 15355400,
+     "increment": 31665700
+    },
+    {
+     "year": 2024,
+     "baseYear": 2005,
+     "currentValue": 56066000,
+     "baseValue": 14917900,
+     "increment": 41148100
+    },
+    {
+     "year": 2025,
+     "baseYear": 2005,
+     "currentValue": 58748000,
+     "baseValue": 14917900,
+     "increment": 43830100
+    },
+    {
+     "year": 2026,
+     "baseYear": 2005,
+     "currentValue": 62752200,
+     "baseValue": 14917900,
+     "increment": 47834300
+    }
+   ],
+   "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": 3684630,
+     "capitalExpenditures": 60863,
+     "adminCosts": 4803,
+     "debtPrincipal": 930000,
+     "debtInterest": 690436,
+     "totalExpenditures": 1814385,
+     "taxIncrement": 1763248,
+     "debtProceeds": 0,
+     "totalRevenue": 1990766,
+     "futureProjectCosts": 49761011,
+     "futureProjectRevenue": 45900000,
+     "endingBalance": 3861011,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": 3861011,
+     "capitalExpenditures": 228418,
+     "adminCosts": 7067,
+     "debtPrincipal": 1165000,
+     "debtInterest": 459536,
+     "totalExpenditures": 1987429,
+     "taxIncrement": 2074325,
+     "debtProceeds": 0,
+     "totalRevenue": 2330997,
+     "futureProjectCosts": 48404579,
+     "futureProjectRevenue": 44200000,
+     "endingBalance": 4204579,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": 4204579,
+     "capitalExpenditures": 346123,
+     "adminCosts": 16560,
+     "debtPrincipal": 1180000,
+     "debtInterest": 452921,
+     "totalExpenditures": 2121962,
+     "taxIncrement": 1758056,
+     "debtProceeds": 0,
+     "totalRevenue": 1989135,
+     "futureProjectCosts": 46571752,
+     "futureProjectRevenue": 42500000,
+     "endingBalance": 4071752,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2021,
+     "beginningBalance": 4084309,
+     "capitalExpenditures": 270453,
+     "adminCosts": 11235,
+     "debtPrincipal": 1210000,
+     "debtInterest": 418084,
+     "totalExpenditures": 2346103,
+     "taxIncrement": 1726088,
+     "debtProceeds": 0,
+     "totalRevenue": 1775100,
+     "futureProjectCosts": 29013306,
+     "futureProjectRevenue": 25500000,
+     "endingBalance": 3513306,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2022,
+     "beginningBalance": 3511515,
+     "capitalExpenditures": 267162,
+     "adminCosts": 39111,
+     "debtPrincipal": 1240000,
+     "debtInterest": 382236,
+     "totalExpenditures": 2285452,
+     "taxIncrement": 2046652,
+     "debtProceeds": 0,
+     "totalRevenue": 2126737,
+     "futureProjectCosts": 27352800,
+     "futureProjectRevenue": 24000000,
+     "endingBalance": 3352800,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": 3352800,
+     "capitalExpenditures": 133372,
+     "adminCosts": 23350,
+     "debtPrincipal": 1270000,
+     "debtInterest": 351499,
+     "totalExpenditures": 2082358,
+     "taxIncrement": 2025902,
+     "debtProceeds": 0,
+     "totalRevenue": 2212481,
+     "futureProjectCosts": 25482923,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 3482923,
+     "surplus": 0,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 3482923,
+     "capitalExpenditures": 3541661,
+     "adminCosts": 15938,
+     "debtPrincipal": 1325000,
+     "debtInterest": 389327,
+     "totalExpenditures": 7520405,
+     "taxIncrement": 1715530,
+     "debtProceeds": 9335000,
+     "totalRevenue": 12946777,
+     "futureProjectCosts": 30909295,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 8909295,
+     "surplus": 0,
+     "worksheetIncrement": 1715530,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 250344
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 686132
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 594464
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 61203
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 107104
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 16283
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 8768515,
+     "capitalExpenditures": 3453553,
+     "adminCosts": 20758,
+     "debtPrincipal": 1685000,
+     "debtInterest": 777970,
+     "totalExpenditures": 6292212,
+     "taxIncrement": 2007982,
+     "debtProceeds": 0,
+     "totalRevenue": 2561245,
+     "futureProjectCosts": 27037548,
+     "futureProjectRevenue": 22000000,
+     "endingBalance": 5037548,
+     "surplus": 0,
+     "worksheetIncrement": 2007981,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "ADAMS",
+       "amount": 282627
+      },
+      {
+       "kind": "municipal",
+       "name": "WISCONSIN DELLS",
+       "amount": 808686
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF WISCONSIN DELLS",
+       "amount": 702227
+      },
+      {
+       "kind": "technical",
+       "name": "MADISON AREA TECHNICAL COLLEGE MADN",
+       "amount": 71583
+      },
+      {
+       "kind": "county",
+       "name": "COLUMBIA",
+       "amount": 128203
+      },
+      {
+       "kind": "county",
+       "name": "SAUK",
+       "amount": 14656
+      }
+     ]
+    }
+   ],
+   "status": "active"
+  }
+ ]
+}
