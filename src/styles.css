@@ -60,6 +60,9 @@ body {
   margin: 0 0 12px;
 }
 
+/* Above the opening chart, whose headline is the loud one. */
+.masthead--quiet h1 { font-size: clamp(24px, 3.4vw, 30px); margin-bottom: 8px; }
+
 .masthead__dek {
   max-width: 620px;
   margin: 0;
@@ -119,6 +122,39 @@ body {
 .ledger__fig--short { color: var(--brick); }
 
 .ledger__label { font-size: 12.5px; color: var(--ink-soft); }
+
+.ledger--three { grid-template-columns: repeat(3, 1fr); }
+
+/* ---- opening chart ---- */
+
+.outlook { margin: 30px 0 0; }
+.outlook__title {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(30px, 5.4vw, 46px);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin: 0 0 8px;
+}
+.outlook__dek { max-width: 620px; margin: 0 0 14px; color: var(--ink-soft); }
+.outlook__plot { position: relative; }
+.outlook__plot svg { display: block; }
+.outlook__svg--hit { cursor: pointer; }
+.outlook__below { fill: var(--brick); fill-opacity: 0.09; }
+.outlook__zero { stroke: var(--ink); stroke-width: 3; }
+.outlook__tick line { stroke: var(--rule); }
+.outlook__tick text { font: 500 11px var(--mono); fill: var(--ink-soft); }
+.outlook__mark { stroke: var(--cream); stroke-width: 1.5; fill-opacity: 0.85; }
+.outlook__mark--ahead { fill: var(--teal); }
+.outlook__mark--short { fill: var(--brick); }
+.outlook__mark--closing { fill: var(--cream); stroke: var(--ink-soft); }
+.outlook__ring { fill: none; stroke: var(--ink); stroke-width: 2.5; pointer-events: none; }
+.outlook__side { font: 700 14px var(--body); fill: var(--ink); }
+.outlook__name { font: 600 12px var(--body); fill: var(--ink); }
+.outlook__year { font: 500 12px var(--mono); fill: var(--ink-soft); }
+.outlook__tip { min-width: 190px; z-index: 1; pointer-events: none; }
+.outlook__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
 
 /* ---- controls ---- */
 
@@ -475,7 +511,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 }
 
 @media (max-width: 640px) {
-  .ledger { grid-template-columns: 1fr; }
+  .ledger, .ledger--three { grid-template-columns: 1fr; }
   .district__row {
     grid-template-columns: 1fr 1fr;
   }

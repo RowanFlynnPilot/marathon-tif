@@ -24,7 +24,7 @@ function BalanceBar({ outlook, maxAbs }) {
 
 // Charts draw 1:1 with their rendered width (no viewBox stretching), so
 // hover math is exact and text stays crisp at every size.
-function useWidth() {
+export function useWidth() {
   const ref = useRef(null);
   const [width, setWidth] = useState(0);
   useEffect(() => {
@@ -305,7 +305,7 @@ function Lifecycle({ createdDate, terminationDate }) {
   );
 }
 
-export default function District({ snap, county, agreements, maxAbsOutlook, initialOpen = false }) {
+export default function District({ snap, county, agreements, maxAbsOutlook, initialOpen = false, request }) {
   const [open, setOpen] = useState(initialOpen);
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
@@ -316,6 +316,14 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
   useEffect(() => {
     if (initialOpen && rootRef.current) rootRef.current.scrollIntoView();
   }, []);
+
+  // Selected in the opening chart. A new object each time, so selecting the
+  // same district again scrolls back to it.
+  useEffect(() => {
+    if (!request) return;
+    setOpen(true);
+    rootRef.current.scrollIntoView();
+  }, [request]);
 
   return (
     <div ref={rootRef} className={`district district--${snap.verdict}`}>

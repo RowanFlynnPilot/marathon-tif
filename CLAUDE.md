@@ -44,7 +44,14 @@ Hand-rolled SVG charts, zero chart dependencies. WPR design system: teal
 `#3A867C`, cream `#f6f2e9`, Fraunces display, Public Sans body, JetBrains
 Mono for figures.
 
-Signature element: the shared-scale diverging balance bar in the outlook
+County pages open on `src/Outlook.jsx`: every active district that has filed, by
+scheduled end date and filed outlook (square-root scale; the circle's center is
+the value), area proportional to increment. Clicking one opens its row. The
+chart is pointer-only on purpose; the list below it is the keyboard and
+screen-reader route to the same figures. Counties with no filed active district
+(Iron, Marquette) show no chart.
+
+Echoed in each row: the shared-scale diverging balance bar in the outlook
 column (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
 
 Verdict vocabulary (neutral by design — it repeats each municipality's own

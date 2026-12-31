@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import District from "./District.jsx";
+import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import { countyName, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
 
@@ -40,6 +41,7 @@ export default function App() {
   const [sortDir, setSortDir] = useState(1);
   const [showClosed, setShowClosed] = useState(false);
   const [query, setQuery] = useState("");
+  const [request, setRequest] = useState(null);
 
   // A deep link to a terminated district would otherwise land on nothing.
   useEffect(() => {
@@ -78,6 +80,7 @@ export default function App() {
     const query = slug === DEFAULT_COUNTY ? "" : `?county=${slug}`;
     window.history.replaceState(null, "", window.location.pathname + query);
     setQuery("");
+    setRequest(null);
     setSelected(slug);
   };
 
@@ -142,7 +145,7 @@ export default function App() {
 
   const place = statewide ? "Wisconsin" : `${countyName(data.county)} County`;
   const masthead = (
-    <header className="masthead">
+    <header className={`masthead ${statewide ? "" : "masthead--quiet"}`}>
       <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
       <h1>The TIF Scorecard</h1>
       <p className="masthead__dek">
@@ -189,7 +192,16 @@ export default function App() {
     <main className="wrap">
       {masthead}
 
-      <section className="ledger" aria-label="County totals">
+      <Outlook
+        snaps={snaps}
+        place={place}
+        onSelect={(id) => {
+          setQuery(""); // the filter may be hiding it
+          setRequest({ id });
+        }}
+      />
+
+      <section className="ledger ledger--three" aria-label="County totals">
         <div className="ledger__item">
           <span className="ledger__fig">{moneyCompact(top.lockedIncrement)}</span>
           <span className="ledger__label">
@@ -208,12 +220,6 @@ export default function App() {
           <span className="ledger__fig">{moneyCompact(top.cumTaxCollected)}</span>
           <span className="ledger__label">
             collected across all districts since {data.reportYears[0]}
-          </span>
-        </div>
-        <div className="ledger__item">
-          <span className="ledger__fig ledger__fig--short">{top.shortCount} of {top.reportedCount}</span>
-          <span className="ledger__label">
-            districts projected short by their own filings
           </span>
         </div>
       </section>
@@ -271,6 +277,7 @@ export default function App() {
             agreements={agreements[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
             initialOpen={snap.id === deepLinkId}
+            request={request?.id === snap.id ? request : null}
           />
         ))}
       </section>
