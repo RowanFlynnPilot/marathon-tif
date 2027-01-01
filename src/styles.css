@@ -130,6 +130,7 @@ body {
   margin: 0 0 8px;
 }
 .outlook__dek { max-width: 620px; margin: 0 0 14px; color: var(--ink-soft); }
+.outlook__caution { max-width: 620px; margin: -6px 0 14px; font-weight: 600; }
 .outlook__plot { position: relative; }
 .outlook__plot svg { display: block; }
 .outlook__svg--hit { cursor: pointer; }
@@ -402,6 +403,35 @@ body {
 
 .detail__blurb { margin: 0; font-size: 13.5px; color: var(--ink-soft); max-width: 640px; }
 
+/* ---- the verdict as a sum ---- */
+
+.sum { margin: 4px 0; }
+.sum__title {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(24px, 3.8vw, 32px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0 0 12px;
+}
+.sum--ahead .sum__title, .sum--ahead .sum__result .sum__fig { color: var(--teal-deep); }
+.sum--short .sum__title, .sum--short .sum__result .sum__fig { color: var(--brick); }
+.sum__terms {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+  border-block: 3px solid var(--ink);
+  display: flex;
+  justify-content: space-between;
+}
+.sum__terms li { display: grid; grid-template-columns: auto auto; column-gap: 10px; align-items: baseline; }
+.sum__op { grid-row: 1; grid-column: 1; font: 600 18px var(--mono); color: var(--ink-soft); }
+.sum__fig { grid-row: 1; grid-column: 2; font: 600 18px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sum__op:empty { display: none; }
+.sum__label { grid-row: 2; grid-column: 2; font-size: 12.5px; color: var(--ink-soft); }
+.sum__caution { margin: 10px 0 0; font-size: 14px; font-weight: 600; }
+.sum__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
+
 .lifecycle { display: flex; align-items: center; gap: 8px; max-width: 420px; }
 .lifecycle__date { font-family: var(--mono); font-size: 11.5px; color: var(--ink-soft); }
 .lifecycle__track {
@@ -584,6 +614,14 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .picker select { font-size: 16px; }
   .statemap { flex-direction: column-reverse; align-items: stretch; gap: 16px; }
   .statemap__legend, .statemap__plot { flex: none; }
+  /* Stacked like a sum on paper, with the rule above the answer. */
+  .sum__terms { display: block; padding: 0; border-block: 0; }
+  .sum__terms li { grid-template-columns: 16px 1fr auto; padding: 5px 0; }
+  .sum__label { grid-row: 1; grid-column: 2; font-size: 14px; }
+  .sum__fig { grid-column: 3; font-size: 15px; }
+  .sum__op { font-size: 15px; }
+  .sum__terms .sum__result { border-top: 3px solid var(--ink); margin-top: 4px; padding-top: 9px; }
+  .sum__result .sum__label { font-weight: 600; color: var(--ink); }
   .band__list { grid-template-columns: 1fr; }
   .ranking__barcol { display: none; }
   .ranking th, .ranking td { padding: 9px 4px; }

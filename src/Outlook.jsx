@@ -118,6 +118,7 @@ function Chart({ filed, unfiled, place, onSelect }) {
   const [ref, width] = useWidth();
   const [hovered, setHovered] = useState(null);
   const short = filed.filter((s) => s.verdict === "short").length;
+  const zeroRevenue = filed.filter((s) => s.zeroRevenue).length;
   const plot = width > 0 ? layout(filed, width) : null;
   const at = (e) => {
     const box = e.currentTarget.getBoundingClientRect();
@@ -136,6 +137,13 @@ function Chart({ filed, unfiled, place, onSelect }) {
         increment. Those below the line are short by their own filings. Select
         one for its details.
       </p>
+      {zeroRevenue > 0 && (
+        <p className="outlook__caution">
+          {zeroRevenue < short ? `${zeroRevenue} of the ${short}`
+            : short === 1 ? "It" : short === 2 ? "Both" : `All ${short}`}{" "}
+          filed $0 in projected revenue.
+        </p>
+      )}
       <div ref={ref} className="outlook__plot" style={{ minHeight: 420 }}>
         {plot && (
           <svg viewBox={`0 0 ${width} ${plot.h}`} width="100%" role="img"

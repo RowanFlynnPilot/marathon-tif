@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import Arithmetic from "./Arithmetic.jsx";
 import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
 import annotations from "./annotations.json";
@@ -309,6 +310,7 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
   const [open, setOpen] = useState(initialOpen);
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
+  const judged = snap.verdict === "ahead" || snap.verdict === "short";
   const unsplit = county.unsplit.find((u) => u.id === snap.id && u.year === snap.fin?.year);
   const split = unsplit ? null : jurisdictionSplit(snap);
   const rootRef = useRef(null);
@@ -384,6 +386,7 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
           {!snap.staleTermDate && (
             <Lifecycle createdDate={snap.createdDate} terminationDate={snap.terminationDate} />
           )}
+          {judged && <Arithmetic snap={snap} />}
           {(snap.fin || snap.values.length > 1) && <ChartTabs snap={snap} />}
           {split && <JurisdictionBar split={split} />}
           {unsplit && (
@@ -397,8 +400,10 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
             <div><dt>Current value</dt><dd>{money(snap.val?.currentValue)}</dd></div>
             <div><dt>Value growth</dt><dd>{multiple(snap.growth)}</dd></div>
             {snap.fin && (
+              <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
+            )}
+            {snap.fin && !judged && (
               <>
-                <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
                 <div><dt>Remaining costs</dt><dd>{money(snap.fin.futureProjectCosts)}</dd></div>
                 <div><dt>Projected revenue</dt><dd>{money(snap.fin.futureProjectRevenue)}</dd></div>
                 <div><dt>Fund balance</dt><dd>{money(snap.fin.endingBalance)}</dd></div>

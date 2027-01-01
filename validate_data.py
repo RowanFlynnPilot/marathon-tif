@@ -101,6 +101,9 @@ def check_county(slug, data, row):
         for fin in d["financials"]:
             for k in NUM_FIN_KEYS:
                 check(type(fin[k]) is int, f"{did}: financial {k} not numeric")
+            # The widget shows the outlook as this sum.
+            check(fin["futureProjectRevenue"] + fin["endingBalance"] - fin["futureProjectCosts"]
+                  == fin["surplus"], f"{did}: {fin['year']} outlook is not revenue + balance - costs")
             split = fin["jurisdictions"]
             # Worksheets begin with the 2023 levy, reported in 2024.
             expected = (fin["year"] >= 2024 and fin["taxIncrement"] > 0

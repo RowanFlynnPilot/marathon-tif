@@ -50,6 +50,9 @@ export function snapshot(district) {
     increment: val ? val.increment : null,
     taxIncrement: fin ? fin.taxIncrement : null,
     outlook: verdict === "ahead" || verdict === "short" ? fin.surplus : null,
+    // Short with nothing in the projected-revenue box. DOR's data can't say
+    // whether the filer meant zero or left it blank.
+    zeroRevenue: verdict === "short" && fin.futureProjectRevenue === 0,
     cumTaxes,
     firstFinYear: fin ? district.financials[0].year : null,
     growth: val && val.baseValue > 0 ? val.currentValue / val.baseValue : null,

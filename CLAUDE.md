@@ -51,6 +51,15 @@ chart is pointer-only on purpose; the list below it is the keyboard and
 screen-reader route to the same figures. Counties with no filed active district
 (Iron, Marquette) show no chart.
 
+An Ahead or Short district's details show the verdict as its filed sum
+(`src/Arithmetic.jsx`); `validate_data.py` stops the run if any filing's sum does
+not hold.
+
+**Short is often a $0 in the projected-revenue box**, not a projection that falls
+short: 5 of Marathon's 9 and about 6 in 10 statewide, most of them still
+collecting taxes. DOR's data can't tell a blank box from a typed zero. County
+headlines and those districts' details say so (`zeroRevenue`); keep both.
+
 `src/TaxBand.jsx`, under the county totals, splits the latest year's taxes by kind
 of jurisdiction (`countySplit`, over the same districts as the total above it).
 Keep its caveat: these are each jurisdiction's rates applied to the increment,
