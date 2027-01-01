@@ -7,7 +7,7 @@
   --ink-soft: #5c6b67;
   --brick: #a34a28; /* AA on the chip tint at 10.5px bold (4.8:1) */
   --rule: #ddd5c4;
-  --display: "Fraunces", serif;
+  --display: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
   --body: "Public Sans", system-ui, sans-serif;
   --mono: "JetBrains Mono", monospace;
 }
@@ -54,6 +54,7 @@ body {
 
 .masthead h1 {
   font-family: var(--display);
+  letter-spacing: -0.02em;
   font-weight: 900;
   font-size: clamp(34px, 6vw, 52px);
   line-height: 1.02;
@@ -114,7 +115,8 @@ body {
 
 .ledger__fig {
   font-family: var(--display);
-  font-weight: 650;
+  letter-spacing: -0.02em;
+  font-weight: 700;
   font-size: clamp(24px, 4vw, 34px);
   color: var(--teal-deep);
   font-variant-numeric: lining-nums;
@@ -133,7 +135,7 @@ body {
   font-weight: 900;
   font-size: clamp(30px, 5.4vw, 46px);
   line-height: 1.04;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.03em;
   text-wrap: balance;
   margin: 0 0 8px;
 }
@@ -143,8 +145,15 @@ body {
 .outlook__svg--hit { cursor: pointer; }
 .outlook__below { fill: var(--brick); fill-opacity: 0.09; }
 .outlook__zero { stroke: var(--ink); stroke-width: 3; }
-.outlook__tick line { stroke: var(--rule); }
-.outlook__tick text { font: 500 11px var(--mono); fill: var(--ink-soft); }
+.outlook__grid { stroke: var(--rule); }
+/* Outlined so it stays readable where a circle sits behind it. */
+.outlook__tick {
+  font: 500 11px var(--mono);
+  fill: var(--ink);
+  stroke: var(--cream);
+  stroke-width: 3;
+  paint-order: stroke;
+}
 .outlook__mark { stroke: var(--cream); stroke-width: 1.5; fill-opacity: 0.85; }
 .outlook__mark--ahead { fill: var(--teal); }
 .outlook__mark--short { fill: var(--brick); }
@@ -497,7 +506,7 @@ body {
 .method { margin-top: 32px; border-top: 1px solid var(--rule); padding-top: 16px; }
 .method h2 {
   font-family: var(--display);
-  font-weight: 650;
+  font-weight: 700;
   font-size: 18px;
   margin: 0 0 6px;
 }

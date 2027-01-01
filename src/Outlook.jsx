@@ -49,11 +49,12 @@ function layout(snaps, width) {
     .map((v) => ({ v, y: y(v) }))
     .filter((t) => t.y > top + 6 && t.y < h - bottom - 6 && Math.abs(t.y - zero) > 26);
   const floor = h - bottom;
-  // Scale text and the break-even line, which names must not cover.
+  // The scales and the break-even line, which names must not cover.
   const taken = [
     { x: 0, y: 0, w: 60, h: 22 },
     { x: 0, y: floor - 24, w: 60, h: 24 },
     { x: 0, y: zero - 2, w: width, h: 4 },
+    { x: 0, y: floor, w: width, h: bottom },
     ...ticks.map((t) => ({ x: 0, y: t.y - 17, w: 62, h: 17 })),
   ];
   return { h, zero, marks, years, ticks, floor, labels: placeLabels(marks, taken, width, narrow ? 4 : 8) };
@@ -145,16 +146,16 @@ function Chart({ filed, unfiled, place, onSelect }) {
             onClick={(e) => { const m = at(e); if (m) onSelect(m.snap.id); }}>
             <rect className="outlook__below" x="0" y={plot.zero} width={width} height={plot.floor - plot.zero} />
             {plot.ticks.map((t) => (
-              <g key={t.v} className="outlook__tick">
-                <line x1="0" x2={width} y1={t.y} y2={t.y} />
-                <text x="4" y={t.y - 4}>{moneyCompact(t.v)}</text>
-              </g>
+              <line key={t.v} className="outlook__grid" x1="0" x2={width} y1={t.y} y2={t.y} />
             ))}
             {plot.marks.map((m) => (
               <circle key={m.snap.id} cx={m.x} cy={m.y} r={m.r}
                 className={`outlook__mark outlook__mark--${m.snap.verdict}`} />
             ))}
             <line className="outlook__zero" x1="0" x2={width} y1={plot.zero} y2={plot.zero} />
+            {plot.ticks.map((t) => (
+              <text key={t.v} className="outlook__tick" x="4" y={t.y - 4}>{moneyCompact(t.v)}</text>
+            ))}
             <text className="outlook__side" x="4" y="16">{VERDICTS.ahead.label}</text>
             <text className="outlook__side" x="4" y={plot.floor - 8}>{VERDICTS.short.label}</text>
             {plot.labels.map((l) => (
