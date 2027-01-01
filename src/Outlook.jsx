@@ -85,7 +85,7 @@ function roster(frames) {
 }
 
 // The county's outline where the map left it, in the chart's own coordinates.
-// `cx`, `cy` is its middle, which the districts spread out from.
+// `cx`, `cy` is its middle, where its name goes.
 function landing({ shape, scale, x, y }, box) {
   const { cx, cy } = extent(shape.path);
   const left = x - box.left, top = y - box.top;
@@ -117,6 +117,8 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
   const frames = useMemo(() => timeline(snaps), [snaps]);
   const circles = useMemo(() => roster(frames), [frames]);
   const end = frames.length - 1;
+  // As a county opens, its bars go up from left to right.
+  const builds = (x) => `${(origin ? 0.3 : 0.1) + (x / width) * 0.9}s`;
   const [step, setStep] = useState(end);
   const [playing, setPlaying] = useState(false);
   const [toured, setToured] = useState(false);
@@ -197,8 +199,8 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
         {plot && (
           <svg viewBox={`0 0 ${width} ${CHART_H}`} width="100%" role="img"
             aria-label={`${place}, ${year} reports: ${filed.length} active districts by filed outlook; ${short} fall short. The list below has the latest figures.`}
-            className={`${hover ? "outlook__svg--hit" : ""} ${toured || switched ? "outlook__svg--moving" : ""} ${origin ? "outlook__svg--arriving" : ""}`}
-            style={origin && { "--from-x": `${origin.cx}px`, "--from-y": `${origin.cy}px` }}
+            className={`${hover ? "outlook__svg--hit" : ""} ${toured || switched ? "outlook__svg--moving" : "outlook__svg--opening"} ${origin ? "outlook__svg--arriving" : ""}`}
+            style={{ "--zero": `${plot.zero}px` }}
             onPointerMove={(e) => setHovered(at(e))}
             onPointerLeave={() => setHovered(null)}
             onClick={(e) => { const id = at(e); if (id) onSelect(id); }}>
@@ -242,8 +244,9 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
             {circles.map((c) => {
               const m = plot.marks.find((o) => o.snap.id === c.id);
               const snap = m?.snap ?? (step < c.from ? c.first : c.last);
+              const box = m ?? plot.gone(snap);
               return (
-                <rect key={c.id} style={boxOf(m ?? plot.gone(snap))}
+                <rect key={c.id} style={{ ...boxOf(box), animationDelay: builds(box.left) }}
                   className={`outlook__mark outlook__mark--${snap.verdict}${m ? "" : " outlook__mark--gone"}`} />
               );
             })}
@@ -254,7 +257,7 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
             ))}
             <text className="outlook__side" y="16"
               x={view === "skyline" ? width - 4 : 4} textAnchor={view === "skyline" ? "end" : "start"}>{VERDICTS.ahead.label}</text>
-            <text className="outlook__side" x="4" y={plot.floor - 8}>{VERDICTS.short.label}</text>
+            <text className="outlook__side" x={plot.shortAt.x + 4} y={plot.floor - 8}>{VERDICTS.short.label}</text>
             <g key={`${view}${step}`} className="outlook__names">
               {plot.inside?.map((l) => (
                 <text key={`${l.town}${l.tid}`} className="outlook__inside" x={l.x} y={l.y - 2}>
@@ -262,7 +265,8 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
                 </text>
               ))}
               {plot.labels.map((l) => (
-                <text key={`${l.text}${l.sub}`} className="outlook__name" x={l.x} y={l.y + 12}>
+                <text key={`${l.text}${l.sub}`} className="outlook__name" x={l.x} y={l.y + 12}
+                  style={{ animationDelay: builds(l.x + 0.3 * width) }}>
                   {l.text}{l.sub && <tspan x={l.x} dy="14">{l.sub}</tspan>}
                 </text>
               ))}

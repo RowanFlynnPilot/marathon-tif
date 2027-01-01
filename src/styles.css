@@ -800,11 +800,14 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
   .outlook__stems rect { transition: x 1s cubic-bezier(0.4, 0, 0.2, 1), y 1s cubic-bezier(0.4, 0, 0.2, 1), width 1s cubic-bezier(0.4, 0, 0.2, 1), height 1s cubic-bezier(0.4, 0, 0.2, 1), rx 1s cubic-bezier(0.4, 0, 0.2, 1); }
   .outlook__stems { animation: names-in 0.4s ease-out 0.6s backwards; }
   .outlook__lines clipPath rect { transition: width 1s cubic-bezier(0.4, 0, 0.2, 1); animation: lines-draw 1s cubic-bezier(0.4, 0, 0.2, 1); }
+  /* Each bar's and name's delay is set by where it stands. */
+  .outlook__svg--opening .outlook__mark { animation: build 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .outlook__svg--opening .outlook__name { animation: names-in 0.3s ease-out backwards; }
   .outlook__svg--moving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
 /* Into a county from the state map: it fills the frame (ZOOM_MS in App.jsx),
-   the page turns with its outline in the same spot, and its districts spread
-   out of it. Returning runs the map's half backward. */
+   the page turns with its outline in the same spot, and its districts build
+   over it. Returning runs the map's half backward. */
 .arrival { display: none; }
 .county__name--big { font-family: var(--display); font-weight: 600; letter-spacing: -0.01em; }
 @media (prefers-reduced-motion: no-preference) {
@@ -821,14 +824,12 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
   .outlook__svg--arriving { overflow: visible; }
   .outlook__svg--arriving .arrival { display: block; pointer-events: none; animation: depart 0.7s 0.1s ease-in both; }
   .outlook__svg--arriving .arrival text { animation: depart 0.25s ease-in both; }
-  .outlook__svg--arriving .outlook__mark { animation: spread 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
-  .outlook__svg--arriving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
 @media (prefers-reduced-motion: no-preference) { .ctip { animation: names-in 0.15s ease-out; } }
 @keyframes waiting { to { opacity: 0.6; } }
 @keyframes zoom-out { from { transform: var(--zoom); } }
 @keyframes depart { to { opacity: 0; } }
-@keyframes spread { from { x: var(--from-x); y: var(--from-y); width: 0; height: 0; } }
+@keyframes build { from { y: var(--zero); height: 0; } }
 @keyframes lines-draw { from { width: 0; } }
 @keyframes names-in { from { opacity: 0; } }
 @keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }

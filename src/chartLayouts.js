@@ -7,9 +7,11 @@ import { titleCase } from "./scorecard.js";
 // Heights share a square-root scale in all three, so small outlooks stay visible.
 
 export const CHART_H = 440;
-const LABEL_CHAR = 6.7, LABEL_H = 16;
+const LABEL_CHAR = 6.7, LABEL_H = 16, NAME_GAP = 12;
 const TICKS = [1e5, 1e6, 1e7, 1e8];
 const TOP = 30;
+// Room kept under the break-even line for "Short", even where nothing is.
+const SHORT_H = 30;
 
 export const name = (s) => `${titleCase(s.municipality)} TID ${s.tidNumber.replace(/^0+/, "")}`;
 const textWidth = (text) => text.length * LABEL_CHAR;
@@ -23,14 +25,21 @@ const circle = (snap, x, y, r) =>
 function ticksFor(y, zero, floor) {
   return TICKS.flatMap((v) => [v, -v])
     .map((v) => ({ v, y: y(v) }))
-    .filter((t) => t.y > TOP + 6 && t.y < floor - 6 && Math.abs(t.y - zero) > 26);
+    .filter((t) => t.y > TOP + 6 && t.y < floor - 24 && Math.abs(t.y - zero) > 26);
+}
+
+// "Short" stands at the bottom left, or the bottom right or middle where a
+// district's mark is in its way.
+function shortSpot(marks, floor, width) {
+  const spots = [0, width - 48, width / 2 - 24].map((x) => ({ x, y: floor - 24, w: 48, h: 24 }));
+  return spots.find((s) => !marks.some((m) => clash(s, { x: m.left, y: m.top, w: m.w, h: m.h }))) ?? spots[0];
 }
 
 // The scale's text and the break-even line, which names must not cover.
-function takenLeft(ticks, zero, floor, width) {
+function takenLeft(ticks, zero, floor, width, shortAt) {
   return [
     { x: 0, y: 0, w: 60, h: 22 },
-    { x: 0, y: floor - 24, w: 60, h: 24 },
+    shortAt,
     { x: 0, y: zero - 2, w: width, h: 4 },
     { x: 0, y: floor, w: width, h: CHART_H - floor },
     ...ticks.map((t) => ({ x: 0, y: t.y - 17, w: 62, h: 17 })),
@@ -76,8 +85,14 @@ function skyline(snaps, span, width) {
   const floor = CHART_H - 26;
   const up = Math.max(...all.map((s) => root(s.fin.surplus)), 0);
   const down = Math.max(...all.map((s) => -root(s.fin.surplus)), 0);
-  const k = (floor - TOP) / (up + down || 1);
-  const zero = up + down ? TOP + up * k : (TOP + floor) / 2;
+  // Names stand on both sides of the line, clear of "Ahead" and "Short", so
+  // neither side may be squeezed to nothing.
+  const above = 28, below = 2 * LABEL_H + SHORT_H;
+  const k = Math.min(
+    (floor - TOP) / (up + down || 1),
+    (floor - below - TOP) / (up || 1),
+    (floor - TOP - above) / (down || 1));
+  const zero = up + down ? TOP + Math.max(up * k, above) : (TOP + floor) / 2;
   const y = (v) => zero - root(v) * k;
 
   const order = [...snaps].sort((a, b) => b.fin.surplus - a.fin.surplus || held(b) - held(a));
@@ -100,25 +115,27 @@ function skyline(snaps, span, width) {
 
   // The stair leaves the top right and bottom left empty, so text goes there.
   const ticks = ticksFor(y, zero, floor).map((t) => ({ ...t, side: t.v > 0 ? "right" : "left" }));
+  const shortAt = shortSpot(marks, floor, width);
   const taken = [
     { x: width - 60, y: 0, w: 60, h: 22 },
-    { x: 0, y: floor - 24, w: 60, h: 24 },
+    shortAt,
     ...ticks.map((t) => ({ x: t.v > 0 ? width - 62 : 0, y: t.y - 17, w: 62, h: 17 })),
   ];
   const boxes = marks.map((m) => ({ x: m.left, y: m.top, w: m.w, h: m.h }));
   const labels = [], named = new Set(), beside = { ahead: 0, short: 0 };
   const add = (text, x, top, sub) => {
-    const spot = { x, y: top, w: textWidth(text), h: sub ? 2 * LABEL_H - 2 : LABEL_H };
+    const spot = { x, y: top, w: sub ? Math.max(textWidth(text), textWidth(sub)) + NAME_GAP : textWidth(text), h: sub ? 2 * LABEL_H - 2 : LABEL_H };
     const fits = x >= 0 && x + spot.w <= width && ![...taken, ...boxes, ...labels].some((o) => clash(spot, o));
     if (fits) labels.push({ ...spot, text, sub });
     return fits;
   };
   for (const m of marks) {
-    const town = titleCase(m.snap.municipality), w = textWidth(town);
+    const town = titleCase(m.snap.municipality), tid = `TID ${m.snap.tidNumber.replace(/^0+/, "")}`;
+    const w = Math.max(textWidth(town), textWidth(tid));
     const above = m.snap.fin.surplus < 0;
     if (m.w >= w - 4) {
       named.add(m);
-      add(town, m.x - w / 2, above ? zero - 2 * LABEL_H - 3 : zero + 5, `TID ${m.snap.tidNumber.replace(/^0+/, "")}`);
+      add(town, Math.min(Math.max(m.x - w / 2, 0), width - w - NAME_GAP), above ? zero - 2 * LABEL_H - 3 : zero + 5, tid);
     }
   }
   const most = width < 560 ? 2 : 4;
@@ -131,7 +148,7 @@ function skyline(snaps, span, width) {
     if (ok) beside[side] += 1;
   }
   return {
-    zero, floor, ticks, marks, labels, years: [],
+    zero, floor, shortAt, ticks, marks, labels, years: [],
     // Shrinks into the line where the district would stand.
     gone: (snap) => ({
       left: marks.find((m) => m.snap.fin.surplus < snap.fin.surplus)?.left ?? width,
@@ -157,7 +174,7 @@ function bubbles(snaps, span, width) {
   let lo = 0, hi = room;
   for (let i = 0; i < 40; i++) {
     const k = (lo + hi) / 2;
-    if (reach(k, 1) + reach(k, -1) > room) hi = k; else lo = k;
+    if (reach(k, 1) + Math.max(reach(k, -1), SHORT_H) > room) hi = k; else lo = k;
   }
   const flat = all.every((s) => s.fin.surplus === 0);
   const k = flat ? 0 : lo;
@@ -184,9 +201,12 @@ function bubbles(snaps, span, width) {
   const ticks = ticksFor(y, zero, floor);
   // Names go inside the circles that can hold them, on two lines, unless a
   // circle on top would touch the text.
+  const shortAt = shortSpot(marks, floor, width);
+  const scaleText = [shortAt, ...ticks.map((t) => ({ x: 0, y: t.y - 17, w: 52, h: 17 }))];
   const inside = marks.filter((m, i) => {
     const half = textWidth(titleCase(m.snap.municipality)) / 2;
-    return Math.hypot(half, 15) < m.r - 2 && !marks.slice(i + 1).some((o) => {
+    const text = { x: m.x - half, y: m.y - 14, w: 2 * half, h: 2 * LABEL_H };
+    return Math.hypot(half, 15) < m.r - 2 && !scaleText.some((t) => clash(text, t)) && !marks.slice(i + 1).some((o) => {
       const dx = Math.max(Math.abs(o.x - m.x) - half, 0);
       const dy = Math.max(Math.abs(o.y - m.y) - 16, 0);
       return Math.hypot(dx, dy) < o.r + 2;
@@ -197,11 +217,11 @@ function bubbles(snaps, span, width) {
     top: Math.min(zero, y(m.snap.fin.surplus)), h: Math.abs(y(m.snap.fin.surplus) - zero),
   }));
   const taken = [
-    ...takenLeft(ticks, zero, floor, width),
+    ...takenLeft(ticks, zero, floor, width, shortAt),
     ...stems.map((t) => ({ x: t.x - 3, y: t.top, w: 6, h: t.h })),
   ];
   return {
-    zero, floor, ticks, marks, years, stems,
+    zero, floor, shortAt, ticks, marks, years, stems,
     inside: inside.map((m) => ({
       x: m.x, y: m.y, town: titleCase(m.snap.municipality), tid: name(m.snap).split(" TID ")[1],
     })),
@@ -242,7 +262,7 @@ function paths(snaps, span, width, step) {
   const left = 62, right = narrow ? 24 : 136;
   const up = Math.max(...all.map((s) => root(s.fin.surplus)), 0);
   const down = Math.max(...all.map((s) => -root(s.fin.surplus)), 0);
-  const k = (floor - TOP - 16) / (up + down || 1);
+  const k = Math.min((floor - TOP - 16) / (up + down || 1), (floor - TOP - 8 - SHORT_H) / (up || 1));
   const zero = up + down ? TOP + 8 + up * k : (TOP + floor) / 2;
   const y = (v) => zero - root(v) * k;
   const x = (i) => left + (i / (span.length - 1)) * (width - left - right);
@@ -260,11 +280,12 @@ function paths(snaps, span, width, step) {
     .map((s) => circle(s, x(step), y(s.fin.surplus), Math.max(3.5, thick(s))))
     .sort((a, b) => b.r - a.r);
   const ticks = ticksFor(y, zero, floor);
+  const shortAt = shortSpot(marks, floor, width);
   return {
-    zero, floor, ticks, marks, lines, now: x(step),
+    zero, floor, shortAt, ticks, marks, lines, now: x(step),
     years: span.map((set, i) => ({ year: set[0].fin.year, x: x(i), on: i === step }))
       .filter((_, i) => !narrow || (span.length - 1 - i) % 2 === 0),
-    labels: placeLabels(marks, takenLeft(ticks, zero, floor, width), width, narrow ? 4 : 7),
+    labels: placeLabels(marks, takenLeft(ticks, zero, floor, width, shortAt), width, narrow ? 4 : 7),
     gone: (snap) => circle(snap, x(step), y(snap.fin.surplus), 0),
   };
 }
