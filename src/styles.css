@@ -34,7 +34,7 @@ body {
 .retry {
   font: 600 12.5px var(--body);
   color: var(--paper);
-  background: var(--teal);
+  background: var(--teal-deep);
   border: 0;
   border-radius: 999px;
   padding: 5px 14px;
@@ -43,22 +43,36 @@ body {
 
 /* ---- masthead ---- */
 
+/* The thick-over-thin newspaper rule, drawn as a border and a shadow. */
+.masthead__flag {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 4px solid var(--ink);
+  box-shadow: 0 3px 0 var(--cream), 0 4px 0 var(--ink);
+}
+.masthead__flag a { flex: none; border-radius: 50%; }
+.masthead__flag a:focus-visible { outline: 2px solid var(--teal-deep); outline-offset: 2px; }
+.masthead__flag img { display: block; width: clamp(56px, 10vw, 88px); height: auto; border-radius: 50%; }
+
 .masthead__eyebrow {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--teal);
-  margin: 0 0 6px;
+  color: var(--teal-deep);
+  margin: 0 0 4px;
 }
 
 .masthead h1 {
   font-family: var(--display);
   letter-spacing: -0.02em;
   font-weight: 900;
-  font-size: clamp(24px, 3.4vw, 30px);
-  line-height: 1.02;
-  margin: 0 0 8px;
+  font-size: clamp(24px, 7.8vw, 54px);
+  line-height: 1;
+  margin: 0;
 }
 
 .masthead__dek {
@@ -76,7 +90,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-deep);
 }
 .picker select {
   font: 600 13px var(--body);
@@ -135,7 +149,7 @@ body {
 .outlook__title {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(30px, 5.4vw, 46px);
+  font-size: clamp(28px, 4.9vw, 42px);
   line-height: 1.04;
   letter-spacing: -0.03em;
   text-wrap: balance;
@@ -272,7 +286,7 @@ body {
   padding: 5px 12px;
   cursor: pointer;
 }
-.sortbtn--on { color: var(--paper); background: var(--teal); border-color: var(--teal); }
+.sortbtn--on { color: var(--paper); background: var(--teal-deep); border-color: var(--teal-deep); }
 
 .controls__filter {
   font: 500 12.5px var(--body);
@@ -368,7 +382,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-deep);
   vertical-align: bottom;
 }
 .ranking .ranking__num { text-align: right; white-space: nowrap; }
@@ -398,7 +412,7 @@ body {
 /* ---- scorecard rows ---- */
 
 .board {
-  --cols: minmax(0, 1fr) 88px 64px 60px 164px 76px 50px 10px;
+  --cols: minmax(0, 1fr) 88px 64px 66px 164px 76px 50px 10px;
   border-bottom: 1px solid var(--rule);
 }
 .board__head, .district__row { display: grid; grid-template-columns: var(--cols); gap: 12px; }
@@ -411,6 +425,7 @@ body {
   color: var(--ink-soft);
 }
 .board__span { grid-column: span 2; }
+.board__head > :nth-child(3) { white-space: nowrap; }
 .board__num, .cell--num, .cell--balance .cell__fig { text-align: right; }
 .board__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
 
@@ -474,7 +489,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-deep);
 }
 
 .cell__fig {
@@ -589,7 +604,7 @@ body {
   padding: 5px 12px;
   cursor: pointer;
 }
-.tabbtn--on { color: var(--paper); background: var(--teal); border-color: var(--teal); }
+.tabbtn--on { color: var(--paper); background: var(--teal-deep); border-color: var(--teal-deep); }
 
 .chartbox { position: relative; touch-action: pan-y; }
 
@@ -737,7 +752,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-deep);
   margin: 0;
 }
 .split__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; margin-bottom: 8px; }
@@ -786,7 +801,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--teal-deep);
 }
 .detail__figures dd { margin: 0; font-family: var(--mono); font-size: 14px; }
 
@@ -821,13 +836,15 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 
 /* Narrow story columns: the signed figure carries the outlook. */
 @media (max-width: 800px) {
-  .board { --cols: minmax(0, 1fr) 72px 62px 56px 66px 74px 48px 10px; }
+  .board { --cols: minmax(0, 1fr) 72px 62px 66px 66px 74px 48px 10px; }
   .board__head, .district__row { gap: 10px; }
   .cell--balance { display: flex; align-items: stretch; }
   .balance { display: none; }
 }
 
 @media (max-width: 640px) {
+  .masthead__flag { gap: 12px; }
+  .masthead__eyebrow { letter-spacing: 0.08em; }
   .ledger { grid-template-columns: 1fr; }
   .board__head { display: none; }
   .district__row {
@@ -868,8 +885,19 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .ranking th, .ranking td { padding: 9px 4px; }
   .ranking thead th { letter-spacing: 0.04em; }
   .ranking thead .ranking__num { white-space: normal; }
-  /* roomier thumb targets */
-  .sortbtn, .tabbtn, .copylink, .retry { padding: 8px 14px; }
-  .controls__closed { padding: 6px 0; }
+  /* Big enough for a thumb. */
+  .sortbtn, .tabbtn, .copylink, .retry { padding: 0 14px; }
+  .sortbtn, .tabbtn, .copylink, .retry, .returnbtn, .controls__filter, .controls__closed, .picker select { min-height: 44px; }
+  .views button, .years__play { height: 44px; }
+  .years__track input { height: 44px; margin: -10px 0; }
+  .ranking__county { min-height: 44px; margin: -8px 0; }
   .plot .incr__end text { font-size: 15px; }
+}
+
+/* The smallest phones, and story columns inside them. */
+@media (max-width: 350px) {
+  .masthead__eyebrow { font-size: 10px; letter-spacing: 0.04em; }
+  .years__ticks > span { font-size: 10px; }
+  .years__ticks > :nth-last-child(even):not(.years__tick--on) { visibility: hidden; }
+  .district__row { grid-template-columns: 44px 1fr 1fr 1fr 10px; }
 }

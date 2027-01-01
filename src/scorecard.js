@@ -271,6 +271,13 @@ export function shortCaution(zeroRevenue, short) {
   return `${who} filed $0 in projected revenue.`;
 }
 
+// "2026-12-31..." as AP style writes it: Dec. 31, 2026.
+const AP_MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+export function apDate(stamp) {
+  const [year, month, day] = stamp.slice(0, 10).split("-").map(Number);
+  return `${AP_MONTHS[month - 1]} ${day}, ${year}`;
+}
+
 export function percent(part, whole) {
   return whole ? `${Math.round((part / whole) * 100)}%` : "—";
 }

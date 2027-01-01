@@ -182,11 +182,15 @@ function bubbles(snaps, span, width) {
     years.push({ year, x: x(year) });
   }
   const ticks = ticksFor(y, zero, floor);
-  // Names go inside the circles that can hold them, on two lines.
-  const inside = marks.filter((m) => {
-    const town = titleCase(m.snap.municipality);
-    return Math.hypot(textWidth(town) / 2, 15) < m.r - 2 &&
-      !marks.some((o) => o.r < m.r && Math.hypot(o.x - m.x, o.y - m.y) < o.r + m.r * 0.6);
+  // Names go inside the circles that can hold them, on two lines, unless a
+  // circle on top would touch the text.
+  const inside = marks.filter((m, i) => {
+    const half = textWidth(titleCase(m.snap.municipality)) / 2;
+    return Math.hypot(half, 15) < m.r - 2 && !marks.slice(i + 1).some((o) => {
+      const dx = Math.max(Math.abs(o.x - m.x) - half, 0);
+      const dy = Math.max(Math.abs(o.y - m.y) - 16, 0);
+      return Math.hypot(dx, dy) < o.r + 2;
+    });
   });
   const stems = marks.map((m) => ({
     id: m.snap.id, verdict: m.snap.verdict, x: m.x,

@@ -3,7 +3,8 @@ import District from "./District.jsx";
 import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import TaxBand from "./TaxBand.jsx";
-import { countyName, countySplit, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
+import badge from "./wpr-badge.png";
+import { apDate, countyName, countySplit, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
@@ -181,8 +182,15 @@ export default function App() {
   const place = statewide ? "Wisconsin" : `${countyName(data.county)} County`;
   const masthead = (
     <header className="masthead">
-      <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
-      <h1>The TIF Scorecard</h1>
+      <div className="masthead__flag">
+        <a href="https://wausaupilotandreview.com/" target="_top">
+          <img src={badge} alt="Wausau Pilot & Review home page" width="192" height="192" />
+        </a>
+        <div>
+          <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
+          <h1>The TIF Scorecard</h1>
+        </div>
+      </div>
       <p className="masthead__dek">
         When a {place} community creates a tax increment district, new
         property value inside it — the <em>increment</em> — pays for the
@@ -216,7 +224,7 @@ export default function App() {
             below remaining project costs. Shares are of active districts that
             have filed a report. A district that spans county lines counts in
             each of its counties, with that county's portion of its value, and
-            once in the statewide totals. Updated {index.generated.slice(0, 10)}.
+            once in the statewide totals. Updated {apDate(index.generated)}.
           </p>
         </footer>
       </main>
@@ -364,7 +372,7 @@ export default function App() {
           Taxes by jurisdiction apply the levy rates on each municipality's Tax
           Increment Worksheet (Form PC-202) to the taxes it reported.{" "}
           {top.taxYear && `Report years ${data.reportYears[0]}–${top.taxYear}. `}Updated{" "}
-          {data.generated.slice(0, 10)}.
+          {apDate(data.generated)}.
         </p>
       </footer>
     </main>

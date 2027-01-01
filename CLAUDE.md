@@ -98,6 +98,10 @@ the county's years but not a height scale, and the note under the table says so.
 Above 800px each row also echoes the opening chart: the shared-scale diverging
 balance bar (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
 
+`public/og.png`, the share image, is the real Skyline, drawn by `node
+build_og.mjs` (Windows with Edge). It names its report year and is not redrawn
+by the cron: run it by hand once a new report year is in.
+
 Inside a story only the host page can scroll, so `src/embed.js` posts a
 district's position with the frame height and the README's embed code scrolls to
 it. It also hides the frame's own scrollbar, whose 15px rewrap threw positions
