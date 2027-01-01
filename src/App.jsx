@@ -35,6 +35,8 @@ const SORT_LABELS = {
 export default function App() {
   const [index, setIndex] = useState(null);
   const [selected, setSelected] = useState(requestedCounty);
+  // Readers who came through the state map get a way back to it.
+  const [seenMap, setSeenMap] = useState(requestedCounty === STATEWIDE);
   const [data, setData] = useState(null);
   const [agreements, setAgreements] = useState(null);
   const [error, setError] = useState(null);
@@ -82,6 +84,7 @@ export default function App() {
     window.history.replaceState(null, "", window.location.pathname + query);
     setQuery("");
     setRequest(null);
+    if (slug === STATEWIDE) setSeenMap(true);
     setSelected(slug);
   };
 
@@ -156,7 +159,14 @@ export default function App() {
         technical college. Each district's own annual filings say whether
         that bet is paying off.
       </p>
-      {picker}
+      <div className="masthead__nav">
+        {picker}
+        {seenMap && !statewide && (
+          <button className="returnbtn" onClick={() => selectCounty(STATEWIDE)}>
+            ← Return to state map
+          </button>
+        )}
+      </div>
     </header>
   );
 

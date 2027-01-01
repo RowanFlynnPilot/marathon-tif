@@ -73,7 +73,9 @@ of reported districts that are short, binned on the same whole percent the table
 shows. Clicking one opens it; the ranking table is the keyboard and
 screen-reader route. Outlines are `src/wisconsin.json`, written once by
 `build_map.py` from Census boundaries (public domain). Menominee has no district
-on record, hence 71 counties in the data and 72 on the map.
+on record, hence 71 counties in the data and 72 on the map. County pages offer
+"Return to state map" only to readers who have been there this visit, so the
+published Marathon embed opens without it.
 
 Echoed in each row: the shared-scale diverging balance bar in the outlook
 column (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
