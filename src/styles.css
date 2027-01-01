@@ -349,6 +349,49 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
 .band__rows ul { list-style: none; margin: 0; padding: 2px 16px 12px 14px; font-size: 13.5px; columns: 2; column-gap: 36px; }
 .band__rows li { display: flex; gap: 12px; padding: 5px 0; border-top: 1px solid var(--rule); break-inside: avoid; }
 
+.charttip.ttip { top: calc(100% + 2px); left: -12px; width: 244px; transform: none; line-height: 1.3; cursor: default; }
+.charttip.ttip--above { top: auto; bottom: calc(100% + 2px); }
+/* A closed row is faded, which would show through its tooltip. */
+.district--closed:has(.ttip) { opacity: 1; position: relative; z-index: 1; }
+.ttip__now { font-size: 13px; color: var(--ink-soft); }
+.ttip__fig { display: block; font: 900 36px/1 var(--display); letter-spacing: -0.04em; color: var(--teal-deep); margin-bottom: 3px; }
+.ttip__years { display: grid; gap: 1px; margin: 0 -6px; font: 500 12px var(--mono); color: var(--ink-soft); }
+.ttip__year { display: grid; grid-template-columns: 30px 1fr 62px; gap: 8px; align-items: center; padding: 2px 6px; border-radius: 4px; }
+.ttip__year i { height: 8px; min-width: 2px; border-radius: 0 3px 3px 0; background: #a1c1b8; }
+.ttip__year b { font-weight: 500; text-align: right; }
+.ttip__year--on { color: var(--ink); background: var(--cream); }
+.ttip__year--on b { font-weight: 700; }
+.ttip__year--on i { background: var(--teal-deep); }
+.ttip__year .ttip__neg { background: var(--ink-soft); }
+.ttip__change { border-top: 1px solid var(--rule); padding-top: 9px; font-size: 13px; font-weight: 600; }
+
+.band__live { cursor: pointer; }
+.band__tile { stroke: var(--cream); stroke-width: 2; }
+.split__bar .band__tilefig { font-family: var(--mono); font-weight: 500; }
+.band__close {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  height: 37px;
+  padding: 0 16px;
+  font: 600 14px var(--body);
+  color: var(--paper);
+  background: var(--teal-deep);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+/* Opening spreads a column's strips into tiles; closing draws it back. */
+@media (prefers-reduced-motion: no-preference) {
+  .band__tile { animation: unfold 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .band__inside .band__name { animation: names-in 0.3s ease-out 0.45s backwards; }
+  .band__shrink > rect { animation: refold 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .band__shrink > :not(rect), .band__return { animation: names-in 0.3s ease-out 0.3s backwards; }
+}
+@keyframes unfold { from { x: var(--from-x); y: var(--from-y); width: var(--from-w); height: var(--from-h); } }
+@keyframes refold { from { x: 0; width: 100%; } }
+.btip__hint { border-top: 1px solid var(--rule); padding-top: 9px; font-size: 12.5px; font-weight: 600; color: var(--teal-deep); }
+
 .btip { width: 272px; }
 .btip__total { display: flex; align-items: center; gap: 12px; }
 .btip__total b { display: block; font: 600 16px/1.2 var(--mono); }
@@ -510,11 +553,14 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
 .cell__place { font-size: 12.5px; line-height: 1.25; color: var(--ink-soft); }
 .cell__none, .cell__year, .cell__term { font-size: 11.5px; line-height: 1.25; color: var(--ink-soft); }
 
-.trend { display: block; width: 100%; overflow: visible; }
+/* Fills the row's height, so the line is easy to point at. */
+.trend { position: relative; display: flex; align-items: center; align-self: stretch; }
+.trend svg { display: block; width: 100%; overflow: visible; }
 .trend polygon { fill: var(--teal); fill-opacity: 0.16; }
 .trend polyline { fill: none; stroke: var(--teal-deep); stroke-width: 1.75; stroke-linejoin: round; stroke-linecap: round; }
 .trend line { stroke: var(--ink-soft); stroke-opacity: 0.45; stroke-width: 1; shape-rendering: crispEdges; }
 .trend circle { fill: var(--teal-deep); stroke: var(--paper); stroke-width: 1.25; }
+.trend .trend__now { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
 
 /* Points down, and up once the row is open. */
 .district__mark {
@@ -966,7 +1012,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   /* Big enough for a thumb. */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 0 14px; }
   .sortbtn, .tabbtn, .copylink, .retry, .returnbtn, .controls__filter, .picker select { min-height: 44px; }
-  .views button, .years__play { height: 44px; }
+  .views button, .years__play, .band__close { height: 44px; }
+  .band__close { top: -4px; }
   .board { border-top: 3px solid var(--ink); }
   .years__track input { height: 44px; margin: -10px 0; }
   .ranking__county { min-height: 44px; margin: -8px 0; }

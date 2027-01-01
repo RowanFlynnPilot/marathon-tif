@@ -306,7 +306,7 @@ export default function App() {
         </div>
       </section>
 
-      {split && <TaxBand split={split} />}
+      {split && <TaxBand key={selected} split={split} />}
 
       <div className="controls">
         {filters.length > 1 && (

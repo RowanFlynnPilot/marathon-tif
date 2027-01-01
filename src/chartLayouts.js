@@ -310,3 +310,33 @@ export function pick(view, plot, px, py) {
   }
   return id;
 }
+
+// Tiles filling a w by h box, each as large as its amount, kept as square as
+// they can be (a squarified treemap). Expects amounts largest first.
+export function tiles(items, w, h) {
+  const scale = (w * h) / items.reduce((s, i) => s + i.amount, 0);
+  const placed = [];
+  let x = 0, y = 0, rest = items.map((i) => ({ ...i, area: i.amount * scale }));
+  const sum = (row) => row.reduce((s, i) => s + i.area, 0);
+  // The least square tile in a row laid along a side of this length.
+  const worst = (row, side) => {
+    const depth = sum(row) / side;
+    return Math.max(...row.map((i) => Math.max(depth / (i.area / depth), i.area / depth / depth)));
+  };
+  while (rest.length > 0) {
+    const across = w - x < h - y; // lay the row along the shorter side
+    const side = across ? w - x : h - y;
+    let n = 1;
+    while (n < rest.length && worst(rest.slice(0, n + 1), side) <= worst(rest.slice(0, n), side)) n++;
+    const row = rest.slice(0, n), depth = sum(row) / side;
+    let at = across ? x : y;
+    for (const i of row) {
+      const len = i.area / depth;
+      placed.push(across ? { ...i, x: at, y, w: len, h: depth } : { ...i, x, y: at, w: depth, h: len });
+      at += len;
+    }
+    if (across) y += depth; else x += depth;
+    rest = rest.slice(n);
+  }
+  return placed;
+}

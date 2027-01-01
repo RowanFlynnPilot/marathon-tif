@@ -26,7 +26,9 @@ function BalanceBar({ outlook, maxAbs }) {
 
 // Every row's line runs over the county's years, so a newer district starts
 // partway along; each has its own height scale, which the board's note says.
-function TrendLine({ values, years }) {
+// Mouse only: a tap opens the row, whose own chart has the same values.
+function TrendLine({ name, values, years }) {
+  const [hover, setHover] = useState(null); // {year, above}
   const w = 88, h = 26, pad = 3;
   const figs = values.map((v) => v.increment);
   const max = Math.max(...figs, 0);
@@ -35,13 +37,57 @@ function TrendLine({ values, years }) {
   const y = (v) => h - pad - ((v - min) / (max - min || 1)) * (h - 2 * pad);
   const end = values[values.length - 1];
   const line = values.map((v) => `${x(v.year)},${y(v.increment)}`).join(" ");
+  const on = hover && values.find((v) => v.year === hover.year);
+  const point = (e) => {
+    if (e.pointerType === "touch" || !end) return;
+    const box = e.currentTarget.getBoundingClientRect();
+    const px = ((e.clientX - box.left) / box.width) * w;
+    const near = values.reduce((a, b) => (Math.abs(x(b.year) - px) < Math.abs(x(a.year) - px) ? b : a));
+    setHover({ year: near.year, above: box.bottom + TREND_TIP_H > window.innerHeight && box.top > TREND_TIP_H });
+  };
   return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="trend" aria-hidden="true">
-      {end && <polygon points={`${x(values[0].year)},${y(0)} ${line} ${x(end.year)},${y(0)}`} />}
-      <line x1={pad} x2={w - pad} y1={y(0)} y2={y(0)} />
-      <polyline points={line} />
-      {end && <circle cx={x(end.year)} cy={y(end.increment)} r="3" />}
-    </svg>
+    <span className="trend" aria-hidden="true" onPointerMove={point} onPointerLeave={() => setHover(null)}>
+      <svg viewBox={`0 0 ${w} ${h}`}>
+        {end && <polygon points={`${x(values[0].year)},${y(0)} ${line} ${x(end.year)},${y(0)}`} />}
+        <line x1={pad} x2={w - pad} y1={y(0)} y2={y(0)} />
+        <polyline points={line} />
+        {end && <circle cx={x(end.year)} cy={y(end.increment)} r="3" />}
+        {on && <circle className="trend__now" cx={x(on.year)} cy={y(on.increment)} r="4.5" />}
+      </svg>
+      {on && <TrendTip name={name} values={values} on={on} above={hover.above} />}
+    </span>
+  );
+}
+
+const TREND_TIP_H = 330; // with a full run of years
+
+// Every year's increment, with the one pointed at in large type.
+function TrendTip({ name, values, on, above }) {
+  const max = Math.max(...values.map((v) => Math.abs(v.increment)), 1);
+  const before = values[values.indexOf(on) - 1];
+  const change = before && on.increment - before.increment;
+  return (
+    <span className={`charttip ctip ttip ${above ? "ttip--above" : ""}`}>
+      <span className="ctip__name">{name}</span>
+      <span className="ttip__now">
+        <span className="ttip__fig">{moneyCompact(on.increment)}</span>
+        <span>increment in {on.year}</span>
+      </span>
+      <span className="ttip__years">
+        {values.map((v) => (
+          <span key={v.year} className={`ttip__year ${v === on ? "ttip__year--on" : ""}`}>
+            <span>{v.year}</span>
+            <i className={v.increment < 0 ? "ttip__neg" : undefined} style={{ width: `${(Math.abs(v.increment) / max) * 100}%` }} />
+            <b>{moneyCompact(v.increment)}</b>
+          </span>
+        ))}
+      </span>
+      {before && (
+        <span className="ttip__change">
+          {change === 0 ? "No change" : `${change > 0 ? "Up" : "Down"} ${moneyCompact(Math.abs(change))}`} from {before.year}
+        </span>
+      )}
+    </span>
   );
 }
 
@@ -352,6 +398,7 @@ function Lifecycle({ createdDate, terminationDate }) {
 
 export default function District({ snap, county, agreements, maxAbsOutlook, life, taxYear, request }) {
   const [open, setOpen] = useState(Boolean(request));
+  const name = `${titleCase(snap.municipality)} TID ${snap.tidNumber.replace(/^0+/, "")}`;
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
   const judged = snap.verdict === "ahead" || snap.verdict === "short";
@@ -381,12 +428,10 @@ export default function District({ snap, county, agreements, maxAbsOutlook, life
         aria-expanded={open}
       >
         <div className="cell cell--name">
-          <span className="cell__muni">
-            {titleCase(snap.municipality)} TID {snap.tidNumber.replace(/^0+/, "")}
-          </span>
+          <span className="cell__muni">{name}</span>
           {ann && <span className="cell__place">{ann.name}</span>}
         </div>
-        <TrendLine values={snap.values} years={county.valueYears} />
+        <TrendLine name={name} values={snap.values} years={county.valueYears} />
         <div className="cell cell--num">
           <span className="cell__label">Increment</span>
           <span className="cell__fig cell__fig--lead">{moneyCompact(snap.increment)}</span>

@@ -77,7 +77,9 @@ headline and map tooltips (`zeroRevenueCount`); keep them all.
 of jurisdiction (`countySplit`, over the same districts as the total above it).
 Each kind is a column as wide as its share, stacked with the governments in it, so
 areas share one scale; the percent stands above the column because it is the
-kind's, not the largest government's. Hover or tap for the tooltip; the rows below
+kind's, not the largest government's. Hover for the tooltip; selecting
+a kind opens it to the full width as tiles (`tiles` in `chartLayouts.js`), one per
+government; the rows below
 open to the full list, which is the keyboard and screen-reader route. Keep its
 caveat: these are each jurisdiction's rates applied to the increment, not what it
 would have received without the districts. Taxes that can't be split show as "Not
@@ -100,7 +102,8 @@ Districts are one joined table under a single header whose headings sort it; pho
 drop the header for a sort menu and label each figure. The filter shows one group at
 a time (All is every active district), and Closed is the only view with terminated
 ones. The bar under "Ends" runs from creation to scheduled end on one calendar per
-county (`lifeSpan`, `lifeBar` in `scorecard.js`), marked at today. Each row has a trend line of its increment: all lines share
+county (`lifeSpan`, `lifeBar` in `scorecard.js`), marked at today. Each row has a trend line of its increment, whose mouse-only
+tooltip lists every year (a tap opens the row, which has the same values): all lines share
 the county's years but not a height scale, and the note under the table says so.
 Above 800px each row also echoes the opening chart: the shared-scale diverging
 balance bar (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
