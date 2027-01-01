@@ -51,6 +51,13 @@ chart is pointer-only on purpose; the list below it is the keyboard and
 screen-reader route to the same figures. Counties with no filed active district
 (Iron, Marquette) show no chart.
 
+`src/TaxBand.jsx`, under the county totals, splits the latest year's taxes by kind
+of jurisdiction (`countySplit`, over the same districts as the total above it).
+Keep its caveat: these are each jurisdiction's rates applied to the increment,
+not what it would have received without the districts. Taxes that can't be split
+show as "Not divided". No band where nothing was split (Bayfield, Forest, Iron,
+Marquette). County pages only: `index.json` has no split.
+
 The statewide page opens on `src/WisconsinMap.jsx`: counties shaded by the share
 of reported districts that are short, binned on the same whole percent the table
 shows. Clicking one opens it; the ranking table is the keyboard and

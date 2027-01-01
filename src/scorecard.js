@@ -128,6 +128,26 @@ export function jurisdictionSplit(district) {
   };
 }
 
+// A county's latest taxes by kind of jurisdiction, over the same districts as
+// toplines' taxCollected, so the parts sum to it. Null when nothing can be split.
+export function countySplit(snapshots) {
+  const taxed = snapshots.filter((s) => s.status === "active" && s.fin?.taxIncrement);
+  const amounts = {};
+  for (const { fin } of taxed) {
+    const parts = fin.jurisdictions ?? [{ kind: "undivided", amount: fin.taxIncrement }];
+    for (const { kind, amount } of parts) amounts[kind] = (amounts[kind] ?? 0) + amount;
+  }
+  const kinds = JURISDICTION_ORDER.filter((kind) => amounts[kind]);
+  if (!kinds.length) return null;
+  if (amounts.undivided) kinds.push("undivided");
+  return {
+    year: Math.max(...taxed.map((s) => s.fin.year)),
+    total: taxed.reduce((sum, s) => sum + s.fin.taxIncrement, 0),
+    crossCounty: taxed.filter((s) => s.crossCounty).length,
+    parts: kinds.map((kind) => ({ kind, amount: amounts[kind] })),
+  };
+}
+
 // key extracts the sort value; desc is the default direction. Rows whose
 // key is null (no value rows, no outlook) always sort last, in either
 // direction — see sortSnapshots.

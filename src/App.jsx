@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import District from "./District.jsx";
 import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
-import { countyName, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
+import TaxBand from "./TaxBand.jsx";
+import { countyName, countySplit, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
@@ -182,6 +183,7 @@ export default function App() {
   }
 
   const countyQuery = selected === DEFAULT_COUNTY ? "" : `county=${selected}&`;
+  const split = countySplit(snaps);
   const top = toplines(snaps, data.valueYears[1]);
   const maxAbsOutlook = Math.max(
     ...shown.map((s) => Math.abs(s.outlook ?? 0)),
@@ -223,6 +225,8 @@ export default function App() {
           </span>
         </div>
       </section>
+
+      {split && <TaxBand split={split} />}
 
       <div className="controls">
         <div className="controls__sorts" role="group" aria-label="Sort districts">

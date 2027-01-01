@@ -200,6 +200,31 @@ body {
 }
 .controls__closed input { accent-color: var(--teal); }
 
+/* ---- tax band ---- */
+
+.band { margin: 34px 0 38px; }
+.band__title {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(24px, 3.8vw, 32px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0 0 8px;
+}
+.split__bar .band__share { font-family: var(--display); font-weight: 900; letter-spacing: -0.02em; }
+.band__list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 36px;
+  font-size: 14px;
+}
+.band__list li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--rule); }
+.band__fig { margin-left: auto; font-family: var(--mono); font-weight: 600; }
+.band__pct { min-width: 64px; text-align: right; font-family: var(--mono); color: var(--ink-soft); }
+
 /* ---- statewide map ---- */
 
 .statemap { display: flex; flex-direction: row-reverse; gap: 36px; align-items: center; }
@@ -474,6 +499,7 @@ body {
 .split--county { --seg: var(--ink); }
 .split--technical { --seg: rgba(92, 107, 103, 0.45); }
 .split--special { --seg: var(--ink-soft); }
+.split--undivided { --seg: var(--rule); }
 .split__bar rect { fill: var(--seg); }
 .split__bar .split--school text, .split__bar .split--county text, .split__bar .split--special text { fill: var(--paper); }
 .split__list { list-style: none; margin: 10px 0 0; padding: 0; max-width: 460px; font-size: 13.5px; }
@@ -558,6 +584,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .picker select { font-size: 16px; }
   .statemap { flex-direction: column-reverse; align-items: stretch; gap: 16px; }
   .statemap__legend, .statemap__plot { flex: none; }
+  .band__list { grid-template-columns: 1fr; }
   .ranking__barcol { display: none; }
   .ranking th, .ranking td { padding: 9px 4px; }
   .ranking thead th { letter-spacing: 0.04em; }
