@@ -90,7 +90,8 @@ County pages only: `index.json` has no split.
 The statewide page opens on `src/WisconsinMap.jsx`: counties shaded by the share
 of reported districts that are short, binned on the same whole percent the table
 shows. Clicking one opens it; the ranking table is the keyboard and
-screen-reader route. A clicked county grows to fill the map while its data loads, then
+screen-reader route. Its headings sort it, a row opens its county at the top of the
+page, its stripe is the county's map shade, and Marathon's row is tinted. A clicked county grows to fill the map while its data loads, then
 its page opens with the outline in the same spot and the districts spread out of
 it (`openFromMap` in `App.jsx`, `landing` in `Outlook.jsx`); returning zooms back
 out. The table, the picker and reduced-motion readers skip the zoom in. Outlines are `src/wisconsin.json`, written once by

@@ -1,14 +1,26 @@
 import { useState } from "react";
-import WisconsinMap from "./WisconsinMap.jsx";
+import WisconsinMap, { HOME, shade } from "./WisconsinMap.jsx";
 import { countyName, moneyCompact, percent, rankCounties } from "./scorecard.js";
-
-const SORT_LABELS = { increment: "Increment locked", short: "Share short" };
 
 export default function Statewide({ index, leaving, onSelect, onOpen }) {
   const [sort, setSort] = useState("increment");
   const top = index.statewide;
-  const rows = rankCounties(index.counties, sort);
+  const [sortDir, setSortDir] = useState(1);
+  const rows = rankCounties(index.counties, sort, sortDir);
   const max = Math.max(...rows.map((c) => c.increment));
+  const heading = (key, label, className) => {
+    const on = sort === key;
+    const descends = (key === "county") !== (sortDir === 1);
+    return (
+      <th scope="col" className={className} aria-sort={on ? (descends ? "descending" : "ascending") : undefined}>
+        <button className="board__sort" aria-pressed={on}
+          onClick={() => { setSortDir(on ? -sortDir : 1); setSort(key); }}>
+          {label}
+          {on && <span className="board__arrow" aria-hidden="true">{descends ? "↓" : "↑"}</span>}
+        </button>
+      </th>
+    );
+  };
 
   return (
     <>
@@ -33,45 +45,49 @@ export default function Statewide({ index, leaving, onSelect, onOpen }) {
         </div>
       </section>
 
-      <div className="controls">
-        <div className="controls__sorts" role="group" aria-label="Rank counties">
-          {Object.entries(SORT_LABELS).map(([key, label]) => (
-            <button key={key} className={`sortbtn ${sort === key ? "sortbtn--on" : ""}`}
-              onClick={() => setSort(key)} aria-pressed={sort === key}>
-              {label}{sort === key && " ↓"}
-            </button>
-          ))}
-        </div>
-      </div>
-
       <table className="ranking">
         <thead>
           <tr>
-            <th scope="col">County</th>
-            <th scope="col" className="ranking__num">Increment, {index.valueYear}</th>
-            <th scope="col" className="ranking__barcol"><span className="sr">Increment, to scale</span></th>
-            <th scope="col" className="ranking__num">Districts short</th>
-            <th scope="col" className="ranking__num">Share</th>
+            {heading("county", "County", "ranking__name")}
+            <td className="ranking__bar" />
+            {heading("increment", `Increment, ${index.valueYear}`, "ranking__num")}
+            {heading("tax", `${top.taxYear} taxes`, "ranking__num ranking__tax")}
+            {heading("count", "Districts short", "ranking__num ranking__count")}
+            {heading("share", "Share short", "ranking__num ranking__share")}
+            <td className="ranking__open" />
           </tr>
         </thead>
         <tbody>
-          {rows.map((c) => (
-            <tr key={c.slug}>
-              <th scope="row">
-                <button className="ranking__county" onClick={() => onSelect(c.slug)}>
-                  {countyName(c.county)}
-                </button>
-              </th>
-              <td className="ranking__num">{moneyCompact(c.increment)}</td>
-              <td className="ranking__barcol" aria-hidden="true">
-                <svg width="100%" height="10">
-                  <rect width={`${(Math.max(c.increment, 0) / max) * 100}%`} height="10" rx="2" />
-                </svg>
-              </td>
-              <td className="ranking__num">{c.shortCount} of {c.reportedCount}</td>
-              <td className="ranking__num">{percent(c.shortCount, c.reportedCount)}</td>
-            </tr>
-          ))}
+          {rows.map((c) => {
+            const short = c.reportedCount ? `${c.shortCount} of ${c.reportedCount}` : "—";
+            const taxes = c.taxYear ? moneyCompact(c.taxCollected) : "—";
+            const older = c.taxYear && c.taxYear !== top.taxYear && ` (${c.taxYear})`;
+            return (
+              // The button is the keyboard's way in; the rest of the row is for pointers.
+              <tr key={c.slug} className={c.slug === HOME ? "ranking__home" : undefined} onClick={() => onSelect(c.slug)}>
+                <th scope="row" className={`ranking__name ranking--${shade(c).key}`}>
+                  <button className="ranking__county">{countyName(c.county)}</button>
+                  <span className="ranking__sub">{c.reportedCount ? `${short} short` : "None reported"}</span>
+                </th>
+                <td className="ranking__bar" aria-hidden="true">
+                  <span className="ranking__inc" style={{ width: `${(Math.max(c.increment, 0) / max) * 100}%` }} />
+                </td>
+                <td className="ranking__num">
+                  <span className="cell__fig--lead">{moneyCompact(c.increment)}</span>
+                  <span className="ranking__sub">{c.taxYear && `${taxes} taxes`}{older}</span>
+                </td>
+                <td className="ranking__num ranking__tax">{taxes}{older}</td>
+                <td className="ranking__num ranking__count">{short}</td>
+                <td className="ranking__num ranking__share">
+                  <span className="ranking__pct">{percent(c.shortCount, c.reportedCount)}</span>
+                  <span className="ranking__track" aria-hidden="true">
+                    <span style={{ width: percent(c.shortCount, c.reportedCount || 1) }} />
+                  </span>
+                </td>
+                <td className="ranking__open" aria-hidden="true"><span className="ranking__go" /></td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </>

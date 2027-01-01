@@ -335,18 +335,25 @@ export function titleCase(s) {
 }
 
 // The statewide table: one row per county from data/index.json. Shares are of
-// districts that have filed a report; a county with none sorts last.
-export const COUNTY_SORTS = {
+// districts that have filed a report; a county with no figure to sort by comes
+// last in either direction.
+const COUNTY_SORTS = {
   increment: (c) => c.increment,
-  short: (c) => (c.reportedCount ? c.shortCount / c.reportedCount : null),
+  tax: (c) => (c.taxYear ? c.taxCollected : null),
+  count: (c) => (c.reportedCount ? c.shortCount : null),
+  share: (c) => (c.reportedCount ? c.shortCount / c.reportedCount : null),
 };
 
-export function rankCounties(counties, sortKey) {
+// dir 1 is a column's natural order: names from A, figures from the largest.
+export function rankCounties(counties, sortKey, dir) {
+  const byName = (a, b) => a.county.localeCompare(b.county);
+  if (sortKey === "county") return [...counties].sort((a, b) => dir * byName(a, b));
   const key = COUNTY_SORTS[sortKey];
   return [...counties].sort((a, b) =>
-    (key(b) ?? -1) - (key(a) ?? -1) ||
-    b.shortCount - a.shortCount ||
-    a.county.localeCompare(b.county));
+    (key(a) === null) - (key(b) === null) ||
+    dir * (key(b) - key(a)) ||
+    dir * (b.shortCount - a.shortCount) ||
+    byName(a, b));
 }
 
 export function shortHeadline(short, total, past) {

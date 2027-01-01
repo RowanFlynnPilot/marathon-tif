@@ -17,14 +17,14 @@ const UNFILED = { key: "unfiled", label: "No active district has reported" };
 const NO_DISTRICT = { key: "nodistrict", label: "No district on record" };
 const LEGEND = [...SHADES, UNFILED, NO_DISTRICT];
 
-function shade(county) {
+export function shade(county) {
   if (!county) return NO_DISTRICT;
   if (!county.reportedCount) return UNFILED;
   const p = Math.round((county.shortCount / county.reportedCount) * 100);
   return SHADES.find((s) => s.fits(p));
 }
 
-const HOME = "marathon";
+export const HOME = "marathon";
 
 // Brings one county up to four-fifths of the frame.
 function zoomTo({ path }) {

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import District from "./District.jsx";
+import { bringIntoView } from "./embed.js";
 import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import TaxBand from "./TaxBand.jsx";
@@ -156,6 +157,19 @@ export default function App() {
     setSelected(slug);
   };
 
+  // From the table, far down the page: the county should open at its top.
+  const page = useRef(null);
+  const toTop = useRef(false);
+  const openFromTable = (slug) => {
+    selectCounty(slug);
+    toTop.current = true;
+  };
+  useEffect(() => {
+    if (!data || !toTop.current) return;
+    toTop.current = false;
+    bringIntoView(page.current);
+  }, [data]);
+
   // From the map: the county fills it while its data loads, and the page turns
   // once both are done, unless the reader has picked something else meanwhile.
   const openFromMap = async (shape, findSpot) => {
@@ -268,7 +282,7 @@ export default function App() {
     return (
       <main className="wrap">
         {masthead}
-        <Statewide index={index} leaving={leaving} onSelect={selectCounty} onOpen={openFromMap} />
+        <Statewide index={index} leaving={leaving} onSelect={openFromTable} onOpen={openFromMap} />
         <footer className="method">
           <h2>About this data</h2>
           <p>
@@ -323,7 +337,7 @@ export default function App() {
   );
 
   return (
-    <main className="wrap">
+    <main className="wrap" ref={page}>
       {masthead}
 
       <Outlook
