@@ -34,11 +34,13 @@ function TrendLine({ values, years }) {
   const x = (year) => pad + ((year - years[0]) / (years[1] - years[0])) * (w - 2 * pad);
   const y = (v) => h - pad - ((v - min) / (max - min || 1)) * (h - 2 * pad);
   const end = values[values.length - 1];
+  const line = values.map((v) => `${x(v.year)},${y(v.increment)}`).join(" ");
   return (
     <svg viewBox={`0 0 ${w} ${h}`} className="trend" aria-hidden="true">
+      {end && <polygon points={`${x(values[0].year)},${y(0)} ${line} ${x(end.year)},${y(0)}`} />}
       <line x1={pad} x2={w - pad} y1={y(0)} y2={y(0)} />
-      <polyline points={values.map((v) => `${x(v.year)},${y(v.increment)}`).join(" ")} />
-      {end && <circle cx={x(end.year)} cy={y(end.increment)} r="2.5" />}
+      <polyline points={line} />
+      {end && <circle cx={x(end.year)} cy={y(end.increment)} r="3" />}
     </svg>
   );
 }
@@ -57,6 +59,9 @@ export function useWidth() {
   return [ref, width];
 }
 
+// Both tabs, so switching doesn't move the page.
+const CHART_H = 240;
+
 function ChartTip({ x, width, children }) {
   // Widest tooltip (bar chart, full-dollar figures) runs ~220px; keep its
   // center far enough from the edges that it never bleeds out.
@@ -74,56 +79,87 @@ function labelStep(gap) {
   return gap < 38 ? 2 : 1;
 }
 
-function Sparkline({ values }) {
+// Round steps (1, 2 or 5 times a power of ten) for up to five gridlines above zero.
+function gridValues(min, max) {
+  const rough = (max - min) / 5;
+  if (rough === 0) return [0];
+  const power = 10 ** Math.floor(Math.log10(rough));
+  const step = [1, 2, 5, 10].map((m) => m * power).find((s) => s >= rough);
+  const ticks = [];
+  for (let k = Math.ceil(min / step); k * step <= max; k++) ticks.push(k * step);
+  return ticks;
+}
+
+const axisMoney = (v) => moneyCompact(v).replace(/\.?0+(?=[MB])/, "");
+
+function IncrementChart({ values }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);
-  const h = 210, pad = 14, top = 52, bottom = 30;
+  const narrow = width < 480;
+  const h = CHART_H, top = 40, bottom = 30, left = narrow ? 46 : 56, right = narrow ? 78 : 100;
   const n = values.length;
-  const max = Math.max(...values.map((v) => v.increment));
-  const min = Math.min(...values.map((v) => v.increment), 0);
-  const x = (i) => pad + (i / (n - 1)) * (width - 2 * pad);
+  const figs = values.map((v) => v.increment);
+  const max = Math.max(...figs, 0);
+  const min = Math.min(...figs, 0);
+  const gap = (width - left - right) / (n - 1);
+  const x = (i) => left + i * gap;
   const y = (v) => h - bottom - ((v - min) / (max - min || 1)) * (h - top - bottom);
-  const line = values.map((v, i) => `${x(i)},${y(v.increment)}`).join(" ");
-  const step = labelStep((width - 2 * pad) / (n - 1));
+  // Half-pixel positions keep the one-pixel rules sharp.
+  const rule = (v) => Math.round(y(v)) + 0.5;
+  const line = figs.map((v, i) => `${x(i)},${y(v)}`).join(" ");
+  const end = n - 1;
+  const peak = figs.indexOf(max);
+  const showPeak = moneyCompact(max) !== moneyCompact(figs[end]) && max > 0;
+  const step = labelStep(gap);
+  // The hovered year is always named; neighbors it would crowd step aside.
+  const yearShown = (i) =>
+    i === hover || ((end - i) % step === 0 && (hover === null || Math.abs(hover - i) >= step));
   const onMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const frac = (e.clientX - rect.left - pad) / (rect.width - 2 * pad);
-    setHover(Math.max(0, Math.min(n - 1, Math.round(frac * (n - 1)))));
+    setHover(Math.max(0, Math.min(end, Math.round((e.clientX - rect.left - left) / gap))));
   };
   return (
     <div ref={ref} className="chartbox" style={{ minHeight: h }}
       onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
       {width > 0 && (
-        <>
-          <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="spark" role="img"
-            aria-label={`Increment ${values[0].year} to ${values[n - 1].year}`}>
-            <polygon className="spark__area"
-              points={`${x(0)},${h - bottom} ${line} ${x(n - 1)},${h - bottom}`} />
-            <polyline points={line} fill="none" />
-            {values.map((v, i) => (
-              <g key={v.year}>
-                <circle cx={x(i)} cy={y(v.increment)} r={hover === i ? 5.5 : 3.5} />
-                {(n - 1 - i) % step === 0 && (
-                  <text x={x(i)} y={h - 8}
-                    textAnchor={i === 0 ? "start" : i === n - 1 ? "end" : "middle"}>
-                    {v.year}
-                  </text>
-                )}
-              </g>
-            ))}
-            {hover !== null && (
-              <g className="spark__hover">
-                <line x1={x(hover)} x2={x(hover)} y1={top - 8} y2={h - bottom} />
-              </g>
-            )}
-          </svg>
-          {hover !== null && (
-            <ChartTip x={x(hover)} width={width}>
-              <span className="charttip__year">{values[hover].year} increment</span>
-              <span className="charttip__fig">{money(values[hover].increment)}</span>
-            </ChartTip>
+        <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="incr" role="img"
+          aria-label={`Increment ${values[0].year} to ${values[end].year}`}>
+          {gridValues(min, max).map((v) => (
+            <g key={v} className={v === 0 ? "incr__zero" : "incr__grid"}>
+              <line x1={left} x2={x(end)} y1={rule(v)} y2={rule(v)} />
+              <text x={left - 10} y={y(v)} dy="0.35em" textAnchor="end">{axisMoney(v)}</text>
+            </g>
+          ))}
+          <g className="incr__series">
+            <polygon points={`${x(0)},${y(0)} ${line} ${x(end)},${y(0)}`} />
+            <polyline points={line} />
+          </g>
+          {values.map((v, i) => yearShown(i) && (
+            <text key={v.year} x={x(i)} y={h - 8} textAnchor="middle"
+              className={hover === i ? "incr__year--on" : undefined}>
+              {v.year}
+            </text>
+          ))}
+          {showPeak && (
+            <g className="incr__peak" visibility={hover === null ? undefined : "hidden"}>
+              <circle cx={x(peak)} cy={y(max)} r="4" />
+              <text x={x(peak)} y={y(max) - 12} textAnchor="middle">{moneyCompact(max)}</text>
+            </g>
           )}
-        </>
+          <g className="incr__end">
+            <circle cx={x(end)} cy={y(figs[end])} r="6" />
+            <text x={x(end) + 13} y={y(figs[end])} dy="0.35em">{moneyCompact(figs[end])}</text>
+          </g>
+          {hover !== null && (
+            <g className="incr__hover">
+              <line x1={x(hover)} x2={x(hover)} y1={y(figs[hover])} y2={h - bottom} />
+              <circle cx={x(hover)} cy={y(figs[hover])} r="6" />
+              <text x={Math.max(x(hover), 60)} y={y(figs[hover]) - 15} textAnchor="middle">
+                {money(figs[hover])}
+              </text>
+            </g>
+          )}
+        </svg>
       )}
     </div>
   );
@@ -132,7 +168,7 @@ function Sparkline({ values }) {
 function FinanceBars({ financials }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);
-  const h = 210, pad = 12, top = 52, bottom = 24;
+  const h = CHART_H, pad = 12, top = 52, bottom = 24;
   const n = financials.length;
   const max = Math.max(
     ...financials.map((f) => Math.max(f.taxIncrement, f.debtPrincipal + f.debtInterest)),
@@ -218,7 +254,7 @@ function ChartTabs({ snap }) {
       )}
       {tab === "increment" ? (
         <figure role="tabpanel" id={panelId} aria-labelledby={tabId}>
-          <Sparkline values={snap.values} />
+          <IncrementChart values={snap.values} />
           <figcaption>
             Increment, {snap.values[0].year}–{snap.val.year}: {money(snap.values[0].increment)} → {money(snap.val.increment)}
           </figcaption>

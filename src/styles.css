@@ -364,9 +364,10 @@ body {
 .cell__none, .cell__year, .cell__term { font-size: 11.5px; line-height: 1.25; color: var(--ink-soft); }
 
 .trend { display: block; width: 100%; overflow: visible; }
-.trend polyline { fill: none; stroke: var(--teal); stroke-width: 2; stroke-linejoin: round; }
-.trend line { stroke: var(--rule); stroke-width: 1; }
-.trend circle { fill: var(--teal-deep); }
+.trend polygon { fill: var(--teal); fill-opacity: 0.16; }
+.trend polyline { fill: none; stroke: var(--teal-deep); stroke-width: 1.75; stroke-linejoin: round; stroke-linecap: round; }
+.trend line { stroke: var(--ink-soft); stroke-opacity: 0.45; stroke-width: 1; shape-rendering: crispEdges; }
+.trend circle { fill: var(--teal-deep); stroke: var(--paper); stroke-width: 1.25; }
 
 /* Points down, and up once the row is open. */
 .district__mark {
@@ -510,12 +511,27 @@ body {
 
 .chartbox { position: relative; touch-action: pan-y; }
 
-.spark { width: 100%; height: auto; display: block; }
-.spark polyline { stroke: var(--teal); stroke-width: 2.5; }
-.spark circle { fill: var(--teal-deep); }
-.spark text { font: 11px var(--mono); fill: var(--ink-soft); }
-.spark__area { fill: rgba(58, 134, 124, 0.09); }
-.spark__hover line { stroke: var(--ink-soft); stroke-dasharray: 3 3; }
+.incr { width: 100%; height: auto; display: block; overflow: visible; }
+.incr text { font: 11px var(--mono); fill: var(--ink-soft); }
+.incr__grid line { stroke: var(--rule); }
+.incr__zero line { stroke: var(--ink); stroke-width: 1; }
+.incr__series polygon { fill: var(--teal); fill-opacity: 0.16; }
+.incr__series polyline { fill: none; stroke: var(--teal-deep); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.incr__peak circle { fill: var(--paper); stroke: var(--teal-deep); stroke-width: 2; }
+.incr .incr__peak text { font: 600 12px var(--mono); fill: var(--ink); }
+.incr__end circle, .incr__hover circle { fill: var(--teal-deep); stroke: var(--paper); stroke-width: 2.5; }
+.incr .incr__end text { font: 800 19px var(--display); letter-spacing: -0.02em; fill: var(--ink); }
+.incr__hover line { stroke: var(--ink); stroke-width: 1; }
+.incr .incr__hover text { font: 600 14px var(--mono); fill: var(--ink); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; paint-order: stroke; }
+.incr .incr__year--on { font-weight: 600; fill: var(--ink); }
+
+/* The line draws itself once, left to right, and then its latest figure lands. */
+@media (prefers-reduced-motion: no-preference) {
+  .incr__series { animation: incr-draw 0.7s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
+  .incr__peak, .incr__end { animation: incr-land 0.25s ease-out 0.55s backwards; }
+}
+@keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }
+@keyframes incr-land { from { opacity: 0; } }
 
 .finbars { width: 100%; height: auto; display: block; }
 .finbars__incr { fill: var(--teal); }
@@ -546,7 +562,6 @@ body {
   text-transform: uppercase;
   color: var(--teal);
 }
-.charttip__fig { font-family: var(--mono); font-size: 14px; }
 .charttip__row {
   display: flex;
   flex-wrap: wrap;
@@ -701,5 +716,6 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   /* roomier thumb targets */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 8px 14px; }
   .controls__closed { padding: 6px 0; }
-  .charttip__row, .charttip__fig { font-size: 11.5px; }
+  .charttip__row { font-size: 11.5px; }
+  .incr .incr__end text { font-size: 15px; }
 }
