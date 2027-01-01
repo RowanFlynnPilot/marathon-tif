@@ -129,7 +129,7 @@ function Chart({ filed, unfiled, place, onSelect }) {
     <section className="outlook" aria-labelledby="outlook-title">
       <h2 id="outlook-title" className="outlook__title">
         {short} of {filed.length} {filed.length === 1 ? "district" : "districts"}{" "}
-        {short === 1 ? "is" : "are"} projected short
+        {short === 1 || filed.length === 1 ? "is" : "are"} projected short
       </h2>
       <p className="outlook__dek">
         Each circle is an active district, sized by the property value locked as
