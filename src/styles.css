@@ -320,7 +320,49 @@ body {
   letter-spacing: -0.025em;
   margin: 0 0 8px;
 }
-.split__bar .band__share { font-family: var(--display); font-weight: 900; letter-spacing: -0.02em; }
+.band__plot { position: relative; }
+.band__plot svg { cursor: default; }
+.band__plot g { transition: opacity 0.15s; }
+.band__plot .band__dim { opacity: 0.3; }
+.split__bar g > text.band__share { font-family: var(--display); font-weight: 900; letter-spacing: -0.03em; fill: var(--ink); }
+.split__bar g > text.band__kind { font: 600 12.5px var(--body); fill: var(--ink-soft); }
+.split__bar .band__name { font: 600 12.5px var(--body); }
+.band__rule { stroke: var(--cream); stroke-opacity: 0.55; }
+.split__bar .band__ring { fill: none; stroke: var(--ink); stroke-width: 2.5; }
+.split__bar .band__ring.split--county { stroke: var(--paper); }
+
+.band__rows { display: grid; gap: 6px; margin-top: 14px; }
+.band__row { background: var(--paper); border: 1px solid var(--rule); border-left: 8px solid var(--seg); border-radius: 4px; }
+.band__head {
+  display: grid;
+  grid-template-columns: 196px 1fr auto 76px 10px;
+  align-items: center;
+  gap: 1px 14px;
+  min-height: 52px;
+  padding: 8px 16px 8px 14px;
+  list-style: none;
+}
+summary.band__head { cursor: pointer; }
+summary.band__head::-webkit-details-marker { display: none; }
+summary.band__head:hover { background: rgba(58, 134, 124, 0.06); }
+summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-offset: 2px; }
+.band__rows [open] .district__mark { transform: translateY(2px) rotate(225deg); }
+.band__label { font-size: 15.5px; font-weight: 700; line-height: 1.25; }
+.band__amount { font: 900 24px/1.1 var(--display); letter-spacing: -0.03em; }
+.band__rows .band__pct { min-width: 0; font-size: 15px; }
+.band__largest { font-size: 13px; color: var(--ink-soft); }
+.band__rows ul { list-style: none; margin: 0; padding: 2px 16px 12px 14px; font-size: 13.5px; columns: 2; column-gap: 36px; }
+.band__rows li { display: flex; gap: 12px; padding: 5px 0; border-top: 1px solid var(--rule); break-inside: avoid; }
+
+.btip { width: 272px; }
+.btip__total { display: flex; align-items: center; gap: 12px; }
+.btip__total b { display: block; font: 600 16px/1.2 var(--mono); }
+.btip__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; font-size: 12.5px; line-height: 1.3; }
+.btip__list li { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; color: var(--ink-soft); }
+.btip__list b { font: 600 12.5px var(--mono); }
+.btip__list i { grid-column: 1 / -1; height: 5px; min-width: 2px; border-radius: 0 3px 3px 0; background: var(--seg); }
+.btip__list .btip__on { font-weight: 700; color: var(--ink); }
+.btip__more { font-size: 12px; color: var(--ink-soft); }
 .band__list {
   list-style: none;
   margin: 12px 0 0;
@@ -761,9 +803,9 @@ body {
 .split__bar { display: block; height: auto; }
 .split__bar text { font: 600 12px var(--mono); fill: var(--ink); }
 .split--school { --seg: var(--teal-deep); }
-.split--municipal { --seg: rgba(58, 134, 124, 0.45); }
+.split--municipal { --seg: #a1c1b8; }
 .split--county { --seg: var(--ink); }
-.split--technical { --seg: rgba(92, 107, 103, 0.45); }
+.split--technical { --seg: #b1b5ae; }
 .split--special { --seg: var(--ink-soft); }
 .split--undivided { --seg: var(--rule); }
 .split__bar rect { fill: var(--seg); }
@@ -881,6 +923,13 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .sum__terms .sum__result { border-top: 3px solid var(--ink); margin-top: 4px; padding-top: 9px; }
   .sum__result .sum__label { font-weight: 600; color: var(--ink); }
   .band__list { grid-template-columns: 1fr; }
+  .band__label { font-size: 15px; }
+  .band__head .district__mark { grid-row: 1; grid-column: 4; }
+  .band__head { grid-template-columns: 1fr auto 40px 10px; gap: 1px 10px; padding: 10px 12px; }
+  .band__largest { grid-row: 2; grid-column: 1 / -1; }
+  .band__amount { font-size: 21px; }
+  .band__rows .band__pct { font-size: 13px; line-height: 1.2; }
+  .band__rows ul { columns: 1; }
   .ranking__barcol { display: none; }
   .ranking th, .ranking td { padding: 9px 4px; }
   .ranking thead th { letter-spacing: 0.04em; }

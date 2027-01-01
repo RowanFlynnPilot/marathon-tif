@@ -124,18 +124,19 @@ const JURISDICTION_ORDER = ["school", "municipal", "county", "technical", "speci
 
 // DOR's names are upper case and abbreviated ("SCH D OF WAUSAU", "NORTH
 // CENTRAL TECHNICAL COLLEGE WAUS"); this spells them out for readers.
+const capInner = (name) => name.replace(/[-(][a-z]/g, (m) => m.toUpperCase());
 function jurisdictionLabel({ kind, name }, muniType) {
   switch (kind) {
     case "school":
-      return `${titleCase(name.replace(/^(UHS|SCH) D OF /, "").replace(/ \([^)]*\)/, "").replace(/ U HIGH$/, " UNION HIGH")).replace(/^D C /, "D.C. ")} School District`;
+      return `${capInner(titleCase(name.replace(/^(UHS|SCH) D OF /, "").replace(/ \([^)]*\)/, "").replace(/ U HIGH$/, " UNION HIGH"))).replace(/^D C /, "D.C. ")} School District`;
     case "municipal":
       return `${titleCase(muniType)} of ${titleCase(name)}`;
     case "county":
       return `${countyName(name)} County`;
     case "technical":
-      return titleCase(name.replace(/ [A-Z]{4}$/, "")).replace(/-[a-z]/g, (m) => m.toUpperCase());
+      return capInner(titleCase(name.replace(/ [A-Z]{4}$/, "")));
     default:
-      return titleCase(name);
+      return capInner(titleCase(name));
   }
 }
 
@@ -157,22 +158,36 @@ export function jurisdictionSplit(district) {
 }
 
 // A county's latest taxes by kind of jurisdiction, over the same districts as
-// toplines' taxCollected, so the parts sum to it. Null when nothing can be split.
+// toplines' taxCollected, so the parts sum to it. Each part lists the
+// governments in it, largest first; taxes that can't be split list their
+// districts instead. Null when nothing can be split.
 export function countySplit(snapshots) {
   const taxed = snapshots.filter((s) => s.status === "active" && s.fin?.taxIncrement);
-  const amounts = {};
-  for (const { fin } of taxed) {
-    const parts = fin.jurisdictions ?? [{ kind: "undivided", amount: fin.taxIncrement }];
-    for (const { kind, amount } of parts) amounts[kind] = (amounts[kind] ?? 0) + amount;
+  const byKind = {};
+  const add = (kind, label, amount) => {
+    byKind[kind] ??= {};
+    byKind[kind][label] = (byKind[kind][label] ?? 0) + amount;
+  };
+  for (const { fin, municipality, muniType, tidNumber } of taxed) {
+    if (fin.jurisdictions) {
+      for (const j of fin.jurisdictions) add(j.kind, jurisdictionLabel(j, muniType), j.amount);
+    } else {
+      add("undivided", `${titleCase(municipality)} TID ${tidNumber.replace(/^0+/, "")}`, fin.taxIncrement);
+    }
   }
-  const kinds = JURISDICTION_ORDER.filter((kind) => amounts[kind]);
+  const kinds = JURISDICTION_ORDER.filter((kind) => byKind[kind]);
   if (!kinds.length) return null;
-  if (amounts.undivided) kinds.push("undivided");
+  if (byKind.undivided) kinds.push("undivided");
   return {
     year: Math.max(...taxed.map((s) => s.fin.year)),
     total: taxed.reduce((sum, s) => sum + s.fin.taxIncrement, 0),
     crossCounty: taxed.filter((s) => s.crossCounty).length,
-    parts: kinds.map((kind) => ({ kind, amount: amounts[kind] })),
+    parts: kinds.map((kind) => {
+      const members = Object.entries(byKind[kind])
+        .map(([label, amount]) => ({ label, amount }))
+        .sort((a, b) => b.amount - a.amount);
+      return { kind, amount: members.reduce((sum, m) => sum + m.amount, 0), members };
+    }),
   };
 }
 

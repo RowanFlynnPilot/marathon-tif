@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { useWidth } from "./District.jsx";
 import { moneyCompact, share } from "./scorecard.js";
 
@@ -9,21 +10,118 @@ const LABELS = {
   special: "Special districts",
   undivided: "Not divided",
 };
+const TOP = 64, H = 284, GAP = 3; // each column's share and name stand above it
+const TIP_W = 272, LISTED = 5;
+
+const textWidth = (text) => text.length * 6.9;
+
+// A column per kind of government, as wide as its share of the taxes, stacked
+// with the governments in it, so every area is to one scale.
+function columns(split, width) {
+  const usable = width - GAP * (split.parts.length - 1);
+  const size = width < 560 ? 24 : 38;
+  let x = 0;
+  return split.parts.map((p) => {
+    const w = (p.amount / split.total) * usable;
+    const col = { ...p, x, w, size, text: w >= size * 2, named: w >= textWidth(LABELS[p.kind]) };
+    x += w + GAP;
+    let y = TOP;
+    col.cells = p.members.map((m) => {
+      const cell = { ...m, y, h: (m.amount / p.amount) * (H - TOP) };
+      y += cell.h;
+      cell.labeled = cell.h >= 20 && textWidth(m.label) + 24 <= w;
+      return cell;
+    });
+    return col;
+  });
+}
+
+function Tip({ col, total, label, style }) {
+  const listed = col.members.slice(0, LISTED);
+  const here = col.members.find((m) => m.label === label);
+  if (!listed.includes(here)) listed.splice(-1, 1, here);
+  const more = col.members.length - listed.length;
+  return (
+    <div className={`charttip ctip btip split--${col.kind}`} style={style}>
+      <span className="ctip__name">{col.members.length > 1 ? LABELS[col.kind] : here.label}</span>
+      <div className="btip__total">
+        <span className="ctip__share">{share(col.amount, total)}</span>
+        <span><b>{moneyCompact(col.amount)}</b> of {moneyCompact(total)}</span>
+      </div>
+      {col.members.length > 1 && (
+        <ul className="btip__list">
+          {listed.map((m) => (
+            <li key={m.label} className={m === here ? "btip__on" : undefined}>
+              <span>{m.label}</span><b>{moneyCompact(m.amount)}</b>
+              <i style={{ width: `${(m.amount / col.members[0].amount) * 100}%` }} />
+            </li>
+          ))}
+        </ul>
+      )}
+      {more > 0 && <span className="btip__more">and {more} more</span>}
+    </div>
+  );
+}
+
+// One kind's figures, opening to everyone in it: the keyboard, touch and
+// screen-reader route to what the chart shows.
+function Row({ part: { kind, amount, members }, total, ...hover }) {
+  const several = members.length > 1;
+  const figures = (
+    <>
+      <span className="band__label">{LABELS[kind]}</span>
+      <span className="band__largest">
+        {several ? `Largest: ${members[0].label}, ${moneyCompact(members[0].amount)}` : members[0].label}
+      </span>
+      <span className="band__amount">{moneyCompact(amount)}</span>
+      <span className="band__pct">{share(amount, total)}</span>
+    </>
+  );
+  const className = `band__row split--${kind}`;
+  if (!several) return <div className={className} {...hover}><div className="band__head">{figures}</div></div>;
+  return (
+    <details className={className} {...hover}>
+      <summary className="band__head">{figures}<span className="district__mark" aria-hidden="true" /></summary>
+      <ul>
+        {members.map((m) => (
+          <li key={m.label}><span>{m.label}</span><span className="band__fig">{moneyCompact(m.amount)}</span></li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+// Beside the column where a side has room, under the chart where none does.
+function tipSpot({ x, w }, width) {
+  if (x + w + 12 + TIP_W <= width) return { left: x + w + 12, top: TOP, transform: "none" };
+  if (x - 12 - TIP_W >= 0) return { left: x - 12 - TIP_W, top: TOP, transform: "none" };
+  return { left: Math.min(Math.max(x + w / 2, TIP_W / 2), width - TIP_W / 2), top: H + 8 };
+}
 
 // Whose tax rates made up the year's taxes, across a county's districts.
 export default function TaxBand({ split }) {
   const [ref, width] = useWidth();
-  const h = 104, gap = 3;
-  const usable = width - gap * (split.parts.length - 1);
-  let x = 0;
-  const segments = split.parts.map((p) => {
-    const w = (p.amount / split.total) * usable;
-    const x0 = x;
-    x += w + gap;
-    return { ...p, x: x0, w };
-  });
-  const size = width < 560 ? 24 : 38;
+  const [hover, setHover] = useState(null); // {kind, label}; a row sets only the kind
+  const cols = width > 0 ? columns(split, width) : [];
+  const col = hover && cols.find((c) => c.kind === hover.kind);
+  const cell = col?.cells.find((c) => c.label === hover.label);
   const undivided = split.parts.some((p) => p.kind === "undivided");
+
+  // A tap leaves the tooltip up until the next one somewhere else.
+  useEffect(() => {
+    if (!cell) return;
+    const away = (e) => { if (!ref.current.contains(e.target)) setHover(null); };
+    document.addEventListener("click", away);
+    return () => document.removeEventListener("click", away);
+  }, [cell]);
+
+  const point = (e) => {
+    const box = e.currentTarget.getBoundingClientRect();
+    const px = e.clientX - box.left, py = e.clientY - box.top;
+    const c = cols.find((o) => px <= o.x + o.w + GAP / 2) ?? cols.at(-1);
+    const m = c.cells.find((o) => py <= o.y + o.h) ?? c.cells.at(-1);
+    setHover({ kind: c.kind, label: m.label });
+  };
 
   return (
     <section className="band" aria-labelledby="band-title">
@@ -32,32 +130,44 @@ export default function TaxBand({ split }) {
         Each local government's {split.year - 1} tax rate applies to the increment,
         but the money it raised went to the districts in {split.year}.
       </p>
-      <div ref={ref} style={{ minHeight: h }}>
+      <div ref={ref} className="band__plot" style={{ minHeight: H }}>
         {width > 0 && (
-          <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="split__bar" aria-hidden="true">
-            {segments.map((s) => (
-              <g key={s.kind} className={`split--${s.kind}`}>
-                <rect x={s.x} width={s.w} height={h} />
-                {s.w >= size * 2.3 && (
-                  <text className="band__share" x={s.x + 12} y={h - 16} style={{ fontSize: size }}>
-                    {share(s.amount, split.total)}
+          <svg viewBox={`0 0 ${width} ${H}`} width="100%" className="split__bar" aria-hidden="true"
+            onPointerMove={(e) => e.pointerType !== "touch" && point(e)}
+            onPointerLeave={(e) => e.pointerType !== "touch" && setHover(null)}
+            onClick={point}>
+            {cols.map((c) => (
+              <g key={c.kind} className={`split--${c.kind} ${col && col !== c ? "band__dim" : ""}`}>
+                <rect x={c.x} y={TOP} width={c.w} height={H - TOP} />
+                {c.cells.slice(1).map((m) => (
+                  <line key={m.label} className="band__rule" x1={c.x} x2={c.x + c.w} y1={m.y} y2={m.y} />
+                ))}
+                {c.text && (
+                  <text className="band__share" x={c.x} y={TOP - 26} style={{ fontSize: c.size }}>
+                    {share(c.amount, split.total)}
                   </text>
                 )}
+                {c.named && <text className="band__kind" x={c.x} y={TOP - 8}>{LABELS[c.kind]}</text>}
+                {c.cells.filter((m) => m.labeled).map((m) => (
+                  <text key={m.label} className="band__name" x={c.x + 12} y={m.y + Math.min(m.h / 2, 18) + 4}>{m.label}</text>
+                ))}
               </g>
             ))}
+            {cell && (
+              <rect className={`band__ring split--${col.kind}`} x={col.x + 1.25} y={cell.y + 1.25}
+                width={Math.max(col.w - 2.5, 0)} height={Math.max(cell.h - 2.5, 0)} />
+            )}
           </svg>
         )}
+        {cell && <Tip col={col} total={split.total} label={cell.label} style={tipSpot(col, width)} />}
       </div>
-      <ul className="band__list">
+      <div className="band__rows">
         {split.parts.map((p) => (
-          <li key={p.kind}>
-            <span className={`split__swatch split--${p.kind}`} aria-hidden="true" />
-            <span className="band__label">{LABELS[p.kind]}</span>
-            <span className="band__fig">{moneyCompact(p.amount)}</span>
-            <span className="band__pct">{share(p.amount, split.total)}</span>
-          </li>
+          <Row key={p.kind} part={p} total={split.total}
+            onPointerEnter={(e) => e.pointerType !== "touch" && setHover({ kind: p.kind })}
+            onPointerLeave={(e) => e.pointerType !== "touch" && setHover(null)} />
         ))}
-      </ul>
+      </div>
       <p className="outlook__note">
         This is not what each would have received without the districts. State
         limits on local levies and state school aid also affect that.

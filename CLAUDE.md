@@ -75,10 +75,14 @@ headline and map tooltips (`zeroRevenueCount`); keep them all.
 
 `src/TaxBand.jsx`, under the county totals, splits the latest year's taxes by kind
 of jurisdiction (`countySplit`, over the same districts as the total above it).
-Keep its caveat: these are each jurisdiction's rates applied to the increment,
-not what it would have received without the districts. Taxes that can't be split
-show as "Not divided". No band where nothing was split (Bayfield, Forest, Iron,
-Marquette). County pages only: `index.json` has no split.
+Each kind is a column as wide as its share, stacked with the governments in it, so
+areas share one scale; the percent stands above the column because it is the
+kind's, not the largest government's. Hover or tap for the tooltip; the rows below
+open to the full list, which is the keyboard and screen-reader route. Keep its
+caveat: these are each jurisdiction's rates applied to the increment, not what it
+would have received without the districts. Taxes that can't be split show as "Not
+divided". No band where nothing was split (Bayfield, Forest, Iron, Marquette).
+County pages only: `index.json` has no split.
 
 The statewide page opens on `src/WisconsinMap.jsx`: counties shaded by the share
 of reported districts that are short, binned on the same whole percent the table
