@@ -62,17 +62,6 @@ export function useWidth() {
 // Both tabs, so switching doesn't move the page.
 const CHART_H = 240;
 
-function ChartTip({ x, width, children }) {
-  // Widest tooltip (bar chart, full-dollar figures) runs ~220px; keep its
-  // center far enough from the edges that it never bleeds out.
-  const left = width < 240 ? width / 2 : Math.min(Math.max(x, 112), width - 112);
-  return (
-    <div className="charttip" style={{ left }}>
-      {children}
-    </div>
-  );
-}
-
 // Thin labels when bands get tight (narrow phones): step 2, anchored so the
 // most recent year always keeps its label.
 function labelStep(gap) {
@@ -92,6 +81,19 @@ function gridValues(min, max) {
 
 const axisMoney = (v) => moneyCompact(v).replace(/\.?0+(?=[MB])/, "");
 
+function Grid({ min, max, x1, x2, y, rule }) {
+  return gridValues(min, max).map((v) => (
+    <g key={v} className={v === 0 ? "plot__zero" : "plot__grid"}>
+      <line x1={x1} x2={x2} y1={rule(v)} y2={rule(v)} />
+      <text x={x1 - 10} y={y(v)} dy="0.35em" textAnchor="end">{axisMoney(v)}</text>
+    </g>
+  ));
+}
+
+// The hovered year is always named; neighbors it would crowd step aside.
+const shownYears = (n, step, hover) => (i) =>
+  i === hover || ((n - 1 - i) % step === 0 && (hover === null || Math.abs(hover - i) >= step));
+
 function IncrementChart({ values }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);
@@ -110,10 +112,7 @@ function IncrementChart({ values }) {
   const end = n - 1;
   const peak = figs.indexOf(max);
   const showPeak = moneyCompact(max) !== moneyCompact(figs[end]) && max > 0;
-  const step = labelStep(gap);
-  // The hovered year is always named; neighbors it would crowd step aside.
-  const yearShown = (i) =>
-    i === hover || ((end - i) % step === 0 && (hover === null || Math.abs(hover - i) >= step));
+  const yearShown = shownYears(n, labelStep(gap), hover);
   const onMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
     setHover(Math.max(0, Math.min(end, Math.round((e.clientX - rect.left - left) / gap))));
@@ -122,21 +121,16 @@ function IncrementChart({ values }) {
     <div ref={ref} className="chartbox" style={{ minHeight: h }}
       onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
       {width > 0 && (
-        <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="incr" role="img"
+        <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="plot" role="img"
           aria-label={`Increment ${values[0].year} to ${values[end].year}`}>
-          {gridValues(min, max).map((v) => (
-            <g key={v} className={v === 0 ? "incr__zero" : "incr__grid"}>
-              <line x1={left} x2={x(end)} y1={rule(v)} y2={rule(v)} />
-              <text x={left - 10} y={y(v)} dy="0.35em" textAnchor="end">{axisMoney(v)}</text>
-            </g>
-          ))}
+          <Grid min={min} max={max} x1={left} x2={x(end)} y={y} rule={rule} />
           <g className="incr__series">
             <polygon points={`${x(0)},${y(0)} ${line} ${x(end)},${y(0)}`} />
             <polyline points={line} />
           </g>
           {values.map((v, i) => yearShown(i) && (
             <text key={v.year} x={x(i)} y={h - 8} textAnchor="middle"
-              className={hover === i ? "incr__year--on" : undefined}>
+              className={hover === i ? "plot__year--on" : undefined}>
               {v.year}
             </text>
           ))}
@@ -165,67 +159,64 @@ function IncrementChart({ values }) {
   );
 }
 
+// The figures above the bars are the legend too: the latest year's, or the
+// hovered one's.
 function FinanceBars({ financials }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);
-  const h = CHART_H, pad = 12, top = 52, bottom = 24;
+  const h = CHART_H - 30, top = 12, bottom = 30, left = width < 480 ? 46 : 56;
   const n = financials.length;
-  const max = Math.max(
-    ...financials.map((f) => Math.max(f.taxIncrement, f.debtPrincipal + f.debtInterest)),
-    1
-  );
-  const band = (width - 2 * pad) / n;
-  const bh = (v) => ((h - top - bottom) * v) / max;
+  const debt = (f) => f.debtPrincipal + f.debtInterest;
+  const max = Math.max(...financials.map((f) => Math.max(f.taxIncrement, debt(f))));
+  const band = (width - left) / n;
+  const bar = Math.min(band * 0.36, 40);
+  const mid = (i) => left + (i + 0.5) * band;
+  const y = (v) => h - bottom - (v / (max || 1)) * (h - top - bottom);
+  const rule = (v) => Math.round(y(v)) + 0.5;
+  const shown = financials[hover ?? n - 1];
+  const yearShown = shownYears(n, labelStep(band), hover);
   const onMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    setHover(Math.max(0, Math.min(n - 1, Math.floor((e.clientX - rect.left - pad) / band))));
+    setHover(Math.max(0, Math.min(n - 1, Math.floor((e.clientX - rect.left - left) / band))));
   };
-  const hovered = hover !== null ? financials[hover] : null;
   return (
-    <div ref={ref} className="chartbox" style={{ minHeight: h }}
-      onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
-      {width > 0 && (
-        <>
-          <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="finbars" role="img"
+    <>
+      <dl className="finkey">
+        <div className="finkey__incr">
+          <dt>{shown.year} tax increment</dt>
+          <dd>{money(shown.taxIncrement)}</dd>
+        </div>
+        <div className="finkey__debt">
+          <dt>{shown.year} debt service</dt>
+          <dd>{money(debt(shown))}</dd>
+        </div>
+      </dl>
+      <div ref={ref} className="chartbox" style={{ minHeight: h }}
+        onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
+        {width > 0 && (
+          <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="plot" role="img"
             aria-label="Tax increment collected vs. debt service by year">
-            {hover !== null && (
-              <rect className="finbars__hi" x={pad + hover * band} width={band}
-                y={top - 8} height={h - bottom - top + 8} />
-            )}
-            {financials.map((f, i) => {
-              const x0 = pad + i * band;
-              const debt = f.debtPrincipal + f.debtInterest;
-              return (
-                <g key={f.year}>
-                  <rect className="finbars__incr" x={x0 + band * 0.14} width={band * 0.34}
-                    y={h - bottom - bh(f.taxIncrement)} height={bh(f.taxIncrement)} />
-                  <rect className="finbars__debt" x={x0 + band * 0.52} width={band * 0.34}
-                    y={h - bottom - bh(debt)} height={bh(debt)} />
-                  {(n - 1 - i) % labelStep(band) === 0 && (
-                    <text x={x0 + band / 2} y={h - 8} textAnchor="middle">
-                      {f.year}
-                    </text>
-                  )}
+            <Grid min={0} max={max} x1={left} x2={width} y={y} rule={rule} />
+            <g className="finbars">
+              {financials.map((f, i) => (
+                <g key={f.year} className={hover !== null && hover !== i ? "finbars--dim" : undefined}>
+                  <rect className="finbars__incr" x={mid(i) - bar - 1} width={bar}
+                    y={y(f.taxIncrement)} height={h - bottom - y(f.taxIncrement)} />
+                  <rect className="finbars__debt" x={mid(i) + 1} width={bar}
+                    y={y(debt(f))} height={h - bottom - y(debt(f))} />
                 </g>
-              );
-            })}
+              ))}
+            </g>
+            {financials.map((f, i) => yearShown(i) && (
+              <text key={f.year} x={mid(i)} y={h - 8} textAnchor="middle"
+                className={hover === i ? "plot__year--on" : undefined}>
+                {f.year}
+              </text>
+            ))}
           </svg>
-          {hovered && (
-            <ChartTip x={pad + hover * band + band / 2} width={width}>
-              <span className="charttip__year">{hovered.year}</span>
-              <span className="charttip__row">
-                <span className="key key--incr">tax increment</span>
-                {money(hovered.taxIncrement)}
-              </span>
-              <span className="charttip__row">
-                <span className="key key--debt">debt service</span>
-                {money(hovered.debtPrincipal + hovered.debtInterest)}
-              </span>
-            </ChartTip>
-          )}
-        </>
-      )}
-    </div>
+        )}
+      </div>
+    </>
   );
 }
 
@@ -263,10 +254,6 @@ function ChartTabs({ snap }) {
         <figure role={hasSpark ? "tabpanel" : undefined} id={panelId}
           aria-labelledby={hasSpark ? tabId : undefined}>
           <FinanceBars financials={snap.financials} />
-          <figcaption>
-            <span className="key key--incr">tax increment</span> vs{" "}
-            <span className="key key--debt">debt service</span>, by year
-          </figcaption>
         </figure>
       )}
     </div>

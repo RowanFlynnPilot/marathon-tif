@@ -511,33 +511,41 @@ body {
 
 .chartbox { position: relative; touch-action: pan-y; }
 
-.incr { width: 100%; height: auto; display: block; overflow: visible; }
-.incr text { font: 11px var(--mono); fill: var(--ink-soft); }
-.incr__grid line { stroke: var(--rule); }
-.incr__zero line { stroke: var(--ink); stroke-width: 1; }
+.plot { width: 100%; height: auto; display: block; overflow: visible; }
+.plot text { font: 11px var(--mono); fill: var(--ink-soft); }
+.plot__grid line { stroke: var(--rule); }
+.plot__zero line { stroke: var(--ink); stroke-width: 1; }
 .incr__series polygon { fill: var(--teal); fill-opacity: 0.16; }
 .incr__series polyline { fill: none; stroke: var(--teal-deep); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
 .incr__peak circle { fill: var(--paper); stroke: var(--teal-deep); stroke-width: 2; }
-.incr .incr__peak text { font: 600 12px var(--mono); fill: var(--ink); }
+.plot .incr__peak text { font: 600 12px var(--mono); fill: var(--ink); }
 .incr__end circle, .incr__hover circle { fill: var(--teal-deep); stroke: var(--paper); stroke-width: 2.5; }
-.incr .incr__end text { font: 800 19px var(--display); letter-spacing: -0.02em; fill: var(--ink); }
+.plot .incr__end text { font: 800 19px var(--display); letter-spacing: -0.02em; fill: var(--ink); }
 .incr__hover line { stroke: var(--ink); stroke-width: 1; }
-.incr .incr__hover text { font: 600 14px var(--mono); fill: var(--ink); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; paint-order: stroke; }
-.incr .incr__year--on { font-weight: 600; fill: var(--ink); }
+.plot .incr__hover text { font: 600 14px var(--mono); fill: var(--ink); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; paint-order: stroke; }
+.plot .plot__year--on { font-weight: 600; fill: var(--ink); }
 
-/* The line draws itself once, left to right, and then its latest figure lands. */
+/* The line draws itself once, left to right, and then its latest figure lands;
+   the bars rise from $0. */
 @media (prefers-reduced-motion: no-preference) {
   .incr__series { animation: incr-draw 0.7s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
+  .finbars { animation: bars-rise 0.6s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
   .incr__peak, .incr__end { animation: incr-land 0.25s ease-out 0.55s backwards; }
 }
 @keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }
+@keyframes bars-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
 @keyframes incr-land { from { opacity: 0; } }
 
-.finbars { width: 100%; height: auto; display: block; }
 .finbars__incr { fill: var(--teal); }
 .finbars__debt { fill: var(--brick); }
-.finbars__hi { fill: rgba(58, 134, 124, 0.08); }
-.finbars text { font: 11px var(--mono); fill: var(--ink-soft); }
+.finbars--dim { opacity: 0.35; }
+
+.finkey { display: flex; gap: 32px; height: 54px; margin: 0; }
+.finkey dt { font-size: 12px; line-height: 18px; color: var(--ink-soft); }
+.finkey dt::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
+.finkey__incr dt::before { background: var(--teal); }
+.finkey__debt dt::before { background: var(--brick); }
+.finkey dd { margin: 0; font: 800 19px/24px var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 
 .charttip {
   position: absolute;
@@ -571,9 +579,6 @@ body {
   font-size: 12.5px;
 }
 
-.key { font-weight: 600; }
-.key--incr { color: var(--teal-deep); }
-.key--debt { color: var(--brick); }
 
 /* taxes by jurisdiction: dark and light fills alternate so neighbors separate
    by lightness, not hue; brick stays reserved for Short and debt */
@@ -717,5 +722,5 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .sortbtn, .tabbtn, .copylink, .retry { padding: 8px 14px; }
   .controls__closed { padding: 6px 0; }
   .charttip__row { font-size: 11.5px; }
-  .incr .incr__end text { font-size: 15px; }
+  .plot .incr__end text { font-size: 15px; }
 }
