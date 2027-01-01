@@ -294,20 +294,15 @@ body {
   background: var(--paper);
   border: 1px solid var(--rule);
   border-radius: 999px;
-  padding: 5px 12px;
-  width: 170px;
+  padding: 5px 14px;
+  height: 40px;
+  width: 210px;
 }
 .controls__filter::placeholder { color: var(--ink-soft); }
 
-.controls__closed {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12.5px;
-  color: var(--ink-soft);
-  cursor: pointer;
-}
-.controls__closed input { accent-color: var(--teal); }
+.controls__sortby { display: none; } /* phones only: wider tables sort by heading */
+.filters button { padding: 0 14px; white-space: nowrap; }
+.filters__count { margin-left: 3px; font: 500 12.5px var(--mono); }
 
 /* ---- tax band ---- */
 
@@ -454,37 +449,50 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
 /* ---- scorecard rows ---- */
 
 .board {
-  --cols: minmax(0, 1fr) 88px 64px 66px 164px 76px 50px 10px;
+  --cols: minmax(0, 1fr) 72px 80px 62px 136px 72px 88px 10px;
   border-bottom: 1px solid var(--rule);
 }
 .board__head, .district__row { display: grid; grid-template-columns: var(--cols); gap: 12px; }
 .board__head {
   align-items: end;
-  padding: 0 12px 6px 16px;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.25;
-  color: var(--ink-soft);
+  padding: 0 14px 0 22px;
+  border-bottom: 3px solid var(--ink);
 }
+.board__sort {
+  position: relative;
+  padding: 8px 0;
+  font: 600 12.5px/1.25 var(--body);
+  color: var(--ink-soft);
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.board__sort:hover, .board__sort[aria-pressed="true"] { color: var(--ink); }
+.board__sort[aria-pressed="true"] { font-weight: 700; }
+/* Beside the label, so sorting never shifts a heading. */
+.board__arrow { margin-left: 4px; }
+.board__num .board__arrow { position: absolute; right: 100%; margin: 0 3px 0 0; }
 .board__span { grid-column: span 2; }
-.board__head > :nth-child(3) { white-space: nowrap; }
-.board__num, .cell--num, .cell--balance .cell__fig { text-align: right; }
+.board__sort { white-space: nowrap; }
+.board__sort.board__num, .cell--num, .cell--balance .cell__fig { text-align: right; }
 .board__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
 
 .district {
   background: var(--paper);
   border-top: 1px solid var(--rule);
-  border-left: 4px solid var(--teal);
+  border-left: 8px solid var(--teal);
 }
-.district--short { border-left-color: var(--brick); }
+.board__head + .district { border-top: 0; }
+.district--short { border-left-color: var(--brick); background: #fcf5ee; }
 .district--closing, .district--closed { border-left-color: var(--ink-soft); }
 .district--closed { opacity: 0.82; }
 
 .district__row {
   align-items: center;
   width: 100%;
-  min-height: 42px;
-  padding: 5px 12px;
+  min-height: 54px;
+  padding: 7px 14px;
   background: none;
   border: 0;
   font: inherit;
@@ -496,9 +504,9 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
 .district__row:hover { background: rgba(58, 134, 124, 0.06); }
 
 .cell { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.cell--balance { display: grid; grid-template-columns: 1fr 62px; align-items: center; gap: 8px; }
+.cell--balance { display: grid; grid-template-columns: 1fr 64px; align-items: center; gap: 8px; }
 
-.cell__muni { font-weight: 700; line-height: 1.25; }
+.cell__muni { font-size: 16px; font-weight: 700; line-height: 1.25; }
 .cell__place { font-size: 12.5px; line-height: 1.25; color: var(--ink-soft); }
 .cell__none, .cell__year, .cell__term { font-size: 11.5px; line-height: 1.25; color: var(--ink-soft); }
 
@@ -540,8 +548,20 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
   font-variant-numeric: tabular-nums;
 }
 
+.cell__fig--lead { font: 900 18px/1.2 var(--display); letter-spacing: -0.03em; white-space: nowrap; }
+
 .cell--verdict { align-items: flex-start; }
 .cell__term { font-family: var(--mono); }
+.cell--life .cell__term { font-size: 13px; color: var(--ink); }
+
+/* Each district's years on one shared calendar. */
+.cell--life { display: flex; flex-direction: column; gap: 5px; }
+.life { position: relative; height: 6px; --life: var(--teal); }
+.district--short .life { --life: var(--brick); }
+.district--closing .life, .district--closed .life { --life: var(--ink-soft); }
+.life__left, .life__gone { position: absolute; inset-block: 0; border-radius: 3px; background: var(--life); }
+.life__left { opacity: 0.28; }
+.life__today { position: absolute; inset-block: -3px; width: 2px; margin-left: -1px; background: var(--ink); }
 
 .chip {
   font-size: 10.5px;
@@ -878,7 +898,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 
 /* Narrow story columns: the signed figure carries the outlook. */
 @media (max-width: 800px) {
-  .board { --cols: minmax(0, 1fr) 72px 62px 66px 66px 74px 48px 10px; }
+  .board { --cols: minmax(0, 1fr) 52px 76px 62px 64px 72px 62px 10px; }
   .board__head, .district__row { gap: 10px; }
   .cell--balance { display: flex; align-items: stretch; }
   .balance { display: none; }
@@ -889,24 +909,33 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .masthead__eyebrow { letter-spacing: 0.08em; }
   .ledger { grid-template-columns: 1fr; }
   .board__head { display: none; }
+  .controls__sortby { display: flex; flex: 1; }
+  .controls__sortby select { flex: 1; min-width: 0; }
+  .filters { width: 100%; }
+  .filters button { flex: 1; padding: 0 2px; line-height: 1.2; font-size: 13px; }
+  .filters__count { display: block; margin: 0; }
   .district__row {
-    grid-template-columns: 72px 1fr 1fr 1fr 10px;
+    grid-template-columns: 52px 1.22fr 1fr 1.02fr 10px;
     grid-template-areas:
       "name name verdict term mark"
-      "trend inc tax outlook outlook";
+      "trend inc tax outlook outlook"
+      "life life life life life";
     gap: 6px 10px;
     padding: 10px 12px;
   }
   .cell--name { grid-area: name; }
+  .cell__muni { font-size: 15px; }
   .cell--verdict { grid-area: verdict; align-items: flex-end; }
+  .cell--life { display: contents; }
   .cell__term { grid-area: term; }
+  .life { grid-area: life; margin: 5px 0 3px; }
   .district__mark { grid-area: mark; }
   .trend { grid-area: trend; }
   .cell--balance { grid-area: outlook; gap: 2px; }
   .cell--num, .cell--balance .cell__fig { text-align: left; }
   .cell__label, .cell__to { position: static; width: auto; height: auto; clip-path: none; }
   .cell__year { display: none; } /* the label has the year */
-  .cell__label { font-size: 11.5px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
+  .cell__label { font-size: 11px; white-space: nowrap; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
   .detail__figures { grid-template-columns: repeat(2, 1fr); }
   .deal__terms > div { grid-template-columns: 1fr; gap: 0; }
   /* 16px stops iOS auto-zooming the page when the input gains focus */
@@ -936,8 +965,9 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .ranking thead .ranking__num { white-space: normal; }
   /* Big enough for a thumb. */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 0 14px; }
-  .sortbtn, .tabbtn, .copylink, .retry, .returnbtn, .controls__filter, .controls__closed, .picker select { min-height: 44px; }
+  .sortbtn, .tabbtn, .copylink, .retry, .returnbtn, .controls__filter, .picker select { min-height: 44px; }
   .views button, .years__play { height: 44px; }
+  .board { border-top: 3px solid var(--ink); }
   .years__track input { height: 44px; margin: -10px 0; }
   .ranking__county { min-height: 44px; margin: -8px 0; }
   .plot .incr__end text { font-size: 15px; }
@@ -948,5 +978,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   .masthead__eyebrow { font-size: 10px; letter-spacing: 0.04em; }
   .years__ticks > span { font-size: 10px; }
   .years__ticks > :nth-last-child(even):not(.years__tick--on) { visibility: hidden; }
-  .district__row { grid-template-columns: 44px 1fr 1fr 1fr 10px; }
+  .district__row { grid-template-columns: 40px 1.35fr 1fr 1.1fr 10px; }
+  .cell__fig--lead { font-size: 15px; }
+  .cell__label { white-space: normal; }
+  .chip { padding: 2px 5px; letter-spacing: 0.04em; }
 }

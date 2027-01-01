@@ -216,6 +216,28 @@ export function sortSnapshots(pool, sortKey, flip) {
   });
 }
 
+export const sortDescends = (sortKey, flip) => SORTS[sortKey].desc === (flip === 1);
+
+// The calendar the table's end-date bars share: first creation to last
+// scheduled end, in milliseconds. Null where no district has filed its dates.
+const hasLife = (s) => Boolean(s.createdDate && s.terminationDate && !s.staleTermDate);
+export function lifeSpan(snapshots) {
+  const dated = snapshots.filter(hasLife);
+  if (dated.length === 0) return null;
+  return [
+    Math.min(...dated.map((s) => Date.parse(s.createdDate))),
+    Math.max(...dated.map((s) => Date.parse(s.terminationDate))),
+  ];
+}
+
+// One district's place on that calendar, as percents.
+export function lifeBar(snap, [from, to]) {
+  if (!hasLife(snap)) return null;
+  const at = (ms) => ((Math.min(Math.max(ms, from), to) - from) / (to - from)) * 100;
+  const start = at(Date.parse(snap.createdDate)), end = at(Date.parse(snap.terminationDate)), today = at(Date.now());
+  return { start, end, today, gone: Math.min(Math.max(today, start), end) };
+}
+
 const dollarsFull = new Intl.NumberFormat("en-US", {
   style: "currency",
   currency: "USD",

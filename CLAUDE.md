@@ -96,8 +96,11 @@ on record, hence 71 counties in the data and 72 on the map. County pages offer
 "Return to state map" only to readers who have been there this visit, so the
 published Marathon embed opens without it.
 
-Districts are one joined table under a single header; phones drop the header and
-label each figure. Each row has a trend line of its increment: all lines share
+Districts are one joined table under a single header whose headings sort it; phones
+drop the header for a sort menu and label each figure. The filter shows one group at
+a time (All is every active district), and Closed is the only view with terminated
+ones. The bar under "Ends" runs from creation to scheduled end on one calendar per
+county (`lifeSpan`, `lifeBar` in `scorecard.js`), marked at today. Each row has a trend line of its increment: all lines share
 the county's years but not a height scale, and the note under the table says so.
 Above 800px each row also echoes the opening chart: the shared-scale diverging
 balance bar (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).

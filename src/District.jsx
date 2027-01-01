@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Arithmetic from "./Arithmetic.jsx";
-import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, share, titleCase } from "./scorecard.js";
+import { VERDICTS, countyName, jurisdictionSplit, lifeBar, money, moneyCompact, multiple, share, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
 import { bringIntoView } from "./embed.js";
 import annotations from "./annotations.json";
@@ -350,13 +350,14 @@ function Lifecycle({ createdDate, terminationDate }) {
   );
 }
 
-export default function District({ snap, county, agreements, maxAbsOutlook, taxYear, request }) {
+export default function District({ snap, county, agreements, maxAbsOutlook, life, taxYear, request }) {
   const [open, setOpen] = useState(Boolean(request));
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
   const judged = snap.verdict === "ahead" || snap.verdict === "short";
   const unsplit = county.unsplit.find((u) => u.id === snap.id && u.year === snap.fin?.year);
   const split = unsplit ? null : jurisdictionSplit(snap);
+  const bar = life && lifeBar(snap, life);
   const rootRef = useRef(null);
 
   // Asked for by a deep link or the opening chart: open first, then bring into
@@ -388,7 +389,7 @@ export default function District({ snap, county, agreements, maxAbsOutlook, taxY
         <TrendLine values={snap.values} years={county.valueYears} />
         <div className="cell cell--num">
           <span className="cell__label">Increment</span>
-          <span className="cell__fig">{moneyCompact(snap.increment)}</span>
+          <span className="cell__fig cell__fig--lead">{moneyCompact(snap.increment)}</span>
         </div>
         <div className="cell cell--num">
           <span className="cell__label">{snap.fin ? `${snap.fin.year} taxes` : "Taxes"}</span>
@@ -407,15 +408,24 @@ export default function District({ snap, county, agreements, maxAbsOutlook, taxY
             ? <span className={`chip chip--${snap.verdict}`}>{verdict.label}</span>
             : <span className="cell__none">No annual report yet</span>}
         </div>
-        <span className="cell__term">
-          {snap.fin && (snap.staleTermDate
-            ? `last filed ${snap.lastReportYear}`
-            : (
-              <>
-                <span className="cell__to">{snap.status === "terminated" ? "closed " : "to "}</span>
-                {snap.termYear ?? "—"}
-              </>
-            ))}
+        <span className="cell--life">
+          <span className="cell__term">
+            {snap.fin && (snap.staleTermDate
+              ? `last filed ${snap.lastReportYear}`
+              : (
+                <>
+                  <span className="cell__to">{snap.status === "terminated" ? "closed " : "to "}</span>
+                  {snap.termYear ?? "—"}
+                </>
+              ))}
+          </span>
+          {bar && (
+            <span className="life" aria-hidden="true">
+              <span className="life__left" style={{ left: `${bar.start}%`, right: `${100 - bar.end}%` }} />
+              <span className="life__gone" style={{ left: `${bar.start}%`, right: `${100 - bar.gone}%` }} />
+              <span className="life__today" style={{ left: `${bar.today}%` }} />
+            </span>
+          )}
         </span>
         <span className="district__mark" aria-hidden="true" />
       </button>

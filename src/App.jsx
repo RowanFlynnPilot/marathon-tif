@@ -4,7 +4,7 @@ import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import TaxBand from "./TaxBand.jsx";
 import badge from "./wpr-badge.png";
-import { apDate, countyName, countySplit, moneyCompact, snapshot, sortSnapshots, toplines } from "./scorecard.js";
+import { apDate, countyName, countySplit, lifeSpan, moneyCompact, snapshot, sortDescends, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
@@ -36,12 +36,21 @@ const fetchCounty = async (slug) => {
 // How long a county takes to fill the map; the transition is in styles.css.
 const ZOOM_MS = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 800;
 
+// Phones have no headings to sort by, so they get these in a menu.
 const SORT_LABELS = {
-  increment: "Increment",
-  taxIncrement: "Taxes collected",
-  outlook: "Outlook",
-  term: "Termination",
-  district: "District",
+  increment: "Largest increment",
+  taxIncrement: "Most taxes collected",
+  outlook: "Furthest short",
+  term: "Ending soonest",
+  district: "Name",
+};
+
+const FILTERS = {
+  active: { label: "All", keeps: (s) => s.status === "active" },
+  short: { label: "Short", keeps: (s) => s.verdict === "short" },
+  ahead: { label: "Ahead", keeps: (s) => s.verdict === "ahead" },
+  closing: { label: "Closing", keeps: (s) => s.verdict === "closing" },
+  closed: { label: "Closed", keeps: (s) => s.status === "terminated" },
 };
 
 export default function App() {
@@ -58,7 +67,7 @@ export default function App() {
   const [error, setError] = useState(null);
   const [sort, setSort] = useState("increment");
   const [sortDir, setSortDir] = useState(1);
-  const [showClosed, setShowClosed] = useState(false);
+  const [filter, setFilter] = useState("active");
   const [query, setQuery] = useState("");
   // The district to open and bring into view: a deep link's, then whichever one
   // the reader picks in the chart.
@@ -66,9 +75,9 @@ export default function App() {
 
   // A deep link to a terminated district would otherwise land on nothing.
   useEffect(() => {
-    if (!data || !deepLinkId) return;
-    const target = data.districts.find((d) => d.id === deepLinkId);
-    if (target && target.status === "terminated") setShowClosed(true);
+    if (!data || !request) return;
+    const target = data.districts.find((d) => d.id === request.id);
+    if (target && target.status === "terminated") setFilter("closed");
   }, [data]);
 
   const [attempt, setAttempt] = useState(0);
@@ -99,6 +108,7 @@ export default function App() {
     const query = slug === DEFAULT_COUNTY ? "" : `?county=${slug}`;
     window.history.replaceState(null, "", window.location.pathname + query);
     setQuery("");
+    setFilter("active");
     setRequest(null);
     if (slug === STATEWIDE) setSeenMap(true);
     setSelected(slug);
@@ -125,8 +135,7 @@ export default function App() {
     [data]
   );
 
-  const shown = useMemo(() => {
-    let pool = showClosed ? snaps : snaps.filter((s) => s.status === "active");
+  const found = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (q) {
       // A query ending in a digit must end at a digit boundary, so "tid 1"
@@ -134,12 +143,16 @@ export default function App() {
       const re = new RegExp(
         q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (/\d$/.test(q) ? "(?!\\d)" : "")
       );
-      pool = pool.filter((s) =>
+      return snaps.filter((s) =>
         re.test(`${s.municipality} tid ${s.tidNumber.replace(/^0+/, "")}`.toLowerCase())
       );
     }
-    return sortSnapshots(pool, sort, sortDir);
-  }, [snaps, sort, sortDir, showClosed, query]);
+    return snaps;
+  }, [snaps, query]);
+  const shown = useMemo(
+    () => sortSnapshots(found.filter(FILTERS[filter].keeps), sort, sortDir),
+    [found, filter, sort, sortDir]
+  );
 
   const picker = index && (
     <label className="picker">
@@ -235,8 +248,23 @@ export default function App() {
   const split = countySplit(snaps);
   const top = toplines(snaps, data.valueYears[1]);
   const maxAbsOutlook = Math.max(
-    ...shown.map((s) => Math.abs(s.outlook ?? 0)),
+    ...snaps.map((s) => Math.abs(s.outlook ?? 0)),
     1
+  );
+  const life = lifeSpan(snaps.filter((s) => (s.status === "terminated") === (filter === "closed")));
+  const filters = Object.entries(FILTERS).filter(([, f]) => snaps.some(f.keeps));
+  const heading = (key, label, className) => (
+    <button
+      className={`board__sort ${className ?? ""}`}
+      aria-pressed={sort === key}
+      onClick={() => {
+        setSortDir(sort === key ? -sortDir : 1);
+        setSort(key);
+      }}
+    >
+      {label}
+      {sort === key && <span className="board__arrow" aria-hidden="true">{sortDescends(key, sortDir) ? "↓" : "↑"}</span>}
+    </button>
   );
 
   return (
@@ -250,7 +278,7 @@ export default function App() {
         onSelect={(id) => {
           setQuery(""); // the filter may be hiding it
           // Past years in the chart include districts that have since closed.
-          if (snaps.find((s) => s.id === id).status === "terminated") setShowClosed(true);
+          setFilter(snaps.find((s) => s.id === id).status === "terminated" ? "closed" : "active");
           setRequest({ id });
         }}
       />
@@ -281,26 +309,22 @@ export default function App() {
       {split && <TaxBand split={split} />}
 
       <div className="controls">
-        <div className="controls__sorts" role="group" aria-label="Sort districts">
-          {Object.entries(SORT_LABELS).map(([key, label]) => (
-            <button
-              key={key}
-              className={`sortbtn ${sort === key ? "sortbtn--on" : ""}`}
-              onClick={() => {
-                if (sort === key) {
-                  setSortDir(-sortDir);
-                } else {
-                  setSort(key);
-                  setSortDir(1);
-                }
-              }}
-              aria-pressed={sort === key}
-            >
-              {label}
-              {sort === key && (sortDir === 1 ? " ↓" : " ↑")}
-            </button>
-          ))}
-        </div>
+        {filters.length > 1 && (
+          <div className="views filters" role="group" aria-label="Show districts">
+            {filters.map(([key, f]) => (
+              <button key={key} aria-pressed={key === filter}
+                onClick={() => { setRequest(null); setFilter(key); }}>
+                {f.label} <span className="filters__count">{found.filter(f.keeps).length}</span>
+              </button>
+            ))}
+          </div>
+        )}
+        <label className="picker controls__sortby">
+          <span className="picker__label">Sort</span>
+          <select value={sort} onChange={(e) => { setSort(e.target.value); setSortDir(1); }}>
+            {Object.entries(SORT_LABELS).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+          </select>
+        </label>
         <input
           type="search"
           className="controls__filter"
@@ -312,33 +336,24 @@ export default function App() {
             setQuery(e.target.value);
           }}
         />
-        <label className="controls__closed">
-          <input
-            type="checkbox"
-            checked={showClosed}
-            onChange={(e) => {
-              setRequest(null);
-              setShowClosed(e.target.checked);
-            }}
-          />
-          Show closed districts
-        </label>
       </div>
 
       <section className="board" aria-label="District scorecard">
         {shown.length === 0 && (
           <p className="loadstate">
-            {query.trim() ? `No districts match “${query.trim()}”.` : "No active districts."}
+            {query.trim()
+              ? `No ${filter === "active" ? "" : `${FILTERS[filter].label.toLowerCase()} `}districts match “${query.trim()}”.`
+              : "No active districts."}
           </p>
         )}
         {shown.length > 0 && (
-          <div className="board__head" aria-hidden="true">
-            <span>District</span>
-            <span className="board__span">Increment, {data.valueYears[0]}–{data.valueYears[1]}</span>
-            <span className="board__num">{top.taxYear ? `${top.taxYear} taxes` : "Taxes"}</span>
-            <span className="board__num">Outlook, as filed</span>
+          <div className="board__head" role="group" aria-label="Sort districts">
+            {heading("district", "District")}
+            {heading("increment", `Increment, ${data.valueYears[0]}–${data.valueYears[1]}`, "board__span")}
+            {heading("taxIncrement", top.taxYear ? `${top.taxYear} taxes` : "Taxes", "board__num")}
+            {heading("outlook", "Outlook, as filed", "board__num")}
             <span />
-            <span>Ends</span>
+            {heading("term", "Ends")}
           </div>
         )}
         {shown.map((snap) => (
@@ -348,6 +363,7 @@ export default function App() {
             county={{ name: data.county, query: countyQuery, unsplit: data.unsplit, valueYears: data.valueYears }}
             agreements={loaded.deals[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
+            life={life}
             taxYear={top.taxYear}
             request={request?.id === snap.id ? request : null}
           />
@@ -356,6 +372,7 @@ export default function App() {
       {shown.length > 0 && (
         <p className="board__note">
           Each line shows one district's increment by year, on its own scale.
+          {life && " Each bar under the end year runs from a district's creation to its scheduled end, darker for the time already gone. The mark is today."}
         </p>
       )}
 
