@@ -600,6 +600,32 @@ body {
   .outlook__svg--toured .outlook__ring { transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), r 1s cubic-bezier(0.4, 0, 0.2, 1); }
   .outlook__svg--toured .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
+/* Into a county from the state map: it fills the frame (ZOOM_MS in App.jsx),
+   the page turns with its outline in the same spot, and its districts spread
+   out of it. Returning runs the map's half backward. */
+.arrival { display: none; }
+.county__name--big { font-family: var(--display); font-weight: 900; letter-spacing: -0.02em; }
+@media (prefers-reduced-motion: no-preference) {
+  .statemap--opening .statemap__ground { transform: var(--zoom); transition: transform 0.8s cubic-bezier(0.5, 0, 0.15, 1); }
+  .statemap--opening .county:not(.county--focus), .statemap--opening .county__empty { opacity: 0; transition: opacity 0.45s 0.15s; }
+  .statemap--opening .statemap__names, .statemap--opening .statemap__legend { opacity: 0; transition: opacity 0.25s; }
+  .statemap--opening .county__name--big { animation: names-in 0.3s 0.4s backwards; }
+  .statemap--opening .county--focus { animation: waiting 1.2s 1.2s ease-in-out infinite alternate; }
+
+  .statemap--leaving .statemap__ground { animation: zoom-out 0.8s cubic-bezier(0.5, 0, 0.15, 1) backwards; }
+  .statemap--leaving .county:not(.county--focus), .statemap--leaving .county__empty { animation: names-in 0.45s 0.25s backwards; }
+  .statemap--leaving .statemap__names, .statemap--leaving .statemap__legend { animation: names-in 0.3s 0.65s backwards; }
+
+  .outlook__svg--arriving { overflow: visible; }
+  .outlook__svg--arriving .arrival { display: block; pointer-events: none; animation: depart 0.7s 0.1s ease-in both; }
+  .outlook__svg--arriving .arrival text { animation: depart 0.25s ease-in both; }
+  .outlook__svg--arriving .outlook__mark { animation: spread 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .outlook__svg--arriving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
+}
+@keyframes waiting { to { opacity: 0.6; } }
+@keyframes zoom-out { from { transform: var(--zoom); } }
+@keyframes depart { to { opacity: 0; } }
+@keyframes spread { from { transform: var(--from); r: 0; } }
 @keyframes names-in { from { opacity: 0; } }
 @keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }
 @keyframes bars-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }

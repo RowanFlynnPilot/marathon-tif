@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Arithmetic from "./Arithmetic.jsx";
 import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, share, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
@@ -50,7 +50,8 @@ function TrendLine({ values, years }) {
 export function useWidth() {
   const ref = useRef(null);
   const [width, setWidth] = useState(0);
-  useEffect(() => {
+  // Before the first paint, or the plot would blink in a frame late.
+  useLayoutEffect(() => {
     setWidth(ref.current.clientWidth);
     const ro = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
     ro.observe(ref.current);

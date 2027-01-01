@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useWidth } from "./District.jsx";
-import { moneyCompact, percent } from "./scorecard.js";
+import { extent, moneyCompact, percent } from "./scorecard.js";
 import wisconsin from "./wisconsin.json";
 
 // Share of a county's reported districts that are short, in whole percents so
@@ -25,9 +25,25 @@ function shade(county) {
 
 const HOME = "marathon";
 
-export default function WisconsinMap({ index, onSelect }) {
+// Brings one county up to four-fifths of the frame.
+function zoomTo({ path }) {
+  const { w, h, cx, cy } = extent(path);
+  const k = 0.8 * Math.min(wisconsin.width / w, wisconsin.height / h);
+  return { k, x: wisconsin.width / 2 - cx * k, y: wisconsin.height / 2 - cy * k };
+}
+
+// Where the zoom leaves a county on screen. Worked out, not measured: the
+// motion may not have finished drawing when the page turns.
+function zoomedSpot(shape, svg) {
+  const { a, e, f } = svg.getScreenCTM();
+  const { k, x, y } = zoomTo(shape);
+  return { scale: a * k, x: e + a * x, y: f + a * y };
+}
+
+export default function WisconsinMap({ index, leaving, onOpen }) {
   const [ref, width] = useWidth();
   const [hovered, setHovered] = useState(null);
+  const [opening, setOpening] = useState(null);
   const top = index.statewide;
   const bySlug = Object.fromEntries(index.counties.map((c) => [c.slug, c]));
   const shapes = wisconsin.counties.map((shape) => {
@@ -35,7 +51,11 @@ export default function WisconsinMap({ index, onSelect }) {
     return { ...shape, county, shade: shade(county) };
   });
   const scale = width / wisconsin.width;
-  const hover = shapes.find((s) => s.slug === hovered);
+  const hover = !opening && shapes.find((s) => s.slug === hovered);
+  // The county being zoomed into, or out of.
+  const focus = shapes.find((s) => s.slug === (opening ?? leaving));
+  const zoom = focus && zoomTo(focus);
+  const motion = opening ? "statemap--opening" : leaving ? "statemap--leaving" : "";
   const labeled = shapes.filter((s) => s.shade.key === "top" || s.slug === HOME);
 
   return (
@@ -53,7 +73,7 @@ export default function WisconsinMap({ index, onSelect }) {
           {top.zeroRevenueCount} of the {top.shortCount} filed $0 in projected revenue.
         </p>
       )}
-      <div className="statemap">
+      <div className={`statemap ${motion}`} style={zoom && { "--zoom": `translate(${zoom.x}px, ${zoom.y}px) scale(${zoom.k})` }}>
         <div className="statemap__legend">
           <table>
             <thead className="sr">
@@ -89,21 +109,33 @@ export default function WisconsinMap({ index, onSelect }) {
                 <rect className="county__hatch" width="5" height="16" />
               </pattern>
             </defs>
-            {shapes.map((s) => (
-              <path key={s.slug} d={s.path}
-                className={`county county--${s.shade.key} ${s.county ? "county--live" : ""}`}
-                onPointerMove={() => setHovered(s.slug)}
-                onClick={s.county ? () => onSelect(s.slug) : undefined} />
-            ))}
-            {/* Again, so neighbors' borders don't cover its outline. */}
-            {shapes.filter((s) => !s.county).map((s) => (
-              <path key={s.slug} d={s.path} className="county__empty" />
-            ))}
+            <g className="statemap__ground">
+              {shapes.map((s) => (
+                <path key={s.slug} d={s.path}
+                  className={`county county--${s.shade.key} ${s.county ? "county--live" : ""} ${s === focus ? "county--focus" : ""}`}
+                  onPointerMove={() => setHovered(s.slug)}
+                  onClick={s.county && !opening ? (e) => {
+                    const svg = e.currentTarget.ownerSVGElement;
+                    setOpening(s.slug);
+                    onOpen({ slug: s.slug, name: s.name, path: s.path, shade: s.shade.key }, () => zoomedSpot(s, svg));
+                  } : undefined} />
+              ))}
+              {/* Again, so neighbors' borders don't cover its outline. */}
+              {shapes.filter((s) => !s.county).map((s) => (
+                <path key={s.slug} d={s.path} className="county__empty" />
+              ))}
+            </g>
             {hover && <path d={hover.path} className="county__ring" />}
-            {width > 0 && labeled.map((s) => (
-              <text key={s.slug} className="county__name" x={s.center[0]} y={s.center[1]}
-                fontSize={12.5 / scale} strokeWidth={3 / scale} dy="0.35em">{s.name}</text>
-            ))}
+            <g className="statemap__names">
+              {width > 0 && labeled.map((s) => (
+                <text key={s.slug} className="county__name" x={s.center[0]} y={s.center[1]}
+                  fontSize={12.5 / scale} strokeWidth={3 / scale} dy="0.35em">{s.name}</text>
+              ))}
+            </g>
+            {opening && (
+              <text className="county__name county__name--big" x={wisconsin.width / 2} y={wisconsin.height / 2}
+                fontSize={34 / scale} strokeWidth={6 / scale} dy="0.35em">{focus.name}</text>
+            )}
           </svg>
           {hover && (
             <div className="charttip outlook__tip" style={{

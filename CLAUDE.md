@@ -78,7 +78,10 @@ Marquette). County pages only: `index.json` has no split.
 The statewide page opens on `src/WisconsinMap.jsx`: counties shaded by the share
 of reported districts that are short, binned on the same whole percent the table
 shows. Clicking one opens it; the ranking table is the keyboard and
-screen-reader route. Outlines are `src/wisconsin.json`, written once by
+screen-reader route. A clicked county grows to fill the map while its data loads, then
+its page opens with the outline in the same spot and the districts spread out of
+it (`openFromMap` in `App.jsx`, `landing` in `Outlook.jsx`); returning zooms back
+out. The table, the picker and reduced-motion readers skip the zoom in. Outlines are `src/wisconsin.json`, written once by
 `build_map.py` from Census boundaries (public domain). Menominee has no district
 on record, hence 71 counties in the data and 72 on the map. County pages offer
 "Return to state map" only to readers who have been there this visit, so the

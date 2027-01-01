@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { useWidth } from "./District.jsx";
-import { VERDICTS, moneyCompact, timeline, titleCase } from "./scorecard.js";
+import { VERDICTS, extent, moneyCompact, timeline, titleCase } from "./scorecard.js";
 
 const LABEL_CHAR = 6.7, LABEL_H = 16;
 const TICKS = [1e5, 1e6, 1e7, 1e8];
@@ -111,11 +111,11 @@ function nearest(marks, px, py) {
 }
 
 // Counties where no active district has filed yet have nothing to plot.
-export default function Outlook({ snaps, place, onSelect }) {
+export default function Outlook({ snaps, place, arrival, onSelect }) {
   const active = snaps.filter((s) => s.status === "active");
   const filed = active.filter((s) => s.fin);
   if (!filed.length) return null;
-  return <Chart snaps={snaps} unfiled={active.length - filed.length} place={place} onSelect={onSelect} />;
+  return <Chart snaps={snaps} unfiled={active.length - filed.length} place={place} arrival={arrival} onSelect={onSelect} />;
 }
 
 function headline(filed, past) {
@@ -159,8 +159,30 @@ function roster(frames) {
   return [...seen.values()].sort((a, b) => (b.last.increment ?? 0) - (a.last.increment ?? 0));
 }
 
-function Chart({ snaps, unfiled, place, onSelect }) {
+// The county's outline where the map left it, in the chart's own coordinates.
+// `cx`, `cy` is its middle, which the districts spread out from.
+function landing({ shape, scale, x, y }, box) {
+  const { cx, cy } = extent(shape.path);
+  const left = x - box.left, top = y - box.top;
+  return {
+    shape,
+    transform: `translate(${left} ${top}) scale(${scale})`,
+    cx: left + cx * scale,
+    cy: top + cy * scale,
+  };
+}
+
+function Chart({ snaps, unfiled, place, arrival, onSelect }) {
   const [ref, width] = useWidth();
+  const [origin, setOrigin] = useState(null);
+  // Before the first paint, so the outline never jumps. A reader who had
+  // scrolled down the map still lands on the headline.
+  useLayoutEffect(() => {
+    if (!arrival) return;
+    const section = ref.current.closest("section");
+    if (section.getBoundingClientRect().top < 0) section.scrollIntoView();
+    setOrigin(landing(arrival, ref.current.getBoundingClientRect()));
+  }, [arrival]);
   const [hovered, setHovered] = useState(null);
   const frames = useMemo(() => timeline(snaps), [snaps]);
   const circles = useMemo(() => roster(frames), [frames]);
@@ -235,7 +257,8 @@ function Chart({ snaps, unfiled, place, onSelect }) {
         {plot && (
           <svg viewBox={`0 0 ${width} ${plot.h}`} width="100%" role="img"
             aria-label={`${place}, ${year} reports: ${filed.length} active districts by filed outlook and scheduled end year; ${short} fall short. The list below has the latest figures.`}
-            className={`${hover ? "outlook__svg--hit" : ""} ${toured ? "outlook__svg--toured" : ""}`}
+            className={`${hover ? "outlook__svg--hit" : ""} ${toured ? "outlook__svg--toured" : ""} ${origin ? "outlook__svg--arriving" : ""}`}
+            style={origin && { "--from": `translate(${origin.cx}px, ${origin.cy}px)` }}
             onPointerMove={(e) => setHovered(at(e)?.snap.id ?? null)}
             onPointerLeave={() => setHovered(null)}
             onClick={(e) => { const m = at(e); if (m) onSelect(m.snap.id); }}>
@@ -246,6 +269,13 @@ function Chart({ snaps, unfiled, place, onSelect }) {
             {toured && (
               <text className="outlook__bigyear" x={width - 6} y={plot.zero - 14}
                 style={{ fontSize: Math.min(width * 0.26, plot.zero * 0.7, 190) }}>{year}</text>
+            )}
+            {origin && (
+              <g className="arrival" aria-hidden="true">
+                <path className={`county county--${origin.shape.shade}`} d={origin.shape.path} transform={origin.transform} />
+                <text className="county__name county__name--big" x={origin.cx} y={origin.cy}
+                  fontSize="34" strokeWidth="6" dy="0.35em">{origin.shape.name}</text>
+              </g>
             )}
             {circles.map((c) => {
               const m = plot.marks.find((o) => o.snap.id === c.id);

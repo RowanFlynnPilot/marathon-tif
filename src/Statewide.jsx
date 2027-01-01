@@ -4,7 +4,7 @@ import { countyName, moneyCompact, percent, rankCounties } from "./scorecard.js"
 
 const SORT_LABELS = { increment: "Increment locked", short: "Share short" };
 
-export default function Statewide({ index, onSelect }) {
+export default function Statewide({ index, leaving, onSelect, onOpen }) {
   const [sort, setSort] = useState("increment");
   const top = index.statewide;
   const rows = rankCounties(index.counties, sort);
@@ -12,7 +12,7 @@ export default function Statewide({ index, onSelect }) {
 
   return (
     <>
-      <WisconsinMap index={index} onSelect={onSelect} />
+      <WisconsinMap index={index} leaving={leaving} onOpen={onOpen} />
 
       <section className="ledger" aria-label="Statewide totals">
         <div className="ledger__item">

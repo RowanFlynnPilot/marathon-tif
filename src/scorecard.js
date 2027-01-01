@@ -227,6 +227,15 @@ export function moneyCompact(n) {
   return `${sign}$${abs}`;
 }
 
+// Extent of an outline in wisconsin.json, whose paths are absolute points only.
+export function extent(path) {
+  const n = path.match(/\d+/g).map(Number);
+  const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2);
+  const x = Math.min(...xs), y = Math.min(...ys);
+  const w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+  return { w, h, cx: x + w / 2, cy: y + h / 2 };
+}
+
 export function titleCase(s) {
   return s
     .toLowerCase()

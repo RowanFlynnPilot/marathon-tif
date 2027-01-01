@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import District from "./District.jsx";
 import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
@@ -24,6 +24,17 @@ async function fetchJson(url) {
   return r.json();
 }
 
+const fetchCounty = async (slug) => {
+  const [county, deals] = await Promise.all([
+    fetchJson(dataUrl(`counties/${slug}.json`)),
+    fetchJson(dataUrl("agreements.json")),
+  ]);
+  return { slug, county, deals };
+};
+
+// How long a county takes to fill the map; the transition is in styles.css.
+const ZOOM_MS = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 800;
+
 const SORT_LABELS = {
   increment: "Increment",
   taxIncrement: "Taxes collected",
@@ -37,8 +48,12 @@ export default function App() {
   const [selected, setSelected] = useState(requestedCounty);
   // Readers who came through the state map get a way back to it.
   const [seenMap, setSeenMap] = useState(requestedCounty === STATEWIDE);
-  const [data, setData] = useState(null);
-  const [agreements, setAgreements] = useState(null);
+  const [loaded, setLoaded] = useState(null);
+  const data = loaded?.slug === selected ? loaded.county : null;
+  // Where the map left a county's outline, for its chart to pick up from, and
+  // the county the map should pull back from.
+  const [arrival, setArrival] = useState(null);
+  const [leaving, setLeaving] = useState(null);
   const [error, setError] = useState(null);
   const [sort, setSort] = useState("increment");
   const [sortDir, setSortDir] = useState(1);
@@ -59,35 +74,49 @@ export default function App() {
   useEffect(() => {
     let stale = false;
     setError(null);
-    setData(null);
     (async () => {
       const list = index ?? (await fetchJson(dataUrl("index.json")));
       if (stale) return;
       setIndex(list);
-      if (selected === STATEWIDE) return;
+      if (selected === STATEWIDE || loaded?.slug === selected) return;
       if (!list.counties.some((c) => c.slug === selected)) {
         throw new Error(`no county named “${selected}”`);
       }
-      const [county, deals] = await Promise.all([
-        fetchJson(dataUrl(`counties/${selected}.json`)),
-        fetchJson(dataUrl("agreements.json")),
-      ]);
-      if (stale) return;
-      setAgreements(deals);
-      setData(county);
+      const county = await fetchCounty(selected);
+      if (!stale) setLoaded(county);
     })().catch((e) => !stale && setError(e.message));
     return () => { stale = true; };
   }, [attempt, selected]);
 
   // Keep the address shareable; a district link belongs to the county it came
   // with, so it goes when the reader picks another.
+  const opening = useRef(null);
   const selectCounty = (slug) => {
+    opening.current = null;
+    setArrival(null);
+    setLeaving(slug === STATEWIDE ? selected : null);
     const query = slug === DEFAULT_COUNTY ? "" : `?county=${slug}`;
     window.history.replaceState(null, "", window.location.pathname + query);
     setQuery("");
     setRequest(null);
     if (slug === STATEWIDE) setSeenMap(true);
     setSelected(slug);
+  };
+
+  // From the map: the county fills it while its data loads, and the page turns
+  // once both are done, unless the reader has picked something else meanwhile.
+  const openFromMap = async (shape, findSpot) => {
+    opening.current = shape.slug;
+    const [county] = await Promise.all([
+      fetchCounty(shape.slug).catch(() => null), // selecting it retries and reports
+      new Promise((done) => setTimeout(done, ZOOM_MS)),
+    ]);
+    if (opening.current !== shape.slug) return;
+    const spot = findSpot(); // before the map goes
+    selectCounty(shape.slug);
+    if (!county) return;
+    setLoaded(county);
+    setArrival({ shape, ...spot });
   };
 
   const snaps = useMemo(
@@ -176,7 +205,7 @@ export default function App() {
     return (
       <main className="wrap">
         {masthead}
-        <Statewide index={index} onSelect={selectCounty} />
+        <Statewide index={index} leaving={leaving} onSelect={selectCounty} onOpen={openFromMap} />
         <footer className="method">
           <h2>About this data</h2>
           <p>
@@ -209,6 +238,7 @@ export default function App() {
       <Outlook
         snaps={snaps}
         place={place}
+        arrival={arrival}
         onSelect={(id) => {
           setQuery(""); // the filter may be hiding it
           // Past years in the chart include districts that have since closed.
@@ -308,7 +338,7 @@ export default function App() {
             key={snap.id}
             snap={snap}
             county={{ name: data.county, query: countyQuery, unsplit: data.unsplit, valueYears: data.valueYears }}
-            agreements={agreements[snap.id]}
+            agreements={loaded.deals[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
             taxYear={top.taxYear}
             request={request?.id === snap.id ? request : null}
