@@ -237,6 +237,38 @@ export function byCommunity(sorted, sortKey, flip, valueYear) {
   return sortKey === "increment" || sortKey === "taxIncrement" ? sortSnapshots(list, sortKey, flip) : list;
 }
 
+// The whole county as a CSV, a row per district, in whole dollars as filed.
+// A blank cell means nothing is on record, which a zero would hide.
+export function countyCsv(snapshots, { county, valueYears, reportYears }) {
+  const years = [];
+  for (let y = valueYears[0]; y <= valueYears[1]; y++) years.push(y);
+  const columns = [
+    ["District ID", (s) => s.id],
+    ["Community", (s) => titleCase(s.municipality)],
+    ["Community type", (s) => titleCase(s.muniType)],
+    ["TID", (s) => s.tidNumber.replace(/^0+/, "")],
+    ["DOR district type", (s) => s.tidTypeDesc],
+    ["Status", (s) => (s.verdict ? VERDICTS[s.verdict].label : "No annual report yet")],
+    ["Created", (s) => s.createdDate],
+    ["Scheduled end", (s) => s.terminationDate],
+    ["Crosses county lines", (s) => (s.crossCounty ? "Yes" : "No")],
+    ...years.map((y) => [`${y} increment (${countyName(county)} County)`, (s) => s.values.find((v) => v.year === y)?.increment]),
+    ["Latest report year", (s) => s.fin?.year],
+    ["Taxes collected that year", (s) => s.fin?.taxIncrement],
+    [`Taxes collected since ${reportYears[0]}`, (s) => (s.fin ? s.cumTaxes : null)],
+    ["Fund balance", (s) => s.fin?.endingBalance],
+    ["Projected remaining revenue", (s) => s.fin?.futureProjectRevenue],
+    ["Projected remaining costs", (s) => s.fin?.futureProjectCosts],
+    ["Filed outlook", (s) => s.fin?.surplus],
+  ];
+  const cell = (v) => {
+    const text = String(v ?? "");
+    return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+  };
+  const rows = [columns.map(([head]) => head), ...sortSnapshots(snapshots, "district", 1).map((s) => columns.map(([, get]) => get(s)))];
+  return rows.map((r) => r.map(cell).join(",")).join("\r\n") + "\r\n";
+}
+
 export const sortDescends = (sortKey, flip) => SORTS[sortKey].desc === (flip === 1);
 
 // The calendar the table's end-date bars share: first creation to last

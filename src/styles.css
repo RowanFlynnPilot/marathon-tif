@@ -566,6 +566,20 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
 .community__tax { grid-column: 4; }
 .community__short { grid-column: 6 / 8; font-size: 13.5px; font-weight: 700; color: var(--brick); }
 
+.download { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 18px; font-size: 13px; color: var(--ink-soft); }
+.download__btn {
+  height: 40px;
+  padding: 0 18px;
+  font: 600 14px var(--body);
+  color: var(--teal-deep);
+  background: none;
+  border: 1.5px solid var(--teal-deep);
+  border-radius: 999px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.download__btn:hover { color: var(--paper); background: var(--teal-deep); }
+
 .district {
   background: var(--paper);
   border-top: 1px solid var(--rule);
@@ -1063,7 +1077,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   /* Big enough for a thumb. */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 0 14px; }
   .sortbtn, .tabbtn, .copylink, .retry, .returnbtn, .controls__filter, .picker select { min-height: 44px; }
-  .views button, .years__play, .band__close { height: 44px; }
+  .views button, .years__play, .band__close, .download__btn { height: 44px; }
   .band__close { top: -4px; }
   .board { border-top: 3px solid var(--ink); }
   .years__track input { height: 44px; margin: -10px 0; }

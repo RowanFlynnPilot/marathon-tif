@@ -4,7 +4,7 @@ import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import TaxBand from "./TaxBand.jsx";
 import badge from "./wpr-badge.png";
-import { apDate, byCommunity, countyName, countySplit, lifeSpan, moneyCompact, snapshot, sortDescends, sortSnapshots, toplines } from "./scorecard.js";
+import { apDate, byCommunity, countyCsv, countyName, countySplit, lifeSpan, moneyCompact, snapshot, sortDescends, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
@@ -52,6 +52,18 @@ const FILTERS = {
   closing: { label: "Closing", keeps: (s) => s.verdict === "closing" },
   closed: { label: "Closed", keeps: (s) => s.status === "terminated" },
 };
+
+function download(name, csv) {
+  // The mark at the front is how Excel knows the file is UTF-8.
+  const url = URL.createObjectURL(new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }));
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = name;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
 
 // A community's name over its districts, with subtotals where it has several.
 // Closed districts' last values are from different years, so those get none.
@@ -422,6 +434,16 @@ export default function App() {
           {grouped && severalCommunities && filter !== "closed" && " Community subtotals cover the districts shown."}
         </p>
       )}
+
+      <div className="download">
+        <button className="download__btn"
+          onClick={() => download(`tif-${selected}-county-${data.valueYears[1]}.csv`, countyCsv(snaps, data))}>
+          Download as a spreadsheet
+        </button>
+        <span>
+          {snaps.length === 1 ? "The one district" : `All ${snaps.length} districts`} on record in {place}, open and closed (CSV)
+        </span>
+      </div>
 
       <footer className="method">
         <h2>About this data</h2>
