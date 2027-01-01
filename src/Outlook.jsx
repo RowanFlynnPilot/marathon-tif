@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { useWidth } from "./District.jsx";
-import { VERDICTS, extent, moneyCompact, timeline, titleCase } from "./scorecard.js";
+import { VERDICTS, extent, moneyCompact, shortCaution, shortHeadline, timeline, titleCase } from "./scorecard.js";
 
 const LABEL_CHAR = 6.7, LABEL_H = 16;
 const TICKS = [1e5, 1e6, 1e7, 1e8];
@@ -120,18 +120,13 @@ export default function Outlook({ snaps, place, arrival, onSelect }) {
 
 function headline(filed, past) {
   const short = filed.filter((s) => s.verdict === "short").length;
-  const one = short === 1 || filed.length === 1;
-  const verb = past ? (one ? "was" : "were") : one ? "is" : "are";
-  return `${short} of ${filed.length} ${filed.length === 1 ? "district" : "districts"} ${verb} projected short`;
+  return shortHeadline(short, filed.length, past);
 }
 
 function caution(filed) {
   const short = filed.filter((s) => s.verdict === "short").length;
   const zeroRevenue = filed.filter((s) => s.zeroRevenue).length;
-  if (!zeroRevenue) return null;
-  const who = zeroRevenue < short ? `${zeroRevenue} of the ${short}`
-    : short === 1 ? "It" : short === 2 ? "Both" : `All ${short}`;
-  return `${who} filed $0 in projected revenue.`;
+  return zeroRevenue ? shortCaution(zeroRevenue, short) : null;
 }
 
 // Text that changes with the year, holding room for its longest version so the

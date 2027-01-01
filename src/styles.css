@@ -622,6 +622,7 @@ body {
   .outlook__svg--arriving .outlook__mark { animation: spread 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
   .outlook__svg--arriving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
+@media (prefers-reduced-motion: no-preference) { .ctip { animation: names-in 0.15s ease-out; } }
 @keyframes waiting { to { opacity: 0.6; } }
 @keyframes zoom-out { from { transform: var(--zoom); } }
 @keyframes depart { to { opacity: 0; } }
@@ -674,6 +675,37 @@ body {
   font-size: 12.5px;
 }
 
+
+.ctip {
+  width: 256px;
+  max-width: none;
+  padding: 14px 16px 12px;
+  gap: 10px;
+  z-index: 1;
+  pointer-events: none;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px rgba(34, 48, 45, 0.08), 0 10px 30px rgba(34, 48, 45, 0.22);
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: normal;
+}
+.ctip__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ctip__name { font: 900 20px/1.1 var(--display); letter-spacing: -0.02em; }
+.ctip__head svg { flex: none; }
+.ctip__head .county { stroke: none; }
+.ctip__head .county--unfiled, .ctip__head .county--nodistrict { stroke: var(--ink-soft); }
+.ctip__verdict { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+.ctip__share { font: 900 42px/1 var(--display); letter-spacing: -0.04em; color: var(--teal-deep); }
+.ctip__share--short { color: var(--brick); }
+.ctip__dots { display: flex; flex-wrap: wrap; gap: calc(var(--dot) * 0.35); }
+.ctip__dot { flex: none; width: var(--dot, 11px); height: var(--dot, 11px); border-radius: 50%; background: #b9d3cd; }
+.ctip__dot--short { background: var(--brick); }
+.ctip__dot--zero { background: none; border: calc(var(--dot, 11px) * 0.2) solid var(--brick); }
+.ctip__zero { display: flex; align-items: baseline; gap: 7px; font-size: 12.5px; }
+.ctip__zero .ctip__dot { position: relative; top: 1px; }
+.ctip__foot { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 9px; color: var(--ink-soft); }
+.ctip__foot b { font: 600 14px var(--mono); color: var(--ink); }
 
 /* taxes by jurisdiction: dark and light fills alternate so neighbors separate
    by lightness, not hue; brick stays reserved for Short and debt */

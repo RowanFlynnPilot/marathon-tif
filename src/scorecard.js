@@ -259,6 +259,18 @@ export function rankCounties(counties, sortKey) {
     a.county.localeCompare(b.county));
 }
 
+export function shortHeadline(short, total, past) {
+  const one = short === 1 || total === 1;
+  const verb = past ? (one ? "was" : "were") : one ? "is" : "are";
+  return `${short} of ${total} ${total === 1 ? "district" : "districts"} ${verb} projected short`;
+}
+
+export function shortCaution(zeroRevenue, short) {
+  const who = zeroRevenue < short ? `${zeroRevenue} of the ${short}`
+    : short === 1 ? "It" : short === 2 ? "Both" : `All ${short}`;
+  return `${who} filed $0 in projected revenue.`;
+}
+
 export function percent(part, whole) {
   return whole ? `${Math.round((part / whole) * 100)}%` : "—";
 }

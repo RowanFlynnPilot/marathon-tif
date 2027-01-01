@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useWidth } from "./District.jsx";
-import { extent, moneyCompact, percent } from "./scorecard.js";
+import CountyTip from "./CountyTip.jsx";
+import { extent } from "./scorecard.js";
 import wisconsin from "./wisconsin.json";
 
 // Share of a county's reported districts that are short, in whole percents so
@@ -30,6 +31,19 @@ function zoomTo({ path }) {
   const { w, h, cx, cy } = extent(path);
   const k = 0.8 * Math.min(wisconsin.width / w, wisconsin.height / h);
   return { k, x: wisconsin.width / 2 - cx * k, y: wisconsin.height / 2 - cy * k };
+}
+
+// Clear of the county, above it where there's room.
+const TIP = { w: 256, h: 250 };
+function tipSpot({ path }, scale, width) {
+  const { h, cx, cy } = extent(path);
+  const top = (cy - h / 2) * scale, bottom = (cy + h / 2) * scale;
+  return {
+    left: Math.min(Math.max(cx * scale, TIP.w / 2), width - TIP.w / 2),
+    ...(top > TIP.h
+      ? { top: "auto", bottom: wisconsin.height * scale - top + 10 }
+      : { top: bottom + 10 }),
+  };
 }
 
 // Where the zoom leaves a county on screen. Worked out, not measured: the
@@ -138,28 +152,7 @@ export default function WisconsinMap({ index, leaving, onOpen }) {
             )}
           </svg>
           {hover && (
-            <div className="charttip outlook__tip" style={{
-              left: Math.min(Math.max(hover.center[0] * scale, 112), width - 112),
-              ...(hover.center[1] * scale > 170
-                ? { top: "auto", bottom: (wisconsin.height - hover.center[1]) * scale + 34 }
-                : { top: hover.center[1] * scale + 34 }),
-            }}>
-              <span className="charttip__year">{hover.name} County</span>
-              {hover.county?.reportedCount > 0 ? (
-                <>
-                  <span className="charttip__row"><span>Short</span>{hover.county.shortCount} of {hover.county.reportedCount}</span>
-                  <span className="charttip__row"><span>Share</span>{percent(hover.county.shortCount, hover.county.reportedCount)}</span>
-                  {hover.county.shortCount > 0 && (
-                    <span className="charttip__row"><span>Short, filed $0 revenue</span>{hover.county.zeroRevenueCount}</span>
-                  )}
-                </>
-              ) : (
-                <span className="charttip__row">{hover.shade.label}</span>
-              )}
-              {hover.county && (
-                <span className="charttip__row"><span>Increment</span>{moneyCompact(hover.county.increment)}</span>
-              )}
-            </div>
+            <CountyTip shape={hover} style={tipSpot(hover, scale, width)} />
           )}
         </div>
       </div>
