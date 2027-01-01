@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:13:11+00:00",
+ "generated": "2027-01-01T05:29:53+00:00",
  "valueYear": 2026,
  "reportYears": [
   2018,
@@ -9,6 +9,7 @@
   "activeCount": 1397,
   "reportedCount": 1341,
   "shortCount": 260,
+  "zeroRevenueCount": 166,
   "increment": 50380299963,
   "taxCollected": 617255981,
   "taxYear": 2025
@@ -20,6 +21,7 @@
    "activeCount": 2,
    "reportedCount": 2,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 296295300,
    "taxCollected": 3930938,
    "taxYear": 2025
@@ -30,6 +32,7 @@
    "activeCount": 2,
    "reportedCount": 1,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 7217000,
    "taxCollected": 141923,
    "taxYear": 2025
@@ -40,6 +43,7 @@
    "activeCount": 14,
    "reportedCount": 14,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 212738500,
    "taxCollected": 3106628,
    "taxYear": 2025
@@ -50,6 +54,7 @@
    "activeCount": 1,
    "reportedCount": 1,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 10557400,
    "taxCollected": 4389,
    "taxYear": 2025
@@ -60,6 +65,7 @@
    "activeCount": 60,
    "reportedCount": 56,
    "shortCount": 8,
+   "zeroRevenueCount": 0,
    "increment": 4236846300,
    "taxCollected": 50550806,
    "taxYear": 2025
@@ -70,6 +76,7 @@
    "activeCount": 3,
    "reportedCount": 3,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 27649600,
    "taxCollected": 349156,
    "taxYear": 2025
@@ -80,6 +87,7 @@
    "activeCount": 5,
    "reportedCount": 5,
    "shortCount": 2,
+   "zeroRevenueCount": 2,
    "increment": 29468600,
    "taxCollected": 780830,
    "taxYear": 2025
@@ -90,6 +98,7 @@
    "activeCount": 24,
    "reportedCount": 24,
    "shortCount": 6,
+   "zeroRevenueCount": 5,
    "increment": 658683898,
    "taxCollected": 7430953,
    "taxYear": 2025
@@ -100,6 +109,7 @@
    "activeCount": 16,
    "reportedCount": 16,
    "shortCount": 2,
+   "zeroRevenueCount": 2,
    "increment": 370328600,
    "taxCollected": 5387928,
    "taxYear": 2025
@@ -110,6 +120,7 @@
    "activeCount": 14,
    "reportedCount": 13,
    "shortCount": 4,
+   "zeroRevenueCount": 3,
    "increment": 92299800,
    "taxCollected": 2046414,
    "taxYear": 2025
@@ -120,6 +131,7 @@
    "activeCount": 21,
    "reportedCount": 21,
    "shortCount": 5,
+   "zeroRevenueCount": 4,
    "increment": 276668500,
    "taxCollected": 3664755,
    "taxYear": 2025
@@ -130,6 +142,7 @@
    "activeCount": 7,
    "reportedCount": 6,
    "shortCount": 1,
+   "zeroRevenueCount": 1,
    "increment": 25948000,
    "taxCollected": 302855,
    "taxYear": 2025
@@ -140,6 +153,7 @@
    "activeCount": 104,
    "reportedCount": 103,
    "shortCount": 12,
+   "zeroRevenueCount": 7,
    "increment": 7462006100,
    "taxCollected": 91994451,
    "taxYear": 2025
@@ -150,6 +164,7 @@
    "activeCount": 28,
    "reportedCount": 26,
    "shortCount": 5,
+   "zeroRevenueCount": 1,
    "increment": 678873300,
    "taxCollected": 6136322,
    "taxYear": 2025
@@ -160,6 +175,7 @@
    "activeCount": 13,
    "reportedCount": 13,
    "shortCount": 1,
+   "zeroRevenueCount": 0,
    "increment": 377056600,
    "taxCollected": 4071173,
    "taxYear": 2025
@@ -170,6 +186,7 @@
    "activeCount": 8,
    "reportedCount": 7,
    "shortCount": 1,
+   "zeroRevenueCount": 0,
    "increment": 110518400,
    "taxCollected": 1180409,
    "taxYear": 2025
@@ -180,6 +197,7 @@
    "activeCount": 14,
    "reportedCount": 14,
    "shortCount": 1,
+   "zeroRevenueCount": 1,
    "increment": 180400200,
    "taxCollected": 2240478,
    "taxYear": 2025
@@ -190,6 +208,7 @@
    "activeCount": 13,
    "reportedCount": 13,
    "shortCount": 2,
+   "zeroRevenueCount": 1,
    "increment": 580081200,
    "taxCollected": 6201483,
    "taxYear": 2025
@@ -200,6 +219,7 @@
    "activeCount": 1,
    "reportedCount": 1,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 22010800,
    "taxCollected": 129638,
    "taxYear": 2025
@@ -210,6 +230,7 @@
    "activeCount": 26,
    "reportedCount": 25,
    "shortCount": 5,
+   "zeroRevenueCount": 3,
    "increment": 189991100,
    "taxCollected": 2753832,
    "taxYear": 2025
@@ -220,6 +241,7 @@
    "activeCount": 1,
    "reportedCount": 1,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 5278800,
    "taxCollected": 0,
    "taxYear": 2025
@@ -230,6 +252,7 @@
    "activeCount": 19,
    "reportedCount": 19,
    "shortCount": 2,
+   "zeroRevenueCount": 0,
    "increment": 304384300,
    "taxCollected": 3166370,
    "taxYear": 2025
@@ -240,6 +263,7 @@
    "activeCount": 15,
    "reportedCount": 13,
    "shortCount": 1,
+   "zeroRevenueCount": 1,
    "increment": 118155000,
    "taxCollected": 1836243,
    "taxYear": 2025
@@ -250,6 +274,7 @@
    "activeCount": 12,
    "reportedCount": 10,
    "shortCount": 2,
+   "zeroRevenueCount": 2,
    "increment": 67497100,
    "taxCollected": 893798,
    "taxYear": 2025
@@ -260,6 +285,7 @@
    "activeCount": 7,
    "reportedCount": 7,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 141404600,
    "taxCollected": 1794904,
    "taxYear": 2025
@@ -270,6 +296,7 @@
    "activeCount": 1,
    "reportedCount": 0,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": -167400,
    "taxCollected": 0,
    "taxYear": null
@@ -280,6 +307,7 @@
    "activeCount": 8,
    "reportedCount": 8,
    "shortCount": 3,
+   "zeroRevenueCount": 1,
    "increment": 55857600,
    "taxCollected": 895622,
    "taxYear": 2025
@@ -290,6 +318,7 @@
    "activeCount": 33,
    "reportedCount": 29,
    "shortCount": 5,
+   "zeroRevenueCount": 0,
    "increment": 412952200,
    "taxCollected": 4580859,
    "taxYear": 2025
@@ -300,6 +329,7 @@
    "activeCount": 14,
    "reportedCount": 13,
    "shortCount": 3,
+   "zeroRevenueCount": 2,
    "increment": 94593500,
    "taxCollected": 1393280,
    "taxYear": 2025
@@ -310,6 +340,7 @@
    "activeCount": 54,
    "reportedCount": 54,
    "shortCount": 6,
+   "zeroRevenueCount": 1,
    "increment": 3148588700,
    "taxCollected": 42386082,
    "taxYear": 2025
@@ -320,6 +351,7 @@
    "activeCount": 5,
    "reportedCount": 4,
    "shortCount": 1,
+   "zeroRevenueCount": 0,
    "increment": 48999200,
    "taxCollected": 314756,
    "taxYear": 2025
@@ -330,6 +362,7 @@
    "activeCount": 20,
    "reportedCount": 20,
    "shortCount": 12,
+   "zeroRevenueCount": 12,
    "increment": 1097485100,
    "taxCollected": 18261098,
    "taxYear": 2025
@@ -340,6 +373,7 @@
    "activeCount": 12,
    "reportedCount": 11,
    "shortCount": 5,
+   "zeroRevenueCount": 0,
    "increment": 43794600,
    "taxCollected": 739441,
    "taxYear": 2025
@@ -350,6 +384,7 @@
    "activeCount": 5,
    "reportedCount": 5,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 46984900,
    "taxCollected": 498232,
    "taxYear": 2025
@@ -360,6 +395,7 @@
    "activeCount": 15,
    "reportedCount": 15,
    "shortCount": 1,
+   "zeroRevenueCount": 0,
    "increment": 136534100,
    "taxCollected": 2012048,
    "taxYear": 2025
@@ -370,6 +406,7 @@
    "activeCount": 26,
    "reportedCount": 24,
    "shortCount": 4,
+   "zeroRevenueCount": 2,
    "increment": 393660200,
    "taxCollected": 5500230,
    "taxYear": 2025
@@ -380,6 +417,7 @@
    "activeCount": 33,
    "reportedCount": 33,
    "shortCount": 9,
+   "zeroRevenueCount": 5,
    "increment": 922669000,
    "taxCollected": 14944354,
    "taxYear": 2025
@@ -390,6 +428,7 @@
    "activeCount": 22,
    "reportedCount": 22,
    "shortCount": 3,
+   "zeroRevenueCount": 3,
    "increment": 180474400,
    "taxCollected": 2624647,
    "taxYear": 2025
@@ -400,6 +439,7 @@
    "activeCount": 0,
    "reportedCount": 0,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 0,
    "taxCollected": 0,
    "taxYear": null
@@ -410,6 +450,7 @@
    "activeCount": 141,
    "reportedCount": 131,
    "shortCount": 43,
+   "zeroRevenueCount": 43,
    "increment": 7056840800,
    "taxCollected": 120858167,
    "taxYear": 2025
@@ -420,6 +461,7 @@
    "activeCount": 10,
    "reportedCount": 10,
    "shortCount": 4,
+   "zeroRevenueCount": 2,
    "increment": 291514600,
    "taxCollected": 5370945,
    "taxYear": 2025
@@ -430,6 +472,7 @@
    "activeCount": 9,
    "reportedCount": 9,
    "shortCount": 4,
+   "zeroRevenueCount": 4,
    "increment": 44429565,
    "taxCollected": 455043,
    "taxYear": 2025
@@ -440,6 +483,7 @@
    "activeCount": 7,
    "reportedCount": 7,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 100228000,
    "taxCollected": 1294175,
    "taxYear": 2025
@@ -450,6 +494,7 @@
    "activeCount": 45,
    "reportedCount": 45,
    "shortCount": 5,
+   "zeroRevenueCount": 2,
    "increment": 1726323900,
    "taxCollected": 17522362,
    "taxYear": 2025
@@ -460,6 +505,7 @@
    "activeCount": 20,
    "reportedCount": 20,
    "shortCount": 2,
+   "zeroRevenueCount": 0,
    "increment": 747776700,
    "taxCollected": 9337249,
    "taxYear": 2025
@@ -470,6 +516,7 @@
    "activeCount": 6,
    "reportedCount": 6,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 32625300,
    "taxCollected": 537342,
    "taxYear": 2025
@@ -480,6 +527,7 @@
    "activeCount": 20,
    "reportedCount": 20,
    "shortCount": 5,
+   "zeroRevenueCount": 3,
    "increment": 193223100,
    "taxCollected": 2406587,
    "taxYear": 2025
@@ -490,6 +538,7 @@
    "activeCount": 22,
    "reportedCount": 22,
    "shortCount": 8,
+   "zeroRevenueCount": 8,
    "increment": 134778800,
    "taxCollected": 1923155,
    "taxYear": 2025
@@ -500,6 +549,7 @@
    "activeCount": 18,
    "reportedCount": 17,
    "shortCount": 4,
+   "zeroRevenueCount": 2,
    "increment": 851131400,
    "taxCollected": 11806945,
    "taxYear": 2025
@@ -510,6 +560,7 @@
    "activeCount": 5,
    "reportedCount": 4,
    "shortCount": 2,
+   "zeroRevenueCount": 1,
    "increment": 36510500,
    "taxCollected": 660455,
    "taxYear": 2025
@@ -520,6 +571,7 @@
    "activeCount": 42,
    "reportedCount": 42,
    "shortCount": 2,
+   "zeroRevenueCount": 0,
    "increment": 5533250900,
    "taxCollected": 45835657,
    "taxYear": 2025
@@ -530,6 +582,7 @@
    "activeCount": 3,
    "reportedCount": 3,
    "shortCount": 1,
+   "zeroRevenueCount": 0,
    "increment": 11345500,
    "taxCollected": 150849,
    "taxYear": 2025
@@ -540,6 +593,7 @@
    "activeCount": 33,
    "reportedCount": 29,
    "shortCount": 5,
+   "zeroRevenueCount": 0,
    "increment": 1035015900,
    "taxCollected": 12568769,
    "taxYear": 2025
@@ -550,6 +604,7 @@
    "activeCount": 13,
    "reportedCount": 13,
    "shortCount": 5,
+   "zeroRevenueCount": 5,
    "increment": 54313600,
    "taxCollected": 1054660,
    "taxYear": 2025
@@ -560,6 +615,7 @@
    "activeCount": 28,
    "reportedCount": 27,
    "shortCount": 4,
+   "zeroRevenueCount": 3,
    "increment": 986417800,
    "taxCollected": 13040689,
    "taxYear": 2025
@@ -570,6 +626,7 @@
    "activeCount": 2,
    "reportedCount": 2,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 17129400,
    "taxCollected": 175134,
    "taxYear": 2025
@@ -580,6 +637,7 @@
    "activeCount": 15,
    "reportedCount": 14,
    "shortCount": 5,
+   "zeroRevenueCount": 2,
    "increment": 159955200,
    "taxCollected": 2195208,
    "taxYear": 2025
@@ -590,6 +648,7 @@
    "activeCount": 30,
    "reportedCount": 28,
    "shortCount": 8,
+   "zeroRevenueCount": 7,
    "increment": 690755800,
    "taxCollected": 6440570,
    "taxYear": 2025
@@ -600,6 +659,7 @@
    "activeCount": 27,
    "reportedCount": 27,
    "shortCount": 11,
+   "zeroRevenueCount": 6,
    "increment": 550049400,
    "taxCollected": 5388077,
    "taxYear": 2025
@@ -610,6 +670,7 @@
    "activeCount": 6,
    "reportedCount": 6,
    "shortCount": 4,
+   "zeroRevenueCount": 4,
    "increment": 41480900,
    "taxCollected": 640734,
    "taxYear": 2025
@@ -620,6 +681,7 @@
    "activeCount": 11,
    "reportedCount": 11,
    "shortCount": 2,
+   "zeroRevenueCount": 1,
    "increment": 55508200,
    "taxCollected": 903195,
    "taxYear": 2025
@@ -630,6 +692,7 @@
    "activeCount": 12,
    "reportedCount": 11,
    "shortCount": 2,
+   "zeroRevenueCount": 0,
    "increment": 128335600,
    "taxCollected": 1968031,
    "taxYear": 2025
@@ -640,6 +703,7 @@
    "activeCount": 2,
    "reportedCount": 2,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 62574900,
    "taxCollected": 351143,
    "taxYear": 2025
@@ -650,6 +714,7 @@
    "activeCount": 21,
    "reportedCount": 19,
    "shortCount": 7,
+   "zeroRevenueCount": 3,
    "increment": 693298000,
    "taxCollected": 5681162,
    "taxYear": 2025
@@ -660,6 +725,7 @@
    "activeCount": 3,
    "reportedCount": 3,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 8083600,
    "taxCollected": 66957,
    "taxYear": 2025
@@ -670,6 +736,7 @@
    "activeCount": 37,
    "reportedCount": 33,
    "shortCount": 6,
+   "zeroRevenueCount": 4,
    "increment": 1292357300,
    "taxCollected": 13213260,
    "taxYear": 2025
@@ -680,6 +747,7 @@
    "activeCount": 61,
    "reportedCount": 58,
    "shortCount": 3,
+   "zeroRevenueCount": 2,
    "increment": 3103636400,
    "taxCollected": 27632154,
    "taxYear": 2025
@@ -690,6 +758,7 @@
    "activeCount": 16,
    "reportedCount": 16,
    "shortCount": 3,
+   "zeroRevenueCount": 1,
    "increment": 179564400,
    "taxCollected": 2395066,
    "taxYear": 2025
@@ -700,6 +769,7 @@
    "activeCount": 2,
    "reportedCount": 2,
    "shortCount": 0,
+   "zeroRevenueCount": 0,
    "increment": 5791400,
    "taxCollected": 76195,
    "taxYear": 2025
@@ -710,6 +780,7 @@
    "activeCount": 51,
    "reportedCount": 51,
    "shortCount": 3,
+   "zeroRevenueCount": 1,
    "increment": 1099326600,
    "taxCollected": 13580131,
    "taxYear": 2025
@@ -720,6 +791,7 @@
    "activeCount": 24,
    "reportedCount": 23,
    "shortCount": 3,
+   "zeroRevenueCount": 3,
    "increment": 391941400,
    "taxCollected": 6372704,
    "taxYear": 2025

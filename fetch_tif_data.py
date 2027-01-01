@@ -263,6 +263,7 @@ def toplines(districts: list[dict], value_year: int) -> dict:
         "activeCount": len(active),
         "reportedCount": len(latest),
         "shortCount": sum(f["surplus"] < 0 for f in latest),
+        "zeroRevenueCount": sum(f["surplus"] < 0 and f["futureProjectRevenue"] == 0 for f in latest),
         "increment": increment,
         "taxCollected": sum(f["taxIncrement"] for f in latest),
         "taxYear": max((f["year"] for f in latest), default=None),

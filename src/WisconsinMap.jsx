@@ -48,6 +48,11 @@ export default function WisconsinMap({ index, onSelect }) {
         Each county is shaded by the share of its active districts that are
         short by their own filings. Select one for its districts.
       </p>
+      {top.zeroRevenueCount > 0 && (
+        <p className="outlook__caution">
+          {top.zeroRevenueCount} of the {top.shortCount} filed $0 in projected revenue.
+        </p>
+      )}
       <div className="statemap">
         <div className="statemap__legend">
           <table>
@@ -112,6 +117,9 @@ export default function WisconsinMap({ index, onSelect }) {
                 <>
                   <span className="charttip__row"><span>Short</span>{hover.county.shortCount} of {hover.county.reportedCount}</span>
                   <span className="charttip__row"><span>Share</span>{percent(hover.county.shortCount, hover.county.reportedCount)}</span>
+                  {hover.county.shortCount > 0 && (
+                    <span className="charttip__row"><span>Short, filed $0 revenue</span>{hover.county.zeroRevenueCount}</span>
+                  )}
                 </>
               ) : (
                 <span className="charttip__row">{hover.shade.label}</span>

@@ -58,7 +58,8 @@ not hold.
 **Short is often a $0 in the projected-revenue box**, not a projection that falls
 short: 5 of Marathon's 9 and about 6 in 10 statewide, most of them still
 collecting taxes. DOR's data can't tell a blank box from a typed zero. County
-headlines and those districts' details say so (`zeroRevenue`); keep both.
+headlines and those districts' details say so (`zeroRevenue`), as do the statewide
+headline and map tooltips (`zeroRevenueCount`); keep them all.
 
 `src/TaxBand.jsx`, under the county totals, splits the latest year's taxes by kind
 of jurisdiction (`countySplit`, over the same districts as the total above it).
@@ -244,11 +245,12 @@ shows readers that a records request exists.
 
 ```
 { generated, valueYear, reportYears: [min,max],
-  statewide: {activeCount, reportedCount, shortCount, increment,
-              taxCollected, taxYear},
+  statewide: {activeCount, reportedCount, shortCount, zeroRevenueCount,
+              increment, taxCollected, taxYear},
   counties: [{county, slug, ...the same totals}] }
 ```
 
+`zeroRevenueCount` is the Short districts that filed $0 in projected revenue.
 `taxYear` is null where no active district has filed. A cross-county district
 is listed in every county it crosses, with that county's portion of its value,
 and counts once in `statewide`.

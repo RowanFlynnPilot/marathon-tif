@@ -121,6 +121,8 @@ def check_county(slug, data, row):
     latest = [d["financials"][-1] for d in active if d["financials"]]
     check(row["reportedCount"] == len(latest), f"{slug}: index reported count is wrong")
     check(row["shortCount"] == sum(f["surplus"] < 0 for f in latest), f"{slug}: index short count is wrong")
+    check(row["zeroRevenueCount"] == sum(f["surplus"] < 0 and f["futureProjectRevenue"] == 0 for f in latest),
+          f"{slug}: index zero-revenue count is wrong")
     check(row["taxCollected"] == sum(f["taxIncrement"] for f in latest), f"{slug}: index taxes are wrong")
     check(row["increment"] == sum(v["increment"] for d in active for v in d["values"]
                                   if v["year"] == data["valueYears"][1]),
@@ -133,7 +135,7 @@ def check_statewide(index, files):
     check(total["increment"] == sum(c["increment"] for c in rows),
           "statewide increment is not the sum of the counties")
     # Cross-county districts sit in more than one county but count once.
-    for key in ("activeCount", "reportedCount", "shortCount", "taxCollected"):
+    for key in ("activeCount", "reportedCount", "shortCount", "zeroRevenueCount", "taxCollected"):
         check(0.9 * sum(c[key] for c in rows) <= total[key] <= sum(c[key] for c in rows),
               f"statewide {key} out of line with the counties: {total[key]}")
     check(1000 <= total["activeCount"] <= 2500, f"statewide active count suspicious: {total['activeCount']}")
