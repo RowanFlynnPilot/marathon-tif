@@ -44,12 +44,17 @@ Hand-rolled SVG charts, zero chart dependencies. WPR design system: teal
 `#3A867C`, cream `#f6f2e9`, Libre Franklin display, Public Sans body, JetBrains
 Mono for figures.
 
-County pages open on `src/Outlook.jsx`: every active district that has filed, by
-scheduled end date and filed outlook (square-root scale; the circle's center is
-the value), area proportional to increment. Clicking one opens its row. The
-chart is pointer-only on purpose; the list below it is the keyboard and
-screen-reader route to the same figures. Counties with no filed active district
-(Iron, Marquette) show no chart.
+County pages open on `src/Outlook.jsx`, which draws every active district that
+has filed in one of three forms the reader switches between (layouts in
+`src/chartLayouts.js`, one box per district so each form morphs into the next).
+Heights share a square-root scale in all three. **Skyline** (the default): bars
+from break-even, furthest ahead to furthest short, width by increment plus a
+minimum. **Bubbles**: by scheduled end year, area proportional to increment; the
+value is the end of the stem, the circle's near edge, so none straddles the line.
+**Paths**: one line per district by report year. Clicking a district opens its
+row; `src/DistrictTip.jsx` is the tooltip. The charts are pointer-only on
+purpose; the list below is the keyboard and screen-reader route to the same
+figures. Counties with no filed active district (Iron, Marquette) show no chart.
 
 Play (or the slider) runs that chart from the first certified value to today
 (`timeline` in `scorecard.js`). A past year shows the districts still open after

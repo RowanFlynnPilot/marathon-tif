@@ -157,24 +157,43 @@ body {
   stroke-width: 3;
   paint-order: stroke;
 }
-.outlook__mark { stroke: var(--cream); stroke-width: 1.5; fill-opacity: 0.85; }
+.outlook__mark { stroke: var(--cream); stroke-width: 1.5; }
 .outlook__mark--ahead { fill: var(--teal); }
 .outlook__mark--short { fill: var(--brick); }
 .outlook__mark--closing { fill: var(--cream); stroke: var(--ink-soft); }
 .outlook__ring { fill: none; stroke: var(--ink); stroke-width: 2.5; pointer-events: none; }
 .outlook__mark--gone { opacity: 0; }
 .outlook__bigyear { font-family: var(--display); font-weight: 900; letter-spacing: -0.05em; text-anchor: end; fill: var(--ink); fill-opacity: 0.08; }
+.outlook__ahead { fill: none; stroke: var(--ink); stroke-opacity: 0.1; }
+.outlook__line { fill: none; stroke-opacity: 0.5; stroke-linecap: round; }
+.outlook__line--ahead { stroke: var(--teal); }
+.outlook__line--short { stroke: var(--brick); stroke-opacity: 0.75; }
+.outlook__line--closing { stroke: var(--ink-soft); }
+.outlook__svg--hit .outlook__line { stroke-opacity: 0.15; }
+.outlook__svg--hit .outlook__line--on { stroke-opacity: 1; }
+.outlook__stem--ahead { fill: var(--teal); }
+.outlook__stem--short { fill: var(--brick); }
+.outlook__stem--closing { fill: var(--ink-soft); }
+.outlook__inside { font: 700 12px var(--body); fill: var(--paper); text-anchor: middle; }
+.outlook__inside tspan { font: 500 11px var(--mono); }
+.outlook__name tspan { font: 500 11px var(--mono); }
 .outlook__side { font: 700 14px var(--body); fill: var(--ink); }
 .outlook__name { font: 600 12px var(--body); fill: var(--ink); }
 .outlook__year { font: 500 12px var(--mono); fill: var(--ink-soft); }
-.outlook__tip { min-width: 190px; z-index: 1; pointer-events: none; }
+.outlook__year--on { font-weight: 700; fill: var(--ink); }
 .outlook__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
 
 .steady { display: grid; }
 .steady > * { grid-area: 1 / 1; }
 .steady__room { visibility: hidden; }
 
-.years { display: flex; align-items: flex-start; gap: 18px; margin: 0 0 14px; }
+.outlook__controls { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 32px; margin: 0 0 14px; }
+.views { display: flex; flex: none; border: 1.5px solid var(--teal-deep); border-radius: 999px; overflow: hidden; }
+.views button { padding: 0 16px; height: 37px; font: 600 14px var(--body); color: var(--teal-deep); background: none; border: 0; cursor: pointer; }
+.views button[aria-pressed="true"] { color: var(--paper); background: var(--teal-deep); }
+.views button:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; border-radius: 999px; }
+
+.years { display: flex; flex: 1 1 320px; align-items: flex-start; gap: 18px; }
 .years__play {
   display: inline-flex;
   align-items: center;
@@ -594,11 +613,12 @@ body {
   .incr__series { animation: incr-draw 0.7s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
   .finbars { animation: bars-rise 0.6s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
   .incr__peak, .incr__end { animation: incr-land 0.25s ease-out 0.55s backwards; }
-  .outlook__svg--toured .outlook__mark {
-    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), r 1s cubic-bezier(0.4, 0, 0.2, 1), fill 0.5s 0.25s, opacity 0.6s;
-  }
-  .outlook__svg--toured .outlook__ring { transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), r 1s cubic-bezier(0.4, 0, 0.2, 1); }
-  .outlook__svg--toured .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
+  .outlook__svg--moving .outlook__mark { transition: x 1s cubic-bezier(0.4, 0, 0.2, 1), y 1s cubic-bezier(0.4, 0, 0.2, 1), width 1s cubic-bezier(0.4, 0, 0.2, 1), height 1s cubic-bezier(0.4, 0, 0.2, 1), rx 1s cubic-bezier(0.4, 0, 0.2, 1), fill 0.5s 0.25s, opacity 0.6s; }
+  .outlook__svg--moving .outlook__ring { transition: x 1s cubic-bezier(0.4, 0, 0.2, 1), y 1s cubic-bezier(0.4, 0, 0.2, 1), width 1s cubic-bezier(0.4, 0, 0.2, 1), height 1s cubic-bezier(0.4, 0, 0.2, 1), rx 1s cubic-bezier(0.4, 0, 0.2, 1); }
+  .outlook__stems rect { transition: x 1s cubic-bezier(0.4, 0, 0.2, 1), y 1s cubic-bezier(0.4, 0, 0.2, 1), width 1s cubic-bezier(0.4, 0, 0.2, 1), height 1s cubic-bezier(0.4, 0, 0.2, 1), rx 1s cubic-bezier(0.4, 0, 0.2, 1); }
+  .outlook__stems { animation: names-in 0.4s ease-out 0.6s backwards; }
+  .outlook__lines clipPath rect { transition: width 1s cubic-bezier(0.4, 0, 0.2, 1); animation: lines-draw 1s cubic-bezier(0.4, 0, 0.2, 1); }
+  .outlook__svg--moving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
 /* Into a county from the state map: it fills the frame (ZOOM_MS in App.jsx),
    the page turns with its outline in the same spot, and its districts spread
@@ -626,7 +646,8 @@ body {
 @keyframes waiting { to { opacity: 0.6; } }
 @keyframes zoom-out { from { transform: var(--zoom); } }
 @keyframes depart { to { opacity: 0; } }
-@keyframes spread { from { transform: var(--from); r: 0; } }
+@keyframes spread { from { x: var(--from-x); y: var(--from-y); width: 0; height: 0; } }
+@keyframes lines-draw { from { width: 0; } }
 @keyframes names-in { from { opacity: 0; } }
 @keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }
 @keyframes bars-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
@@ -658,21 +679,6 @@ body {
   gap: 3px;
   pointer-events: none;
   white-space: nowrap;
-}
-.charttip__year {
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--teal);
-}
-.charttip__row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 10px;
-  justify-content: space-between;
-  font-family: var(--mono);
-  font-size: 12.5px;
 }
 
 
@@ -706,6 +712,22 @@ body {
 .ctip__zero .ctip__dot { position: relative; top: 1px; }
 .ctip__foot { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 9px; color: var(--ink-soft); }
 .ctip__foot b { font: 600 14px var(--mono); color: var(--ink); }
+
+.dtip__verdict { font: 900 30px/1 var(--display); letter-spacing: -0.035em; color: var(--teal-deep); }
+.dtip__verdict b { font-weight: inherit; }
+.dtip__verdict.ctip__share--short { color: var(--brick); }
+.dtip__trend { display: block; }
+.dtip__trend polyline { fill: none; stroke: var(--ink-soft); stroke-width: 1.5; stroke-opacity: 0.55; }
+.dtip__trend circle { stroke: var(--paper); stroke-width: 1; }
+.dtip__trend .outlook__mark--closing { stroke: var(--ink-soft); }
+.dtip__trend .dtip__now { fill: none; stroke: var(--ink); stroke-width: 2; }
+.dtip__zero { stroke: var(--ink); stroke-width: 1; }
+.dtip__years { display: flex; justify-content: space-between; margin-top: 3px; font: 500 11px var(--mono); color: var(--ink-soft); }
+.dtip__years span:nth-child(2) { font-family: var(--body); }
+.dtip__foot { margin: 0; }
+.dtip__foot div { display: flex; flex-direction: column; gap: 1px; }
+.dtip__foot dt { font-size: 12px; }
+.dtip__foot dd { margin: 0; font: 600 14px var(--mono); color: var(--ink); }
 
 /* taxes by jurisdiction: dark and light fills alternate so neighbors separate
    by lightness, not hue; brick stays reserved for Short and debt */
@@ -849,6 +871,5 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   /* roomier thumb targets */
   .sortbtn, .tabbtn, .copylink, .retry { padding: 8px 14px; }
   .controls__closed { padding: 6px 0; }
-  .charttip__row { font-size: 11.5px; }
   .plot .incr__end text { font-size: 15px; }
 }
