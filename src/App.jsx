@@ -4,7 +4,7 @@ import Outlook from "./Outlook.jsx";
 import Statewide from "./Statewide.jsx";
 import TaxBand from "./TaxBand.jsx";
 import badge from "./wpr-badge.png";
-import { apDate, countyName, countySplit, lifeSpan, moneyCompact, snapshot, sortDescends, sortSnapshots, toplines } from "./scorecard.js";
+import { apDate, byCommunity, countyName, countySplit, lifeSpan, moneyCompact, snapshot, sortDescends, sortSnapshots, toplines } from "./scorecard.js";
 
 // Deep link for reporters: ?district=<id> expands that drilldown on load.
 // Read-only — expand/collapse never writes back to the URL.
@@ -53,6 +53,35 @@ const FILTERS = {
   closed: { label: "Closed", keeps: (s) => s.status === "terminated" },
 };
 
+// A community's name over its districts, with subtotals where it has several.
+// Closed districts' last values are from different years, so those get none.
+function Community({ group, subtotals, taxYear, showShort }) {
+  const n = group.members.length;
+  return (
+    <div className="community">
+      <div className="community__name">
+        <h3>{group.name}</h3>
+        <span className="community__count">{n} {n === 1 ? "district" : "districts"}</span>
+      </div>
+      {subtotals && n > 1 && (
+        <>
+          <div className="cell cell--num community__inc">
+            <span className="cell__label">Increment</span>
+            <span className="cell__fig cell__fig--lead">{moneyCompact(group.increment)}</span>
+          </div>
+          <div className="cell cell--num community__tax">
+            <span className="cell__label">{taxYear ? `${taxYear} taxes` : "Taxes"}</span>
+            <span className="cell__fig">{moneyCompact(group.taxIncrement)}</span>
+          </div>
+          {showShort && group.shortCount > 0 && (
+            <span className="community__short">{group.shortCount} short</span>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function App() {
   const [index, setIndex] = useState(null);
   const [selected, setSelected] = useState(requestedCounty);
@@ -69,6 +98,7 @@ export default function App() {
   const [sortDir, setSortDir] = useState(1);
   const [filter, setFilter] = useState("active");
   const [query, setQuery] = useState("");
+  const [grouped, setGrouped] = useState(false);
   // The district to open and bring into view: a deep link's, then whichever one
   // the reader picks in the chart.
   const [request, setRequest] = useState(deepLinkId ? { id: deepLinkId } : null);
@@ -252,6 +282,19 @@ export default function App() {
     1
   );
   const life = lifeSpan(snaps.filter((s) => (s.status === "terminated") === (filter === "closed")));
+  const severalCommunities = new Set(snaps.map((s) => s.coMuniCode)).size > 1;
+  const row = (snap) => (
+    <District
+      key={snap.id}
+      snap={snap}
+      county={{ name: data.county, query: countyQuery, unsplit: data.unsplit, valueYears: data.valueYears }}
+      agreements={loaded.deals[snap.id]}
+      maxAbsOutlook={maxAbsOutlook}
+      life={life}
+      taxYear={top.taxYear}
+      request={request?.id === snap.id ? request : null}
+    />
+  );
   const filters = Object.entries(FILTERS).filter(([, f]) => snaps.some(f.keeps));
   const heading = (key, label, className) => (
     <button
@@ -325,6 +368,13 @@ export default function App() {
             {Object.entries(SORT_LABELS).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
           </select>
         </label>
+        {severalCommunities && (
+          <button className="switch" role="switch" aria-checked={grouped}
+            onClick={() => { setRequest(null); setGrouped(!grouped); }}>
+            <span className="switch__track" aria-hidden="true" />
+            Group by community
+          </button>
+        )}
         <input
           type="search"
           className="controls__filter"
@@ -356,23 +406,20 @@ export default function App() {
             {heading("term", "Ends")}
           </div>
         )}
-        {shown.map((snap) => (
-          <District
-            key={snap.id}
-            snap={snap}
-            county={{ name: data.county, query: countyQuery, unsplit: data.unsplit, valueYears: data.valueYears }}
-            agreements={loaded.deals[snap.id]}
-            maxAbsOutlook={maxAbsOutlook}
-            life={life}
-            taxYear={top.taxYear}
-            request={request?.id === snap.id ? request : null}
-          />
-        ))}
+        {/* One flat list either way, so open rows stay open when it regroups. */}
+        {grouped && severalCommunities
+          ? byCommunity(shown, sort, sortDir, top.year).flatMap((g) => [
+              <Community key={`community-${g.code}`} group={g} subtotals={filter !== "closed"}
+                taxYear={top.taxYear} showShort={filter === "active"} />,
+              ...g.members.map(row),
+            ])
+          : shown.map(row)}
       </section>
       {shown.length > 0 && (
         <p className="board__note">
           Each line shows one district's increment by year, on its own scale.
           {life && " Each bar under the end year runs from a district's creation to its scheduled end, darker for the time already gone. The mark is today."}
+          {grouped && severalCommunities && filter !== "closed" && " Community subtotals cover the districts shown."}
         </p>
       )}
 

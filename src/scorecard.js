@@ -216,6 +216,27 @@ export function sortSnapshots(pool, sortKey, flip) {
   });
 }
 
+// The table's rows gathered by community, with subtotals of the rows on show.
+// Communities go in order of their subtotal where the sort has one, and
+// otherwise by whichever of their districts comes first.
+export function byCommunity(sorted, sortKey, flip, valueYear) {
+  const groups = new Map();
+  for (const s of sorted) {
+    if (!groups.has(s.coMuniCode)) groups.set(s.coMuniCode, []);
+    groups.get(s.coMuniCode).push(s);
+  }
+  const total = (figs) => (figs.length ? figs.reduce((sum, n) => sum + n, 0) : null);
+  const list = [...groups].map(([code, members]) => ({
+    code,
+    name: `${titleCase(members[0].muniType)} of ${titleCase(members[0].municipality)}`,
+    members,
+    increment: total(members.filter((s) => s.val?.year === valueYear).map((s) => s.val.increment)),
+    taxIncrement: total(members.filter((s) => s.fin).map((s) => s.fin.taxIncrement)),
+    shortCount: members.filter((s) => s.verdict === "short").length,
+  }));
+  return sortKey === "increment" || sortKey === "taxIncrement" ? sortSnapshots(list, sortKey, flip) : list;
+}
+
 export const sortDescends = (sortKey, flip) => SORTS[sortKey].desc === (flip === 1);
 
 // The calendar the table's end-date bars share: first creation to last

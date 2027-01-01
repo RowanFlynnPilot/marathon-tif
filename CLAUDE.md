@@ -102,7 +102,12 @@ Districts are one joined table under a single header whose headings sort it; pho
 drop the header for a sort menu and label each figure. The filter shows one group at
 a time (All is every active district), and Closed is the only view with terminated
 ones. The bar under "Ends" runs from creation to scheduled end on one calendar per
-county (`lifeSpan`, `lifeBar` in `scorecard.js`), marked at today. Each row has a trend line of its increment, whose mouse-only
+county (`lifeSpan`, `lifeBar` in `scorecard.js`), marked at today. "Group by community" (off by default, hidden where a county has one community)
+gathers rows under headings (`byCommunity`), keyed by co-muni code because a city and a
+town can share a name. Subtotals cover the rows shown, only where there are two or
+more; outlooks are counted as Short, never added up, since one district's surplus
+does not cover another's gap. Closed has none: its last values are from different years.
+Each row has a trend line of its increment, whose mouse-only
 tooltip lists every year (a tap opens the row, which has the same values): all lines share
 the county's years but not a height scale, and the note under the table says so.
 Above 800px each row also echoes the opening chart: the shared-scale diverging
