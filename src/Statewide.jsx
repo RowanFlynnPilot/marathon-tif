@@ -1,4 +1,5 @@
 import { useState } from "react";
+import WisconsinMap from "./WisconsinMap.jsx";
 import { countyName, moneyCompact, percent, rankCounties } from "./scorecard.js";
 
 const SORT_LABELS = { increment: "Increment locked", short: "Share short" };
@@ -11,6 +12,8 @@ export default function Statewide({ index, onSelect }) {
 
   return (
     <>
+      <WisconsinMap index={index} onSelect={onSelect} />
+
       <section className="ledger" aria-label="Statewide totals">
         <div className="ledger__item">
           <span className="ledger__fig">{moneyCompact(top.increment)}</span>
@@ -23,12 +26,6 @@ export default function Statewide({ index, onSelect }) {
           <span className="ledger__label">
             in property taxes those districts collected on increment in {top.taxYear}
           </span>
-        </div>
-        <div className="ledger__item">
-          <span className="ledger__fig ledger__fig--short">
-            {top.shortCount} of {top.reportedCount.toLocaleString("en-US")}
-          </span>
-          <span className="ledger__label">districts projected short by their own filings</span>
         </div>
         <div className="ledger__item">
           <span className="ledger__fig">{index.counties.length}</span>

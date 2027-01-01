@@ -56,13 +56,10 @@ body {
   font-family: var(--display);
   letter-spacing: -0.02em;
   font-weight: 900;
-  font-size: clamp(34px, 6vw, 52px);
+  font-size: clamp(24px, 3.4vw, 30px);
   line-height: 1.02;
-  margin: 0 0 12px;
+  margin: 0 0 8px;
 }
-
-/* Above the opening chart, whose headline is the loud one. */
-.masthead--quiet h1 { font-size: clamp(24px, 3.4vw, 30px); margin-bottom: 8px; }
 
 .masthead__dek {
   max-width: 620px;
@@ -94,15 +91,11 @@ body {
 
 .ledger {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1px;
   background: var(--rule);
   border-block: 1px solid var(--rule);
   margin: 26px 0;
-}
-
-@media (max-width: 820px) and (min-width: 641px) {
-  .ledger { grid-template-columns: repeat(2, 1fr); }
 }
 
 .ledger__item {
@@ -121,11 +114,8 @@ body {
   color: var(--teal-deep);
   font-variant-numeric: lining-nums;
 }
-.ledger__fig--short { color: var(--brick); }
 
 .ledger__label { font-size: 12.5px; color: var(--ink-soft); }
-
-.ledger--three { grid-template-columns: repeat(3, 1fr); }
 
 /* ---- opening chart ---- */
 
@@ -209,6 +199,41 @@ body {
   cursor: pointer;
 }
 .controls__closed input { accent-color: var(--teal); }
+
+/* ---- statewide map ---- */
+
+.statemap { display: flex; flex-direction: row-reverse; gap: 36px; align-items: center; }
+.statemap__plot { flex: 1 1 0; min-width: 0; max-width: 560px; position: relative; }
+.statemap__plot svg { display: block; }
+.statemap__legend { flex: 0 0 250px; }
+.statemap__legend table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.statemap__legend th { text-align: left; font-weight: 500; padding: 5px 0; }
+.statemap__legend td { text-align: right; font-family: var(--mono); }
+.statemap__swatch { vertical-align: -3px; margin-right: 10px; }
+
+.county { stroke: var(--cream); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.county--live { cursor: pointer; }
+.county--none { fill: #b9d3cd; }
+.county--low { fill: #efcdbb; }
+.county--mid { fill: #dc9c7f; }
+.county--high { fill: #bd6544; }
+.county--top { fill: #84331a; }
+.county--unfiled { fill: url(#unfiled); stroke: var(--ink-soft); stroke-width: 0.75; }
+.county--nodistrict, .county__empty { fill: none; stroke: var(--ink-soft); stroke-width: 0.75; vector-effect: non-scaling-stroke; }
+.county--nodistrict { pointer-events: all; }
+.county__empty { pointer-events: none; }
+.county__hatchbase { fill: var(--cream); }
+.county__hatch { fill: #b3b0a4; }
+.county__ring { fill: none; stroke: var(--ink); stroke-width: 2.5; vector-effect: non-scaling-stroke; pointer-events: none; }
+.county__name {
+  font-family: var(--body);
+  font-weight: 700;
+  text-anchor: middle;
+  fill: var(--ink);
+  stroke: var(--cream);
+  paint-order: stroke;
+  pointer-events: none;
+}
 
 /* ---- statewide ranking ---- */
 
@@ -520,7 +545,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 }
 
 @media (max-width: 640px) {
-  .ledger, .ledger--three { grid-template-columns: 1fr; }
+  .ledger { grid-template-columns: 1fr; }
   .district__row {
     grid-template-columns: 1fr 1fr;
   }
@@ -531,6 +556,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   /* 16px stops iOS auto-zooming the page when the input gains focus */
   .controls__filter { font-size: 16px; width: 100%; }
   .picker select { font-size: 16px; }
+  .statemap { flex-direction: column-reverse; align-items: stretch; gap: 16px; }
+  .statemap__legend, .statemap__plot { flex: none; }
   .ranking__barcol { display: none; }
   .ranking th, .ranking td { padding: 9px 4px; }
   .ranking thead th { letter-spacing: 0.04em; }

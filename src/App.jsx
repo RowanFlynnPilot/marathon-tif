@@ -145,7 +145,7 @@ export default function App() {
 
   const place = statewide ? "Wisconsin" : `${countyName(data.county)} County`;
   const masthead = (
-    <header className={`masthead ${statewide ? "" : "masthead--quiet"}`}>
+    <header className="masthead">
       <p className="masthead__eyebrow">Wausau Pilot &amp; Review · Civic Data</p>
       <h1>The TIF Scorecard</h1>
       <p className="masthead__dek">
@@ -201,7 +201,7 @@ export default function App() {
         }}
       />
 
-      <section className="ledger ledger--three" aria-label="County totals">
+      <section className="ledger" aria-label="County totals">
         <div className="ledger__item">
           <span className="ledger__fig">{moneyCompact(top.lockedIncrement)}</span>
           <span className="ledger__label">

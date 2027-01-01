@@ -37,7 +37,7 @@ the underlying problem stands.
 
 Single page, no router. `?county=<slug>` picks the county (none = Marathon, the
 published embed) and `?county=statewide` shows the ranking, `src/Statewide.jsx`,
-from `index.json` alone. `src/App.jsx` (load, county-ledger toplines, sort
+from `index.json` and the county outlines. `src/App.jsx` (load, county-ledger toplines, sort
 state) → `src/District.jsx` (row + drilldown) → `src/scorecard.js` (all
 derivations — raw facts stay in the JSON, display logic lives here only).
 Hand-rolled SVG charts, zero chart dependencies. WPR design system: teal
@@ -50,6 +50,13 @@ the value), area proportional to increment. Clicking one opens its row. The
 chart is pointer-only on purpose; the list below it is the keyboard and
 screen-reader route to the same figures. Counties with no filed active district
 (Iron, Marquette) show no chart.
+
+The statewide page opens on `src/WisconsinMap.jsx`: counties shaded by the share
+of reported districts that are short, binned on the same whole percent the table
+shows. Clicking one opens it; the ranking table is the keyboard and
+screen-reader route. Outlines are `src/wisconsin.json`, written once by
+`build_map.py` from Census boundaries (public domain). Menominee has no district
+on record, hence 71 counties in the data and 72 on the map.
 
 Echoed in each row: the shared-scale diverging balance bar in the outlook
 column (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
