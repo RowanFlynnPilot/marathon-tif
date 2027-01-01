@@ -23,6 +23,25 @@ function BalanceBar({ outlook, maxAbs }) {
   );
 }
 
+// Every row's line runs over the county's years, so a newer district starts
+// partway along; each has its own height scale, which the board's note says.
+function TrendLine({ values, years }) {
+  const w = 88, h = 26, pad = 3;
+  const figs = values.map((v) => v.increment);
+  const max = Math.max(...figs, 0);
+  const min = Math.min(...figs, 0);
+  const x = (year) => pad + ((year - years[0]) / (years[1] - years[0])) * (w - 2 * pad);
+  const y = (v) => h - pad - ((v - min) / (max - min || 1)) * (h - 2 * pad);
+  const end = values[values.length - 1];
+  return (
+    <svg viewBox={`0 0 ${w} ${h}`} className="trend" aria-hidden="true">
+      <line x1={pad} x2={w - pad} y1={y(0)} y2={y(0)} />
+      <polyline points={values.map((v) => `${x(v.year)},${y(v.increment)}`).join(" ")} />
+      {end && <circle cx={x(end.year)} cy={y(end.increment)} r="2.5" />}
+    </svg>
+  );
+}
+
 // Charts draw 1:1 with their rendered width (no viewBox stretching), so
 // hover math is exact and text stays crisp at every size.
 export function useWidth() {
@@ -306,7 +325,7 @@ function Lifecycle({ createdDate, terminationDate }) {
   );
 }
 
-export default function District({ snap, county, agreements, maxAbsOutlook, initialOpen = false, request }) {
+export default function District({ snap, county, agreements, maxAbsOutlook, taxYear, initialOpen = false, request }) {
   const [open, setOpen] = useState(initialOpen);
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
@@ -337,10 +356,10 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
         <div className="cell cell--name">
           <span className="cell__muni">
             {titleCase(snap.municipality)} TID {snap.tidNumber.replace(/^0+/, "")}
-            {ann && <span className="cell__place"> · {ann.name}</span>}
           </span>
-          <span className="cell__type">{snap.tidTypeDesc}</span>
+          {ann && <span className="cell__place">{ann.name}</span>}
         </div>
+        <TrendLine values={snap.values} years={county.valueYears} />
         <div className="cell cell--num">
           <span className="cell__label">Increment</span>
           <span className="cell__fig">{moneyCompact(snap.increment)}</span>
@@ -348,30 +367,38 @@ export default function District({ snap, county, agreements, maxAbsOutlook, init
         <div className="cell cell--num">
           <span className="cell__label">{snap.fin ? `${snap.fin.year} taxes` : "Taxes"}</span>
           <span className="cell__fig">{moneyCompact(snap.taxIncrement)}</span>
+          {snap.fin && snap.fin.year !== taxYear && (
+            <span className="cell__year" aria-hidden="true">in {snap.fin.year}</span>
+          )}
         </div>
         <div className="cell cell--balance">
-          <span className="cell__label">Outlook, as filed</span>
+          <span className="cell__label">Filed outlook</span>
           <BalanceBar outlook={snap.outlook} maxAbs={maxAbsOutlook} />
           <span className="cell__fig cell__fig--outlook">{moneyCompact(snap.outlook)}</span>
         </div>
         <div className="cell cell--verdict">
           {verdict
             ? <span className={`chip chip--${snap.verdict}`}>{verdict.label}</span>
-            : <span className="cell__type">No annual report yet</span>}
-          <span className="cell__term">
-            {!snap.fin ? "" : snap.status === "terminated"
-              ? snap.staleTermDate
-                ? `last filed ${snap.lastReportYear}`
-                : `closed ${snap.termYear ?? "—"}`
-              : `to ${snap.termYear ?? "—"}`}
-          </span>
+            : <span className="cell__none">No annual report yet</span>}
         </div>
+        <span className="cell__term">
+          {snap.fin && (snap.staleTermDate
+            ? `last filed ${snap.lastReportYear}`
+            : (
+              <>
+                <span className="cell__to">{snap.status === "terminated" ? "closed " : "to "}</span>
+                {snap.termYear ?? "—"}
+              </>
+            ))}
+        </span>
+        <span className="district__mark" aria-hidden="true" />
       </button>
 
       {open && (
         <div className="district__detail">
           <p className="detail__blurb">
             {ann && `${ann.note} `}
+            {`Type: ${snap.tidTypeDesc}. `}
             {!snap.fin
               ? "On DOR's roster, with no annual report filed yet."
               : `${verdict.blurb}. Created ${snap.createdDate?.slice(0, 4) ?? "—"}, ${

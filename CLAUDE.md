@@ -77,8 +77,11 @@ on record, hence 71 counties in the data and 72 on the map. County pages offer
 "Return to state map" only to readers who have been there this visit, so the
 published Marathon embed opens without it.
 
-Echoed in each row: the shared-scale diverging balance bar in the outlook
-column (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
+Districts are one joined table under a single header; phones drop the header and
+label each figure. Each row has a trend line of its increment: all lines share
+the county's years but not a height scale, and the note under the table says so.
+Above 800px each row also echoes the opening chart: the shared-scale diverging
+balance bar (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
 
 Verdict vocabulary (neutral by design — it repeats each municipality's own
 filed arithmetic, `sec4Surplus`): **Ahead** (surplus ≥ 0), **Short**

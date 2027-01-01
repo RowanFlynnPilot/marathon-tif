@@ -315,25 +315,37 @@ body {
 
 /* ---- scorecard rows ---- */
 
-.board { display: flex; flex-direction: column; gap: 8px; }
+.board {
+  --cols: minmax(0, 1fr) 88px 64px 60px 164px 76px 50px 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.board__head, .district__row { display: grid; grid-template-columns: var(--cols); gap: 12px; }
+.board__head {
+  align-items: end;
+  padding: 0 12px 6px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink-soft);
+}
+.board__span { grid-column: span 2; }
+.board__num, .cell--num, .cell--balance .cell__fig { text-align: right; }
+.board__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
 
 .district {
   background: var(--paper);
-  border: 1px solid var(--rule);
+  border-top: 1px solid var(--rule);
   border-left: 4px solid var(--teal);
-  border-radius: 6px;
 }
 .district--short { border-left-color: var(--brick); }
 .district--closing, .district--closed { border-left-color: var(--ink-soft); }
 .district--closed { opacity: 0.82; }
 
 .district__row {
-  display: grid;
-  grid-template-columns: minmax(150px, 1.4fr) 0.7fr 0.7fr 1.3fr 0.8fr;
-  gap: 12px;
   align-items: center;
   width: 100%;
-  padding: 12px 14px;
+  min-height: 42px;
+  padding: 5px 12px;
   background: none;
   border: 0;
   font: inherit;
@@ -342,12 +354,38 @@ body {
   cursor: pointer;
 }
 
+.district__row:hover { background: rgba(58, 134, 124, 0.06); }
+
 .cell { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cell--balance { display: grid; grid-template-columns: 1fr 62px; align-items: center; gap: 8px; }
 
-.cell__muni { font-weight: 700; }
-.cell__place { font-weight: 500; color: var(--ink-soft); }
-.cell__type { font-size: 11.5px; color: var(--ink-soft); }
+.cell__muni { font-weight: 700; line-height: 1.25; }
+.cell__place { font-size: 12.5px; line-height: 1.25; color: var(--ink-soft); }
+.cell__none, .cell__year, .cell__term { font-size: 11.5px; line-height: 1.25; color: var(--ink-soft); }
 
+.trend { display: block; width: 100%; overflow: visible; }
+.trend polyline { fill: none; stroke: var(--teal); stroke-width: 2; stroke-linejoin: round; }
+.trend line { stroke: var(--rule); stroke-width: 1; }
+.trend circle { fill: var(--teal-deep); }
+
+/* Points down, and up once the row is open. */
+.district__mark {
+  width: 8px;
+  height: 8px;
+  border: solid var(--ink-soft);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+[aria-expanded="true"] > .district__mark { transform: translateY(2px) rotate(225deg); }
+
+/* The board's header names the columns; on phones each figure carries its own. */
+.cell__label, .cell__to {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 .cell__label {
   font-size: 10.5px;
   font-weight: 700;
@@ -362,8 +400,8 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-.cell--verdict { align-items: flex-start; gap: 4px; }
-.cell__term { font-size: 11.5px; color: var(--ink-soft); font-family: var(--mono); }
+.cell--verdict { align-items: flex-start; }
+.cell__term { font-family: var(--mono); }
 
 .chip {
   font-size: 10.5px;
@@ -401,7 +439,6 @@ body {
 .balance__fill--right { background: var(--teal); border-radius: 0 4px 4px 0; }
 .balance__fill--left { background: var(--brick); border-radius: 4px 0 0 4px; }
 
-.cell__fig--outlook { font-size: 12.5px; }
 
 /* ---- drilldown ---- */
 
@@ -612,13 +649,35 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   outline-offset: 2px;
 }
 
+/* Narrow story columns: the signed figure carries the outlook. */
+@media (max-width: 800px) {
+  .board { --cols: minmax(0, 1fr) 72px 62px 56px 66px 74px 48px 10px; }
+  .board__head, .district__row { gap: 10px; }
+  .cell--balance { display: flex; align-items: stretch; }
+  .balance { display: none; }
+}
+
 @media (max-width: 640px) {
   .ledger { grid-template-columns: 1fr; }
+  .board__head { display: none; }
   .district__row {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 72px 1fr 1fr 1fr 10px;
+    grid-template-areas:
+      "name name verdict term mark"
+      "trend inc tax outlook outlook";
+    gap: 6px 10px;
+    padding: 10px 12px;
   }
-  .cell--name { grid-column: 1 / -1; }
-  .cell--balance { grid-column: 1 / -1; }
+  .cell--name { grid-area: name; }
+  .cell--verdict { grid-area: verdict; align-items: flex-end; }
+  .cell__term { grid-area: term; }
+  .district__mark { grid-area: mark; }
+  .trend { grid-area: trend; }
+  .cell--balance { grid-area: outlook; gap: 2px; }
+  .cell--num, .cell--balance .cell__fig { text-align: left; }
+  .cell__label, .cell__to { position: static; width: auto; height: auto; clip-path: none; }
+  .cell__year { display: none; } /* the label has the year */
+  .cell__label { font-size: 11.5px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
   .detail__figures { grid-template-columns: repeat(2, 1fr); }
   .deal__terms > div { grid-template-columns: 1fr; gap: 0; }
   /* 16px stops iOS auto-zooming the page when the input gains focus */

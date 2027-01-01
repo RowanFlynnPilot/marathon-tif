@@ -283,18 +283,34 @@ export default function App() {
             {query.trim() ? `No districts match “${query.trim()}”.` : "No active districts."}
           </p>
         )}
+        {shown.length > 0 && (
+          <div className="board__head" aria-hidden="true">
+            <span>District</span>
+            <span className="board__span">Increment, {data.valueYears[0]}–{data.valueYears[1]}</span>
+            <span className="board__num">{top.taxYear ? `${top.taxYear} taxes` : "Taxes"}</span>
+            <span className="board__num">Outlook, as filed</span>
+            <span />
+            <span>Ends</span>
+          </div>
+        )}
         {shown.map((snap) => (
           <District
             key={snap.id}
             snap={snap}
-            county={{ name: data.county, query: countyQuery, unsplit: data.unsplit }}
+            county={{ name: data.county, query: countyQuery, unsplit: data.unsplit, valueYears: data.valueYears }}
             agreements={agreements[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
+            taxYear={top.taxYear}
             initialOpen={snap.id === deepLinkId}
             request={request?.id === snap.id ? request : null}
           />
         ))}
       </section>
+      {shown.length > 0 && (
+        <p className="board__note">
+          Each line shows one district's increment by year, on its own scale.
+        </p>
+      )}
 
       <footer className="method">
         <h2>About this data</h2>
