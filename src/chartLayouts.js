@@ -1,4 +1,4 @@
-import { titleCase } from "./scorecard.js";
+import { moneyCompact, titleCase } from "./scorecard.js";
 
 // Where every district goes in each of the opening chart's three forms. Each
 // layout takes the districts on show and `span`, every set of districts its
@@ -157,6 +157,46 @@ function skyline(snaps, span, width) {
   };
 }
 
+// The skyline of a county that has only ever had one district: a bar for each
+// report year through `step`, as wide as its share of the increment. Every year
+// keeps its place from the start, so a new bar never moves the others.
+export function yearly(span, width, step) {
+  const all = span.flat();
+  const floor = CHART_H - 34, top = 44; // amounts stand between "Ahead" and the bars
+  const up = Math.max(...all.map((s) => root(s.fin.surplus)), 0);
+  const down = Math.max(...all.map((s) => -root(s.fin.surplus)), 0);
+  const k = (floor - LABEL_H - SHORT_H - top) / (up + down || 1);
+  const zero = top + up * k;
+
+  const gap = 3, each = (width - gap * (all.length - 1)) / all.length;
+  const least = Math.min(each, Math.max(each * 0.6, 36));
+  const total = all.reduce((sum, s) => sum + held(s), 0) || 1;
+  const spare = (each - least) * all.length;
+  let left = 0;
+  const bars = all.map((snap) => {
+    const v = snap.fin.surplus;
+    const w = least + (held(snap) / total) * spare;
+    const h = Math.max(Math.abs(root(v)) * k, 3);
+    const y = v < 0 ? zero : zero - h;
+    const bar = { key: snap.fin.year, snap, left, top: y, w, h, rx: 3, x: left + w / 2, y: y + h / 2 };
+    left += w + gap;
+    return bar;
+  });
+  const marks = bars.slice(0, step + 1);
+  const text = name(all[0]);
+  return {
+    zero, floor, marks, ticks: [], shortAt: { x: 0, y: floor - 24, w: 48, h: 24 },
+    labels: [{ text, x: width - textWidth(text), y: 4 }],
+    amounts: marks.map((m) => ({
+      size: each < 46 ? 10.5 : 12, year: m.key, x: m.x, text: moneyCompact(Math.abs(m.snap.fin.surplus)),
+      y: m.snap.fin.surplus < 0 ? m.top + m.h + 14 : m.top - 6,
+    })),
+    years: bars.map((b, i) => ({ year: b.key, x: b.x, on: i === step })),
+    // Flat on the line until its year comes.
+    gone: (snap) => ({ ...bars.find((b) => b.snap === snap), top: zero, h: 0 }),
+  };
+}
+
 // Circles by scheduled end, each resting on its outlook: an ahead one wholly
 // above the line, a short one wholly below it.
 function bubbles(snaps, span, width) {
@@ -309,13 +349,17 @@ function heightAt(points, px) {
   return a.y + (b.y - a.y) * lo * lo * (3 - 2 * lo);
 }
 
+export const markKey = (m) => m.key ?? m.snap.id;
+
 export const LAYOUTS = { skyline, paths, bubbles };
 
-// The district under the pointer. Near misses count, so small ones can be hit
+// The mark under the pointer: its district, or its year where one district has a
+// bar for each. Near misses count, so small ones can be hit
 // with a thumb.
 export function pick(view, plot, px, py) {
   if (view === "skyline") {
-    return plot.marks.find((m) => px <= m.left + m.w + 3)?.snap.id ?? null;
+    const mark = plot.marks.find((m) => px <= m.left + m.w + 3);
+    return mark ? markKey(mark) : null;
   }
   let id = null, best = Infinity;
   for (const m of plot.marks) {

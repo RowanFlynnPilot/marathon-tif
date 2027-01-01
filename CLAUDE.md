@@ -56,6 +56,10 @@ value is the end of the stem, the circle's near edge, so none straddles the line
 row; `src/DistrictTip.jsx` is the tooltip. The charts are pointer-only on
 purpose; the list below is the keyboard and screen-reader route to the same
 figures. Counties with no filed active district (Iron, Marquette) show no chart.
+Where one district is all a county has ever had in these years (Florence, Forest),
+Skyline is a bar per report year instead (`yearly`), and Play adds them left to
+right. Ashland and Bayfield have one filed active district now but had others, so
+they keep the usual form.
 
 Play (or the slider) runs that chart from the first certified value to today
 (`timeline` in `scorecard.js`). A past year shows the districts still open after

@@ -261,7 +261,7 @@ export default function App() {
         </div>
       </div>
       <p className="masthead__dek">
-        When a {place} community creates a tax increment district, new
+        When {/^[AEIO]/.test(place) ? "an" : "a"} {place} community creates a tax increment district, new
         property value inside it — the <em>increment</em> — pays for the
         district's projects instead of funding schools, the county and the
         technical college. Each district's own annual filings say whether

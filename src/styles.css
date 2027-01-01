@@ -193,6 +193,7 @@ body {
 .outlook__name tspan { font: 500 11px var(--mono); }
 .outlook__side { font: 700 14px var(--body); fill: var(--ink); }
 .outlook__name { font: 600 12px var(--body); fill: var(--ink); }
+.outlook__amount { text-anchor: middle; }
 .outlook__year { font: 500 12px var(--mono); fill: var(--ink-soft); }
 .outlook__year--on { font-weight: 700; fill: var(--ink); }
 .outlook__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
@@ -803,6 +804,7 @@ summary.band__head:focus-visible { outline: 2px solid var(--teal-deep); outline-
   /* Each bar's and name's delay is set by where it stands. */
   .outlook__svg--opening .outlook__mark { animation: build 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
   .outlook__svg--opening .outlook__name { animation: names-in 0.3s ease-out backwards; }
+  .outlook__svg--moving .outlook__amount { animation: names-in 0.3s ease-out backwards; }
   .outlook__svg--moving .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
 /* Into a county from the state map: it fills the frame (ZOOM_MS in App.jsx),

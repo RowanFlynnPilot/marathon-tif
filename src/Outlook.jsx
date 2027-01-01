@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { useWidth } from "./District.jsx";
 import DistrictTip from "./DistrictTip.jsx";
-import { CHART_H, LAYOUTS, name, pick } from "./chartLayouts.js";
+import { CHART_H, LAYOUTS, markKey, name, pick, yearly } from "./chartLayouts.js";
 import { VERDICTS, extent, moneyCompact, shortCaution, shortHeadline, timeline } from "./scorecard.js";
 
 const YEAR_MS = 1600; // how long each year holds while playing
@@ -18,6 +18,10 @@ const VIEWS = [
     dek: "Each line is an active district, thicker where more property value is locked as increment.",
     note: "Left to right: report year. Height: filed outlook, on a square-root scale so small amounts stay visible." },
 ];
+// In a county that has only ever had one district, a skyline of its years.
+const YEARLY = { ...VIEWS[0],
+  dek: "Each bar is a year of the county's one district, wider where more value is locked as increment.",
+  note: "Left to right: report year. Height: filed outlook, on a square-root scale so small amounts stay visible. Every bar has a minimum width." };
 const dekOf = (v) => `${v.dek} Those below the line are short by their own filings. Select one for its details.`;
 
 // Counties where no active district has filed yet have nothing to plot.
@@ -117,6 +121,8 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
   const frames = useMemo(() => timeline(snaps), [snaps]);
   const circles = useMemo(() => roster(frames), [frames]);
   const end = frames.length - 1;
+  const solo = end > 0 && circles.length === 1;
+  const inYears = (v) => solo && v === "skyline";
   // As a county opens, its bars go up from left to right.
   const builds = (x) => `${(origin ? 0.3 : 0.1) + (x / width) * 0.9}s`;
   const [step, setStep] = useState(end);
@@ -124,6 +130,7 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
   const [toured, setToured] = useState(false);
   const [view, setView] = useState("skyline");
   const [switched, setSwitched] = useState(false);
+  const [lead, setLead] = useState(end); // the year whose bar becomes the circle
 
   useEffect(() => {
     if (!playing) return;
@@ -141,15 +148,26 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
   // The scales fit today's districts alone until the reader moves through the
   // years, then every year's, so they hold still. Paths always show every year.
   const plot = width > 0
-    ? LAYOUTS[view](filed, toured || view === "paths" ? frames.map((f) => f.snaps) : [filed], width, step)
+    ? inYears(view) ? yearly(frames.map((f) => f.snaps), width, step)
+    : LAYOUTS[view](filed, toured || view === "paths" ? frames.map((f) => f.snaps) : [filed], width, step)
     : null;
   const at = (e) => {
     const box = e.currentTarget.getBoundingClientRect();
     return pick(view, plot, e.clientX - box.left, e.clientY - box.top);
   };
-  const hover = hovered && plot?.marks.find((m) => m.snap.id === hovered);
-  const views = VIEWS.filter((v) => v.key !== "paths" || end > 0);
-  const shown = VIEWS.find((v) => v.key === view);
+  const hover = hovered && plot?.marks.find((m) => markKey(m) === hovered);
+  // One box for each district, or for each year of the only one.
+  const boxes = plot && (solo
+    ? frames.map(({ year, snaps: [snap] }, i) => {
+      const box = inYears(view) ? plot.marks[i] : i === lead ? plot.marks[0] : null;
+      return { key: year, box, snap: box?.snap ?? (inYears(view) ? snap : filed[0]) };
+    })
+    : circles.map((c) => {
+      const box = plot.marks.find((o) => o.snap.id === c.id);
+      return { key: c.id, box, snap: box?.snap ?? (step < c.from ? c.first : c.last) };
+    }));
+  const views = VIEWS.filter((v) => v.key !== "paths" || end > 0).map((v) => (inYears(v.key) ? YEARLY : v));
+  const shown = views.find((v) => v.key === view);
 
   return (
     <section className="outlook" aria-labelledby="outlook-title">
@@ -191,7 +209,7 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
         <div className="views" role="group" aria-label="Chart type">
           {views.map((v) => (
             <button key={v.key} aria-pressed={v.key === view}
-              onClick={() => { setSwitched(true); setHovered(null); setView(v.key); }}>{v.label}</button>
+              onClick={() => { if (inYears(view)) setLead(step); setSwitched(true); setHovered(null); setView(v.key); }}>{v.label}</button>
           ))}
         </div>
       </div>
@@ -203,12 +221,12 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
             style={{ "--zero": `${plot.zero}px` }}
             onPointerMove={(e) => setHovered(at(e))}
             onPointerLeave={() => setHovered(null)}
-            onClick={(e) => { const id = at(e); if (id) onSelect(id); }}>
+            onClick={(e) => { const id = at(e); if (id) onSelect(solo ? circles[0].id : id); }}>
             <rect className="outlook__below" x="0" y={plot.zero} width={width} height={plot.floor - plot.zero} />
             {plot.ticks.map((t) => (
               <line key={t.v} className="outlook__grid" x1="0" x2={width} y1={t.y} y2={t.y} />
             ))}
-            {toured && view !== "paths" && (
+            {toured && view !== "paths" && !inYears(view) && (
               <text className="outlook__bigyear" x={width - 6} y={plot.zero - 14}
                 style={{ fontSize: Math.min(width * 0.26, plot.zero * 0.7, 190) }}>{year}</text>
             )}
@@ -241,22 +259,24 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
                 ))}
               </g>
             )}
-            {circles.map((c) => {
-              const m = plot.marks.find((o) => o.snap.id === c.id);
-              const snap = m?.snap ?? (step < c.from ? c.first : c.last);
-              const box = m ?? plot.gone(snap);
+            {boxes.map(({ key, box, snap }) => {
+              const at = box ?? plot.gone(snap);
               return (
-                <rect key={c.id} style={{ ...boxOf(box), animationDelay: builds(box.left) }}
-                  className={`outlook__mark outlook__mark--${snap.verdict}${m ? "" : " outlook__mark--gone"}`} />
+                <rect key={key} style={{ ...boxOf(at), animationDelay: builds(at.left) }}
+                  className={`outlook__mark outlook__mark--${snap.verdict}${box ? "" : " outlook__mark--gone"}`} />
               );
             })}
+            {plot.amounts?.map((a) => (
+              <text key={a.year} className="outlook__name outlook__amount" x={a.x} y={a.y}
+                style={{ fontSize: a.size, animationDelay: toured || switched ? "0.7s" : builds(a.x + 0.3 * width) }}>{a.text}</text>
+            ))}
             <line className="outlook__zero" x1="0" x2={width} y1={plot.zero} y2={plot.zero} />
             {plot.ticks.map((t) => (
               <text key={t.v} className="outlook__tick" y={t.y - 4}
                 x={t.side === "right" ? width - 4 : 4} textAnchor={t.side === "right" ? "end" : "start"}>{moneyCompact(t.v)}</text>
             ))}
             <text className="outlook__side" y="16"
-              x={view === "skyline" ? width - 4 : 4} textAnchor={view === "skyline" ? "end" : "start"}>{VERDICTS.ahead.label}</text>
+              x={view === "skyline" && !solo ? width - 4 : 4} textAnchor={view === "skyline" && !solo ? "end" : "start"}>{VERDICTS.ahead.label}</text>
             <text className="outlook__side" x={plot.shortAt.x + 4} y={plot.floor - 8}>{VERDICTS.short.label}</text>
             <g key={`${view}${step}`} className="outlook__names">
               {plot.inside?.map((l) => (
@@ -273,19 +293,19 @@ function Chart({ snaps, unfiled, place, arrival, onSelect }) {
             </g>
             {plot.years.map((t) => (
               <text key={t.year} className={`outlook__year${t.on ? " outlook__year--on" : ""}`} x={t.x} y={CHART_H - 10}
-                textAnchor={t.x < 20 ? "start" : t.x > width - 20 ? "end" : "middle"}>{t.year}</text>
+                textAnchor={t.x < 16 ? "start" : t.x > width - 16 ? "end" : "middle"}>{t.year}</text>
             ))}
             {hover && <rect key={hovered} className="outlook__ring" style={boxOf(hover, 2)} />}
           </svg>
         )}
         {hover && (
-          <DistrictTip name={name(hover.snap)} snap={hover.snap} trend={trendOf(frames, hover.snap.id)}
+          <DistrictTip name={`${name(hover.snap)}${inYears(view) ? `, ${hover.key}` : ""}`} snap={hover.snap} trend={trendOf(frames, hover.snap.id)}
             style={tipSpot(hover, plot.zero, view, width)} />
         )}
       </div>
       <p className="outlook__note">
         {shown.note}
-        {(toured || view === "paths") && " Each year shows that year's annual reports, sized by the value certified the next year."}
+        {(toured || view === "paths" || inYears(view)) && " Each year shows that year's annual reports, sized by the value certified the next year."}
         {toured && view === "bubbles" && " Circles are placed by the end dates now on file."}
         {unfiled > 0 && ` Not shown: ${unfiled} new ${unfiled === 1 ? "district" : "districts"} with no annual report yet.`}
       </p>
