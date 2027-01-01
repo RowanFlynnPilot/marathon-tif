@@ -83,6 +83,11 @@ the county's years but not a height scale, and the note under the table says so.
 Above 800px each row also echoes the opening chart: the shared-scale diverging
 balance bar (sqrt scale so ±$60K stays visible beside a −$5.2M outlier).
 
+Inside a story only the host page can scroll, so `src/embed.js` posts a
+district's position with the frame height and the README's embed code scrolls to
+it. It also hides the frame's own scrollbar, whose 15px rewrap threw positions
+off by hundreds of pixels; keep that.
+
 Verdict vocabulary (neutral by design — it repeats each municipality's own
 filed arithmetic, `sec4Surplus`): **Ahead** (surplus ≥ 0), **Short**
 (surplus < 0), **Closing** (final wind-down filing: Section 4 all zero),

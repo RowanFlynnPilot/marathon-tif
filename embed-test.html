@@ -20,12 +20,18 @@
         var frame = document.getElementById("marathon-tif");
         var district = new URLSearchParams(window.location.search).get("district");
         if (district) {
-          frame.src += "?district=" + encodeURIComponent(district);
+          var url = new URL(frame.src);
+          url.searchParams.set("district", district);
+          frame.loading = "eager";
+          frame.src = url;
         }
         window.addEventListener("message", function (event) {
           // Local test: skip the production origin check (dev server origin varies).
           if (!event.data || event.data.source !== "marathon-tif") return;
           frame.style.height = event.data.height + "px";
+          if (event.data.top !== undefined) {
+            window.scrollBy(0, frame.getBoundingClientRect().top + event.data.top - 12);
+          }
           document.getElementById("status").textContent = "height: " + event.data.height + "px";
         });
       })();

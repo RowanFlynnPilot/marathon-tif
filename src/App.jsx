@@ -44,7 +44,9 @@ export default function App() {
   const [sortDir, setSortDir] = useState(1);
   const [showClosed, setShowClosed] = useState(false);
   const [query, setQuery] = useState("");
-  const [request, setRequest] = useState(null);
+  // The district to open and bring into view: a deep link's, then whichever one
+  // the reader picks in the chart.
+  const [request, setRequest] = useState(deepLinkId ? { id: deepLinkId } : null);
 
   // A deep link to a terminated district would otherwise land on nothing.
   useEffect(() => {
@@ -265,13 +267,19 @@ export default function App() {
           placeholder="Filter by community…"
           aria-label="Filter districts by community"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) => {
+            setRequest(null); // or its row would jump into view on reappearing
+            setQuery(e.target.value);
+          }}
         />
         <label className="controls__closed">
           <input
             type="checkbox"
             checked={showClosed}
-            onChange={(e) => setShowClosed(e.target.checked)}
+            onChange={(e) => {
+              setRequest(null);
+              setShowClosed(e.target.checked);
+            }}
           />
           Show closed districts
         </label>
@@ -301,7 +309,6 @@ export default function App() {
             agreements={agreements[snap.id]}
             maxAbsOutlook={maxAbsOutlook}
             taxYear={top.taxYear}
-            initialOpen={snap.id === deepLinkId}
             request={request?.id === snap.id ? request : null}
           />
         ))}

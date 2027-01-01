@@ -31,12 +31,15 @@ Actions; a data commit redeploys the site.
 
 The widget posts its rendered height to the host page whenever it changes
 (load, drilldown expand/collapse), so the iframe can resize instead of
-clipping or leaving dead space. Payload: `{ source: "marathon-tif",
-height: <number> }`.
+clipping or leaving dead space. When a deep link or the opening chart calls up a
+district, the message also carries that row's distance from the top of the frame,
+because only the host page can scroll to it. Payload: `{ source: "marathon-tif",
+height: <number>, top?: <number> }`.
 
 The snippet also forwards a `?district=<id>` query param from the article URL
 into the iframe, so deep links (see below) work inside a story, not just on
-the standalone page.
+the standalone page. Such a frame loads at once: a lazy one would wait for the
+reader to scroll near it.
 
 ```html
 <iframe id="marathon-tif" src="https://rowanflynnpilot.github.io/marathon-tif/"
@@ -47,12 +50,18 @@ the standalone page.
     var frame = document.getElementById("marathon-tif");
     var district = new URLSearchParams(window.location.search).get("district");
     if (district) {
-      frame.src += "?district=" + encodeURIComponent(district);
+      var url = new URL(frame.src);
+      url.searchParams.set("district", district);
+      frame.loading = "eager";
+      frame.src = url;
     }
     window.addEventListener("message", function (event) {
       if (event.origin !== "https://rowanflynnpilot.github.io") return;
       if (!event.data || event.data.source !== "marathon-tif") return;
       frame.style.height = event.data.height + "px";
+      if (event.data.top !== undefined) {
+        window.scrollBy(0, frame.getBoundingClientRect().top + event.data.top - 12);
+      }
     });
   })();
 </script>

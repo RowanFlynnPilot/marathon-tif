@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Arithmetic from "./Arithmetic.jsx";
 import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
+import { bringIntoView } from "./embed.js";
 import annotations from "./annotations.json";
 
 // Shared sqrt scale keeps ±$60K visible next to a −$5.2M outlier.
@@ -325,8 +326,8 @@ function Lifecycle({ createdDate, terminationDate }) {
   );
 }
 
-export default function District({ snap, county, agreements, maxAbsOutlook, taxYear, initialOpen = false, request }) {
-  const [open, setOpen] = useState(initialOpen);
+export default function District({ snap, county, agreements, maxAbsOutlook, taxYear, request }) {
+  const [open, setOpen] = useState(Boolean(request));
   const verdict = VERDICTS[snap.verdict];
   const ann = annotations[snap.id];
   const judged = snap.verdict === "ahead" || snap.verdict === "short";
@@ -334,17 +335,18 @@ export default function District({ snap, county, agreements, maxAbsOutlook, taxY
   const split = unsplit ? null : jurisdictionSplit(snap);
   const rootRef = useRef(null);
 
+  // Asked for by a deep link or the opening chart: open first, then bring into
+  // view. A new object each time, so picking the same district again returns to it.
+  const shown = useRef(null);
   useEffect(() => {
-    if (initialOpen && rootRef.current) rootRef.current.scrollIntoView();
-  }, []);
-
-  // Selected in the opening chart. A new object each time, so selecting the
-  // same district again scrolls back to it.
-  useEffect(() => {
-    if (!request) return;
-    setOpen(true);
-    rootRef.current.scrollIntoView();
-  }, [request]);
+    if (!request || shown.current === request) return;
+    if (!open) {
+      setOpen(true);
+      return;
+    }
+    shown.current = request;
+    bringIntoView(rootRef.current);
+  }, [request, open]);
 
   return (
     <div ref={rootRef} className={`district district--${snap.verdict}`}>
