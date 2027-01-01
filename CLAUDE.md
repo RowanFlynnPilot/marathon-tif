@@ -41,7 +41,8 @@ from `index.json` and the county outlines. `src/App.jsx` (load, county-ledger to
 state) → `src/District.jsx` (row + drilldown) → `src/scorecard.js` (all
 derivations — raw facts stay in the JSON, display logic lives here only).
 Hand-rolled SVG charts, zero chart dependencies. WPR design system: teal
-`#3A867C`, cream `#f6f2e9`, Libre Franklin display, Public Sans body, JetBrains
+`#3A867C`, cream `#f6f2e9`, Newsreader display (one weight, 600:
+heavier read as overwhelming), Public Sans body, JetBrains
 Mono for figures.
 
 County pages open on `src/Outlook.jsx`, which draws every active district that

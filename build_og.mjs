@@ -25,12 +25,12 @@ const bars = marks.map(({ snap, left, top, w, h, rx }) => {
 const badge = readFileSync("src/wpr-badge.png").toString("base64");
 
 const html = `<!doctype html><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@900&family=Public+Sans:wght@500;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Public+Sans:wght@500;700&display=block" rel="stylesheet">
 <style>
   body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #f6f2e9; color: #22302d; font: 500 25px/1.35 "Public Sans"; }
   header { display: flex; align-items: center; gap: 28px; margin: 34px 56px 0; padding-bottom: 22px; border-bottom: 6px solid; box-shadow: 0 4px 0 #f6f2e9, 0 6px 0; }
   img { width: 128px; border-radius: 50%; }
-  h1 { margin: 0; font: 900 92px/1 "Libre Franklin"; letter-spacing: -0.03em; }
+  h1 { margin: 0; font: 600 92px/1 "Newsreader"; letter-spacing: -0.01em; }
   p { margin: 26px 56px 0; }
   svg { position: absolute; left: 56px; bottom: 22px; }
   b { position: absolute; }
