@@ -70,7 +70,8 @@ scale and widens to fit every year only once a reader moves through them.
 
 An Ahead or Short district's details show the verdict as its filed sum
 (`src/Arithmetic.jsx`); `validate_data.py` stops the run if any filing's sum does
-not hold.
+not hold. Below it, `src/Worth.jsx` draws the latest certified value as one bar, base
+plus increment; where value is under the base, the missing part is a dashed outline.
 
 **Short is often a $0 in the projected-revenue box**, not a projection that falls
 short: 5 of Marathon's 9 and about 6 in 10 statewide, most of them still

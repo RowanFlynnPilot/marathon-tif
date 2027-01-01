@@ -117,7 +117,7 @@ export function toplines(snapshots, latestValueYear) {
 
 export function multiple(n) {
   if (n === null || n === undefined) return "—";
-  return `${n >= 100 ? Math.round(n) : n.toFixed(1)}×`;
+  return `${n >= 100 ? Math.round(n).toLocaleString("en-US") : n.toFixed(1)}×`;
 }
 
 const JURISDICTION_ORDER = ["school", "municipal", "county", "technical", "special"];

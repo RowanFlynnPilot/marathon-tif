@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Arithmetic from "./Arithmetic.jsx";
-import { VERDICTS, countyName, jurisdictionSplit, lifeBar, money, moneyCompact, multiple, share, titleCase } from "./scorecard.js";
+import Worth from "./Worth.jsx";
+import { VERDICTS, countyName, jurisdictionSplit, lifeBar, money, moneyCompact, share, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
 import { bringIntoView } from "./embed.js";
 import annotations from "./annotations.json";
@@ -380,22 +381,6 @@ function CopyLink({ id, county }) {
   );
 }
 
-function Lifecycle({ createdDate, terminationDate }) {
-  if (!createdDate || !terminationDate) return null;
-  const start = new Date(createdDate).getTime();
-  const end = new Date(terminationDate).getTime();
-  const pct = Math.min(100, Math.max(0, ((Date.now() - start) / (end - start)) * 100));
-  return (
-    <div className="lifecycle">
-      <span className="lifecycle__date">{createdDate.slice(0, 4)}</span>
-      <div className="lifecycle__track">
-        <span className="lifecycle__elapsed" style={{ width: `${pct}%` }} />
-      </div>
-      <span className="lifecycle__date">{terminationDate.slice(0, 4)}</span>
-    </div>
-  );
-}
-
 export default function District({ snap, county, agreements, maxAbsOutlook, life, taxYear, request }) {
   const [open, setOpen] = useState(Boolean(request));
   const name = `${titleCase(snap.municipality)} TID ${snap.tidNumber.replace(/^0+/, "")}`;
@@ -491,10 +476,8 @@ export default function District({ snap, county, agreements, maxAbsOutlook, life
             {snap.crossCounty &&
               ` ${titleCase(snap.municipality)} spans county lines: value shown is the ${countyName(county.name)} County portion; finances cover the whole district${snap.filesUnderCounty !== county.name ? `, filed under ${countyName(snap.filesUnderCounty)} County` : ""}.`}
           </p>
-          {!snap.staleTermDate && (
-            <Lifecycle createdDate={snap.createdDate} terminationDate={snap.terminationDate} />
-          )}
           {judged && <Arithmetic snap={snap} />}
+          {snap.val && <Worth snap={snap} />}
           {(snap.fin || snap.values.length > 1) && <ChartTabs snap={snap} />}
           {split && <JurisdictionBar split={split} />}
           {unsplit && (
@@ -503,23 +486,22 @@ export default function District({ snap, county, agreements, maxAbsOutlook, life
             </p>
           )}
           {agreements && <Deal agreements={agreements} />}
-          <dl className="detail__figures">
-            <div><dt>Base value</dt><dd>{money(snap.val?.baseValue)}</dd></div>
-            <div><dt>Current value</dt><dd>{money(snap.val?.currentValue)}</dd></div>
-            <div><dt>Value growth</dt><dd>{multiple(snap.growth)}</dd></div>
+          <div className="detail__foot">
             {snap.fin && (
-              <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
+              <dl className="detail__figures">
+                {!judged && (
+                  <>
+                    <div><dt>Projected revenue</dt><dd>{money(snap.fin.futureProjectRevenue)}</dd></div>
+                    <div><dt>Fund balance</dt><dd>{money(snap.fin.endingBalance)}</dd></div>
+                    <div><dt>Remaining costs</dt><dd>{money(snap.fin.futureProjectCosts)}</dd></div>
+                    <div><dt>Filed outlook</dt><dd>{money(snap.fin.surplus)}</dd></div>
+                  </>
+                )}
+                <div><dt>Taxes since {snap.firstFinYear}</dt><dd>{money(snap.cumTaxes)}</dd></div>
+              </dl>
             )}
-            {snap.fin && !judged && (
-              <>
-                <div><dt>Remaining costs</dt><dd>{money(snap.fin.futureProjectCosts)}</dd></div>
-                <div><dt>Projected revenue</dt><dd>{money(snap.fin.futureProjectRevenue)}</dd></div>
-                <div><dt>Fund balance</dt><dd>{money(snap.fin.endingBalance)}</dd></div>
-                <div><dt>Filed outlook</dt><dd>{money(snap.fin.surplus)}</dd></div>
-              </>
-            )}
-          </dl>
-          <CopyLink id={snap.id} county={county} />
+            <CopyLink id={snap.id} county={county} />
+          </div>
         </div>
       )}
     </div>
