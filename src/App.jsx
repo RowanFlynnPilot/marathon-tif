@@ -261,11 +261,10 @@ export default function App() {
         </div>
       </div>
       <p className="masthead__dek">
-        When {/^[AEIO]/.test(place) ? "an" : "a"} {place} community creates a tax increment district, new
-        property value inside it — the <em>increment</em> — pays for the
-        district's projects instead of funding schools, the county and the
-        technical college. Each district's own annual filings say whether
-        that bet is paying off.
+        When {/^[AEIO]/.test(place) ? "an" : "a"} {place} community creates a tax increment district, the
+        property taxes on new value inside it — the <em>increment</em> — pay
+        for the district's projects. Each district's own annual filings say
+        whether that bet is paying off.
       </p>
       <div className="masthead__nav">
         {picker}
