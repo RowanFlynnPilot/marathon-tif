@@ -1,5 +1,5 @@
 import { useWidth } from "./District.jsx";
-import { moneyCompact } from "./scorecard.js";
+import { moneyCompact, share } from "./scorecard.js";
 
 const LABELS = {
   school: "School districts",
@@ -8,11 +8,6 @@ const LABELS = {
   technical: "Technical colleges",
   special: "Special districts",
   undivided: "Not divided",
-};
-
-const share = (amount, total) => {
-  const p = (amount / total) * 100;
-  return p < 1 ? "Under 1%" : `${Math.round(p)}%`;
 };
 
 // Whose tax rates made up the year's taxes, across a county's districts.

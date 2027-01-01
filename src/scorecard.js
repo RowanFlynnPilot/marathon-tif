@@ -67,6 +67,31 @@ export function snapshot(district) {
   };
 }
 
+// The opening chart year by year. A past year holds the districts that were open
+// after that year's reports, judged by those reports, with the value certified
+// the next year (as today's 2025 reports sit beside 2026 values). The last
+// frame is today's chart. Starts at the first year with certified values.
+export function timeline(snapshots) {
+  const today = snapshots.filter((s) => s.status === "active" && s.fin);
+  const latest = Math.max(...today.map((s) => s.fin.year));
+  const firstValued = Math.min(...snapshots.flatMap((s) => s.values.map((v) => v.year)));
+  const frames = [];
+  for (let year = firstValued - 1; year < latest; year++) {
+    const open = snapshots
+      .filter((s) =>
+        s.financials.some((f) => f.year === year) &&
+        !(s.status === "terminated" && s.lastReportYear <= year))
+      .map((s) => snapshot({
+        ...s,
+        status: "active",
+        financials: s.financials.filter((f) => f.year <= year),
+        values: s.values.filter((v) => v.year <= year + 1),
+      }));
+    if (open.length) frames.push({ year, snaps: open });
+  }
+  return [...frames, { year: latest, snaps: today }];
+}
+
 export function toplines(snapshots, latestValueYear) {
   const active = snapshots.filter((s) => s.status === "active");
   const reported = active.filter((s) => s.fin);
@@ -186,6 +211,11 @@ export function money(n) {
   if (n === null || n === undefined) return "—";
   return dollarsFull.format(n);
 }
+
+export const share = (amount, total) => {
+  const p = (amount / total) * 100;
+  return p < 1 ? "Under 1%" : `${Math.round(p)}%`;
+};
 
 export function moneyCompact(n) {
   if (n === null || n === undefined) return "—";

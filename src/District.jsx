@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Arithmetic from "./Arithmetic.jsx";
-import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, titleCase } from "./scorecard.js";
+import { VERDICTS, countyName, jurisdictionSplit, money, moneyCompact, multiple, share, titleCase } from "./scorecard.js";
 import Deal from "./Deal.jsx";
 import { bringIntoView } from "./embed.js";
 import annotations from "./annotations.json";
@@ -267,7 +267,10 @@ function JurisdictionBar({ split }) {
   let x = 0;
   return (
     <figure className="split">
-      <h3 className="split__title">{split.year} taxes by jurisdiction</h3>
+      <div className="split__head">
+        <h3 className="split__title">{split.year} taxes by jurisdiction</h3>
+        <p className="split__total">Total, as filed <strong>{money(split.total)}</strong></p>
+      </div>
       <div ref={ref} style={{ minHeight: h }}>
         {width > 0 && (
           <svg viewBox={`0 0 ${width} ${h}`} width="100%" className="split__bar" aria-hidden="true">
@@ -289,18 +292,15 @@ function JurisdictionBar({ split }) {
           </svg>
         )}
       </div>
-      <ul className="split__list">
+      <ul className="band__list split__list">
         {split.parts.map((p) => (
           <li key={p.kind + p.name}>
             <span className={`split__swatch split--${p.kind}`} aria-hidden="true" />
             <span>{p.label}</span>
-            <span className="split__fig">{money(p.amount)}</span>
+            <span className="band__fig">{money(p.amount)}</span>
+            <span className="band__pct">{share(p.amount, split.total)}</span>
           </li>
         ))}
-        <li className="split__total">
-          <span>Total, as filed</span>
-          <span className="split__fig">{money(split.total)}</span>
-        </li>
       </ul>
       <figcaption>
         Filed taxes divided by each jurisdiction's share under the {split.year - 1} levy rates.

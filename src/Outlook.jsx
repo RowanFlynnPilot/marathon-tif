@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useWidth } from "./District.jsx";
-import { VERDICTS, moneyCompact, titleCase } from "./scorecard.js";
+import { VERDICTS, moneyCompact, timeline, titleCase } from "./scorecard.js";
 
 const LABEL_CHAR = 6.7, LABEL_H = 16;
 const TICKS = [1e5, 1e6, 1e7, 1e8];
+const YEAR_MS = 1600; // how long each year holds while playing
 
 const name = (s) => `${titleCase(s.municipality)} TID ${s.tidNumber.replace(/^0+/, "")}`;
 // Fraction of a year matters: many districts end in the same one.
@@ -12,30 +13,33 @@ const endYear = (s) =>
 
 // Where each circle goes. Heights share a square-root scale, like the balance
 // bars, so small outlooks stay visible; area is proportional to increment.
-function layout(snaps, width) {
+// `span` is every set of districts the scales must fit: today's alone until the
+// reader moves through the years, then all of them, so the scales hold still.
+function layout(snaps, span, width) {
   const narrow = width < 560;
   const h = narrow ? 440 : 420;
-  const maxR = (narrow ? 24 : 36) * Math.min(1, Math.sqrt(45 / snaps.length));
+  const maxR = (narrow ? 24 : 36) * Math.min(1, Math.sqrt(45 / Math.max(...span.map((set) => set.length))));
   const top = 30, bottom = 34;
-  const up = Math.sqrt(Math.max(...snaps.map((s) => s.fin.surplus), 0));
-  const down = Math.sqrt(Math.max(...snaps.map((s) => -s.fin.surplus), 0));
+  const all = span.flat();
+  const up = Math.sqrt(Math.max(...all.map((s) => s.fin.surplus), 0));
+  const down = Math.sqrt(Math.max(...all.map((s) => -s.fin.surplus), 0));
   // Each side keeps room for a circle resting on the line.
   const plot = h - top - bottom - 2 * maxR;
   const k = plot / (up + down || 1);
   const zero = up + down ? top + maxR + up * k : (top + h - bottom) / 2;
   const y = (v) => zero - Math.sign(v) * Math.sqrt(Math.abs(v)) * k;
 
-  const ends = snaps.map(endYear);
+  const ends = all.map(endYear);
   const mid = (Math.min(...ends) + Math.max(...ends)) / 2;
   const half = Math.max((Math.max(...ends) - Math.min(...ends)) / 2, 2);
   const x = (year) => width / 2 + ((year - mid) / half) * (width / 2 - maxR - 4);
 
-  const biggest = Math.max(...snaps.map((s) => s.increment ?? 0), 1);
+  const biggest = Math.max(...all.map((s) => s.increment ?? 0), 1);
+  const spot = (snap) => ({ x: x(endYear(snap)), y: y(snap.fin.surplus) });
   const marks = snaps
     .map((snap) => ({
       snap,
-      x: x(endYear(snap)),
-      y: y(snap.fin.surplus),
+      ...spot(snap),
       r: Math.max(4, Math.sqrt(Math.max(snap.increment ?? 0, 0) / biggest) * maxR),
     }))
     .sort((a, b) => b.r - a.r); // small circles draw on top
@@ -57,7 +61,7 @@ function layout(snaps, width) {
     { x: 0, y: floor, w: width, h: bottom },
     ...ticks.map((t) => ({ x: 0, y: t.y - 17, w: 62, h: 17 })),
   ];
-  return { h, zero, marks, years, ticks, floor, labels: placeLabels(marks, taken, width, narrow ? 4 : 8) };
+  return { h, zero, spot, marks, years, ticks, floor, labels: placeLabels(marks, taken, width, narrow ? 4 : 8) };
 }
 
 // Name the furthest outliers and the largest districts, wherever a name fits
@@ -111,15 +115,76 @@ export default function Outlook({ snaps, place, onSelect }) {
   const active = snaps.filter((s) => s.status === "active");
   const filed = active.filter((s) => s.fin);
   if (!filed.length) return null;
-  return <Chart filed={filed} unfiled={active.length - filed.length} place={place} onSelect={onSelect} />;
+  return <Chart snaps={snaps} unfiled={active.length - filed.length} place={place} onSelect={onSelect} />;
 }
 
-function Chart({ filed, unfiled, place, onSelect }) {
-  const [ref, width] = useWidth();
-  const [hovered, setHovered] = useState(null);
+function headline(filed, past) {
+  const short = filed.filter((s) => s.verdict === "short").length;
+  const one = short === 1 || filed.length === 1;
+  const verb = past ? (one ? "was" : "were") : one ? "is" : "are";
+  return `${short} of ${filed.length} ${filed.length === 1 ? "district" : "districts"} ${verb} projected short`;
+}
+
+function caution(filed) {
   const short = filed.filter((s) => s.verdict === "short").length;
   const zeroRevenue = filed.filter((s) => s.zeroRevenue).length;
-  const plot = width > 0 ? layout(filed, width) : null;
+  if (!zeroRevenue) return null;
+  const who = zeroRevenue < short ? `${zeroRevenue} of the ${short}`
+    : short === 1 ? "It" : short === 2 ? "Both" : `All ${short}`;
+  return `${who} filed $0 in projected revenue.`;
+}
+
+// Text that changes with the year, holding room for its longest version so the
+// chart below stays put.
+function Steady({ text, versions }) {
+  return (
+    <span className="steady">
+      <span>{text}</span>
+      {versions.map((v, i) => <span key={i} className="steady__room" aria-hidden="true">{v}</span>)}
+    </span>
+  );
+}
+
+// Every district that appears in any year, each with where it sits in the years
+// it is missing from: its first or last spot, shrunk to nothing.
+function roster(frames) {
+  const seen = new Map();
+  frames.forEach(({ snaps }, i) => snaps.forEach((snap) => {
+    const entry = seen.get(snap.id);
+    if (entry) entry.last = snap;
+    else seen.set(snap.id, { id: snap.id, from: i, first: snap, last: snap });
+  }));
+  // One fixed order, since moving a circle in the page cuts off its motion.
+  // Small ones draw on top.
+  return [...seen.values()].sort((a, b) => (b.last.increment ?? 0) - (a.last.increment ?? 0));
+}
+
+function Chart({ snaps, unfiled, place, onSelect }) {
+  const [ref, width] = useWidth();
+  const [hovered, setHovered] = useState(null);
+  const frames = useMemo(() => timeline(snaps), [snaps]);
+  const circles = useMemo(() => roster(frames), [frames]);
+  const end = frames.length - 1;
+  const [step, setStep] = useState(end);
+  const [playing, setPlaying] = useState(false);
+  const [toured, setToured] = useState(false);
+
+  useEffect(() => {
+    if (!playing) return;
+    if (step === end) { setPlaying(false); return; }
+    const timer = setTimeout(() => setStep(step + 1), YEAR_MS);
+    return () => clearTimeout(timer);
+  }, [playing, step, end]);
+
+  const goTo = (i) => { setToured(true); setStep(i); };
+  const { year, snaps: filed } = frames[step];
+  const past = step < end;
+  const short = filed.filter((s) => s.verdict === "short").length;
+  const note = caution(filed);
+  const notes = frames.map((f) => caution(f.snaps)).filter(Boolean);
+  const plot = width > 0
+    ? layout(filed, toured ? frames.map((f) => f.snaps) : [filed], width)
+    : null;
   const at = (e) => {
     const box = e.currentTarget.getBoundingClientRect();
     return nearest(plot.marks, e.clientX - box.left, e.clientY - box.top);
@@ -129,26 +194,48 @@ function Chart({ filed, unfiled, place, onSelect }) {
   return (
     <section className="outlook" aria-labelledby="outlook-title">
       <h2 id="outlook-title" className="outlook__title">
-        {short} of {filed.length} {filed.length === 1 ? "district" : "districts"}{" "}
-        {short === 1 || filed.length === 1 ? "is" : "are"} projected short
+        <Steady text={headline(filed, past)}
+          versions={toured ? frames.map((f, i) => headline(f.snaps, i < end)) : []} />
       </h2>
       <p className="outlook__dek">
         Each circle is an active district, sized by the property value locked as
         increment. Those below the line are short by their own filings. Select
         one for its details.
       </p>
-      {zeroRevenue > 0 && (
+      {(note || (toured && notes.length > 0)) && (
         <p className="outlook__caution">
-          {zeroRevenue < short ? `${zeroRevenue} of the ${short}`
-            : short === 1 ? "It" : short === 2 ? "Both" : `All ${short}`}{" "}
-          filed $0 in projected revenue.
+          <Steady text={note} versions={toured ? notes : []} />
         </p>
+      )}
+      {end > 0 && (
+        <div className="years">
+          <button className="years__play" onClick={() => {
+            if (!playing && step === end) goTo(0);
+            setPlaying(!playing);
+          }}>
+            <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+              <path d={playing ? "M1 0h3.5v12H1zM7.5 0H11v12H7.5z" : "M1.5 0 12 6 1.5 12z"} />
+            </svg>
+            {playing ? "Pause" : "Play"}
+          </button>
+          <div className="years__track">
+            <input type="range" min="0" max={end} step="1" value={step}
+              aria-label="Report year" aria-valuetext={`${year}: ${headline(filed, past)}`}
+              style={{ "--done": step / end }}
+              onChange={(e) => { setPlaying(false); goTo(Number(e.target.value)); }} />
+            <div className="years__ticks" aria-hidden="true">
+              {frames.map((f, i) => (
+                <span key={f.year} className={i === step ? "years__tick--on" : undefined}><span>{f.year}</span></span>
+              ))}
+            </div>
+          </div>
+        </div>
       )}
       <div ref={ref} className="outlook__plot" style={{ minHeight: 420 }}>
         {plot && (
           <svg viewBox={`0 0 ${width} ${plot.h}`} width="100%" role="img"
-            aria-label={`${place}: ${filed.length} active districts by filed outlook and scheduled end year; ${short} fall short. The list below has the same figures.`}
-            className={hover ? "outlook__svg--hit" : undefined}
+            aria-label={`${place}, ${year} reports: ${filed.length} active districts by filed outlook and scheduled end year; ${short} fall short. The list below has the latest figures.`}
+            className={`${hover ? "outlook__svg--hit" : ""} ${toured ? "outlook__svg--toured" : ""}`}
             onPointerMove={(e) => setHovered(at(e)?.snap.id ?? null)}
             onPointerLeave={() => setHovered(null)}
             onClick={(e) => { const m = at(e); if (m) onSelect(m.snap.id); }}>
@@ -156,24 +243,37 @@ function Chart({ filed, unfiled, place, onSelect }) {
             {plot.ticks.map((t) => (
               <line key={t.v} className="outlook__grid" x1="0" x2={width} y1={t.y} y2={t.y} />
             ))}
-            {plot.marks.map((m) => (
-              <circle key={m.snap.id} cx={m.x} cy={m.y} r={m.r}
-                className={`outlook__mark outlook__mark--${m.snap.verdict}`} />
-            ))}
+            {toured && (
+              <text className="outlook__bigyear" x={width - 6} y={plot.zero - 14}
+                style={{ fontSize: Math.min(width * 0.26, plot.zero * 0.7, 190) }}>{year}</text>
+            )}
+            {circles.map((c) => {
+              const m = plot.marks.find((o) => o.snap.id === c.id);
+              const snap = m?.snap ?? (step < c.from ? c.first : c.last);
+              const { x, y } = plot.spot(snap);
+              return (
+                <circle key={c.id} r={m ? m.r : 0}
+                  style={{ transform: `translate(${x}px, ${y}px)`, r: `${m ? m.r : 0}px` }}
+                  className={`outlook__mark outlook__mark--${snap.verdict}${m ? "" : " outlook__mark--gone"}`} />
+              );
+            })}
             <line className="outlook__zero" x1="0" x2={width} y1={plot.zero} y2={plot.zero} />
             {plot.ticks.map((t) => (
               <text key={t.v} className="outlook__tick" x="4" y={t.y - 4}>{moneyCompact(t.v)}</text>
             ))}
             <text className="outlook__side" x="4" y="16">{VERDICTS.ahead.label}</text>
             <text className="outlook__side" x="4" y={plot.floor - 8}>{VERDICTS.short.label}</text>
-            {plot.labels.map((l) => (
-              <text key={l.text} className="outlook__name" x={l.x} y={l.y + 12}>{l.text}</text>
-            ))}
+            <g key={step} className="outlook__names">
+              {plot.labels.map((l) => (
+                <text key={l.text} className="outlook__name" x={l.x} y={l.y + 12}>{l.text}</text>
+              ))}
+            </g>
             {plot.years.map((t) => (
               <text key={t.year} className="outlook__year" x={t.x} y={plot.h - 10}
                 textAnchor={t.x < 20 ? "start" : t.x > width - 20 ? "end" : "middle"}>{t.year}</text>
             ))}
-            {hover && <circle className="outlook__ring" cx={hover.x} cy={hover.y} r={hover.r + 2} />}
+            {hover && <circle className="outlook__ring" r={hover.r + 2}
+              style={{ transform: `translate(${hover.x}px, ${hover.y}px)`, r: `${hover.r + 2}px` }} />}
           </svg>
         )}
         {hover && (
@@ -193,6 +293,7 @@ function Chart({ filed, unfiled, place, onSelect }) {
       <p className="outlook__note">
         Left to right: scheduled end year. Height: filed outlook, marked by the
         circle's center, on a square-root scale so small amounts stay visible.
+        {toured && " Each year shows that year's annual reports, sized by the value certified the next year and placed by the end dates now on file."}
         {unfiled > 0 && ` Not shown: ${unfiled} new ${unfiled === 1 ? "district" : "districts"} with no annual report yet.`}
       </p>
     </section>

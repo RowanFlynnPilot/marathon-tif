@@ -211,6 +211,8 @@ export default function App() {
         place={place}
         onSelect={(id) => {
           setQuery(""); // the filter may be hiding it
+          // Past years in the chart include districts that have since closed.
+          if (snaps.find((s) => s.id === id).status === "terminated") setShowClosed(true);
           setRequest({ id });
         }}
       />

@@ -162,11 +162,74 @@ body {
 .outlook__mark--short { fill: var(--brick); }
 .outlook__mark--closing { fill: var(--cream); stroke: var(--ink-soft); }
 .outlook__ring { fill: none; stroke: var(--ink); stroke-width: 2.5; pointer-events: none; }
+.outlook__mark--gone { opacity: 0; }
+.outlook__bigyear { font-family: var(--display); font-weight: 900; letter-spacing: -0.05em; text-anchor: end; fill: var(--ink); fill-opacity: 0.08; }
 .outlook__side { font: 700 14px var(--body); fill: var(--ink); }
 .outlook__name { font: 600 12px var(--body); fill: var(--ink); }
 .outlook__year { font: 500 12px var(--mono); fill: var(--ink-soft); }
 .outlook__tip { min-width: 190px; z-index: 1; pointer-events: none; }
 .outlook__note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
+
+.steady { display: grid; }
+.steady > * { grid-area: 1 / 1; }
+.steady__room { visibility: hidden; }
+
+.years { display: flex; align-items: flex-start; gap: 18px; margin: 0 0 14px; }
+.years__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: none;
+  width: 98px;
+  height: 40px;
+  font: 700 14px var(--body);
+  color: var(--paper);
+  background: var(--teal-deep);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.years__play:hover { background: var(--ink); }
+.years__play svg { fill: currentColor; }
+.years__track { flex: 1; min-width: 0; max-width: 560px; }
+.years__track input {
+  --fill: calc(10px + (100% - 20px) * var(--done));
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  background: linear-gradient(to right, var(--teal) var(--fill), var(--rule) var(--fill)) center / 100% 4px no-repeat;
+  cursor: pointer;
+}
+.years__track input::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--cream);
+  border-radius: 50%;
+  background: var(--teal-deep);
+  box-shadow: 0 0 0 1.5px var(--teal-deep);
+}
+.years__track input::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--cream);
+  border-radius: 50%;
+  background: var(--teal-deep);
+  box-shadow: 0 0 0 1.5px var(--teal-deep);
+}
+/* Each label is centered under the thumb's stop, whatever its width. */
+.years__ticks { display: flex; justify-content: space-between; padding: 0 10px; }
+.years__ticks > span { width: 0; display: flex; justify-content: center; font: 500 11px/1.4 var(--mono); color: var(--ink-soft); }
+.years__ticks > .years__tick--on { font-weight: 700; color: var(--ink); }
+
+@media (max-width: 560px) {
+  .years { gap: 10px; }
+  .years__play { width: 84px; }
+}
 
 /* ---- controls ---- */
 
@@ -531,7 +594,13 @@ body {
   .incr__series { animation: incr-draw 0.7s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
   .finbars { animation: bars-rise 0.6s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
   .incr__peak, .incr__end { animation: incr-land 0.25s ease-out 0.55s backwards; }
+  .outlook__svg--toured .outlook__mark {
+    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), r 1s cubic-bezier(0.4, 0, 0.2, 1), fill 0.5s 0.25s, opacity 0.6s;
+  }
+  .outlook__svg--toured .outlook__ring { transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), r 1s cubic-bezier(0.4, 0, 0.2, 1); }
+  .outlook__svg--toured .outlook__names { animation: names-in 0.3s ease-out 0.85s backwards; }
 }
+@keyframes names-in { from { opacity: 0; } }
 @keyframes incr-draw { from { clip-path: inset(-8px 100% -8px 0); } to { clip-path: inset(-8px -8px -8px 0); } }
 @keyframes bars-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
 @keyframes incr-land { from { opacity: 0; } }
@@ -589,8 +658,11 @@ body {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--teal);
-  margin: 0 0 8px;
+  margin: 0;
 }
+.split__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; margin-bottom: 8px; }
+.split__total { margin: 0; font-size: 12.5px; color: var(--ink-soft); }
+.split__total strong { margin-left: 6px; font: 800 19px/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); }
 .split__bar { display: block; height: auto; }
 .split__bar text { font: 600 12px var(--mono); fill: var(--ink); }
 .split--school { --seg: var(--teal-deep); }
@@ -601,11 +673,9 @@ body {
 .split--undivided { --seg: var(--rule); }
 .split__bar rect { fill: var(--seg); }
 .split__bar .split--school text, .split__bar .split--county text, .split__bar .split--special text { fill: var(--paper); }
-.split__list { list-style: none; margin: 10px 0 0; padding: 0; max-width: 460px; font-size: 13.5px; }
-.split__list li { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; }
+.split__list { font-size: 13.5px; }
+.split__list .band__pct { min-width: 68px; }
 .split__swatch { flex: none; width: 11px; height: 11px; border-radius: 2px; background: var(--seg); }
-.split__fig { margin-left: auto; font-family: var(--mono); font-variant-numeric: tabular-nums; }
-.split__total { border-top: 1px solid var(--rule); margin-top: 3px; font-weight: 600; }
 .split figcaption { font-size: 12px; color: var(--ink-soft); margin-top: 6px; }
 
 .deal__agreement + .deal__agreement { border-top: 1px solid var(--rule); margin-top: 12px; padding-top: 12px; }

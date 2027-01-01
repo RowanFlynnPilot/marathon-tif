@@ -51,6 +51,13 @@ chart is pointer-only on purpose; the list below it is the keyboard and
 screen-reader route to the same figures. Counties with no filed active district
 (Iron, Marquette) show no chart.
 
+Play (or the slider) runs that chart from the first certified value to today
+(`timeline` in `scorecard.js`). A past year shows the districts still open after
+that year's reports, judged by those reports, sized by the value certified the
+next year, and placed by the end dates now on file, since the data keeps only
+the latest. The last stop is always today's chart. The page opens on today's own
+scale and widens to fit every year only once a reader moves through them.
+
 An Ahead or Short district's details show the verdict as its filed sum
 (`src/Arithmetic.jsx`); `validate_data.py` stops the run if any filing's sum does
 not hold.
