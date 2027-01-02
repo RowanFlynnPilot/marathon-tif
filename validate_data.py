@@ -116,6 +116,15 @@ def check_county(slug, data, row):
                 check({"county", "municipal", "school", "technical"} <= {j["kind"] for j in split},
                       f"{did}: {fin['year']} split lacks a core jurisdiction")
 
+    # One base value carried on under another number the next year: renumbered,
+    # not closed. It belongs in RENUMBERED in jurisdictions.py.
+    began = {(d["values"][0]["year"], d["values"][0]["baseValue"]): d["id"] for d in districts if d["values"]}
+    for d in districts:
+        if d["status"] == "terminated" and d["values"] and d["values"][-1]["baseValue"] > 0:
+            end = d["values"][-1]
+            heir = began.get((end["year"] + 1, end["baseValue"]))
+            check(heir is None, f"{slug} {d['id']}: looks renumbered to {heir}, not closed")
+
     active = [d for d in districts if d["status"] == "active"]
     check(row["activeCount"] == len(active), f"{slug}: index active count is wrong")
     latest = [d["financials"][-1] for d in active if d["financials"]]

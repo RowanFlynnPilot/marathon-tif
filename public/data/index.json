@@ -7,11 +7,11 @@
  ],
  "statewide": {
   "activeCount": 1397,
-  "reportedCount": 1341,
+  "reportedCount": 1342,
   "shortCount": 260,
   "zeroRevenueCount": 166,
   "increment": 50380299963,
-  "taxCollected": 617255981,
+  "taxCollected": 617472100,
   "taxYear": 2025
  },
  "counties": [
@@ -745,11 +745,11 @@
    "county": "WAUKESHA",
    "slug": "waukesha",
    "activeCount": 61,
-   "reportedCount": 58,
+   "reportedCount": 59,
    "shortCount": 3,
    "zeroRevenueCount": 2,
    "increment": 3103636400,
-   "taxCollected": 27632154,
+   "taxCollected": 27848273,
    "taxYear": 2025
   },
   {

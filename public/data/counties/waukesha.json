@@ -3072,10 +3072,38 @@
    "tidTypeDesc": "Mixed-Use",
    "crossCounty": false,
    "filesUnderCounty": "WAUKESHA",
-   "createdDate": null,
-   "terminationDate": null,
+   "createdDate": "2021-09-17",
+   "terminationDate": "2041-09-17",
    "lastReportYear": 2026,
    "values": [
+    {
+     "year": 2022,
+     "baseYear": 2021,
+     "currentValue": 28653700,
+     "baseValue": 24417300,
+     "increment": 4236400
+    },
+    {
+     "year": 2023,
+     "baseYear": 2021,
+     "currentValue": 41629800,
+     "baseValue": 24417300,
+     "increment": 17212500
+    },
+    {
+     "year": 2024,
+     "baseYear": 2021,
+     "currentValue": 44613500,
+     "baseValue": 24127600,
+     "increment": 20485900
+    },
+    {
+     "year": 2025,
+     "baseYear": 2021,
+     "currentValue": 45620100,
+     "baseValue": 24127600,
+     "increment": 21492500
+    },
     {
      "year": 2026,
      "baseYear": 2021,
@@ -3084,7 +3112,132 @@
      "increment": 27872400
     }
    ],
-   "financials": [],
+   "financials": [
+    {
+     "year": 2022,
+     "beginningBalance": -26007,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 0,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 4500,
+     "futureProjectRevenue": 52969,
+     "endingBalance": -26007,
+     "surplus": 22462,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2023,
+     "beginningBalance": -26007,
+     "capitalExpenditures": 0,
+     "adminCosts": 2801,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 2801,
+     "taxIncrement": 52969,
+     "debtProceeds": 0,
+     "totalRevenue": 52969,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 24161,
+     "surplus": 24161,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2024,
+     "beginningBalance": 24161,
+     "capitalExpenditures": 0,
+     "adminCosts": 3500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3500,
+     "taxIncrement": 176294,
+     "debtProceeds": 0,
+     "totalRevenue": 176294,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 196955,
+     "surplus": 196955,
+     "worksheetIncrement": 170672,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUKESHA",
+       "amount": 28303
+      },
+      {
+       "kind": "special",
+       "name": "OKAUCHEE LAKE MANAGEMENT DISTRICT",
+       "amount": 830
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONOMOWOC",
+       "amount": 34503
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONOMOWOC AREA",
+       "amount": 108205
+      },
+      {
+       "kind": "technical",
+       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
+       "amount": 4453
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "beginningBalance": 196955,
+     "capitalExpenditures": 0,
+     "adminCosts": 3500,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 3500,
+     "taxIncrement": 216119,
+     "debtProceeds": 0,
+     "totalRevenue": 216119,
+     "futureProjectCosts": 0,
+     "futureProjectRevenue": 0,
+     "endingBalance": 409574,
+     "surplus": 409574,
+     "worksheetIncrement": 203412,
+     "jurisdictions": [
+      {
+       "kind": "county",
+       "name": "WAUKESHA",
+       "amount": 33725
+      },
+      {
+       "kind": "special",
+       "name": "OKAUCHEE LAKE MANAGEMENT DISTRICT",
+       "amount": 1015
+      },
+      {
+       "kind": "municipal",
+       "name": "OCONOMOWOC",
+       "amount": 42036
+      },
+      {
+       "kind": "school",
+       "name": "SCH D OF OCONOMOWOC AREA",
+       "amount": 133746
+      },
+      {
+       "kind": "technical",
+       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
+       "amount": 5597
+      }
+     ]
+    }
+   ],
    "status": "active"
   },
   {
@@ -8259,177 +8412,6 @@
     }
    ],
    "status": "active"
-  },
-  {
-   "id": "67022-001A",
-   "coMuniCode": "67022",
-   "municipality": "OCONOMOWOC",
-   "muniType": "TOWN",
-   "tidNumber": "001A",
-   "tidType": "6",
-   "tidTypeDesc": "Mixed-Use",
-   "crossCounty": false,
-   "filesUnderCounty": "WAUKESHA",
-   "createdDate": "2021-09-17",
-   "terminationDate": "2041-09-17",
-   "lastReportYear": 2025,
-   "values": [
-    {
-     "year": 2022,
-     "baseYear": 2021,
-     "currentValue": 28653700,
-     "baseValue": 24417300,
-     "increment": 4236400
-    },
-    {
-     "year": 2023,
-     "baseYear": 2021,
-     "currentValue": 41629800,
-     "baseValue": 24417300,
-     "increment": 17212500
-    },
-    {
-     "year": 2024,
-     "baseYear": 2021,
-     "currentValue": 44613500,
-     "baseValue": 24127600,
-     "increment": 20485900
-    },
-    {
-     "year": 2025,
-     "baseYear": 2021,
-     "currentValue": 45620100,
-     "baseValue": 24127600,
-     "increment": 21492500
-    }
-   ],
-   "financials": [
-    {
-     "year": 2022,
-     "beginningBalance": -26007,
-     "capitalExpenditures": 0,
-     "adminCosts": 0,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 0,
-     "taxIncrement": 0,
-     "debtProceeds": 0,
-     "totalRevenue": 0,
-     "futureProjectCosts": 4500,
-     "futureProjectRevenue": 52969,
-     "endingBalance": -26007,
-     "surplus": 22462,
-     "worksheetIncrement": null,
-     "jurisdictions": null
-    },
-    {
-     "year": 2023,
-     "beginningBalance": -26007,
-     "capitalExpenditures": 0,
-     "adminCosts": 2801,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 2801,
-     "taxIncrement": 52969,
-     "debtProceeds": 0,
-     "totalRevenue": 52969,
-     "futureProjectCosts": 0,
-     "futureProjectRevenue": 0,
-     "endingBalance": 24161,
-     "surplus": 24161,
-     "worksheetIncrement": null,
-     "jurisdictions": null
-    },
-    {
-     "year": 2024,
-     "beginningBalance": 24161,
-     "capitalExpenditures": 0,
-     "adminCosts": 3500,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 3500,
-     "taxIncrement": 176294,
-     "debtProceeds": 0,
-     "totalRevenue": 176294,
-     "futureProjectCosts": 0,
-     "futureProjectRevenue": 0,
-     "endingBalance": 196955,
-     "surplus": 196955,
-     "worksheetIncrement": 170672,
-     "jurisdictions": [
-      {
-       "kind": "county",
-       "name": "WAUKESHA",
-       "amount": 28303
-      },
-      {
-       "kind": "special",
-       "name": "OKAUCHEE LAKE MANAGEMENT DISTRICT",
-       "amount": 830
-      },
-      {
-       "kind": "municipal",
-       "name": "OCONOMOWOC",
-       "amount": 34503
-      },
-      {
-       "kind": "school",
-       "name": "SCH D OF OCONOMOWOC AREA",
-       "amount": 108205
-      },
-      {
-       "kind": "technical",
-       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
-       "amount": 4453
-      }
-     ]
-    },
-    {
-     "year": 2025,
-     "beginningBalance": 196955,
-     "capitalExpenditures": 0,
-     "adminCosts": 3500,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 3500,
-     "taxIncrement": 216119,
-     "debtProceeds": 0,
-     "totalRevenue": 216119,
-     "futureProjectCosts": 0,
-     "futureProjectRevenue": 0,
-     "endingBalance": 409574,
-     "surplus": 409574,
-     "worksheetIncrement": 203412,
-     "jurisdictions": [
-      {
-       "kind": "county",
-       "name": "WAUKESHA",
-       "amount": 33725
-      },
-      {
-       "kind": "special",
-       "name": "OKAUCHEE LAKE MANAGEMENT DISTRICT",
-       "amount": 1015
-      },
-      {
-       "kind": "municipal",
-       "name": "OCONOMOWOC",
-       "amount": 42036
-      },
-      {
-       "kind": "school",
-       "name": "SCH D OF OCONOMOWOC AREA",
-       "amount": 133746
-      },
-      {
-       "kind": "technical",
-       "name": "WAUKESHA COUNTY AREA TECH COLLEGE PEWA",
-       "amount": 5597
-      }
-     ]
-    }
-   ],
-   "status": "terminated"
   },
   {
    "id": "67265-004",

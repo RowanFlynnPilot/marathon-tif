@@ -225,12 +225,15 @@ which fetches each levy year with a filing (3 requests per year).
   figure. 57 of 77 filings agree within $2; the largest gap is Athens TID 1
   (filed $189,754, worksheet $136,534 in 2025), unexplained. Edgar's three TIDs
   sum to its 2025 worksheet total; the village divided it differently.
-- **A town that becomes a village gets its districts renumbered.** Rib Mountain
+- **A district whose land changes municipality gets renumbered.** Rib Mountain
   37068-001A became 37168-001 after 2023, and Lisbon (Waukesha) 67010-001A
   became 67149-001 after 2022: same creation date, one continuous fund balance.
+  The same happened in Greenville (after 2020), the Town of Madison's TID 2O (to
+  Fitchburg, after 2022) and the Town of Oconomowoc (to Lac La Belle, after 2025).
   `RENUMBERED` in `jurisdictions.py` joins each pair into one district under the
-  current id. Unlisted, the old id would wrongly show as Closed. Links to an old
-  id open nothing.
+  current id. Unlisted, the old id would wrongly show as Closed, so
+  `validate_data.py` stops when a closed district's base value starts under another
+  id the next year. Links to an old id open nothing.
 - **Certification-by-jurisdiction files:** names are cut at 40 characters;
   `Net Adjustment`, when present, replaces the increment (a split TID with one
   piece negative); 2023's header says `TID #` where later ones say `TID`.

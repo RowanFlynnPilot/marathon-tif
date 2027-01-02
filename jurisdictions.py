@@ -23,13 +23,18 @@ FIRST_LEVY_YEAR = 2023  # earliest worksheet report DOR has online
 WORKSHEET_URL = "https://www.revenue.wi.gov/SLFReportscotvc/TIW-{year}.pdf"
 SPLIT_URL = "https://www.revenue.wi.gov/SLFReportstif/{year}tif{kind}.xlsx"
 
-# Districts DOR renumbered when a town became a village: current (co-muni code,
-# TID) -> the code certified through the given levy year. Each pair has the same
-# creation date and one continuous fund balance, and the scorecard shows it as
-# one district under the current code.
+# Districts DOR renumbered when a town became a village or its land changed
+# hands: current (co-muni code, TID) -> the code certified through the given
+# levy year. Each pair has one base value, creation date and continuous fund
+# balance (Lac La Belle has yet to file; its base and increment carry on), and
+# none is on DOR's lists of terminated districts. The scorecard shows each as
+# one district under the current code. validate_data.py stops on a new one.
 RENUMBERED = {
     ("37168", "001"): ("37068", "001A", 2023),  # Rib Mountain
     ("67149", "001"): ("67010", "001A", 2022),  # Lisbon
+    ("44122", "001"): ("44022", "001A", 2020),  # Greenville
+    ("13225", "015"): ("13032", "002O", 2022),  # Town of Madison, to Fitchburg
+    ("67146", "001"): ("67022", "001A", 2025),  # Town of Oconomowoc, to Lac La Belle
 }
 
 # Municipalities whose worksheet does not use the values DOR certified, by levy

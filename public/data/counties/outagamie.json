@@ -3912,6 +3912,13 @@
    "lastReportYear": 2026,
    "values": [
     {
+     "year": 2020,
+     "baseYear": 2017,
+     "currentValue": 14697400,
+     "baseValue": 11510500,
+     "increment": 3186900
+    },
+    {
      "year": 2021,
      "baseYear": 2017,
      "currentValue": 27585700,
@@ -3955,6 +3962,60 @@
     }
    ],
    "financials": [
+    {
+     "year": 2018,
+     "beginningBalance": -56765,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 55362,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 15300000,
+     "futureProjectRevenue": 35856000,
+     "endingBalance": -112127,
+     "surplus": 20443873,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2019,
+     "beginningBalance": -112127,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 88787,
+     "taxIncrement": 0,
+     "debtProceeds": 0,
+     "totalRevenue": 0,
+     "futureProjectCosts": 15300000,
+     "futureProjectRevenue": 35856000,
+     "endingBalance": -200914,
+     "surplus": 20355086,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
+    {
+     "year": 2020,
+     "beginningBalance": -200914,
+     "capitalExpenditures": 0,
+     "adminCosts": 0,
+     "debtPrincipal": 0,
+     "debtInterest": 0,
+     "totalExpenditures": 59400,
+     "taxIncrement": 42963,
+     "debtProceeds": 0,
+     "totalRevenue": 42963,
+     "futureProjectCosts": 15300000,
+     "futureProjectRevenue": 35856000,
+     "endingBalance": -217351,
+     "surplus": 20338649,
+     "worksheetIncrement": null,
+     "jurisdictions": null
+    },
     {
      "year": 2021,
      "beginningBalance": -217351,
@@ -4089,86 +4150,6 @@
     }
    ],
    "status": "active"
-  },
-  {
-   "id": "44022-001A",
-   "coMuniCode": "44022",
-   "municipality": "GREENVILLE",
-   "muniType": "TOWN",
-   "tidNumber": "001A",
-   "tidType": "6",
-   "tidTypeDesc": "Mixed-Use",
-   "crossCounty": false,
-   "filesUnderCounty": "OUTAGAMIE",
-   "createdDate": "2016-12-12",
-   "terminationDate": "2037-12-12",
-   "lastReportYear": 2020,
-   "values": [
-    {
-     "year": 2020,
-     "baseYear": 2017,
-     "currentValue": 14697400,
-     "baseValue": 11510500,
-     "increment": 3186900
-    }
-   ],
-   "financials": [
-    {
-     "year": 2018,
-     "beginningBalance": -56765,
-     "capitalExpenditures": 0,
-     "adminCosts": 0,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 55362,
-     "taxIncrement": 0,
-     "debtProceeds": 0,
-     "totalRevenue": 0,
-     "futureProjectCosts": 15300000,
-     "futureProjectRevenue": 35856000,
-     "endingBalance": -112127,
-     "surplus": 20443873,
-     "worksheetIncrement": null,
-     "jurisdictions": null
-    },
-    {
-     "year": 2019,
-     "beginningBalance": -112127,
-     "capitalExpenditures": 0,
-     "adminCosts": 0,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 88787,
-     "taxIncrement": 0,
-     "debtProceeds": 0,
-     "totalRevenue": 0,
-     "futureProjectCosts": 15300000,
-     "futureProjectRevenue": 35856000,
-     "endingBalance": -200914,
-     "surplus": 20355086,
-     "worksheetIncrement": null,
-     "jurisdictions": null
-    },
-    {
-     "year": 2020,
-     "beginningBalance": -200914,
-     "capitalExpenditures": 0,
-     "adminCosts": 0,
-     "debtPrincipal": 0,
-     "debtInterest": 0,
-     "totalExpenditures": 59400,
-     "taxIncrement": 42963,
-     "debtProceeds": 0,
-     "totalRevenue": 42963,
-     "futureProjectCosts": 15300000,
-     "futureProjectRevenue": 35856000,
-     "endingBalance": -217351,
-     "surplus": 20338649,
-     "worksheetIncrement": null,
-     "jurisdictions": null
-    }
-   ],
-   "status": "terminated"
   },
   {
    "id": "44122-002",
